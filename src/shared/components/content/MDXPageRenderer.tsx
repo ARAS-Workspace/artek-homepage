@@ -32,8 +32,6 @@ import React from 'react';
 import { Grid, Column } from '@carbon/react';
 
 // Internal modules
-import { FootnoteNavigationProvider } from '@shared/hooks';
-import FootnoteBackButton from '@shared/components/ui/FootnoteBackButton';
 
 // Local components
 import MDXProvider from './MDXProvider';
@@ -59,20 +57,17 @@ interface MDXPageRendererProps {
  */
 const MDXPageRenderer: React.FC<MDXPageRendererProps> = ({ content: Content, className = '' }) => {
   return (
-    <FootnoteNavigationProvider>
-      <section className={`mdx-page ${className}`}>
-        <Grid>
-          <Column lg={16} md={8} sm={4}>
-            <MDXProvider>
-              <article className="mdx-content">
-                <Content />
-              </article>
-            </MDXProvider>
-          </Column>
-        </Grid>
-      </section>
-      <FootnoteBackButton />
-    </FootnoteNavigationProvider>
+    <section className={`mdx-page ${className}`}>
+      <Grid>
+        <Column lg={16} md={8} sm={4}>
+          <MDXProvider>
+            <article className="mdx-content">
+              <Content />
+            </article>
+          </MDXProvider>
+        </Column>
+      </Grid>
+    </section>
   );
 };
 

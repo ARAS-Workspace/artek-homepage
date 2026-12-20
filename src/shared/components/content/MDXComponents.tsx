@@ -25,32 +25,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-// React
-import React from 'react';
-
 // External libraries
 import { CodeSnippet } from '@carbon/react';
 
 // Internal modules
 import SimpleTable from '@shared/components/data/SimpleTable';
-import { useFootnoteNavigation } from '@shared/hooks/useFootnoteNavigation';
 
 // Styles
 import './styles/MDXComponents.scss';
 
-const FootnoteLink: React.FC<React.AnchorHTMLAttributes<HTMLAnchorElement>> = (props) => {
-  const { savePosition } = useFootnoteNavigation();
-
-  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (props.href?.startsWith('#dipnot-')) {
-      savePosition();
-    }
-    // Call original onClick if exists
-    props.onClick?.(e);
-  };
-
-  return <a {...props} onClick={handleClick} />;
-};
 /**
  * MDXComponents Configuration
  *
@@ -75,5 +58,4 @@ export const components = {
   },
   code: (props: any) => <code {...props} />,
   table: (props: any) => <SimpleTable>{props.children}</SimpleTable>,
-  a: FootnoteLink,
 };

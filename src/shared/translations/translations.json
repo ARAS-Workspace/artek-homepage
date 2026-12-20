@@ -46,9 +46,6 @@
         }
       }
     },
-    "footnoteBackButton": {
-      "label": "Geri Dön"
-    },
     "mermaid": {
       "loading": {
         "title": "Diyagram Yükleniyor",
@@ -303,9 +300,6 @@
           "moreOptions": "More options"
         }
       }
-    },
-    "footnoteBackButton": {
-      "label": "Return"
     },
     "mermaid": {
       "loading": {
