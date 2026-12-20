@@ -1,0 +1,97 @@
+name: Deploy
+
+# Manual only. A push runs the Test workflow and goes no further; a deploy
+# is asked for here. The run tests the chosen ref with that same workflow and
+# publishes the dist/ it uploaded.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Where the tested build is published
+        required: true
+        type: choice
+        options:
+          - preview
+          - production
+
+permissions:
+  contents: read
+  deployments: write
+
+# Two overlapping runs would each end in `wrangler pages deploy` against the
+# same project, and the one that finishes last wins — which may be the older
+# build. A second run waits instead; the in-flight deploy always completes.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    name: Check the request
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Report the request
+        env:
+          TARGET: ${{ inputs.target }}
+        run: echo "Deploy of ${GITHUB_SHA} (${GITHUB_REF_NAME}) to ${TARGET} requested"
+
+      - name: Refuse a production deploy from a ref other than main
+        if: inputs.target == 'production' && github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::Production is deployed from main only; this run is on ${GITHUB_REF_NAME}."
+          exit 1
+
+  test:
+    name: Test
+    needs: preflight
+    uses: ./.github/workflows/test.yml
+
+  deploy:
+    name: Deploy to Cloudflare Pages
+    needs: test
+    # Deploys run on the organization's deploy runner, apart from the tests.
+    runs-on: [self-hosted, Linux, X64, deploy-ec2]
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        # The site is not installed here: the build is already made. Wrangler
+        # reads the commit of the deployment from the checkout.
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+
+      - name: Download the tested dist
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site-dist
+          path: dist
+
+      - name: Deploy to Cloudflare Pages
+        # Wrangler at the version package-lock.json holds. Production is the
+        # main branch of the Pages project, preview its preview branch.
+        env:
+          TARGET: ${{ inputs.target }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ "$TARGET" = "production" ]; then
+            branch=main
+          else
+            branch=preview
+          fi
+          npx --yes wrangler@4.112.0 pages deploy dist --project-name=artek --branch "$branch"
+
+      - name: Cleanup
+        # The runner is self-hosted, so its disk outlives the job: the build and
+        # what Wrangler wrote must not stay behind between runs.
+        if: always()
+        run: rm -rf dist .wrangler

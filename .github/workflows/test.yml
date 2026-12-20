@@ -1,0 +1,130 @@
+name: Test
+
+# Every push runs the gate a deploy depends on: the check of the llms texts,
+# the build and the prerender.
+# The Deploy workflow calls this same one (workflow_call) and publishes the
+# dist/ uploaded here, so the steps exist once and what is deployed is what
+# was tested.
+on:
+  push:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test the production build
+    # No deploy credentials are read here, so a GitHub-hosted runner is enough.
+    # The prerender opens every page in Chromium, at the build the Playwright
+    # of package.json names, and that Playwright has no build for Ubuntu 26.04.
+    runs-on: ubuntu-24.04
+    # A newer push to the same ref supersedes the run before it. A run that a
+    # deploy called is left to finish: github.workflow is the caller's name
+    # there, so the two kinds never share a group.
+    concurrency:
+      group: ${{ github.workflow }}-site-${{ github.ref }}
+      cancel-in-progress: ${{ github.event_name == 'push' }}
+    env:
+      # The packages of Carbon report their use to IBM from an install that
+      # runs in CI. This is the switch they name for it.
+      IBM_TELEMETRY_DISABLED: 'true'
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: |
+            package-lock.json
+            tools/agentic-data-builder/package-lock.json
+
+      - name: Create .env.production
+        # Vite inlines these at build time. All four are public client-side
+        # config (the map's key and ID, the mail worker's URL and the Turnstile
+        # *site* key, not its secret), so they are repository variables rather
+        # than secrets. The dev values are deliberately absent: a production
+        # build never reads them.
+        #
+        # An unset variable would expand to an empty string and still build,
+        # so the values are checked rather than trusted. Cloudflare's test site
+        # keys are checked for too: they are non-empty and pass every
+        # challenge, so they would deploy a bot gate that stops nobody.
+        env:
+          GOOGLE_MAPS_API_KEY: ${{ vars.GOOGLE_MAPS_API_KEY }}
+          GOOGLE_MAP_ID: ${{ vars.GOOGLE_MAP_ID }}
+          MAIL_WORKER_ENDPOINT: ${{ vars.MAIL_WORKER_ENDPOINT }}
+          TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+        run: |
+          for name in GOOGLE_MAPS_API_KEY GOOGLE_MAP_ID MAIL_WORKER_ENDPOINT TURNSTILE_SITE_KEY; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Repository variable $name is not set — the site would deploy unconfigured."
+              exit 1
+            fi
+          done
+          case "$TURNSTILE_SITE_KEY" in
+            [123]x00000000000000000000*)
+              echo "::error::TURNSTILE_SITE_KEY is a Cloudflare test key — set the real site key of the site."
+              exit 1
+              ;;
+          esac
+          cat > .env.production << EOF
+          VITE_GOOGLE_MAPS_API_KEY=$GOOGLE_MAPS_API_KEY
+          VITE_GOOGLE_MAP_ID=$GOOGLE_MAP_ID
+          VITE_MAIL_WORKER_MODE=prod
+          VITE_MAIL_WORKER_ENDPOINT=$MAIL_WORKER_ENDPOINT
+          VITE_TURNSTILE_SITE_KEY=$TURNSTILE_SITE_KEY
+          EOF
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify llms.txt is up to date
+        # The per-page llms/*.txt files are committed so the build never depends
+        # on the generator being installed. This step regenerates them and fails
+        # if the result differs — i.e. if MDX changed without regenerating.
+        #
+        # `git status --porcelain`, not `git diff`: a new page's llms files are
+        # untracked, and `git diff` reports nothing at all for a path that was
+        # never added — the check would pass while the page ships no llms.txt.
+        run: |
+          npm --prefix tools/agentic-data-builder ci
+          node scripts/generate-llms.js
+          drift="$(git status --porcelain -- ':(glob)src/pages/**/llms/*.txt')"
+          if [ -n "$drift" ]; then
+            echo "::error::llms.txt is out of date — run 'npm run generate-llms' and commit the result."
+            echo "$drift"
+            exit 1
+          fi
+
+      - name: Create the development certificate
+        # The prerender serves dist/ over HTTPS with the certificate in certs/.
+        run: node scripts/generate_development_certificate.js
+
+      - name: Install Chromium
+        # The prerender opens the pages in Chromium's headless shell. --with-deps
+        # brings the system libraries it needs onto the runner.
+        run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Build and prerender
+        run: npm run prod
+
+      - name: Upload dist artifact
+        # The tested production build under a fixed name: the deploy job of
+        # the same run downloads exactly this.
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: site-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
