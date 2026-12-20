@@ -26,17 +26,18 @@
  */
 
 // React
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 
 // External libraries
 import { Content } from '@carbon/react';
-import { Outlet } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 
 // Internal modules
 import { Footer } from '../Footer';
 import { Header as AppHeader } from '../Header';
 import { NavbarContent } from '../HeaderGlobals';
-import { useLocale, useTheme } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
+import { useTheme } from '@shared/theme';
 
 // Local data
 import { HEADER_CONTENT_MAP } from '@local/nav';
@@ -44,6 +45,9 @@ import { HEADER_CONTENT_MAP } from '@local/nav';
 interface MainLayoutProps {
   navContent?: NavbarContent;
 }
+
+/** A path without its trailing slash, for consistent comparison. */
+const normalize = (pathname: string): string => pathname.replace(/\/$/, '') || '/';
 
 /**
  * MainLayout Component
@@ -57,6 +61,23 @@ interface MainLayoutProps {
 const MainLayout: React.FC<MainLayoutProps> = ({ navContent: navContentProp }) => {
   const { locale } = useLocale();
   const { theme, toggleTheme, isThemeTransitioning } = useTheme();
+  const location = useLocation();
+
+  // The not-found document is one file, served for every missing address,
+  // and the menu in it marks the section of none. On the first render of that
+  // document the menu is drawn from the address it was rendered from (the
+  // prerender writes it on <html>), so what React adopts is what it would
+  // have written. Once mounted, the menu follows the address.
+  const [documentPath, setDocumentPath] = useState<string | null>(() => {
+    if (typeof document === 'undefined') return null;
+    const rendered = document.documentElement.getAttribute('data-route');
+    return rendered !== null && normalize(rendered) !== normalize(location.pathname) ? rendered : null;
+  });
+  useEffect(() => {
+    document.documentElement.removeAttribute('data-route');
+    setDocumentPath(null);
+  }, []);
+  const path = documentPath ?? location.pathname;
 
   const navContent = useMemo(() => {
     return navContentProp || HEADER_CONTENT_MAP[locale];
@@ -69,6 +90,7 @@ const MainLayout: React.FC<MainLayoutProps> = ({ navContent: navContentProp }) =
         toggleTheme={toggleTheme}
         isThemeTransitioning={isThemeTransitioning}
         navContent={navContent}
+        path={path}
       />
       <Content id="main-content">
         <Outlet />

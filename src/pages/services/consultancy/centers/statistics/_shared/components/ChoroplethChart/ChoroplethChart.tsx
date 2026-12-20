@@ -36,13 +36,14 @@ import type { Topology } from 'topojson-specification';
 import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
 
 // Internal modules
-import { useLocale, useIsClient } from '@shared/hooks';
-import { useCarbonTheme } from '@local/useCarbonTheme';
+import { useLocale } from '@shared/i18n';
+import { useIsClient } from '@shared/lib/useIsClient';
+import { useTheme } from '@shared/theme';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
 // Local components
-import ChartLoader from '@shared/components/visualization/ChartLoader';
+import { ChartLoader } from '@local/ui/ChartLoader';
 
 // Styles
 import '@carbon/charts-react/styles.css';
@@ -64,7 +65,7 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({
   height = '600px',
 }) => {
   const isClient = useIsClient();
-  const currentTheme = useCarbonTheme();
+  const { theme: currentTheme } = useTheme();
   const { locale } = useLocale();
   const t = lang[locale];
 

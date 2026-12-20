@@ -31,6 +31,9 @@ import React, { useState, useEffect } from 'react';
 // External libraries
 import { APIProvider, Map, AdvancedMarker, Pin } from '@vis.gl/react-google-maps';
 
+// Internal modules
+import { isLightTheme, useTheme } from '@shared/theme';
+
 interface GoogleMapComponentProps {
   lat: number;
   lng: number;
@@ -80,28 +83,14 @@ export const GoogleMapComponent: React.FC<GoogleMapComponentProps> = ({
   getDirectionsButtonText,
 }) => {
   const [showInfo, setShowInfo] = useState(false);
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  // The map follows the theme of the page.
+  const { theme } = useTheme();
+  const isDarkMode = !isLightTheme(theme);
+  // The Maps API could not be loaded (a blocked or unreachable host): the box
+  // shows what the marker's card shows, without the map.
+  const [loadFailed, setLoadFailed] = useState(false);
 
   const position = { lat, lng };
-
-  // Listen for Carbon Design System theme changes
-  // noinspection DuplicatedCode
-  useEffect(() => {
-    const checkTheme = () => {
-      const theme = document.documentElement.getAttribute('data-carbon-theme');
-      setIsDarkMode(theme === 'g100' || theme === 'g90');
-    };
-
-    checkTheme();
-
-    const observer = new MutationObserver(checkTheme);
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ['data-carbon-theme'],
-    });
-
-    return () => observer.disconnect();
-  }, []);
 
   // Add slide-up animation CSS
   useEffect(() => {
@@ -149,9 +138,69 @@ export const GoogleMapComponent: React.FC<GoogleMapComponentProps> = ({
     }
   };
 
+  if (loadFailed) {
+    return (
+      <div
+        style={{
+          width: '100%',
+          height: '450px',
+          borderRadius: '4px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          gap: '12px',
+          padding: '16px',
+          boxSizing: 'border-box',
+          textAlign: 'center',
+          backgroundColor: isDarkMode ? POPUP_COLORS.dark.background : POPUP_COLORS.light.background,
+          border: `1px solid ${isDarkMode ? POPUP_COLORS.dark.border : POPUP_COLORS.light.border}`,
+        }}
+      >
+        <h4
+          style={{
+            margin: 0,
+            fontSize: '18px',
+            fontWeight: '600',
+            color: isDarkMode ? POPUP_COLORS.dark.text : POPUP_COLORS.light.text,
+          }}
+        >
+          {companyName}
+        </h4>
+        <p
+          style={{
+            margin: 0,
+            fontSize: '14px',
+            lineHeight: '1.5',
+            color: isDarkMode ? POPUP_COLORS.dark.subtext : POPUP_COLORS.light.subtext,
+          }}
+          dangerouslySetInnerHTML={{ __html: address }}
+        />
+        <button
+          onClick={handleGetDirections}
+          style={{
+            padding: '12px 16px',
+            backgroundColor: BUTTON_COLORS.primary,
+            color: BUTTON_COLORS.text,
+            border: 'none',
+            borderRadius: '4px',
+            fontSize: '14px',
+            fontWeight: '600',
+            cursor: 'pointer',
+          }}
+        >
+          {getDirectionsButtonText}
+        </button>
+      </div>
+    );
+  }
+
   return (
     <div style={{ width: '100%', height: '450px', borderRadius: '4px', overflow: 'hidden' }}>
-      <APIProvider apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY || ''}>
+      <APIProvider
+        apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY || ''}
+        onError={() => setLoadFailed(true)}
+      >
         <Map
           defaultCenter={position}
           defaultZoom={zoom}

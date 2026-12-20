@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="tr">
+<html lang="%SITE_LOCALE%">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#414042" />
-    <title>Artek Homepage</title>
+    <meta name="theme-color" content="%SITE_COLOR%" />
+    <title>%SITE_NAME%</title>
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png" />
@@ -13,6 +13,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="./src/main.tsx"></script>
+    <script type="module" src="./base/entry/main.tsx"></script>
   </body>
 </html>

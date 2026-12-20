@@ -1,7 +1,11 @@
 name: Test
 
-# Every push runs the gate a deploy depends on: the check of the llms texts,
-# the build and the prerender.
+# Every push runs the whole gate a deploy depends on: the structure check,
+# the check of the chat's Carbon texts, the build, the prerender, the worker
+# contract suite and the browser suite. The site is built twice, each build on
+# a runner of its own and at the same time: the production build, which a
+# deploy publishes, and one that carries React's development build, which the
+# browser suite alone is run on.
 # The Deploy workflow calls this same one (workflow_call) and publishes the
 # dist/ uploaded here, so the steps exist once and what is deployed is what
 # was tested.
@@ -14,16 +18,21 @@ permissions:
 
 jobs:
   test:
-    name: Test the production build
+    name: Test the ${{ matrix.build }} build
+    strategy:
+      # Both are run to their end: what one of them says often explains the
+      # other. A deploy starts only when both have passed.
+      fail-fast: false
+      matrix:
+        build: [production, development]
     # No deploy credentials are read here, so a GitHub-hosted runner is enough.
-    # The prerender opens every page in Chromium, at the build the Playwright
-    # of package.json names, and that Playwright has no build for Ubuntu 26.04.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     # A newer push to the same ref supersedes the run before it. A run that a
     # deploy called is left to finish: github.workflow is the caller's name
-    # there, so the two kinds never share a group.
+    # there, so the two kinds never share a group. Nor do the two builds of
+    # one run, which would end each other.
     concurrency:
-      group: ${{ github.workflow }}-site-${{ github.ref }}
+      group: ${{ github.workflow }}-site-${{ github.ref }}-${{ matrix.build }}
       cancel-in-progress: ${{ github.event_name == 'push' }}
     env:
       # The packages of Carbon report their use to IBM from an install that
@@ -39,6 +48,8 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
+          # The shared branches of www-framework: base/, src/shared/ and tools/.
+          submodules: true
 
       - name: Setup Node.js
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
@@ -47,7 +58,17 @@ jobs:
           cache: 'npm'
           cache-dependency-path: |
             package-lock.json
+            tools/scripts/package-lock.json
             tools/agentic-data-builder/package-lock.json
+
+      - name: Check the structure of src
+        # tools/scripts/test-structure/check.js reads src/ as text and holds
+        # it to the rule its folders follow: what the shared modules may
+        # take, what a folder gives through its door, where a text stands.
+        # It needs Node alone, so it runs before anything is installed and a
+        # broken rule is said first.
+        if: matrix.build == 'production'
+        run: npm run test:structure
 
       - name: Create .env.production
         # Vite inlines these at build time. All four are public client-side
@@ -89,17 +110,33 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Check the chat's Carbon texts
+        # The chat shows Carbon's own texts in English from a copy of them
+        # (src/shared/ai-chat/lang/en.json, "carbon"). The check holds the
+        # copy to the installed @carbon/ai-chat: a version of the package
+        # that says one of them another way fails here. It reads the package,
+        # so it runs once the dependencies are installed.
+        if: matrix.build == 'production'
+        run: npm run test:carbon-texts
+
+      - name: Install script dependencies
+        # tools/scripts/ is a package of its own: the build-time scripts resolve their
+        # imports from tools/scripts/node_modules, apart from the site's own tree.
+        run: npm --prefix tools/scripts ci
+
       - name: Verify llms.txt is up to date
         # The per-page llms/*.txt files are committed so the build never depends
         # on the generator being installed. This step regenerates them and fails
         # if the result differs — i.e. if MDX changed without regenerating.
+        # A text written by hand is untouched (its page has no MDX source).
         #
         # `git status --porcelain`, not `git diff`: a new page's llms files are
         # untracked, and `git diff` reports nothing at all for a path that was
         # never added — the check would pass while the page ships no llms.txt.
+        if: matrix.build == 'production'
         run: |
           npm --prefix tools/agentic-data-builder ci
-          node scripts/generate-llms.js
+          node tools/scripts/generate-llms.js
           drift="$(git status --porcelain -- ':(glob)src/pages/**/llms/*.txt')"
           if [ -n "$drift" ]; then
             echo "::error::llms.txt is out of date — run 'npm run generate-llms' and commit the result."
@@ -107,21 +144,54 @@ jobs:
             exit 1
           fi
 
-      - name: Create the development certificate
-        # The prerender serves dist/ over HTTPS with the certificate in certs/.
-        run: node scripts/generate_development_certificate.js
-
-      - name: Install Chromium
-        # The prerender opens the pages in Chromium's headless shell. --with-deps
-        # brings the system libraries it needs onto the runner.
-        run: npx playwright install --with-deps --only-shell chromium
-
       - name: Build and prerender
+        if: matrix.build == 'production'
         run: npm run prod
+
+      - name: Build and prerender with React's development build
+        # React leaves an attribute that differs from the document as it is
+        # and says so only in its development build: the production build is
+        # silent about it, in a visitor's browser and in the suite alike. So
+        # the same chain is run under NODE_ENV=development too, and the suite
+        # on what it builds.
+        if: matrix.build == 'development'
+        env:
+          NODE_ENV: development
+        run: npm run prod
+
+      - name: Test the worker contract
+        # tools/scripts/test-worker.js starts `wrangler pages dev` on the dist/ that
+        # was just built — fully local, no credentials — and asserts the
+        # worker's documented contract stage by stage, edge cases included,
+        # and what the build tells a search engine. It also gates prerender
+        # completeness: a document the suite asks for and the build lacks
+        # fails its checks. Red here means the build would ship broken, so
+        # nothing is uploaded for a deploy to pick up.
+        if: matrix.build == 'production'
+        run: npm run test:worker
+
+      - name: Install the test browsers
+        # The browser suite runs in three engines: Chromium (its headless
+        # shell), Firefox and WebKit, at the builds the Playwright of
+        # tools/scripts names. --with-deps brings the system libraries they
+        # need onto the runner. Installed here, so a build that fails earlier
+        # does not wait for them.
+        working-directory: tools/scripts
+        run: npx playwright install --with-deps --only-shell chromium firefox webkit
+
+      - name: Test the pages in a browser
+        # tools/scripts/test-browser opens every page of the dist/ that was
+        # just built in a browser, under `wrangler pages dev` like the
+        # contract suite, and follows what goes wrong while a page takes its
+        # document over (hydration): an error on the console, or a part of
+        # the document that React had to draw again. Red here means a visitor
+        # would see the page replaced under their eyes, so no deploy follows.
+        run: npm run test:browser
 
       - name: Upload dist artifact
         # The tested production build under a fixed name: the deploy job of
         # the same run downloads exactly this.
+        if: matrix.build == 'production'
         uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
         with:
           name: site-dist

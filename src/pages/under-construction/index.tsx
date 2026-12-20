@@ -31,12 +31,12 @@ import { useNavigate } from 'react-router-dom';
 import { Button } from '@carbon/react';
 import { ArrowLeft, Construction } from '@carbon/icons-react';
 
-import SEO from '@shared/components/content/SEO';
-import { useLocale } from '@shared/hooks';
+import { SEO } from '@shared/seo';
+import { useLocale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
-import DinoGame from '@shared/components/games/DinoGame';
+import { DinoGame } from '@shared/games/DinoGame';
 
 // SEO configurations
 import seoConfigTr from './data/seo/tr/data.json';

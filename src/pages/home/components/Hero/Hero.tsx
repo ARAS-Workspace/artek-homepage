@@ -32,7 +32,7 @@ import React, { Suspense, lazy, useMemo } from 'react';
 import { Grid, Column, Button } from '@carbon/react';
 
 // Internal modules
-import { useIsClient } from '@shared/hooks';
+import { useIsClient } from '@shared/lib/useIsClient';
 
 // Local components/data
 import HeroVideoPlaceholder from './HeroVideoPlaceholder';

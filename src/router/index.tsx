@@ -28,14 +28,14 @@
 // ─────────────────────────────────────────────────────────────
 // External Libraries
 // ─────────────────────────────────────────────────────────────
-import React, { lazy, Suspense } from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { lazy } from 'react';
+import type { RouteObject } from 'react-router-dom';
 
 // ─────────────────────────────────────────────────────────────
 // Shared Components
 // ─────────────────────────────────────────────────────────────
-import ErrorPage from '@shared/pages/error/ErrorPage';
-import LoadingSpinner from '@shared/components/ui/LoadingSpinner';
+import { ErrorPage } from '@shared/errors/ErrorPage';
+import { NotFoundPage } from '@shared/errors/NotFoundPage';
 
 // ─────────────────────────────────────────────────────────────
 // Layouts
@@ -79,10 +79,11 @@ const UnderConstructionPage = lazy(
 );
 
 // ─────────────────────────────────────────────────────────────
-// Router — module scope: parsed by scripts/lib/route-sources.js
-// and created once, not per render.
+// Routes — the table alone, read by tools/scripts/lib/route-sources.js.
+// The browser's router is made from it in base/entry/browser.tsx, the
+// server render's in base/entry/entry-server.tsx.
 // ─────────────────────────────────────────────────────────────
-const router = createBrowserRouter([
+export const routes: RouteObject[] = [
   {
     path: '/',
     element: <MainLayout />,
@@ -103,6 +104,13 @@ const router = createBrowserRouter([
       {
         path: '/contact',
         element: <Contact />,
+      },
+      {
+        // Every other address. The not-found page is a page like the rest: it
+        // is drawn inside the layout, and the worker serves its prerendered
+        // copy with a 404 for an address that names no page.
+        path: '*',
+        element: <NotFoundPage />,
       },
     ],
   },
@@ -142,12 +150,4 @@ const router = createBrowserRouter([
     element: <UnderConstructionPage />,
     errorElement: <ErrorPage />,
   },
-]);
-
-const AppRouter: React.FC = () => (
-  <Suspense fallback={<LoadingSpinner fullscreen />}>
-    <RouterProvider router={router} />
-  </Suspense>
-);
-
-export default AppRouter;
+];

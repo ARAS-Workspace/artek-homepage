@@ -1,7 +1,8 @@
-import type { SiteConfig } from '@shared/config/seoConfig';
+import type { Locale } from '@shared/i18n';
+import type { Schema } from '@shared/seo';
 
 export interface BreadcrumbItem {
-  name: { tr: string; en: string };
+  name: Record<Locale, string>;
   path: string;
 }
 
@@ -12,21 +13,18 @@ export const CONSULTANCY_BREADCRUMB_BASE: BreadcrumbItem[] = [
   { name: { tr: 'Danışmanlık', en: 'Consultancy' }, path: '/services/consultancy' },
 ];
 
-export const createBreadcrumbSchema = (
-  siteConfig: SiteConfig,
-  locale: 'tr' | 'en',
-  additionalItems: BreadcrumbItem[] = []
-) => {
-  const allItems = [...CONSULTANCY_BREADCRUMB_BASE, ...additionalItems];
+export const createBreadcrumbSchema =
+  (additionalItems: BreadcrumbItem[] = []): Schema =>
+  (context) => {
+    const allItems = [...CONSULTANCY_BREADCRUMB_BASE, ...additionalItems];
 
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: allItems.map((item, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: item.name[locale],
-      item: `${siteConfig.url}${item.path}`,
-    })),
+    return {
+      '@type': 'BreadcrumbList',
+      itemListElement: allItems.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: item.name[context.locale],
+        item: context.url(item.path),
+      })),
+    };
   };
-};

@@ -40,8 +40,8 @@ import {
 import { Light, Asleep, RotateClockwise } from '@carbon/icons-react';
 
 // Internal modules
-import FlagIcon from '@shared/components/ui/FlagIcon';
-import { useLocale } from '@shared/hooks';
+import { FlagIcon, useLocale } from '@shared/i18n';
+import { isLightTheme, type AppTheme } from '@shared/theme';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -93,7 +93,7 @@ export interface HeaderContainerRenderProps {
 }
 
 interface HeaderGlobalActionsProps {
-  theme: 'white' | 'g90' | 'g100';
+  theme: AppTheme;
   toggleTheme: () => void;
   isThemeTransitioning: boolean;
   navContent: NavbarContent;
@@ -105,7 +105,7 @@ export const HeaderGlobalActions: React.FC<HeaderGlobalActionsProps> = ({
   isThemeTransitioning,
   navContent,
 }) => {
-  const isDark = theme !== 'white';
+  const isDark = !isLightTheme(theme);
   const { locale, changeLocale } = useLocale();
   const t = lang[locale];
 
@@ -149,21 +149,25 @@ export const HeaderGlobalActions: React.FC<HeaderGlobalActionsProps> = ({
 interface HeaderNavigationProps {
   navContent: NavbarContent;
   disableActiveStates?: boolean;
+  /** The path the menu marks its section by: the address of the page, unless the layout names another. */
+  path?: string;
 }
 
 export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
   navContent,
   disableActiveStates = false,
+  path,
 }) => {
   const location = useLocation();
+  const pathname = path ?? location.pathname;
 
   const isMenuItemActive = (href: string): boolean => {
     // Exact match for root
     if (href === '/') {
-      return location.pathname === '/';
+      return pathname === '/';
     }
     // Prefix match for other routes (e.g., /services matches /services/centers/setup)
-    return location.pathname === href || location.pathname.startsWith(href + '/');
+    return pathname === href || pathname.startsWith(href + '/');
   };
 
   return (

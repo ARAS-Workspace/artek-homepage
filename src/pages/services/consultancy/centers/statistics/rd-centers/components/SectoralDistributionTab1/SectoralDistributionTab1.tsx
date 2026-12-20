@@ -2,7 +2,7 @@ import {
   getSectoralDistributionData,
   getSectoralDistributionColorScale,
 } from '../../../_shared/utils/statisticsDataFetcher';
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 import { TreemapChart } from '../../../_shared/components/TreemapChart';
 import { useState, useEffect } from 'react';
 

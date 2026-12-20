@@ -1,0 +1,15 @@
+[submodule "src/shared"]
+	path = src/shared
+	url = https://github.com/ARAS-Workspace/www-framework.git
+	branch = shared
+	update = merge
+[submodule "tools"]
+	path = tools
+	url = https://github.com/ARAS-Workspace/www-framework.git
+	branch = tools
+	update = merge
+[submodule "base"]
+	path = base
+	url = https://github.com/ARAS-Workspace/www-framework.git
+	branch = base
+	update = merge

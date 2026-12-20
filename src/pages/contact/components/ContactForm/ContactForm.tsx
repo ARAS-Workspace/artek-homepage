@@ -5,7 +5,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Form, TextInput, TextArea, Button, InlineNotification } from '@carbon/react';
 import type { ContactFormData, ContactFormResponse, FormErrors } from './types';
-import type { Locale } from '@shared/translations';
+import type { Locale } from '@shared/i18n';
 
 // Mail Worker Configuration
 const MAIL_WORKER_MODE = import.meta.env.VITE_MAIL_WORKER_MODE || 'prod';

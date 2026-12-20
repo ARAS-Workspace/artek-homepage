@@ -1,11 +1,10 @@
 import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO';
+import { SEO, type Schema } from '@shared/seo';
 import { Hero, type HeroContent } from './components/Hero';
 import { Services, type ServicesContent } from './components/Services';
 import { Faq, type FaqContent } from './components/Faq';
-import { useLocale } from '@shared/hooks';
-import { getSiteConfig } from '@shared/config/seoConfig';
-import { createDefaultSiteSchemas } from '@shared/utils/schema-helpers';
+import { useLocale } from '@shared/i18n';
+import { siteSchemas } from '@local/seo/schemas';
 
 // Section content - TR
 import heroContentTr from './data/sections/tr/hero.json';
@@ -39,34 +38,29 @@ const HomePage: React.FC = () => {
   const { locale } = useLocale();
 
   // Get site config for current locale
-  const siteConfig = getSiteConfig(locale);
 
   // Get sections content for current locale
   const heroContent = useMemo(() => HERO_CONTENT_MAP[locale], [locale]);
   const servicesContent = useMemo(() => SERVICES_CONTENT_MAP[locale], [locale]);
   const faqContent = useMemo(() => FAQ_CONTENT_MAP[locale], [locale]);
 
-  // Page schemas — Organization & LocalBusiness come from the explicit
-  // createDefaultSiteSchemas call below (the SEO component adds nothing itself).
+  // Page schemas — Organization & LocalBusiness come from the site's own
+  // schemas (siteSchemas below): the SEO component adds nothing itself.
   const schemas = useMemo(() => {
-    const baseUrl = siteConfig.url;
-
     // 1. VideoObject Schema (Hero video)
-    const videoObjectSchema = {
-      '@context': 'https://schema.org',
+    const videoObjectSchema: Schema = (context) => ({
       '@type': 'VideoObject',
-      '@id': `${baseUrl}/#hero-video`,
+      '@id': context.id('hero-video'),
       name: heroContent.title,
       description: heroContent.description,
       thumbnailUrl: heroContent.video.poster,
       contentUrl: heroContent.video.src,
       uploadDate: '2025-01-15T00:00:00Z',
       duration: 'PT9S', // 9 seconds
-    };
+    });
 
     // 2. FAQPage Schema
-    const faqPageSchema = {
-      '@context': 'https://schema.org',
+    const faqPageSchema: Schema = () => ({
       '@type': 'FAQPage',
       mainEntity: faqContent.faqs.map((faq) => ({
         '@type': 'Question',
@@ -76,10 +70,10 @@ const HomePage: React.FC = () => {
           text: faq.answer,
         },
       })),
-    };
+    });
 
-    return [...createDefaultSiteSchemas(locale), videoObjectSchema, faqPageSchema];
-  }, [heroContent, faqContent, siteConfig, locale]);
+    return [...siteSchemas, videoObjectSchema, faqPageSchema];
+  }, [heroContent, faqContent]);
 
   return (
     <>

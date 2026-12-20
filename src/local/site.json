@@ -1,0 +1,10 @@
+{
+  "url": "https://www.artek.tc",
+  "defaultLocale": "tr",
+  "timeZone": "Europe/Istanbul",
+  "unlistedRoutes": ["/under-construction"],
+  "themes": {
+    "light": "white",
+    "dark": "g90"
+  }
+}

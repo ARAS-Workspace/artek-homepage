@@ -37,7 +37,8 @@ import { Outlet } from 'react-router-dom';
 import { Footer } from '../Footer';
 import { HeaderSideNav as AppHeaderSideNav } from '../HeaderSideNav';
 import { NavbarContent } from '../HeaderGlobals';
-import { useLocale, useTheme } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
+import { useTheme } from '@shared/theme';
 
 // Local data
 import { HEADER_CONTENT_MAP, getSideNavContent } from '@local/nav';

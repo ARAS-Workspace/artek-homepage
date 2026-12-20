@@ -32,9 +32,6 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-// Local components
-import { components } from '@shared/components/content/MDXComponents';
-
 interface MDXContentProps {
   content: string;
   className?: string;
@@ -57,7 +54,7 @@ interface MDXContentProps {
 const MDXContent: React.FC<MDXContentProps> = ({ content, className = '' }) => {
   return (
     <div className={className}>
-      <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
+      <ReactMarkdown remarkPlugins={[remarkGfm]}>
         {content}
       </ReactMarkdown>
     </div>

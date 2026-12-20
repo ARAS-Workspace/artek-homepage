@@ -1,5 +1,5 @@
 import { SimpleSurvey } from '../SimpleSurvey';
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 
 import successContentTr from '../../data/survey-design/tr/success-message.md?raw';
 import failureContentTr from '../../data/survey-design/tr/failure-message.md?raw';

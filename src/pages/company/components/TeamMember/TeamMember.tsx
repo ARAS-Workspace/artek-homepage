@@ -32,7 +32,7 @@ import React from 'react';
 import { Grid, Column, Tile } from '@carbon/react';
 
 // Shared modules
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 

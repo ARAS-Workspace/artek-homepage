@@ -2,29 +2,8 @@
  * Contact form types
  */
 
-/**
- * Cloudflare Turnstile browser API, injected by
- * https://challenges.cloudflare.com/turnstile/v0/api.js
- */
-export interface TurnstileRenderOptions {
-  sitekey: string;
-  theme?: 'light' | 'dark' | 'auto';
-  callback?: (token: string) => void;
-  'error-callback'?: () => void;
-}
-
-export interface TurnstileAPI {
-  render: (container: HTMLElement | string, options: TurnstileRenderOptions) => string;
-  reset: (widgetId?: string) => void;
-  remove: (widgetId: string) => void;
-}
-
-declare global {
-  interface Window {
-    turnstile?: TurnstileAPI;
-    onTurnstileLoadCallback?: () => void;
-  }
-}
+// The type of window.turnstile, Cloudflare Turnstile's browser API, is declared
+// once for the whole program, by the shared chat module (src/shared/ai-chat/turnstile.ts).
 
 export interface ContactFormData {
   name: string;

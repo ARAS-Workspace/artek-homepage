@@ -47,7 +47,8 @@ import {
 import { Download } from '@carbon/icons-react';
 
 // Internal modules
-import { useLocale, useIsClient } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
+import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 

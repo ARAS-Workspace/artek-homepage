@@ -1,6 +1,6 @@
 import React, { useCallback } from 'react';
 import { DataTableWithSearch } from '../DataTableWithSearch';
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 import type { Center } from '../../utils/statisticsDataFetcher';

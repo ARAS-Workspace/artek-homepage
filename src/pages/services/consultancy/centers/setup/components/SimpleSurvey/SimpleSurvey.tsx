@@ -39,7 +39,7 @@ import {
 } from '@carbon/react';
 
 // Internal modules
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 

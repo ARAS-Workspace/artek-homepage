@@ -4,7 +4,7 @@
  * Unified Statistics Data Fetcher
  */
 
-import type { Locale } from '@shared/translations';
+import type { Locale } from '@shared/i18n';
 
 /**
  * Center type identifier

@@ -1,6 +1,6 @@
 import { SectoralDistributionDataTable } from '../../../_shared/components/SectoralDistributionDataTable';
 import { getSectoralDistributionData } from '../../../_shared/utils/statisticsDataFetcher';
-import { useLocale } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
 
 const SectoralDistributionTab2 = () => {
   const { locale } = useLocale();

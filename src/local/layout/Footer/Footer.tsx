@@ -33,8 +33,8 @@ import { Grid, Column } from '@carbon/react';
 
 // Internal modules
 import FooterLogo from './FooterLogo';
-import { useLocale } from '@shared/hooks';
-import { Locale } from '@shared/translations';
+import { useLocale } from '@shared/i18n';
+import type { Locale } from '@shared/i18n';
 
 // Local components/data
 import footerContentTr from './lang/tr.json';
@@ -43,28 +43,20 @@ import footerContentEn from './lang/en.json';
 // Styles
 import './Footer.scss';
 
-interface NavigationLink {
-  label: string;
-  href: string;
-}
+// The texts of the footer, one file for each language. The links stand here,
+// each naming the key of its label there.
+const lang = { en: footerContentEn, tr: footerContentTr } satisfies Record<Locale, unknown>;
 
-interface FooterContent {
-  navigation: NavigationLink[];
-  copyright: {
-    text: string;
-    additionalText: string;
-  };
-}
-
-// Locale-based footer content mapping
-const FOOTER_CONTENT_MAP: Record<Locale, FooterContent> = {
-  tr: footerContentTr as FooterContent,
-  en: footerContentEn as FooterContent,
-};
+const LINKS: { label: keyof typeof footerContentTr.nav; href: string }[] = [
+  { label: 'home', href: '/' },
+  { label: 'company', href: '/company' },
+  { label: 'kvkk', href: '/kvkk' },
+  { label: 'contact', href: '/contact' },
+];
 
 const Footer: React.FC = () => {
   const { locale } = useLocale();
-  const content = FOOTER_CONTENT_MAP[locale];
+  const content = lang[locale];
 
   return (
     <footer className="footer">
@@ -78,10 +70,10 @@ const Footer: React.FC = () => {
         <Column xlg={12} lg={12} md={8} sm={4} className="footer-content-column">
           <nav className="footer-nav" aria-label="Footer navigation">
             <ul className="footer-nav-list">
-              {content.navigation.map((link, index) => (
+              {LINKS.map((link, index) => (
                 <li key={index} className="footer-nav-item">
                   <a href={link.href} className="footer-nav-link">
-                    {link.label}
+                    {content.nav[link.label]}
                   </a>
                 </li>
               ))}

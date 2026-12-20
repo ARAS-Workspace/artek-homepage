@@ -1,8 +1,10 @@
-import type { SiteConfig } from '@shared/config/seoConfig';
+import type { Locale } from '@shared/i18n';
+import type { Schema } from '@shared/seo';
+import { business } from '@local/seo/schemas';
 
 export interface ServiceOffer {
-  name: { tr: string; en: string };
-  description: { tr: string; en: string };
+  name: Record<Locale, string>;
+  description: Record<Locale, string>;
 }
 
 export const CONSULTANCY_SERVICE_OFFERS: ServiceOffer[] = [
@@ -65,34 +67,33 @@ export const CONSULTANCY_KNOWS_ABOUT = {
 
 export interface ProfessionalServiceOptions {
   offers?: ServiceOffer[];
-  knowsAbout?: { tr: string[]; en: string[] };
+  knowsAbout?: Record<Locale, string[]>;
 }
 
-export const createProfessionalServiceSchema = (
-  siteConfig: SiteConfig,
-  locale: 'tr' | 'en',
-  options: ProfessionalServiceOptions = {}
-) => {
+export const createProfessionalServiceSchema =
+  (options: ProfessionalServiceOptions = {}): Schema =>
+  (context) => {
   const { offers = CONSULTANCY_SERVICE_OFFERS, knowsAbout = CONSULTANCY_KNOWS_ABOUT } = options;
+  const { locale, site } = context;
+  const facts = business(locale);
 
   return {
-    '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': `${siteConfig.url}/#professionalservice`,
-    name: siteConfig.title,
-    description: siteConfig.description,
-    url: `${siteConfig.url}/services/consultancy`,
-    logo: `${siteConfig.url}${siteConfig.logo}`,
-    image: `${siteConfig.url}${siteConfig.defaultImage}`,
-    telephone: siteConfig.localBusiness.telephone,
-    email: siteConfig.email,
+    '@id': context.id('professionalservice'),
+    name: site.title,
+    description: site.description,
+    url: context.url('/services/consultancy'),
+    logo: context.url(site.logo),
+    image: context.url(site.defaultImage),
+    telephone: facts.localBusiness.telephone,
+    email: facts.email,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: siteConfig.localBusiness.address.city,
-      addressRegion: siteConfig.localBusiness.address.city,
-      streetAddress: siteConfig.localBusiness.address.street,
-      postalCode: siteConfig.localBusiness.address.postalCode,
-      addressCountry: siteConfig.localBusiness.address.country,
+      addressLocality: facts.localBusiness.address.city,
+      addressRegion: facts.localBusiness.address.city,
+      streetAddress: facts.localBusiness.address.street,
+      postalCode: facts.localBusiness.address.postalCode,
+      addressCountry: facts.localBusiness.address.country,
     },
     areaServed: {
       '@type': 'Country',
@@ -111,7 +112,7 @@ export const createProfessionalServiceSchema = (
         },
       })),
     },
-    priceRange: siteConfig.localBusiness.priceRange,
+    priceRange: facts.localBusiness.priceRange,
     currenciesAccepted: 'TRY, USD, EUR',
     paymentAccepted: locale === 'tr' ? 'Banka Havalesi' : 'Bank Transfer',
   };

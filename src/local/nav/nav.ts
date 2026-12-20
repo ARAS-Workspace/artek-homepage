@@ -25,23 +25,75 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-import type { NavbarContent, SideNavContent } from '@local/layout/HeaderGlobals';
-import type { Locale } from '@shared/translations';
+import type { NavbarContent, NavigationItem, SideNavContent } from '@local/layout/HeaderGlobals';
+import type { Locale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
-/** The menu of the header in each language. */
+// The texts of the menus, one file for each language. A label is named by its
+// key there: the addresses and the shape of the menus stand below.
+const lang = { en, tr } satisfies Record<Locale, unknown>;
+
+/** An entry of a menu: the key of its label, where it leads, and what it opens. */
+interface Entry<Key extends string> {
+  label: Key;
+  href?: string;
+  defaultExpanded?: boolean;
+  children?: Entry<Key>[];
+}
+
+type HeaderKey = keyof typeof tr.header.nav;
+type SideKey = keyof typeof tr.sideNav;
+
+const HEADER: Entry<HeaderKey>[] = [
+  { label: 'home', href: '/' },
+  {
+    label: 'services',
+    children: [
+      { label: 'consultancy', href: '/services/consultancy' },
+      { label: 'software', href: '/under-construction' },
+    ],
+  },
+  { label: 'company', href: '/company' },
+  { label: 'contact', href: '/contact' },
+];
+
+const SIDE: Entry<SideKey>[] = [
+  { label: 'intro', href: '/services/consultancy' },
+  { label: 'setup', href: '/services/consultancy/centers/setup' },
+  { label: 'project', href: '/services/consultancy/project' },
+  { label: 'education', href: '/services/consultancy/technical-education' },
+  {
+    label: 'statistics',
+    defaultExpanded: true,
+    children: [
+      { label: 'rdCenters', href: '/services/consultancy/centers/statistics/rd-centers' },
+      { label: 'designCenters', href: '/services/consultancy/centers/statistics/design-centers' },
+    ],
+  },
+];
+
+/** A menu with the label of each entry in one language. */
+const resolve = <Key extends string>(entries: Entry<Key>[], labels: Record<Key, string>): NavigationItem[] =>
+  entries.map(({ label, children, ...rest }) => ({
+    ...rest,
+    label: labels[label],
+    ...(children && { children: resolve(children, labels) }),
+  }));
+
+const header = (t: typeof tr): NavbarContent => ({
+  brand: { ...t.header.brand, homeLink: '/' },
+  navigation: resolve(HEADER, t.header.nav),
+  theme: t.header.theme,
+  mobile: t.header.mobile,
+  accessibility: { ...t.header.accessibility, skipToContentTarget: '#main-content' },
+});
+
 export const HEADER_CONTENT_MAP: Record<Locale, NavbarContent> = {
-  tr: tr.header as NavbarContent,
-  en: en.header as NavbarContent,
+  tr: header(lang.tr),
+  en: header(lang.en),
 };
 
-/** The side menu of the consultancy pages in each language. */
-const SIDENAV_MAP: Record<Locale, SideNavContent> = {
-  tr: tr.sideNav,
-  en: en.sideNav,
-};
-
-export const getSideNavContent = (locale: Locale): SideNavContent => {
-  return SIDENAV_MAP[locale] || SIDENAV_MAP.tr;
-};
+export const getSideNavContent = (locale: Locale): SideNavContent => ({
+  items: resolve(SIDE, lang[locale].sideNav),
+});

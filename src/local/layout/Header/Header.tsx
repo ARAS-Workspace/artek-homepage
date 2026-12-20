@@ -27,7 +27,6 @@
 
 // React
 import React from 'react';
-import { useLocation } from 'react-router-dom';
 
 // External libraries
 import {
@@ -45,6 +44,7 @@ import {
 import { ImproveRelevance } from '@carbon/icons-react';
 
 // Internal modules
+import type { AppTheme } from '@shared/theme';
 import {
   NavbarContent,
   HeaderContainerRenderProps,
@@ -56,10 +56,12 @@ import {
 import '../AppHeader.scss';
 
 interface AppHeaderProps {
-  theme: 'white' | 'g90' | 'g100';
+  theme: AppTheme;
   toggleTheme: () => void;
   isThemeTransitioning: boolean;
   navContent: NavbarContent;
+  /** The path the menu marks its section by (MainLayout). */
+  path: string;
 }
 
 const AppHeader: React.FC<AppHeaderProps> = ({
@@ -67,11 +69,10 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   toggleTheme,
   isThemeTransitioning,
   navContent,
+  path,
 }) => {
-  const location = useLocation();
-
   const isMenuItemActive = (href: string): boolean => {
-    return location.pathname === href;
+    return path === href;
   };
 
   return (
@@ -99,7 +100,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
               {navContent.brand.shortTitle} {navContent.brand.tagline}
             </HeaderName>
 
-            <HeaderNavigation navContent={navContent} />
+            <HeaderNavigation navContent={navContent} path={path} />
 
             <HeaderGlobalActions
               theme={theme}

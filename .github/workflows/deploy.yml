@@ -58,16 +58,31 @@ jobs:
           egress-policy: audit
 
       - name: Checkout
-        # The site is not installed here: the build is already made. Wrangler
-        # reads the commit of the deployment from the checkout.
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
+          # The shared branches of www-framework: base/, src/shared/ and tools/.
+          submodules: true
 
       - name: Setup Node.js
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
           node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: tools/scripts/package-lock.json
+
+      - name: Create .env.cf
+        run: |
+          cat > .env.cf << EOF
+          # Cloudflare authentication for the Wrangler CLI (consumed by npm run deploy)
+          CLOUDFLARE_API_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EOF
+
+      - name: Install script dependencies
+        # wrangler and dotenv-cli belong to the scripts package. The site's own
+        # tree is not installed: the build is already made.
+        run: npm --prefix tools/scripts ci
 
       - name: Download the tested dist
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -76,22 +91,22 @@ jobs:
           path: dist
 
       - name: Deploy to Cloudflare Pages
-        # Wrangler at the version package-lock.json holds. Production is the
-        # main branch of the Pages project, preview its preview branch.
+        # npm run deploy = wrangler pages deploy dist --branch main, targeting the
+        # project wrangler.jsonc names.
+        # npm run deploy:preview publishes the same dist to the preview branch.
         env:
           TARGET: ${{ inputs.target }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ "$TARGET" = "production" ]; then
-            branch=main
+            npm run deploy
           else
-            branch=preview
+            npm run deploy:preview
           fi
-          npx --yes wrangler@4.112.0 pages deploy dist --project-name=artek --branch "$branch"
 
       - name: Cleanup
-        # The runner is self-hosted, so its disk outlives the job: the build and
-        # what Wrangler wrote must not stay behind between runs.
+        # The runner is self-hosted, so its disk outlives the job: the deploy
+        # credentials must not stay behind between runs.
         if: always()
-        run: rm -rf dist .wrangler
+        run: |
+          rm -f .env.cf
+          rm -rf dist .wrangler tools/scripts/node_modules

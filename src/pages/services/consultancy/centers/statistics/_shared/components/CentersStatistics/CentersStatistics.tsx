@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Tile, Grid, Column } from '@carbon/react';
 import { Education, TaskTools, DocumentTasks, type CarbonIconType } from '@carbon/icons-react';
-import { useLocale, useIsClient } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
+import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 import type { CenterStatistics as CenterStatisticsType } from '../../utils/statisticsDataFetcher';
 import './CentersStatistics.scss';
-import ChartLoader from '@shared/components/visualization/ChartLoader';
+import { ChartLoader } from '@local/ui/ChartLoader';
 
 // The texts, one file for each language.
 const lang = { en, tr };

@@ -2,38 +2,17 @@
   "header": {
     "brand": {
       "shortTitle": "ARTEK",
-      "tagline": "Ar-Ge İnovasyon",
-      "homeLink": "/"
+      "tagline": "Ar-Ge İnovasyon"
     },
-    "navigation": [
-      {
-        "label": "Anasayfa",
-        "href": "/"
-      },
-      {
-        "label": "Hizmetlerimiz",
-        "children": [
-          {
-            "label": "Danışmanlık",
-            "href": "/services/consultancy"
-          },
-          {
-            "label": "Yazılım Geliştirme",
-            "href": "/under-construction"
-          }
-        ]
-      },
-      {
-        "label": "Kurumsal",
-        "href": "/company"
-      },
-      {
-        "label": "İletişim",
-        "href": "/contact"
-      }
-    ],
+    "nav": {
+      "home": "Anasayfa",
+      "services": "Hizmetlerimiz",
+      "consultancy": "Danışmanlık",
+      "software": "Yazılım Geliştirme",
+      "company": "Kurumsal",
+      "contact": "İletişim"
+    },
     "theme": {
-      "defaultTheme": "white",
       "toggleLabels": {
         "light": "Koyu temaya geç",
         "dark": "Açık temaya geç"
@@ -45,7 +24,6 @@
     },
     "accessibility": {
       "skipToContent": "İçeriğe geç",
-      "skipToContentTarget": "#main-content",
       "ariaLabels": {
         "mainNavigation": "Ana navigasyon",
         "mobileNavigation": "Mobil navigasyon",
@@ -54,37 +32,12 @@
     }
   },
   "sideNav": {
-    "items": [
-      {
-        "label": "Giriş",
-        "href": "/services/consultancy"
-      },
-      {
-        "label": "Merkez Kurulum Danışmanlığı",
-        "href": "/services/consultancy/centers/setup"
-      },
-      {
-        "label": "Proje Danışmanlığı",
-        "href": "/services/consultancy/project"
-      },
-      {
-        "label": "Teknik Eğitim",
-        "href": "/services/consultancy/technical-education"
-      },
-      {
-        "label": "İstatistikler",
-        "defaultExpanded": true,
-        "children": [
-          {
-            "label": "Ar-Ge Merkezleri",
-            "href": "/services/consultancy/centers/statistics/rd-centers"
-          },
-          {
-            "label": "Tasarım Merkezleri",
-            "href": "/services/consultancy/centers/statistics/design-centers"
-          }
-        ]
-      }
-    ]
+    "intro": "Giriş",
+    "setup": "Merkez Kurulum Danışmanlığı",
+    "project": "Proje Danışmanlığı",
+    "education": "Teknik Eğitim",
+    "statistics": "İstatistikler",
+    "rdCenters": "Ar-Ge Merkezleri",
+    "designCenters": "Tasarım Merkezleri"
   }
 }

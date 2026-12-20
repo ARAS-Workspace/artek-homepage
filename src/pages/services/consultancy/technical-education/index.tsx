@@ -1,44 +1,47 @@
 // noinspection DuplicatedCode
 
-import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
+import React, { Suspense, lazy, useMemo } from 'react';
+import { SEO, type Schema } from '@shared/seo';
+import { MDXPageRenderer } from '@shared/mdx/MDXPageRenderer';
+import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
 import seoConfigTr from './data/seo/tr/data.json';
 import seoConfigEn from './data/seo/en/data.json';
 
-import ContentTr from './index.mdx';
-import ContentEn from './index.en.mdx';
 
-import { useLocale } from '@shared/hooks';
-import { getSiteConfig } from '@shared/config/seoConfig';
-import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
+import { useLocale, type Locale } from '@shared/i18n';
+import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
 import { createBreadcrumbSchema, createProfessionalServiceSchema } from '../_data/schemas';
 import type { SimpleFaqItem } from '@local/ui/SimpleFaq';
 import faqContentTr from './data/faq/tr/data.json';
 import faqContentEn from './data/faq/en/data.json';
 
+// The page's own address: the structured data names it.
+const PATH = '/services/consultancy/technical-education';
+
 const SEO_MAP = {
   tr: seoConfigTr,
   en: seoConfigEn,
 };
+// The body in each language, loaded when the page is drawn in it. One entry
+// for each language (Locale): a language without its entry does not pass
+// the type check.
 const CONTENT_MAP = {
-  tr: ContentTr,
-  en: ContentEn,
-};
+  tr: lazy(() => import('./index.mdx')),
+  en: lazy(() => import('./index.en.mdx')),
+} as const satisfies Record<Locale, unknown>;
 const FAQ_CONTENT_MAP: Record<'tr' | 'en', SimpleFaqItem[]> = {
   tr: faqContentTr as SimpleFaqItem[],
   en: faqContentEn as SimpleFaqItem[],
 };
 const TechnicalEducation: React.FC = () => {
   const { locale } = useLocale();
-  const siteConfig = getSiteConfig(locale);
 
   const faqContent = useMemo(() => FAQ_CONTENT_MAP[locale], [locale]);
-  const Content = CONTENT_MAP[locale] || CONTENT_MAP.tr;
+  const Content = CONTENT_MAP[locale];
 
   const seoConfig = useMemo(
     () => ({
@@ -48,27 +51,25 @@ const TechnicalEducation: React.FC = () => {
   );
 
   const schemas = useMemo(() => {
-    const breadcrumbListSchema = createBreadcrumbSchema(siteConfig, locale, [
+    const breadcrumbListSchema = createBreadcrumbSchema([
       {
         name: { tr: 'Teknik Eğitim', en: 'Technical Education' },
         path: '/services/consultancy/technical-education',
       },
     ]);
-    const webPageSchema = {
-      '@context': 'https://schema.org',
+    const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
       name: seoConfig.title,
       description: seoConfig.description,
-      url: siteConfig.href,
-      isPartOf: createWebSiteRef(locale),
+      url: context.url(PATH),
+      isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',
         name: locale === 'tr' ? 'Teknik Danışmanlık' : 'Technical Consultancy',
       },
-    };
-    const professionalServiceSchema = createProfessionalServiceSchema(siteConfig, locale);
-    const faqPageSchema = {
-      '@context': 'https://schema.org',
+    });
+    const professionalServiceSchema = createProfessionalServiceSchema();
+    const faqPageSchema: Schema = () => ({
       '@type': 'FAQPage',
       mainEntity: faqContent.map((faq) => ({
         '@type': 'Question',
@@ -78,20 +79,22 @@ const TechnicalEducation: React.FC = () => {
           text: faq.answer,
         },
       })),
-    };
+    });
     return [
-      ...createDefaultSiteSchemas(locale),
+      ...siteSchemas,
       breadcrumbListSchema,
       webPageSchema,
       professionalServiceSchema,
       faqPageSchema,
     ];
-  }, [faqContent, locale, siteConfig, seoConfig.description]);
+  }, [faqContent, locale, seoConfig.description]);
 
   return (
     <>
       <SEO {...seoConfig} schemas={schemas} />
-      <MDXPageRenderer content={Content} />
+      <Suspense fallback={<LoadingSpinner fullpage />}>
+        <MDXPageRenderer content={Content} />
+      </Suspense>
     </>
   );
 };

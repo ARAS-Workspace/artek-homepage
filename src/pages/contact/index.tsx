@@ -1,12 +1,12 @@
 import React, { lazy, Suspense, useMemo } from 'react';
-import SEO from '@shared/components/content/SEO';
+import { SEO, type Schema } from '@shared/seo';
 import { Grid, Column, SkeletonPlaceholder } from '@carbon/react';
 import { Email, Phone, Location } from '@carbon/icons-react';
-import { useLocale, useIsClient } from '@shared/hooks';
+import { useLocale } from '@shared/i18n';
+import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
-import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
-import { getSiteConfig } from '@shared/config/seoConfig';
+import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
 // SEO configurations
 import seoConfigTr from './data/seo/tr/data.json';
@@ -27,6 +27,9 @@ const GoogleMapComponent = lazy(() =>
 );
 
 // Content maps
+// The page's own address: the structured data names it.
+const PATH = '/contact';
+
 const SEO_MAP = {
   tr: seoConfigTr,
   en: seoConfigEn,
@@ -47,20 +50,18 @@ const ContactPage: React.FC = () => {
   );
 
   const schemas = useMemo(() => {
-    const siteConfig = getSiteConfig(locale);
-    const webPageSchema = {
-      '@context': 'https://schema.org',
+    const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
       name: seoConfig.title,
       description: seoConfig.description,
-      url: siteConfig.href,
-      isPartOf: createWebSiteRef(locale),
+      url: context.url(PATH),
+      isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',
         name: locale === 'tr' ? 'İletişim' : 'Contact',
       },
-    };
-    return [...createDefaultSiteSchemas(locale), webPageSchema];
+    });
+    return [...siteSchemas, webPageSchema];
   }, [locale, seoConfig.title, seoConfig.description]);
 
   return (

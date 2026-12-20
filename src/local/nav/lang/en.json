@@ -2,36 +2,16 @@
   "header": {
     "brand": {
       "shortTitle": "ARTEK",
-      "tagline": "R&D Innovation",
-      "homeLink": "/"
+      "tagline": "R&D Innovation"
     },
-    "navigation": [
-      {
-        "label": "Homepage",
-        "href": "/"
-      },
-      {
-        "label": "Our Services",
-        "children": [
-          {
-            "label": "Consultancy",
-            "href": "/services/consultancy"
-          },
-          {
-            "label": "Software Development",
-            "href": "/under-construction"
-          }
-        ]
-      },
-      {
-        "label": "Company",
-        "href": "/company"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact"
-      }
-    ],
+    "nav": {
+      "home": "Homepage",
+      "services": "Our Services",
+      "consultancy": "Consultancy",
+      "software": "Software Development",
+      "company": "Company",
+      "contact": "Contact"
+    },
     "theme": {
       "toggleLabels": {
         "light": "Switch to dark theme",
@@ -44,7 +24,6 @@
     },
     "accessibility": {
       "skipToContent": "Skip to content",
-      "skipToContentTarget": "#main-content",
       "ariaLabels": {
         "mainNavigation": "Main navigation",
         "mobileNavigation": "Mobile navigation",
@@ -53,37 +32,12 @@
     }
   },
   "sideNav": {
-    "items": [
-      {
-        "label": "Introduction",
-        "href": "/services/consultancy"
-      },
-      {
-        "label": "Center Setup Consultancy",
-        "href": "/services/consultancy/centers/setup"
-      },
-      {
-        "label": "Project Consultancy",
-        "href": "/services/consultancy/project"
-      },
-      {
-        "label": "Technical Education",
-        "href": "/services/consultancy/technical-education"
-      },
-      {
-        "label": "Statistics",
-        "defaultExpanded": true,
-        "children": [
-          {
-            "label": "R&D Centers",
-            "href": "/services/consultancy/centers/statistics/rd-centers"
-          },
-          {
-            "label": "Design Centers",
-            "href": "/services/consultancy/centers/statistics/design-centers"
-          }
-        ]
-      }
-    ]
+    "intro": "Introduction",
+    "setup": "Center Setup Consultancy",
+    "project": "Project Consultancy",
+    "education": "Technical Education",
+    "statistics": "Statistics",
+    "rdCenters": "R&D Centers",
+    "designCenters": "Design Centers"
   }
 }

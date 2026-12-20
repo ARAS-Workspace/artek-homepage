@@ -29,8 +29,8 @@
 import React, { useMemo } from 'react';
 
 // Internal hooks
-import { useLocale } from '@shared/hooks';
-import { useCarbonTheme } from '@local/useCarbonTheme';
+import { useLocale } from '@shared/i18n';
+import { useTheme } from '@shared/theme';
 
 export interface ArtekBilingualLogoProps {
   className?: string;
@@ -44,7 +44,7 @@ const ArtekBilingualLogo: React.FC<ArtekBilingualLogoProps> = ({
   height = 'auto',
 }) => {
   const { locale } = useLocale();
-  const currentTheme = useCarbonTheme();
+  const { theme: currentTheme } = useTheme();
 
   // Determine colors based on theme
   const isDarkTheme = currentTheme === 'g100' || currentTheme === 'g90';

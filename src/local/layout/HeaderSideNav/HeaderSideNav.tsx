@@ -48,6 +48,7 @@ import {
 import { ImproveRelevance } from '@carbon/icons-react';
 
 // Internal modules
+import type { AppTheme } from '@shared/theme';
 import {
   NavbarContent,
   HeaderContainerRenderProps,
@@ -60,7 +61,7 @@ import {
 import '../AppHeader.scss';
 
 interface AppHeaderSideNavProps {
-  theme: 'white' | 'g90' | 'g100';
+  theme: AppTheme;
   toggleTheme: () => void;
   isThemeTransitioning: boolean;
   sideNavContent: SideNavContent;

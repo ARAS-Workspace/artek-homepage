@@ -1,0 +1,47 @@
+{
+  "name": "ARTEK",
+  "title": "ARTEK - İnovasyon & Ar-Ge",
+  "description": "Araştırma ve Geliştirme faaliyetlerinizde danışmanlık, proje yönetimi ve inovasyon stratejisi geliştirme. Sektörel uzmanlığımızla hedeflerinize ulaşın.",
+  "locale": "tr_TR",
+  "legalName": "ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi",
+  "author": {
+    "name": "ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi",
+    "url": "https://www.artek.tc"
+  },
+  "social": {
+    "twitter": null,
+    "linkedin": null,
+    "github": null
+  },
+  "defaultImage": "/assets/images/og-image.png",
+  "logo": "/assets/images/logo.png",
+  "email": "info@artek.tc",
+  "localBusiness": {
+    "address": {
+      "street": "Çalca Osb Mah. 1 Cad. No:1/3 İç Kapı:218",
+      "city": "Kütahya",
+      "region": "Kütahya",
+      "postalCode": "43100",
+      "country": "TR"
+    },
+    "telephone": "+902746060457",
+    "priceRange": "$$",
+    "image": "/assets/images/logo.png",
+    "geo": {
+      "latitude": 39.4414677,
+      "longitude": 29.9819526
+    },
+    "openingHours": [
+      {
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      {
+        "days": ["Saturday"],
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+}

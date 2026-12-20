@@ -1,20 +1,18 @@
 // noinspection DuplicatedCode
 
-import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
+import React, { Suspense, lazy, useMemo } from 'react';
+import { SEO, type Schema } from '@shared/seo';
+import { MDXPageRenderer } from '@shared/mdx/MDXPageRenderer';
+import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
 import seoConfigTr from './data/seo/tr/data.json';
 import seoConfigEn from './data/seo/en/data.json';
 
-import ContentTr from './index.mdx';
-import ContentEn from './index.en.mdx';
 
-import { useLocale } from '@shared/hooks';
-import { getSiteConfig } from '@shared/config/seoConfig';
-import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
+import { useLocale, type Locale } from '@shared/i18n';
+import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
 import type { SimpleFaqItem } from '@local/ui/SimpleFaq';
 import faqContentTr from './data/faq/tr/data.json';
@@ -28,14 +26,20 @@ import {
   createProfessionalServiceSchema,
 } from '../../_data/schemas';
 
+// The page's own address: the structured data names it.
+const PATH = '/services/consultancy/centers/setup';
+
 const SEO_MAP = {
   tr: seoConfigTr,
   en: seoConfigEn,
 };
+// The body in each language, loaded when the page is drawn in it. One entry
+// for each language (Locale): a language without its entry does not pass
+// the type check.
 const CONTENT_MAP = {
-  tr: ContentTr,
-  en: ContentEn,
-};
+  tr: lazy(() => import('./index.mdx')),
+  en: lazy(() => import('./index.en.mdx')),
+} as const satisfies Record<Locale, unknown>;
 const FAQ_CONTENT_MAP: Record<'tr' | 'en', SimpleFaqItem[]> = {
   tr: faqContentTr as SimpleFaqItem[],
   en: faqContentEn as SimpleFaqItem[],
@@ -50,7 +54,6 @@ const SURVEY_RD_MAP: Record<'tr' | 'en', string[]> = {
 };
 const CentersSetup: React.FC = () => {
   const { locale } = useLocale();
-  const siteConfig = getSiteConfig(locale);
 
   const faqContent = useMemo(() => FAQ_CONTENT_MAP[locale], [locale]);
   const surveyDesignContent = useMemo(
@@ -61,7 +64,7 @@ const CentersSetup: React.FC = () => {
     () => SURVEY_RD_MAP[locale].map((q) => ({ criteria: q })),
     [locale]
   );
-  const Content = CONTENT_MAP[locale] || CONTENT_MAP.tr;
+  const Content = CONTENT_MAP[locale];
 
   const seoConfig = useMemo(
     () => ({
@@ -70,30 +73,28 @@ const CentersSetup: React.FC = () => {
     [locale]
   );
   const schemas = useMemo(() => {
-    const breadcrumbListSchema = createBreadcrumbSchema(siteConfig, locale, [
+    const breadcrumbListSchema = createBreadcrumbSchema([
       {
         name: { tr: 'Merkez Kurulum Danışmanlığı', en: 'Center Setup Consultancy' },
         path: '/services/consultancy/centers/setup',
       },
     ]);
-    const webPageSchema = {
-      '@context': 'https://schema.org',
+    const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
       name:
         locale === 'tr'
           ? 'Ar-Ge ve Tasarım Merkezi Kurulum Danışmanlığı'
           : 'R&D and Design Center Setup Consultancy',
       description: seoConfig.description,
-      url: siteConfig.href,
-      isPartOf: createWebSiteRef(locale),
+      url: context.url(PATH),
+      isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',
         name: locale === 'tr' ? 'Merkez Kurulum Danışmanlığı' : 'Center Setup Consultancy',
       },
-    };
-    const professionalServiceSchema = createProfessionalServiceSchema(siteConfig, locale);
-    const faqPageSchema = {
-      '@context': 'https://schema.org',
+    });
+    const professionalServiceSchema = createProfessionalServiceSchema();
+    const faqPageSchema: Schema = () => ({
       '@type': 'FAQPage',
       mainEntity: faqContent.map((faq) => ({
         '@type': 'Question',
@@ -103,9 +104,9 @@ const CentersSetup: React.FC = () => {
           text: faq.answer,
         },
       })),
-    };
+    });
     return [
-      ...createDefaultSiteSchemas(locale),
+      ...siteSchemas,
       breadcrumbListSchema,
       webPageSchema,
       professionalServiceSchema,
@@ -116,13 +117,14 @@ const CentersSetup: React.FC = () => {
     surveyDesignContent,
     surveyRdContent,
     locale,
-    siteConfig,
     seoConfig.description,
   ]);
   return (
     <>
       <SEO {...seoConfig} schemas={schemas} />
-      <MDXPageRenderer content={Content} />
+      <Suspense fallback={<LoadingSpinner fullpage />}>
+        <MDXPageRenderer content={Content} />
+      </Suspense>
     </>
   );
 };

@@ -1,0 +1,15 @@
+// The site's Carbon sheet: the foundation of the shared modules first, then
+// the component styles the shared modules this site renders ask for. The
+// site's own components take the styles they need in their own sheets.
+@use '../../shared/styles/carbon-config';
+
+@use '@carbon/react/scss/components/button'; // Button — error pages / Mermaid controls
+@use '@carbon/react/scss/components/code-snippet'; // CodeSnippet — MDX code blocks
+@use '@carbon/react/scss/components/copy-button'; // CodeSnippet copy button
+@use '@carbon/react/scss/components/loading'; // Loading — LoadingSpinner
+@use '@carbon/react/scss/components/modal'; // Modal — Mermaid fullscreen
+@use '@carbon/react/scss/components/notification'; // InlineNotification — Mermaid errors
+@use '@carbon/react/scss/components/skeleton-styles'; // SkeletonPlaceholder — CodeHighlight
+@use '@carbon/react/scss/components/tabs'; // Tabs — ContentTabs in MDX
+@use '@carbon/react/scss/components/tooltip'; // IconButton tooltips — Mermaid controls
+@use '@carbon/react/scss/components/ui-shell'; // Header / SideNav / Content

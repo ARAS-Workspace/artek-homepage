@@ -1,0 +1,8 @@
+{
+  "$schema": "tools/scripts/node_modules/wrangler/config-schema.json",
+  "name": "artek",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-12-07",
+  /** The worker uses no Node.js API, so Node.js compatibility (the default from 2026-08-04) is off. */
+  "compatibility_flags": ["no_nodejs_compat", "no_nodejs_compat_v2"]
+}
