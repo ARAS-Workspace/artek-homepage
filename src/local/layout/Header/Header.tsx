@@ -41,9 +41,6 @@ import {
   SideNav,
   SideNavItems,
   HeaderSideNavItems,
-  SideNavMenu,
-  SideNavMenuItem,
-  SideNavLink,
 } from '@carbon/react';
 import { ImproveRelevance } from '@carbon/icons-react';
 
@@ -53,48 +50,28 @@ import {
   HeaderContainerRenderProps,
   HeaderGlobalActions,
   HeaderNavigation,
-  SideNavContent,
-} from './HeaderGlobals';
+} from '../HeaderGlobals';
 
 // Styles
-import './styles/AppHeader.scss';
+import '../AppHeader.scss';
 
-interface AppHeaderSideNavProps {
+interface AppHeaderProps {
   theme: 'white' | 'g90' | 'g100';
   toggleTheme: () => void;
   isThemeTransitioning: boolean;
-  sideNavContent: SideNavContent;
   navContent: NavbarContent;
 }
 
-const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
+const AppHeader: React.FC<AppHeaderProps> = ({
   theme,
   toggleTheme,
   isThemeTransitioning,
-  sideNavContent,
   navContent,
 }) => {
   const location = useLocation();
 
   const isMenuItemActive = (href: string): boolean => {
     return location.pathname === href;
-  };
-
-  const isMenuItemActivePrefix = (href: string): boolean => {
-    if (href === '/') {
-      return location.pathname === '/';
-    }
-    return location.pathname === href || location.pathname.startsWith(href + '/');
-  };
-
-  const hasActiveChild = (item: any): boolean => {
-    if (item.href && isMenuItemActive(item.href)) {
-      return true;
-    }
-    if (item.children) {
-      return item.children.some((child: any) => hasActiveChild(child));
-    }
-    return false;
   };
 
   return (
@@ -132,25 +109,26 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
             />
 
             <SideNav
-              aria-label="Side navigation"
+              aria-label={navContent.accessibility.ariaLabels.mobileNavigation}
               expanded={isSideNavExpanded}
-              onSideNavBlur={onClickSideNavExpand}
-              href="#main-content"
+              isPersistent={false}
+              onOverlayClick={onClickSideNavExpand}
             >
               <SideNavItems>
-                <HeaderSideNavItems hasDivider={true}>
+                <HeaderSideNavItems>
                   {navContent.navigation.map((item) =>
                     item.children ? (
                       <HeaderMenu
-                        key={item.label}
-                        aria-label={item.label}
+                        key={`sidenav-${item.label}`}
                         menuLinkName={item.label}
+                        aria-label={item.label}
                       >
                         {item.children.map((child) => (
                           <HeaderMenuItem
-                            key={child.href}
+                            key={`sidenav-${child.href}`}
                             href={child.href}
-                            isActive={child.href ? isMenuItemActivePrefix(child.href) : false}
+                            isActive={child.href ? isMenuItemActive(child.href) : false}
+                            onClick={onClickSideNavExpand}
                           >
                             {child.label}
                           </HeaderMenuItem>
@@ -158,71 +136,16 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                       </HeaderMenu>
                     ) : (
                       <HeaderMenuItem
-                        key={item.href}
+                        key={`sidenav-${item.href}`}
                         href={item.href}
-                        isActive={item.href ? isMenuItemActivePrefix(item.href) : false}
+                        isActive={item.href ? isMenuItemActive(item.href) : false}
+                        onClick={onClickSideNavExpand}
                       >
                         {item.label}
                       </HeaderMenuItem>
                     )
                   )}
                 </HeaderSideNavItems>
-
-                {sideNavContent.items.map((item) =>
-                  item.children ? (
-                    <SideNavMenu
-                      key={item.label}
-                      title={item.label}
-                      defaultExpanded={item.defaultExpanded}
-                      isActive={hasActiveChild(item)}
-                      tabIndex={0}
-                    >
-                      {item.children.map((child) =>
-                        child.children ? (
-                          <SideNavMenu
-                            key={child.label}
-                            title={child.label}
-                            defaultExpanded={child.defaultExpanded}
-                            isActive={hasActiveChild(child)}
-                            tabIndex={0}
-                          >
-                            {child.children.map((grandchild) => (
-                              <SideNavMenuItem
-                                key={grandchild.href}
-                                href={grandchild.href}
-                                aria-current={
-                                  grandchild.href && isMenuItemActive(grandchild.href)
-                                    ? 'page'
-                                    : undefined
-                                }
-                              >
-                                {grandchild.label}
-                              </SideNavMenuItem>
-                            ))}
-                          </SideNavMenu>
-                        ) : (
-                          <SideNavMenuItem
-                            key={child.href}
-                            href={child.href}
-                            aria-current={
-                              child.href && isMenuItemActive(child.href) ? 'page' : undefined
-                            }
-                          >
-                            {child.label}
-                          </SideNavMenuItem>
-                        )
-                      )}
-                    </SideNavMenu>
-                  ) : (
-                    <SideNavLink
-                      key={item.href}
-                      href={item.href}
-                      isActive={item.href ? isMenuItemActive(item.href) : false}
-                    >
-                      {item.label}
-                    </SideNavLink>
-                  )
-                )}
               </SideNavItems>
             </SideNav>
           </Header>
@@ -232,4 +155,4 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
   );
 };
 
-export default AppHeaderSideNav;
+export default AppHeader;

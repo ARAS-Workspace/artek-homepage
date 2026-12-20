@@ -1,4 +1,3 @@
-// noinspection DuplicatedCode
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /**
  *  █████╗ ██████╗  █████╗ ███████╗
@@ -34,36 +33,28 @@ import { Content } from '@carbon/react';
 import { Outlet } from 'react-router-dom';
 
 // Internal modules
-import Footer from '@shared/components/layout/Footer';
-import AppHeaderSideNav from '@shared/components/layout/HeaderSideNav';
-import { NavbarContent } from '@shared/components/layout/HeaderGlobals';
+import { Footer } from '../Footer';
+import { Header as AppHeader } from '../Header';
+import { NavbarContent } from '../HeaderGlobals';
 import { useLocale, useTheme } from '@shared/hooks';
-import { Locale } from '@shared/translations';
 
 // Local data
-import headerContentTr from '@content/layout/tr/header.json';
-import headerContentEn from '@content/layout/en/header.json';
-import { getSideNavContent } from '@pages/services/consultancy/_data/sideNav';
+import { HEADER_CONTENT_MAP } from '@local/nav';
 
-const HEADER_CONTENT_MAP: Record<Locale, NavbarContent> = {
-  tr: headerContentTr as NavbarContent,
-  en: headerContentEn as NavbarContent,
-};
-
-interface ConsultancyLayoutProps {
+interface MainLayoutProps {
   navContent?: NavbarContent;
 }
 
 /**
- * ConsultancyLayout Component
+ * MainLayout Component
  *
- * TR: Danışmanlık sayfaları için side navigation içeren layout bileşeni.
- * Header, side nav, content area ve footer içerir.
+ * TR: Ana sayfa layout bileşeni. Header, content area ve footer içerir.
+ * React Router Outlet ile sayfa içeriğini render eder.
  *
- * EN: Layout component with side navigation for consultancy pages.
- * Contains header, side nav, content area and footer.
+ * EN: Main page layout component. Contains header, content area and footer.
+ * Renders page content via React Router Outlet.
  */
-const ConsultancyLayout: React.FC<ConsultancyLayoutProps> = ({ navContent: navContentProp }) => {
+const MainLayout: React.FC<MainLayoutProps> = ({ navContent: navContentProp }) => {
   const { locale } = useLocale();
   const { theme, toggleTheme, isThemeTransitioning } = useTheme();
 
@@ -71,20 +62,15 @@ const ConsultancyLayout: React.FC<ConsultancyLayoutProps> = ({ navContent: navCo
     return navContentProp || HEADER_CONTENT_MAP[locale];
   }, [navContentProp, locale]);
 
-  const sideNavContent = useMemo(() => {
-    return getSideNavContent(locale);
-  }, [locale]);
-
   return (
     <>
-      <AppHeaderSideNav
+      <AppHeader
         theme={theme}
         toggleTheme={toggleTheme}
         isThemeTransitioning={isThemeTransitioning}
-        sideNavContent={sideNavContent}
         navContent={navContent}
       />
-      <Content id="main-content" className="main-content-with-sidenav">
+      <Content id="main-content">
         <Outlet />
       </Content>
       <Footer />
@@ -92,4 +78,4 @@ const ConsultancyLayout: React.FC<ConsultancyLayoutProps> = ({ navContent: navCo
   );
 };
 
-export default ConsultancyLayout;
+export default MainLayout;

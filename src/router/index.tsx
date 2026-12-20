@@ -40,8 +40,8 @@ import LoadingSpinner from '@shared/components/ui/LoadingSpinner';
 // ─────────────────────────────────────────────────────────────
 // Layouts
 // ─────────────────────────────────────────────────────────────
-import MainLayout from '../layouts/MainLayout';
-import ConsultancyLayout from '../layouts/ConsultancyLayout';
+import { MainLayout } from '@local/layout/MainLayout';
+import { ConsultancyLayout } from '@local/layout/ConsultancyLayout';
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Main Layout

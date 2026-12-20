@@ -1,0 +1,89 @@
+{
+  "header": {
+    "brand": {
+      "shortTitle": "ARTEK",
+      "tagline": "R&D Innovation",
+      "homeLink": "/"
+    },
+    "navigation": [
+      {
+        "label": "Homepage",
+        "href": "/"
+      },
+      {
+        "label": "Our Services",
+        "children": [
+          {
+            "label": "Consultancy",
+            "href": "/services/consultancy"
+          },
+          {
+            "label": "Software Development",
+            "href": "/under-construction"
+          }
+        ]
+      },
+      {
+        "label": "Company",
+        "href": "/company"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "theme": {
+      "toggleLabels": {
+        "light": "Switch to dark theme",
+        "dark": "Switch to light theme"
+      }
+    },
+    "mobile": {
+      "menuLabel": "Open menu",
+      "menuCloseLabel": "Close menu"
+    },
+    "accessibility": {
+      "skipToContent": "Skip to content",
+      "skipToContentTarget": "#main-content",
+      "ariaLabels": {
+        "mainNavigation": "Main navigation",
+        "mobileNavigation": "Mobile navigation",
+        "themeToggle": "Toggle theme"
+      }
+    }
+  },
+  "sideNav": {
+    "items": [
+      {
+        "label": "Introduction",
+        "href": "/services/consultancy"
+      },
+      {
+        "label": "Center Setup Consultancy",
+        "href": "/services/consultancy/centers/setup"
+      },
+      {
+        "label": "Project Consultancy",
+        "href": "/services/consultancy/project"
+      },
+      {
+        "label": "Technical Education",
+        "href": "/services/consultancy/technical-education"
+      },
+      {
+        "label": "Statistics",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "label": "R&D Centers",
+            "href": "/services/consultancy/centers/statistics/rd-centers"
+          },
+          {
+            "label": "Design Centers",
+            "href": "/services/consultancy/centers/statistics/design-centers"
+          }
+        ]
+      }
+    ]
+  }
+}

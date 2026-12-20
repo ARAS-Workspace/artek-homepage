@@ -29,7 +29,7 @@
 import React from 'react';
 
 // Styles
-import './styles/FooterLogo.scss';
+import './FooterLogo.scss';
 
 const FooterLogo: React.FC = () => {
   return (

@@ -18,7 +18,7 @@
     "baseUrl": ".",
     "paths": {
       "@shared/*": ["./src/shared/*"],
-      "@content/*": ["./src/content/*"],
+      "@local/*": ["./src/local/*"],
       "@pages/*": ["./src/pages/*"],
     },
 

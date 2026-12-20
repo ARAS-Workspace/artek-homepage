@@ -37,11 +37,11 @@ import { useLocale } from '@shared/hooks';
 import { Locale } from '@shared/translations';
 
 // Local components/data
-import footerContentTr from '@content/layout/tr/footer.json';
-import footerContentEn from '@content/layout/en/footer.json';
+import footerContentTr from './lang/tr.json';
+import footerContentEn from './lang/en.json';
 
 // Styles
-import './styles/Footer.scss';
+import './Footer.scss';
 
 interface NavigationLink {
   label: string;

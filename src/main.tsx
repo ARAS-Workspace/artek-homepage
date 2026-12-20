@@ -34,7 +34,7 @@ import App from './App';
 import '@shared/styles/carbon-config.scss';
 
 // Console branding
-import { printConsoleBranding } from '@shared/utils/console-branding';
+import { printConsoleBranding } from '@local/console-branding';
 printConsoleBranding();
 
 const rootElement = document.getElementById('root');
