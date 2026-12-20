@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react';
 import SEO from '@shared/components/content/SEO';
-import Hero, { type HeroContent } from '@shared/components/ui/Hero';
-import Services, { type ServicesContent } from '@shared/components/ui/Services';
-import Faq, { type FaqContent } from '@shared/components/ui/Faq';
+import { Hero, type HeroContent } from './components/Hero';
+import { Services, type ServicesContent } from './components/Services';
+import { Faq, type FaqContent } from './components/Faq';
 import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
 import { createDefaultSiteSchemas } from '@shared/utils/schema-helpers';

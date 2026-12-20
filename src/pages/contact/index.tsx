@@ -12,13 +12,15 @@ import seoConfigTr from './data/seo/tr/data.json';
 import seoConfigEn from './data/seo/en/data.json';
 
 // Components
-import { ContactForm } from './_components/ContactForm';
+import { ContactForm } from './components/ContactForm';
 
 // Styles
 import './styles/main.scss';
 
 // Lazy load Google Map for performance
-const GoogleMapComponent = lazy(() => import('@shared/components/ui/GoogleMap'));
+const GoogleMapComponent = lazy(() =>
+  import('./components/GoogleMap').then((module) => ({ default: module.GoogleMap }))
+);
 
 // Content maps
 const SEO_MAP = {

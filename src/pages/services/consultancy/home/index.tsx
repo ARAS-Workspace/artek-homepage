@@ -16,7 +16,7 @@ import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
 import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
 
-import type { SimpleFaqItem } from '@shared/components/ui/SimpleFaq';
+import type { SimpleFaqItem } from '@local/ui/SimpleFaq';
 import faqContentTr from './data/faq/tr/data.json';
 import faqContentEn from './data/faq/en/data.json';
 

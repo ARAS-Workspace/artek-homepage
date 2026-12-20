@@ -75,7 +75,7 @@ const CentersStatisticsDesignCenters = lazy(
 // Pages - Standalone (No Layout)
 // ─────────────────────────────────────────────────────────────
 const UnderConstructionPage = lazy(
-  () => import('@shared/pages/under-construction/UnderConstructionPage')
+  () => import('@pages/under-construction')
 );
 
 // ─────────────────────────────────────────────────────────────

@@ -29,5 +29,4 @@ export { useLocale, LocaleProvider } from './useLocale';
 export { useIsClient } from './useIsClient';
 export { useTheme, ThemeProvider } from './useTheme';
 export type { AppTheme } from './useTheme';
-export { useCarbonTheme, type CarbonTheme } from './useCarbonTheme';
 export { useHead } from './useHead';
