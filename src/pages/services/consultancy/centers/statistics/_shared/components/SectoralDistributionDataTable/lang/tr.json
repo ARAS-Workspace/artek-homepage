@@ -1,0 +1,13 @@
+{
+  "sectoralDistributionDataTable": {
+    "headers": {
+      "sector": "Sektör",
+      "centerCount": "{centerType} Merkezi Sayısı"
+    },
+    "searchPlaceholder": "Sektör ara..."
+  },
+  "centerType": {
+    "rd": "Ar-Ge",
+    "design": "Tasarım"
+  }
+}

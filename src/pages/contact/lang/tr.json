@@ -1,0 +1,62 @@
+{
+  "contactPage": {
+    "title": "İletişim",
+    "lead": "Hizmetlerimiz hakkında bilgi almak için bizimle iletişime geçin",
+    "mapLoading": "Harita Yükleniyor...",
+    "getDirections": "Yol Tarifi Al",
+    "form": {
+      "title": "Bize Ulaşın",
+      "name": {
+        "label": "Ad Soyad",
+        "placeholder": "Adınızı ve soyadınızı girin"
+      },
+      "email": {
+        "label": "E-posta",
+        "placeholder": "ornek@email.com"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "0 (5XX) XXX XX XX"
+      },
+      "company": {
+        "label": "Firma",
+        "placeholder": "Firma adınız"
+      },
+      "subject": {
+        "label": "Konu",
+        "placeholder": "Mesajınızın konusu"
+      },
+      "message": {
+        "label": "Mesajınız",
+        "placeholder": "Hizmetleriniz hakkında detaylı bilgi almak istiyorum..."
+      },
+      "submit": "Gönder",
+      "submitting": "Gönderiliyor...",
+      "success": "Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.",
+      "error": "Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin.",
+      "successTitle": "Başarılı",
+      "errorTitle": "Hata",
+      "validation": {
+        "nameMinLength": "Ad Soyad en az 2 karakter olmalıdır",
+        "invalidEmail": "Geçersiz e-posta adresi",
+        "phoneRequired": "Telefon numarası gereklidir",
+        "companyRequired": "Firma adı gereklidir",
+        "subjectMinLength": "Konu en az 3 karakter olmalıdır",
+        "messageMinLength": "Mesaj en az 10 karakter olmalıdır",
+        "securityCheck": "Lütfen güvenlik kontrolünü tamamlayın"
+      }
+    },
+    "info": {
+      "title": "İletişim Bilgileri",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "address": "Adres"
+    },
+    "workingHours": {
+      "title": "Çalışma Saatleri",
+      "weekdays": "Pazartesi - Cuma: 09:00 - 18:00",
+      "saturday": "Cumartesi: 10:00 - 14:00",
+      "sunday": "Pazar: Kapalı"
+    }
+  }
+}

@@ -42,7 +42,11 @@ import { Light, Asleep, RotateClockwise } from '@carbon/icons-react';
 // Internal modules
 import FlagIcon from '@shared/components/ui/FlagIcon';
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 export interface NavigationItem {
   href?: string;
@@ -103,7 +107,7 @@ export const HeaderGlobalActions: React.FC<HeaderGlobalActionsProps> = ({
 }) => {
   const isDark = theme !== 'white';
   const { locale, changeLocale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   const handleLocaleToggle = () => {
     const newLocale = locale === 'tr' ? 'en' : 'tr';

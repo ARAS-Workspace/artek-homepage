@@ -1,0 +1,13 @@
+{
+  "sectoralDistributionDataTable": {
+    "headers": {
+      "sector": "Sector",
+      "centerCount": "Number of {centerType} Centers"
+    },
+    "searchPlaceholder": "Search sector..."
+  },
+  "centerType": {
+    "rd": "R&D",
+    "design": "Design"
+  }
+}

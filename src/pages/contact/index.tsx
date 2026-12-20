@@ -3,7 +3,8 @@ import SEO from '@shared/components/content/SEO';
 import { Grid, Column, SkeletonPlaceholder } from '@carbon/react';
 import { Email, Phone, Location } from '@carbon/icons-react';
 import { useLocale, useIsClient } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
 import { getSiteConfig } from '@shared/config/seoConfig';
 
@@ -16,6 +17,9 @@ import { ContactForm } from './components/ContactForm';
 
 // Styles
 import './styles/main.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 // Lazy load Google Map for performance
 const GoogleMapComponent = lazy(() =>
@@ -32,7 +36,7 @@ const ContactPage: React.FC = () => {
   const isClient = useIsClient(); // Pre-rendering aware hook
 
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   // SEO configuration
   const seoConfig = useMemo(

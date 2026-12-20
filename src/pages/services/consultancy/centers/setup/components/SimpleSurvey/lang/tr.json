@@ -1,0 +1,27 @@
+{
+  "simpleSurvey": {
+    "answers": {
+      "yes": "Evet",
+      "no": "Hayır"
+    },
+    "navigation": {
+      "back": "Geri",
+      "next": "İleri",
+      "complete": "Tamamla"
+    },
+    "results": {
+      "success": {
+        "title": "Değerlendirme Başarılı",
+        "subtitle": "Tüm kriterleri sağladınız!"
+      },
+      "failure": {
+        "title": "Değerlendirme Başarısız",
+        "subtitle": "Bazı kriterleri sağlayamadınız."
+      }
+    },
+    "restart": {
+      "success": "Başka Bir Değerlendirme Yap",
+      "failure": "Anketi Tekrar Dene"
+    }
+  }
+}

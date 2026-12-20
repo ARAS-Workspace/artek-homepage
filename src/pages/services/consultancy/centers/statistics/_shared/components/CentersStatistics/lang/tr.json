@@ -1,0 +1,28 @@
+{
+  "centersStatistics": {
+    "activeCenters": "Faaliyette Olan {centerType} Merkezi Sayısı",
+    "totalPersonnel": "Toplam Personel Sayısı (Destek personeli dahil)",
+    "educationLevel": {
+      "title": "Eğitim Seviyesine Göre Personel Dağılımı",
+      "bachelor": "Lisans",
+      "master": "Yüksek Lisans",
+      "doctorate": "Doktora ve Üstü"
+    },
+    "projects": {
+      "title": "Proje İstatistikleri",
+      "completed": "Tamamlanan Projeler",
+      "ongoing": "Devam Eden Projeler"
+    },
+    "patents": {
+      "title": "Patent İstatistikleri",
+      "total": "Toplam Patent",
+      "registered": "Tescilli Patent",
+      "applied": "Başvuru Aşaması"
+    },
+    "foreignPartnership": "Yabancı/Yabancı Ortaklı {centerType} Merkezi Sayısı"
+  },
+  "centerType": {
+    "rd": "Ar-Ge",
+    "design": "Tasarım"
+  }
+}

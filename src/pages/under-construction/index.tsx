@@ -33,7 +33,8 @@ import { ArrowLeft, Construction } from '@carbon/icons-react';
 
 import SEO from '@shared/components/content/SEO';
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 
 import DinoGame from '@shared/components/games/DinoGame';
 
@@ -42,6 +43,9 @@ import seoConfigTr from './data/seo/tr/data.json';
 import seoConfigEn from './data/seo/en/data.json';
 
 import './styles/main.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 // SEO content map
 const SEO_MAP = {
@@ -56,7 +60,7 @@ const SEO_MAP = {
 const UnderConstructionPage: React.FC = () => {
   const navigate = useNavigate();
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   // SEO configuration
   const seoConfig = useMemo(() => SEO_MAP[locale] || SEO_MAP.tr, [locale]);

@@ -1,0 +1,28 @@
+{
+  "centersStatistics": {
+    "activeCenters": "Number of Active {centerType} Centers",
+    "totalPersonnel": "Total Personnel (Including support staff)",
+    "educationLevel": {
+      "title": "Personnel Distribution by Education Level",
+      "bachelor": "Bachelor's Degree",
+      "master": "Master's Degree",
+      "doctorate": "Doctorate and Above"
+    },
+    "projects": {
+      "title": "Project Statistics",
+      "completed": "Completed Projects",
+      "ongoing": "Ongoing Projects"
+    },
+    "patents": {
+      "title": "Patent Statistics",
+      "total": "Total Patents",
+      "registered": "Registered Patents",
+      "applied": "In Application"
+    },
+    "foreignPartnership": "Foreign/Foreign Partnership {centerType} Centers"
+  },
+  "centerType": {
+    "rd": "R&D",
+    "design": "Design"
+  }
+}

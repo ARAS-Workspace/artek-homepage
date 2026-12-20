@@ -1,0 +1,13 @@
+{
+  "regionalDistributionDataTable": {
+    "headers": {
+      "city": "City",
+      "centerCount": "Number of {centerType} Centers"
+    },
+    "searchPlaceholder": "Search city..."
+  },
+  "centerType": {
+    "rd": "R&D",
+    "design": "Design"
+  }
+}

@@ -40,13 +40,17 @@ import {
 
 // Internal modules
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 
 // Local components
 import MDXContent from './MDXContent';
 
 // Styles
 import './SimpleSurvey.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface SimpleSurveyProps {
   id?: string;
@@ -75,7 +79,7 @@ const SimpleSurvey: React.FC<SimpleSurveyProps> = ({
   failureContent,
 }) => {
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState<number>(0);
   const [answers, setAnswers] = useState<(boolean | null)[]>(
     new Array(questions.length).fill(null)

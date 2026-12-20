@@ -48,13 +48,17 @@ import { Download } from '@carbon/icons-react';
 
 // Internal modules
 import { useLocale, useIsClient } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 
 // Local components
 import TableLoader from './TableLoader';
 
 // Styles
 import './DataTableWithSearch.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface TableHeader {
   key: string;
@@ -130,7 +134,7 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
 }) => {
   const isClient = useIsClient();
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   // State for table data and loading
   const [tableData, setTableData] = useState<TableRow[]>([]);

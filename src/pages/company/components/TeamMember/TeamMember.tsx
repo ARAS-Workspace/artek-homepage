@@ -33,10 +33,14 @@ import { Grid, Column, Tile } from '@carbon/react';
 
 // Shared modules
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 
 // Styles
 import './TeamMember.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 export interface SocialLink {
   text: string;
@@ -68,7 +72,7 @@ export interface TeamMemberProps {
  */
 const TeamMember: React.FC<TeamMemberProps> = ({ name, title, image, links = [] }) => {
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   return (
     <Tile className="team-member">

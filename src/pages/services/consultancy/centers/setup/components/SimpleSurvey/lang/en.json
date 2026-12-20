@@ -1,0 +1,27 @@
+{
+  "simpleSurvey": {
+    "answers": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "navigation": {
+      "back": "Back",
+      "next": "Next",
+      "complete": "Complete"
+    },
+    "results": {
+      "success": {
+        "title": "Evaluation Successful",
+        "subtitle": "You meet all the criteria!"
+      },
+      "failure": {
+        "title": "Evaluation Failed",
+        "subtitle": "You do not meet some criteria."
+      }
+    },
+    "restart": {
+      "success": "Take Another Evaluation",
+      "failure": "Retry Survey"
+    }
+  }
+}

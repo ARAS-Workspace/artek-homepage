@@ -1,0 +1,22 @@
+{
+  "chart": {
+    "loadingChart": "Grafik yükleniyor...",
+    "locale": {
+      "code": "tr-TR",
+      "tabularRep": {
+        "title": "Tablo Sunumu",
+        "downloadAsCSV": "CSV olarak indir"
+      },
+      "toolbar": {
+        "exportAsJPG": "JPG olarak indir",
+        "showAsTable": "Tablo olarak göster",
+        "moreOptions": "Daha fazla seçenek"
+      }
+    }
+  },
+  "language": {
+    "switchTo": "Switch to English",
+    "key": "Anahtar",
+    "value": "Değer"
+  }
+}

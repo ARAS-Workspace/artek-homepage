@@ -1,0 +1,13 @@
+{
+  "regionalDistributionDataTable": {
+    "headers": {
+      "city": "Şehir",
+      "centerCount": "{centerType} Merkezi Sayısı"
+    },
+    "searchPlaceholder": "Şehir ara..."
+  },
+  "centerType": {
+    "rd": "Ar-Ge",
+    "design": "Tasarım"
+  }
+}

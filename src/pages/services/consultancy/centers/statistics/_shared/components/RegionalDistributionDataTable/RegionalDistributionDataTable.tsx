@@ -1,7 +1,11 @@
 import React, { useCallback } from 'react';
 import { DataTableWithSearch } from '../DataTableWithSearch';
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface RegionalDistributionDataTableProps {
     centerType: 'rd' | 'design';
@@ -11,7 +15,7 @@ interface RegionalDistributionDataTableProps {
 const RegionalDistributionDataTable: React.FC<RegionalDistributionDataTableProps> = ({centerType, regionalDistributionData}) => {
     // Translations
     const { locale } = useLocale();
-    const t = translate(locale);
+    const t = lang[locale];
 
     const centerTypeLabel = t.centerType[centerType];
 

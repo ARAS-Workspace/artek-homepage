@@ -1,0 +1,11 @@
+{
+  "errorPages": {
+    "underConstruction": {
+      "code": "Under Construction",
+      "title": "This Page Is Not Ready Yet",
+      "description": "Content is being prepared. We'll be here very soon!",
+      "backHome": "Back to Home",
+      "goBack": "Go Back"
+    }
+  }
+}

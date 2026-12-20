@@ -1,0 +1,22 @@
+{
+  "chart": {
+    "loadingChart": "Loading chart...",
+    "locale": {
+      "code": "en-US",
+      "tabularRep": {
+        "title": "Table View",
+        "downloadAsCSV": "Download as CSV"
+      },
+      "toolbar": {
+        "exportAsJPG": "Export as JPG",
+        "showAsTable": "Show as table",
+        "moreOptions": "More options"
+      }
+    }
+  },
+  "language": {
+    "switchTo": "Türkçe'ye geç",
+    "key": "Key",
+    "value": "Value"
+  }
+}

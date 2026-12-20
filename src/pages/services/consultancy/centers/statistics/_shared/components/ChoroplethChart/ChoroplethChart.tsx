@@ -38,7 +38,8 @@ import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
 // Internal modules
 import { useLocale, useIsClient } from '@shared/hooks';
 import { useCarbonTheme } from '@local/useCarbonTheme';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 
 // Local components
 import ChartLoader from '@shared/components/visualization/ChartLoader';
@@ -46,6 +47,9 @@ import ChartLoader from '@shared/components/visualization/ChartLoader';
 // Styles
 import '@carbon/charts-react/styles.css';
 import './ChoroplethChart.scss';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface ChoroplethChartProps {
   // Support both sync data (array) and async data (function returning promise)
@@ -62,7 +66,7 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({
   const isClient = useIsClient();
   const currentTheme = useCarbonTheme();
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   // State for chart data and loading
   const [chartData, setChartData] = useState<any[]>([]);

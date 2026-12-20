@@ -1,0 +1,14 @@
+{
+  "dataTable": {
+    "searchPlaceholder": "Search...",
+    "exportCSV": "Export as CSV"
+  },
+  "pagination": {
+    "backwardText": "Previous page",
+    "forwardText": "Next page",
+    "itemsPerPageText": "Items per page",
+    "itemsText": "items",
+    "ofText": "of",
+    "pagesText": "pages"
+  }
+}

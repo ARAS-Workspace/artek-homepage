@@ -6,45 +6,9 @@
       "nativeName": "Türkçe",
       "flag": "/assets/flags/tr.svg"
     },
-    "language": {
-      "switchTo": "Switch to English",
-      "key": "Anahtar",
-      "value": "Değer"
-    },
-    "centerType": {
-      "rd": "Ar-Ge",
-      "design": "Tasarım"
-    },
-    "dataTable": {
-      "searchPlaceholder": "Ara...",
-      "exportCSV": "CSV olarak indir"
-    },
     "loadingSpinner": {
       "loading": "Yükleniyor...",
       "pageLoading": "Sayfa yükleniyor..."
-    },
-    "pagination": {
-      "backwardText": "Önceki sayfa",
-      "forwardText": "Sonraki sayfa",
-      "itemsPerPageText": "Sayfa başına öğe",
-      "itemsText": "öğe",
-      "ofText": "/",
-      "pagesText": "sayfa"
-    },
-    "chart": {
-      "loadingChart": "Grafik yükleniyor...",
-      "locale": {
-        "code": "tr-TR",
-        "tabularRep": {
-          "title": "Tablo Sunumu",
-          "downloadAsCSV": "CSV olarak indir"
-        },
-        "toolbar": {
-          "exportAsJPG": "JPG olarak indir",
-          "showAsTable": "Tablo olarak göster",
-          "moreOptions": "Daha fazla seçenek"
-        }
-      }
     },
     "mermaid": {
       "loading": {
@@ -86,50 +50,6 @@
         "close": "Kapat"
       }
     },
-    "centersDataTable": {
-      "headers": {
-        "companyName": "Şirketin Adı",
-        "city": "Şehir",
-        "sector": "Sektör"
-      },
-      "searchPlaceholder": "Şirket, şehir veya sektör ara..."
-    },
-    "centersStatistics": {
-      "activeCenters": "Faaliyette Olan {centerType} Merkezi Sayısı",
-      "totalPersonnel": "Toplam Personel Sayısı (Destek personeli dahil)",
-      "educationLevel": {
-        "title": "Eğitim Seviyesine Göre Personel Dağılımı",
-        "bachelor": "Lisans",
-        "master": "Yüksek Lisans",
-        "doctorate": "Doktora ve Üstü"
-      },
-      "projects": {
-        "title": "Proje İstatistikleri",
-        "completed": "Tamamlanan Projeler",
-        "ongoing": "Devam Eden Projeler"
-      },
-      "patents": {
-        "title": "Patent İstatistikleri",
-        "total": "Toplam Patent",
-        "registered": "Tescilli Patent",
-        "applied": "Başvuru Aşaması"
-      },
-      "foreignPartnership": "Yabancı/Yabancı Ortaklı {centerType} Merkezi Sayısı"
-    },
-    "regionalDistributionDataTable": {
-      "headers": {
-        "city": "Şehir",
-        "centerCount": "{centerType} Merkezi Sayısı"
-      },
-      "searchPlaceholder": "Şehir ara..."
-    },
-    "sectoralDistributionDataTable": {
-      "headers": {
-        "sector": "Sektör",
-        "centerCount": "{centerType} Merkezi Sayısı"
-      },
-      "searchPlaceholder": "Sektör ara..."
-    },
     "errorPages": {
       "notFound": {
         "code": "404",
@@ -150,98 +70,6 @@
         "title": "Bir Şeyler Yanlış Gitti",
         "defaultMessage": "Beklenmeyen bir hata oluştu!",
         "technicalDetails": "Teknik Detaylar"
-      },
-      "underConstruction": {
-        "code": "Yapım Aşamasında",
-        "title": "Bu Sayfa Henüz Hazır Değil",
-        "description": "İçerikler hazırlanıyor. Çok yakında burada olacağız!",
-        "backHome": "Ana Sayfaya Dön",
-        "goBack": "Geri Dön"
-      }
-    },
-    "contactPage": {
-      "title": "İletişim",
-      "lead": "Hizmetlerimiz hakkında bilgi almak için bizimle iletişime geçin",
-      "mapLoading": "Harita Yükleniyor...",
-      "getDirections": "Yol Tarifi Al",
-      "form": {
-        "title": "Bize Ulaşın",
-        "name": {
-          "label": "Ad Soyad",
-          "placeholder": "Adınızı ve soyadınızı girin"
-        },
-        "email": {
-          "label": "E-posta",
-          "placeholder": "ornek@email.com"
-        },
-        "phone": {
-          "label": "Telefon",
-          "placeholder": "0 (5XX) XXX XX XX"
-        },
-        "company": {
-          "label": "Firma",
-          "placeholder": "Firma adınız"
-        },
-        "subject": {
-          "label": "Konu",
-          "placeholder": "Mesajınızın konusu"
-        },
-        "message": {
-          "label": "Mesajınız",
-          "placeholder": "Hizmetleriniz hakkında detaylı bilgi almak istiyorum..."
-        },
-        "submit": "Gönder",
-        "submitting": "Gönderiliyor...",
-        "success": "Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.",
-        "error": "Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin.",
-        "successTitle": "Başarılı",
-        "errorTitle": "Hata",
-        "validation": {
-          "nameMinLength": "Ad Soyad en az 2 karakter olmalıdır",
-          "invalidEmail": "Geçersiz e-posta adresi",
-          "phoneRequired": "Telefon numarası gereklidir",
-          "companyRequired": "Firma adı gereklidir",
-          "subjectMinLength": "Konu en az 3 karakter olmalıdır",
-          "messageMinLength": "Mesaj en az 10 karakter olmalıdır",
-          "securityCheck": "Lütfen güvenlik kontrolünü tamamlayın"
-        }
-      },
-      "info": {
-        "title": "İletişim Bilgileri",
-        "phone": "Telefon",
-        "email": "E-posta",
-        "address": "Adres"
-      },
-      "workingHours": {
-        "title": "Çalışma Saatleri",
-        "weekdays": "Pazartesi - Cuma: 09:00 - 18:00",
-        "saturday": "Cumartesi: 10:00 - 14:00",
-        "sunday": "Pazar: Kapalı"
-      }
-    },
-    "simpleSurvey": {
-      "answers": {
-        "yes": "Evet",
-        "no": "Hayır"
-      },
-      "navigation": {
-        "back": "Geri",
-        "next": "İleri",
-        "complete": "Tamamla"
-      },
-      "results": {
-        "success": {
-          "title": "Değerlendirme Başarılı",
-          "subtitle": "Tüm kriterleri sağladınız!"
-        },
-        "failure": {
-          "title": "Değerlendirme Başarısız",
-          "subtitle": "Bazı kriterleri sağlayamadınız."
-        }
-      },
-      "restart": {
-        "success": "Başka Bir Değerlendirme Yap",
-        "failure": "Anketi Tekrar Dene"
       }
     },
     "dinoGame": {
@@ -249,10 +77,6 @@
       "gameOver": "OYUN BİTTİ",
       "restartMessage": "Tekrar oynamak için DOKUNUN",
       "score": "Skor"
-    },
-    "teamMember": {
-      "imageAlt": "{name} profil fotoğrafı",
-      "socialLinks": "Sosyal Medya Bağlantıları"
     }
   },
   "en": {
@@ -261,45 +85,9 @@
       "nativeName": "English",
       "flag": "/assets/flags/en.svg"
     },
-    "language": {
-      "switchTo": "Türkçe'ye geç",
-      "key": "Key",
-      "value": "Value"
-    },
-    "centerType": {
-      "rd": "R&D",
-      "design": "Design"
-    },
-    "dataTable": {
-      "searchPlaceholder": "Search...",
-      "exportCSV": "Export as CSV"
-    },
     "loadingSpinner": {
       "loading": "Loading...",
       "pageLoading": "Loading page..."
-    },
-    "pagination": {
-      "backwardText": "Previous page",
-      "forwardText": "Next page",
-      "itemsPerPageText": "Items per page",
-      "itemsText": "items",
-      "ofText": "of",
-      "pagesText": "pages"
-    },
-    "chart": {
-      "loadingChart": "Loading chart...",
-      "locale": {
-        "code": "en-US",
-        "tabularRep": {
-          "title": "Table View",
-          "downloadAsCSV": "Download as CSV"
-        },
-        "toolbar": {
-          "exportAsJPG": "Export as JPG",
-          "showAsTable": "Show as table",
-          "moreOptions": "More options"
-        }
-      }
     },
     "mermaid": {
       "loading": {
@@ -341,50 +129,6 @@
         "close": "Close"
       }
     },
-    "centersDataTable": {
-      "headers": {
-        "companyName": "Company Name",
-        "city": "City",
-        "sector": "Sector"
-      },
-      "searchPlaceholder": "Search company, city or sector..."
-    },
-    "centersStatistics": {
-      "activeCenters": "Number of Active {centerType} Centers",
-      "totalPersonnel": "Total Personnel (Including support staff)",
-      "educationLevel": {
-        "title": "Personnel Distribution by Education Level",
-        "bachelor": "Bachelor's Degree",
-        "master": "Master's Degree",
-        "doctorate": "Doctorate and Above"
-      },
-      "projects": {
-        "title": "Project Statistics",
-        "completed": "Completed Projects",
-        "ongoing": "Ongoing Projects"
-      },
-      "patents": {
-        "title": "Patent Statistics",
-        "total": "Total Patents",
-        "registered": "Registered Patents",
-        "applied": "In Application"
-      },
-      "foreignPartnership": "Foreign/Foreign Partnership {centerType} Centers"
-    },
-    "regionalDistributionDataTable": {
-      "headers": {
-        "city": "City",
-        "centerCount": "Number of {centerType} Centers"
-      },
-      "searchPlaceholder": "Search city..."
-    },
-    "sectoralDistributionDataTable": {
-      "headers": {
-        "sector": "Sector",
-        "centerCount": "Number of {centerType} Centers"
-      },
-      "searchPlaceholder": "Search sector..."
-    },
     "errorPages": {
       "notFound": {
         "code": "404",
@@ -405,98 +149,6 @@
         "title": "Something Went Wrong",
         "defaultMessage": "An unexpected error occurred!",
         "technicalDetails": "Technical Details"
-      },
-      "underConstruction": {
-        "code": "Under Construction",
-        "title": "This Page Is Not Ready Yet",
-        "description": "Content is being prepared. We'll be here very soon!",
-        "backHome": "Back to Home",
-        "goBack": "Go Back"
-      }
-    },
-    "contactPage": {
-      "title": "Contact",
-      "lead": "Contact us to get information about our services.",
-      "mapLoading": "Loading Map...",
-      "getDirections": "Get Directions",
-      "form": {
-        "title": "Contact Us",
-        "name": {
-          "label": "Full Name",
-          "placeholder": "Enter your name and surname"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "example@email.com"
-        },
-        "phone": {
-          "label": "Phone",
-          "placeholder": "0 (5XX) XXX XX XX"
-        },
-        "company": {
-          "label": "Company",
-          "placeholder": "Your company name"
-        },
-        "subject": {
-          "label": "Subject",
-          "placeholder": "Subject of your message"
-        },
-        "message": {
-          "label": "Your Message",
-          "placeholder": "I would like to get detailed information about your services..."
-        },
-        "submit": "Send",
-        "submitting": "Sending...",
-        "success": "Your message has been sent successfully. We will get back to you soon.",
-        "error": "Failed to send message. Please try again later.",
-        "successTitle": "Success",
-        "errorTitle": "Error",
-        "validation": {
-          "nameMinLength": "Name must be at least 2 characters",
-          "invalidEmail": "Invalid email address",
-          "phoneRequired": "Phone number is required",
-          "companyRequired": "Company name is required",
-          "subjectMinLength": "Subject must be at least 3 characters",
-          "messageMinLength": "Message must be at least 10 characters",
-          "securityCheck": "Please complete the security check"
-        }
-      },
-      "info": {
-        "title": "Contact Information",
-        "phone": "Phone",
-        "email": "Email",
-        "address": "Address"
-      },
-      "workingHours": {
-        "title": "Working Hours",
-        "weekdays": "Monday - Friday: 09:00 - 18:00",
-        "saturday": "Saturday: 10:00 - 14:00",
-        "sunday": "Sunday: Closed"
-      }
-    },
-    "simpleSurvey": {
-      "answers": {
-        "yes": "Yes",
-        "no": "No"
-      },
-      "navigation": {
-        "back": "Back",
-        "next": "Next",
-        "complete": "Complete"
-      },
-      "results": {
-        "success": {
-          "title": "Evaluation Successful",
-          "subtitle": "You meet all the criteria!"
-        },
-        "failure": {
-          "title": "Evaluation Failed",
-          "subtitle": "You do not meet some criteria."
-        }
-      },
-      "restart": {
-        "success": "Take Another Evaluation",
-        "failure": "Retry Survey"
       }
     },
     "dinoGame": {
@@ -504,10 +156,6 @@
       "gameOver": "GAME OVER",
       "restartMessage": "TAP to play again",
       "score": "Score"
-    },
-    "teamMember": {
-      "imageAlt": "{name} profile picture",
-      "socialLinks": "Social Media Links"
     }
   }
 }

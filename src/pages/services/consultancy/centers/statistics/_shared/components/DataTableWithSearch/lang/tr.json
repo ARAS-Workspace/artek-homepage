@@ -1,0 +1,14 @@
+{
+  "dataTable": {
+    "searchPlaceholder": "Ara...",
+    "exportCSV": "CSV olarak indir"
+  },
+  "pagination": {
+    "backwardText": "Önceki sayfa",
+    "forwardText": "Sonraki sayfa",
+    "itemsPerPageText": "Sayfa başına öğe",
+    "itemsText": "öğe",
+    "ofText": "/",
+    "pagesText": "sayfa"
+  }
+}

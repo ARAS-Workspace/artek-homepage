@@ -1,0 +1,62 @@
+{
+  "contactPage": {
+    "title": "Contact",
+    "lead": "Contact us to get information about our services.",
+    "mapLoading": "Loading Map...",
+    "getDirections": "Get Directions",
+    "form": {
+      "title": "Contact Us",
+      "name": {
+        "label": "Full Name",
+        "placeholder": "Enter your name and surname"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "example@email.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "0 (5XX) XXX XX XX"
+      },
+      "company": {
+        "label": "Company",
+        "placeholder": "Your company name"
+      },
+      "subject": {
+        "label": "Subject",
+        "placeholder": "Subject of your message"
+      },
+      "message": {
+        "label": "Your Message",
+        "placeholder": "I would like to get detailed information about your services..."
+      },
+      "submit": "Send",
+      "submitting": "Sending...",
+      "success": "Your message has been sent successfully. We will get back to you soon.",
+      "error": "Failed to send message. Please try again later.",
+      "successTitle": "Success",
+      "errorTitle": "Error",
+      "validation": {
+        "nameMinLength": "Name must be at least 2 characters",
+        "invalidEmail": "Invalid email address",
+        "phoneRequired": "Phone number is required",
+        "companyRequired": "Company name is required",
+        "subjectMinLength": "Subject must be at least 3 characters",
+        "messageMinLength": "Message must be at least 10 characters",
+        "securityCheck": "Please complete the security check"
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address"
+    },
+    "workingHours": {
+      "title": "Working Hours",
+      "weekdays": "Monday - Friday: 09:00 - 18:00",
+      "saturday": "Saturday: 10:00 - 14:00",
+      "sunday": "Sunday: Closed"
+    }
+  }
+}

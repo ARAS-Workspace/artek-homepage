@@ -1,0 +1,10 @@
+{
+  "centersDataTable": {
+    "headers": {
+      "companyName": "Company Name",
+      "city": "City",
+      "sector": "Sector"
+    },
+    "searchPlaceholder": "Search company, city or sector..."
+  }
+}

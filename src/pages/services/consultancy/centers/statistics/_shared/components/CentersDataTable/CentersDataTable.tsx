@@ -1,8 +1,12 @@
 import React, { useCallback } from 'react';
 import { DataTableWithSearch } from '../DataTableWithSearch';
 import { useLocale } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 import type { Center } from '../../utils/statisticsDataFetcher';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface CentersDataTableProps {
   centersData: Center[] | (() => Promise<Center[]>);
@@ -11,7 +15,7 @@ interface CentersDataTableProps {
 const CentersDataTable: React.FC<CentersDataTableProps> = ({ centersData }) => {
   // Translations
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   const headers = [
     { key: 'name', header: t.centersDataTable.headers.companyName },

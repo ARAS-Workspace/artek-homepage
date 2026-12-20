@@ -2,10 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { Tile, Grid, Column } from '@carbon/react';
 import { Education, TaskTools, DocumentTasks, type CarbonIconType } from '@carbon/icons-react';
 import { useLocale, useIsClient } from '@shared/hooks';
-import { translate } from '@shared/translations';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
 import type { CenterStatistics as CenterStatisticsType } from '../../utils/statisticsDataFetcher';
 import './CentersStatistics.scss';
 import ChartLoader from '@shared/components/visualization/ChartLoader';
+
+// The texts, one file for each language.
+const lang = { en, tr };
 
 interface StatisticItemProps {
   label: string;
@@ -57,7 +61,7 @@ const CenterStatistics: React.FC<CenterStatisticsProps> = ({
   // Hooks
   const isClient = useIsClient();
   const { locale } = useLocale();
-  const t = translate(locale);
+  const t = lang[locale];
 
   const [centerStatisticsData, setCenterStatisticsData] = useState<CenterStatisticsType | null>(
     null

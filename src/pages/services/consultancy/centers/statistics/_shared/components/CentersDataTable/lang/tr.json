@@ -1,0 +1,10 @@
+{
+  "centersDataTable": {
+    "headers": {
+      "companyName": "Şirketin Adı",
+      "city": "Şehir",
+      "sector": "Sektör"
+    },
+    "searchPlaceholder": "Şirket, şehir veya sektör ara..."
+  }
+}

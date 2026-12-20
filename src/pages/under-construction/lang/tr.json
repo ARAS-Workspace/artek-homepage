@@ -1,0 +1,11 @@
+{
+  "errorPages": {
+    "underConstruction": {
+      "code": "Yapım Aşamasında",
+      "title": "Bu Sayfa Henüz Hazır Değil",
+      "description": "İçerikler hazırlanıyor. Çok yakında burada olacağız!",
+      "backHome": "Ana Sayfaya Dön",
+      "goBack": "Geri Dön"
+    }
+  }
+}
