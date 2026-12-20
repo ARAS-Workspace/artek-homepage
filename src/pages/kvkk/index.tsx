@@ -1,16 +1,16 @@
 // noinspection DuplicatedCode
 
 import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO.tsx';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer.tsx';
+import SEO from '@shared/components/content/SEO';
+import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
 
-import '../style.scss';
+import './style.scss';
 
-import seoConfigTr from '../data/seo/tr/data.json';
-import seoConfigEn from '../data/seo/en/data.json';
+import seoConfigTr from './data/seo/tr/data.json';
+import seoConfigEn from './data/seo/en/data.json';
 
-import ContentTr from '../index.mdx';
-import ContentEn from '../index.en.mdx';
+import ContentTr from './index.mdx';
+import ContentEn from './index.en.mdx';
 
 import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
@@ -24,7 +24,7 @@ const CONTENT_MAP = {
   tr: ContentTr,
   en: ContentEn,
 };
-const Company: React.FC = () => {
+const KVKK: React.FC = () => {
   const { locale } = useLocale();
   const siteConfig = getSiteConfig(locale);
 
@@ -47,7 +47,10 @@ const Company: React.FC = () => {
       isPartOf: createWebSiteRef(locale),
       about: {
         '@type': 'Thing',
-        name: locale === 'tr' ? 'Kurumsal Bilgiler' : 'Company Information',
+        name:
+          locale === 'tr'
+            ? 'Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni'
+            : 'Privacy Notice on the Processing of Personal Data',
       },
     };
     return [...createDefaultSiteSchemas(locale), webPageSchema];
@@ -61,4 +64,4 @@ const Company: React.FC = () => {
   );
 };
 
-export default Company;
+export default KVKK;

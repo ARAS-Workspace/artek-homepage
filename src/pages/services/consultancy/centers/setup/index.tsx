@@ -1,32 +1,32 @@
 // noinspection DuplicatedCode
 
 import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO.tsx';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer.tsx';
+import SEO from '@shared/components/content/SEO';
+import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
 
-import '../style.scss';
+import './style.scss';
 
-import seoConfigTr from '../data/seo/tr/data.json';
-import seoConfigEn from '../data/seo/en/data.json';
+import seoConfigTr from './data/seo/tr/data.json';
+import seoConfigEn from './data/seo/en/data.json';
 
-import ContentTr from '../index.mdx';
-import ContentEn from '../index.en.mdx';
+import ContentTr from './index.mdx';
+import ContentEn from './index.en.mdx';
 
 import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
 import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
 
-import type { SimpleFaqItem } from '@shared/components/ui/SimpleFaq.tsx';
-import faqContentTr from '../data/faq/tr/data.json';
-import faqContentEn from '../data/faq/en/data.json';
-import surveyDesignTr from '../data/survey-design/tr/questions.json';
-import surveyDesignEn from '../data/survey-design/en/questions.json';
-import surveyRdTr from '../data/survey-rd/tr/questions.json';
-import surveyRdEn from '../data/survey-rd/en/questions.json';
+import type { SimpleFaqItem } from '@shared/components/ui/SimpleFaq';
+import faqContentTr from './data/faq/tr/data.json';
+import faqContentEn from './data/faq/en/data.json';
+import surveyDesignTr from './data/survey-design/tr/questions.json';
+import surveyDesignEn from './data/survey-design/en/questions.json';
+import surveyRdTr from './data/survey-rd/tr/questions.json';
+import surveyRdEn from './data/survey-rd/en/questions.json';
 import {
   createBreadcrumbSchema,
   createProfessionalServiceSchema,
-} from '@pages/services/consultancy/_data/schemas';
+} from '../../_data/schemas';
 
 const SEO_MAP = {
   tr: seoConfigTr,

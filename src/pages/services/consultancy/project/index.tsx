@@ -1,25 +1,25 @@
 // noinspection DuplicatedCode
 
 import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO.tsx';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer.tsx';
+import SEO from '@shared/components/content/SEO';
+import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
 
-import '../style.scss';
+import './style.scss';
 
-import seoConfigTr from '../data/seo/tr/data.json';
-import seoConfigEn from '../data/seo/en/data.json';
+import seoConfigTr from './data/seo/tr/data.json';
+import seoConfigEn from './data/seo/en/data.json';
 
-import ContentTr from '../index.mdx';
-import ContentEn from '../index.en.mdx';
+import ContentTr from './index.mdx';
+import ContentEn from './index.en.mdx';
 
 import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
 import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
 
-import { createBreadcrumbSchema, createProfessionalServiceSchema } from '../../_data/schemas';
-import type { SimpleFaqItem } from '@shared/components/ui/SimpleFaq.tsx';
-import faqContentTr from '@pages/services/consultancy/technical-education/data/faq/tr/data.json';
-import faqContentEn from '@pages/services/consultancy/technical-education/data/faq/en/data.json';
+import { createBreadcrumbSchema, createProfessionalServiceSchema } from '../_data/schemas';
+import type { SimpleFaqItem } from '@shared/components/ui/SimpleFaq';
+import faqContentTr from './data/faq/tr/data.json';
+import faqContentEn from './data/faq/en/data.json';
 
 const SEO_MAP = {
   tr: seoConfigTr,
@@ -33,7 +33,7 @@ const FAQ_CONTENT_MAP: Record<'tr' | 'en', SimpleFaqItem[]> = {
   tr: faqContentTr as SimpleFaqItem[],
   en: faqContentEn as SimpleFaqItem[],
 };
-const TechnicalEducation: React.FC = () => {
+const ProjectConsultancy: React.FC = () => {
   const { locale } = useLocale();
   const siteConfig = getSiteConfig(locale);
 
@@ -50,8 +50,8 @@ const TechnicalEducation: React.FC = () => {
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema(siteConfig, locale, [
       {
-        name: { tr: 'Teknik Eğitim', en: 'Technical Education' },
-        path: '/services/consultancy/technical-education',
+        name: { tr: 'Proje Danışmanlığı', en: 'Project Consultancy' },
+        path: '/services/consultancy/project',
       },
     ]);
     const webPageSchema = {
@@ -96,4 +96,4 @@ const TechnicalEducation: React.FC = () => {
   );
 };
 
-export default TechnicalEducation;
+export default ProjectConsultancy;

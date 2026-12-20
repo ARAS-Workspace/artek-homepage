@@ -48,27 +48,27 @@ import ConsultancyLayout from '../layouts/ConsultancyLayout';
 // ─────────────────────────────────────────────────────────────
 const HomePage = lazy(() => import('@pages/home'));
 const Contact = lazy(() => import('@pages/contact'));
-const Company = lazy(() => import('@pages/company/_base'));
+const Company = lazy(() => import('@pages/company'));
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Legal
 // ─────────────────────────────────────────────────────────────
-const KVKK = lazy(() => import('@pages/kvkk/_base'));
+const KVKK = lazy(() => import('@pages/kvkk'));
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Consultancy Layout
 // ─────────────────────────────────────────────────────────────
-const ConsultancyHome = lazy(() => import('@pages/services/consultancy/home/_base'));
-const ProjectConsultancy = lazy(() => import('@pages/services/consultancy/project/_base'));
+const ConsultancyHome = lazy(() => import('@pages/services/consultancy/home'));
+const ProjectConsultancy = lazy(() => import('@pages/services/consultancy/project'));
 const TechnicalEducation = lazy(
-  () => import('@pages/services/consultancy/technical-education/_base')
+  () => import('@pages/services/consultancy/technical-education')
 );
-const CentersSetup = lazy(() => import('@pages/services/consultancy/centers/setup/_base'));
+const CentersSetup = lazy(() => import('@pages/services/consultancy/centers/setup'));
 const CentersStatisticsRDCenters = lazy(
-  () => import('@pages/services/consultancy/centers/statistics/rd-centers/_base')
+  () => import('@pages/services/consultancy/centers/statistics/rd-centers')
 );
 const CentersStatisticsDesignCenters = lazy(
-  () => import('@pages/services/consultancy/centers/statistics/design-centers/_base')
+  () => import('@pages/services/consultancy/centers/statistics/design-centers')
 );
 
 // ─────────────────────────────────────────────────────────────

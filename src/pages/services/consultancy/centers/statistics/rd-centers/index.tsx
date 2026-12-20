@@ -1,19 +1,19 @@
 import React, { useMemo } from 'react';
-import SEO from '@shared/components/content/SEO.tsx';
-import MDXPageRenderer from '@shared/components/content/MDXPageRenderer.tsx';
+import SEO from '@shared/components/content/SEO';
+import MDXPageRenderer from '@shared/components/content/MDXPageRenderer';
 
-import ContentTr from '../index.mdx';
-import ContentEn from '../index.en.mdx';
+import ContentTr from './index.mdx';
+import ContentEn from './index.en.mdx';
 
-import '../style.scss';
+import './style.scss';
 
-import seoConfigTr from '../data/seo/tr/data.json';
-import seoConfigEn from '../data/seo/en/data.json';
+import seoConfigTr from './data/seo/tr/data.json';
+import seoConfigEn from './data/seo/en/data.json';
 
 import { useLocale } from '@shared/hooks';
 import { getSiteConfig } from '@shared/config/seoConfig';
 import { createDefaultSiteSchemas, createWebSiteRef } from '@shared/utils/schema-helpers';
-import { createBreadcrumbSchema } from '@pages/services/consultancy/_data/schemas';
+import { createBreadcrumbSchema } from '../../../_data/schemas';
 
 const SEO_MAP = {
   tr: seoConfigTr,
@@ -25,7 +25,7 @@ const CONTENT_MAP = {
   en: ContentEn,
 };
 
-const CentersStatisticsDesignCenters: React.FC = () => {
+const CentersStatisticsRDCenters: React.FC = () => {
   const { locale } = useLocale();
   const siteConfig = getSiteConfig(locale);
 
@@ -44,14 +44,14 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema(siteConfig, locale, [
       {
-        name: { tr: 'Tasarım Merkezleri', en: 'Design Centers' },
-        path: '/services/consultancy/centers/statistics/design-centers',
+        name: { tr: 'Ar-Ge Merkezleri', en: 'R&D Centers' },
+        path: '/services/consultancy/centers/statistics/rd-centers',
       },
     ]);
     const webPageSchema = {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
-      name: locale === 'tr' ? 'Tasarım Merkezleri İstatistikleri' : 'Design Centers Statistics',
+      name: locale === 'tr' ? 'Ar-Ge Merkezleri İstatistikleri' : 'R&D Centers Statistics',
       description: seoConfig.description,
       url: siteConfig.href,
       isPartOf: createWebSiteRef(locale),
@@ -65,12 +65,12 @@ const CentersStatisticsDesignCenters: React.FC = () => {
       '@type': 'Dataset',
       name:
         locale === 'tr'
-          ? 'Türkiye Tasarım Merkezleri İstatistikleri'
-          : 'Turkey Design Centers Statistics',
+          ? 'Türkiye Ar-Ge Merkezleri İstatistikleri'
+          : 'Turkey R&D Centers Statistics',
       description:
         locale === 'tr'
-          ? 'T.C. Sanayi ve Teknoloji Bakanlığı resmi verilerine dayanan Tasarım merkezleri istatistikleri. Personel, proje, patent, sektörel ve bölgesel dağılım analizleri.'
-          : 'Design centers statistics based on official data from the Republic of Turkey Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
+          ? 'T.C. Sanayi ve Teknoloji Bakanlığı resmi verilerine dayanan Ar-Ge merkezleri istatistikleri. Personel, proje, patent, sektörel ve bölgesel dağılım analizleri.'
+          : 'R&D centers statistics based on official data from the Republic of Turkey Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
       creator: {
         '@type': 'Organization',
         name:
@@ -104,4 +104,4 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   );
 };
 
-export default CentersStatisticsDesignCenters;
+export default CentersStatisticsRDCenters;
