@@ -13,3 +13,15 @@
 @use '@carbon/react/scss/components/tabs'; // Tabs — ContentTabs in MDX
 @use '@carbon/react/scss/components/tooltip'; // IconButton tooltips — Mermaid controls
 @use '@carbon/react/scss/components/ui-shell'; // Header / SideNav / Content
+
+// App root — sticky footer via flexbox
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+// Carbon Content — fill remaining space so footer stays at bottom
+.cds--content {
+  flex: 1;
+}
