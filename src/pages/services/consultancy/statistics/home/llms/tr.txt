@@ -1,0 +1,111 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/statistics · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=en
+
+# Ar-Ge ve Tasarım Merkezi İstatistikleri
+
+Türkiye'de 5746 sayılı Kanun kapsamında faaliyet gösteren özel sektör Ar-Ge ve Tasarım Merkezlerini bir arada sunuyoruz.
+Sayılar, T.C. Sanayi ve Teknoloji Bakanlığı'nın yayımladığı istatistiklere dayanır. Her merkez türünün sektörel ve
+bölgesel dağılımı ile merkez listesi kendi sayfasındadır.
+
+---
+
+## Genel Bakış
+
+- [Ar-Ge Merkezleri](/services/consultancy/statistics/rd-centers): 1368 (2026-11-30 itibarıyla faaliyette olan merkez)
+- [Tasarım Merkezleri](/services/consultancy/statistics/design-centers): 348 (2026-11-30 itibarıyla faaliyette olan merkez)
+
+---
+
+## Karşılaştırma
+
+| Gösterge | Ar-Ge | Tasarım |
+|---|---|---|
+| Faaliyette olan merkez | 1368 | 348 |
+| Toplam personel (destek personeli dahil) | 94594 | 8576 |
+| Merkez başına ortalama personel | 69 | 25 |
+| Lisans mezunu personel | 58095 | 5627 |
+| Yüksek lisans mezunu personel | 18623 | 833 |
+| Doktora ve üstü personel | 2118 | 49 |
+| Tamamlanan proje | 80476 | 16740 |
+| Devam eden proje | 16457 | 2476 |
+| Tescilli patent | 17529 | 402 |
+| Başvuru aşamasındaki patent | 31217 | 648 |
+| Yabancı ya da yabancı ortaklı merkez | 236 | 41 |
+
+---
+
+## Öne Çıkan Sektörler
+
+En çok merkezin bulunduğu beş sektör ve toplam içindeki payları.
+
+### Ar-Ge Merkezleri
+
+| Sektör | Merkez |
+|---|---|
+| Makine ve Teçhizat İmalatı | 161 |
+| Otomotiv Yan Sanayi | 134 |
+| Yazılım | 128 |
+| Bilgisayar ve İletişim Teknolojileri | 85 |
+| Kimya | 80 |
+
+### Tasarım Merkezleri
+
+| Sektör | Merkez |
+|---|---|
+| Tekstil | 53 |
+| Mühendislik/Mimarlık Faaliyetleri | 51 |
+| İmalat Sanayi | 46 |
+| Makine ve Teçhizat İmalatı | 43 |
+| Otomotiv Yan Sanayi | 23 |
+
+---
+
+## Öne Çıkan İller
+
+En çok merkezin bulunduğu beş il ve toplam içindeki payları.
+
+### Ar-Ge Merkezleri
+
+| İl | Merkez |
+|---|---|
+| İstanbul | 425 |
+| Ankara | 169 |
+| Kocaeli | 140 |
+| Bursa | 133 |
+| İzmir | 103 |
+
+### Tasarım Merkezleri
+
+| İl | Merkez |
+|---|---|
+| İstanbul | 154 |
+| Ankara | 40 |
+| Bursa | 30 |
+| İzmir | 28 |
+| Tekirdağ | 16 |
+
+---
+
+## Merkezinizi Kurmayı mı Planlıyorsunuz?
+
+Ar-Ge veya Tasarım Merkezi kurulum sürecinin teknik boyutunda danışmanlık veriyoruz.
+
+[Merkez Kurulum Danışmanlığı](/services/consultancy/center-setup)
+
+---
+
+## Veri Kaynakları
+
+- [Ar-Ge Merkezi İstatistik 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - T.C. Sanayi ve Teknoloji Bakanlığı
+- [Tasarım Merkezi İstatistik 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf) - T.C. Sanayi ve Teknoloji Bakanlığı
+
+_İstatistikler 30 Kasım 2026 tarihi itibarıyla derlenmiştir._

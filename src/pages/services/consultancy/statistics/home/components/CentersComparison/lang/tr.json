@@ -1,0 +1,18 @@
+{
+  "figure": "Gösterge",
+  "rd": "Ar-Ge",
+  "design": "Tasarım",
+  "figures": {
+    "centers": "Faaliyette olan merkez",
+    "personnel": "Toplam personel (destek personeli dahil)",
+    "personnelPerCenter": "Merkez başına ortalama personel",
+    "bachelor": "Lisans mezunu personel",
+    "master": "Yüksek lisans mezunu personel",
+    "doctorate": "Doktora ve üstü personel",
+    "completedProjects": "Tamamlanan proje",
+    "ongoingProjects": "Devam eden proje",
+    "registeredPatents": "Tescilli patent",
+    "appliedPatents": "Başvuru aşamasındaki patent",
+    "foreignPartnership": "Yabancı ya da yabancı ortaklı merkez"
+  }
+}

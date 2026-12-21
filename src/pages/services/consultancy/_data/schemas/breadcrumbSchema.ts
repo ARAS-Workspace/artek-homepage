@@ -13,6 +13,12 @@ export const CONSULTANCY_BREADCRUMB_BASE: BreadcrumbItem[] = [
   { name: { tr: 'Danışmanlık', en: 'Consultancy' }, path: '/services/consultancy' },
 ];
 
+/** The step of the statistics: their overview, above the pages of the two kinds of centre. */
+export const STATISTICS_STEP: BreadcrumbItem = {
+  name: { tr: 'İstatistikler', en: 'Statistics' },
+  path: '/services/consultancy/statistics',
+};
+
 export const createBreadcrumbSchema =
   (additionalItems: BreadcrumbItem[] = []): Schema =>
   (context) => {

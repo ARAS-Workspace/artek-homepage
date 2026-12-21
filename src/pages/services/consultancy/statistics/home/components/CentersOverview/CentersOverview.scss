@@ -1,0 +1,68 @@
+// Two classes on each text, so the rules of the page (.mdx-content h3, p) do
+// not outweigh the card's own. The style of the tile stands in the site's
+// sheet (src/local/styles/carbon.scss).
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+@use '@carbon/styles/scss/components/button';
+
+.centers-overview {
+  display: grid;
+  // Side by side where both fit, one under the other where they do not.
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: spacing.$spacing-07;
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: spacing.$spacing-06;
+    border-top: 4px solid theme.$border-interactive;
+  }
+
+  & &__title {
+    @include type.type-style('heading-03');
+    display: flex;
+    align-items: center;
+    gap: spacing.$spacing-03;
+    margin: 0 0 spacing.$spacing-06;
+    color: theme.$text-primary;
+  }
+
+  & &__count {
+    @include type.type-style('productive-heading-07');
+    margin: 0;
+    color: theme.$link-primary;
+    font-weight: 600;
+  }
+
+  & &__note {
+    @include type.type-style('body-01');
+    margin: spacing.$spacing-02 0 spacing.$spacing-06;
+    color: theme.$text-secondary;
+  }
+
+  &__figures {
+    display: flex;
+    flex-wrap: wrap;
+    gap: spacing.$spacing-05 spacing.$spacing-08;
+    margin: 0 0 spacing.$spacing-07;
+
+    dt {
+      @include type.type-style('label-01');
+      color: theme.$text-secondary;
+    }
+
+    dd {
+      @include type.type-style('productive-heading-04');
+      margin: spacing.$spacing-02 0 0;
+      color: theme.$text-primary;
+    }
+  }
+
+  // The links of the two cards stand on one line, whatever the texts take.
+  .cds--btn {
+    margin-top: auto;
+    max-width: 100%;
+  }
+}

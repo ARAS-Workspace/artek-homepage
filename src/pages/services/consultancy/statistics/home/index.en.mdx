@@ -1,0 +1,61 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { CentersOverview } from "./components/CentersOverview";
+import { CentersComparison } from "./components/CentersComparison";
+import { LeadingCounts } from "./components/LeadingCounts";
+
+# R&D and Design Center Statistics
+
+We present the private sector R&D and Design Centers operating in Türkiye under Law No. 5746 side by side. The figures
+are based on the statistics published by the Republic of Türkiye Ministry of Industry and Technology. The sectoral and
+regional distribution of each kind of center, and the list of its centers, are on its own page.
+
+---
+
+## Overview
+
+<CentersOverview />
+
+---
+
+## Comparison
+
+<CentersComparison />
+
+---
+
+## Leading Sectors
+
+The five sectors with the most centers, and their share of the total.
+
+<LeadingCounts of="sector" />
+
+---
+
+## Leading Provinces
+
+The five provinces with the most centers, and their share of the total.
+
+<LeadingCounts of="province" />
+
+---
+
+## Planning to Establish Your Own Center?
+
+We provide consultancy on the technical side of establishing an R&D or Design Center.
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/center-setup" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Center Setup Consultancy</Button>
+    </Link>
+</div>
+
+---
+
+## Data Sources
+
+- <a href="https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf" target="_blank" rel="noopener noreferrer">R&D Center Statistics 2026 (PDF, in Turkish)</a> - Republic of Türkiye Ministry of Industry and Technology
+- <a href="https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf" target="_blank" rel="noopener noreferrer">Design Center Statistics 2026 (PDF, in Turkish)</a> - Republic of Türkiye Ministry of Industry and Technology
+
+*The statistics are as of November 30, 2026.*

@@ -88,10 +88,12 @@ interface Sectors {
 
 const read = <Data,>(file: string): Data => JSON.parse(readFileSync(file, 'utf8'));
 
-/** The data of the page's kind of centre, the groups of sectors, and a reader of the components' texts. */
-function statisticsOf(context: RuleContext) {
+/**
+ * The data of a kind of centre, the page's own unless another is named, the
+ * groups of sectors, and a reader of the components' texts.
+ */
+function statisticsOf(context: RuleContext, folder = path.basename(context.sourceDir ?? '')) {
   if (!context.sourceDir) throw new Error('statistics: the rule is given no page folder');
-  const folder = path.basename(context.sourceDir);
   const shared = path.resolve(context.sourceDir, '../_shared');
   const locale: 'tr' | 'en' = context.locale === 'en' ? 'en' : 'tr';
   const kind: 'rd' | 'design' = folder === 'design-centers' ? 'design' : 'rd';
@@ -203,6 +205,56 @@ const SectoralDistributionTab1: RuleFn = (_props, _node, context) => {
   ].join('\n\n');
 };
 
+/** The two kinds of centre and a component's texts, for the overview: its components stand in the page's own folder. */
+function overviewOf<Texts>(context: RuleContext, component: string) {
+  const kinds = [statisticsOf(context, 'rd-centers'), statisticsOf(context, 'design-centers')];
+  const t = read<Texts>(path.join(context.sourceDir ?? '', 'components', component, 'lang', `${kinds[0].locale}.json`));
+  return { kinds, t };
+}
+
+interface OverviewCard { title: string; link: string }
+interface OverviewTexts { active: string; personnel: string; ongoingProjects: string; rd: OverviewCard; design: OverviewCard }
+
+/** The two cards: each kind of centre with its count and the way to its page. */
+const CentersOverview: RuleFn = (_props, _node, context) => {
+  const { kinds, t } = overviewOf<OverviewTexts>(context, 'CentersOverview');
+  return kinds
+    .map(({ kind, data }) => `- [${t[kind].title}](/services/consultancy/statistics/${kind === 'rd' ? 'rd' : 'design'}-centers): ${data.centers.length} (${t.active.replace('{date}', data.asOf)})`)
+    .join('\n');
+};
+
+interface ComparisonTexts { figure: string; rd: string; design: string; figures: Record<string, string> }
+
+/** The headline figures of the two kinds, the rows the page shows. */
+const CentersComparison: RuleFn = (_props, _node, context) => {
+  const { kinds, t } = overviewOf<ComparisonTexts>(context, 'CentersComparison');
+  const columns = kinds.map(({ data: { centers, summary } }) => ({
+    centers: centers.length,
+    personnel: summary.totalPersonnel,
+    personnelPerCenter: Math.round(summary.totalPersonnel / centers.length),
+    ...summary.educationLevel,
+    completedProjects: summary.projects.completed,
+    ongoingProjects: summary.projects.ongoing,
+    registeredPatents: summary.patents.registered,
+    appliedPatents: summary.patents.applied,
+    foreignPartnership: summary.foreignPartnership,
+  }) as Record<string, number>);
+  return table([t.figure, t.rd, t.design], Object.entries(t.figures).map(([name, label]) => [label, ...columns.map((column) => column[name])]));
+};
+
+/** The five sectors or provinces with the most centres, for each kind. */
+const LeadingCounts: RuleFn = ({ of }, _node, context) => {
+  const { kinds, t } = overviewOf<Record<'rd' | 'design', string>>(context, 'LeadingCounts');
+  const name = inLanguage({ tr: of === 'sector' ? 'Sektör' : 'İl', en: of === 'sector' ? 'Sector' : 'Province' }, context);
+  const centres = inLanguage({ tr: 'Merkez', en: 'Centers' }, context);
+  return kinds
+    .map(({ kind, data, count, sectorName }) => {
+      const leading = count(data.centers.map((center) => (of === 'sector' ? center.sector : center.city))).slice(0, 5);
+      return `### ${t[kind]}\n\n${table([name, centres], leading.map(([given, value]) => [of === 'sector' ? sectorName(given) : given, value]))}`;
+    })
+    .join('\n\n');
+};
+
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
   TeamMember,
@@ -210,6 +262,9 @@ export const rules: Record<string, RuleFn> = {
   SurveyRD: survey('SurveyRD'),
   SurveyDesign: survey('SurveyDesign'),
   CenterStatistics,
+  CentersOverview,
+  CentersComparison,
+  LeadingCounts,
   CentersDataTable,
   SectoralDistributionTab1,
   SectoralDistributionTab2,

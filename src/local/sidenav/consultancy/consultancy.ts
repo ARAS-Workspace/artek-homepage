@@ -48,6 +48,7 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
     label: 'statistics',
     defaultExpanded: true,
     children: [
+      { label: 'overview', href: '/services/consultancy/statistics' },
       { label: 'rdCenters', href: '/services/consultancy/statistics/rd-centers' },
       { label: 'designCenters', href: '/services/consultancy/statistics/design-centers' },
     ],

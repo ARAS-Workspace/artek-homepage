@@ -11,7 +11,8 @@ import metaTr from './meta/tr.json';
 
 import { useLocale, type Locale } from '@shared/i18n';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
-import { createBreadcrumbSchema } from '../../_data/schemas';
+import { createBreadcrumbSchema, STATISTICS_STEP } from '../../_data/schemas';
+import { asOf } from '../_shared/data';
 
 // The page's own address: the structured data names it.
 const PATH = '/services/consultancy/statistics/design-centers';
@@ -37,6 +38,7 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   // Page-specific schemas
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema([
+      STATISTICS_STEP,
       {
         name: { tr: 'Tasarım Merkezleri', en: 'Design Centers' },
         path: '/services/consultancy/statistics/design-centers',
@@ -76,8 +78,7 @@ const CentersStatisticsDesignCenters: React.FC = () => {
         '@id': context.id('organization'),
         name: context.site.name,
       },
-      license: 'https://creativecommons.org/licenses/by/4.0/',
-      temporalCoverage: '2024',
+      temporalCoverage: asOf('design'),
       spatialCoverage: locale === 'tr' ? 'Türkiye' : 'Turkey',
     });
     return [

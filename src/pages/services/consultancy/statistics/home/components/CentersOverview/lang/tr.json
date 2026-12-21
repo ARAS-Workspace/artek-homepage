@@ -1,0 +1,13 @@
+{
+  "active": "{date} itibarıyla faaliyette olan merkez",
+  "personnel": "Toplam personel",
+  "ongoingProjects": "Devam eden proje",
+  "rd": {
+    "title": "Ar-Ge Merkezleri",
+    "link": "Ar-Ge Merkezlerini İncele"
+  },
+  "design": {
+    "title": "Tasarım Merkezleri",
+    "link": "Tasarım Merkezlerini İncele"
+  }
+}

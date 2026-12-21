@@ -1,0 +1,61 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { CentersOverview } from "./components/CentersOverview";
+import { CentersComparison } from "./components/CentersComparison";
+import { LeadingCounts } from "./components/LeadingCounts";
+
+# Ar-Ge ve Tasarım Merkezi İstatistikleri
+
+Türkiye'de 5746 sayılı Kanun kapsamında faaliyet gösteren özel sektör Ar-Ge ve Tasarım Merkezlerini bir arada sunuyoruz.
+Sayılar, T.C. Sanayi ve Teknoloji Bakanlığı'nın yayımladığı istatistiklere dayanır. Her merkez türünün sektörel ve
+bölgesel dağılımı ile merkez listesi kendi sayfasındadır.
+
+---
+
+## Genel Bakış
+
+<CentersOverview />
+
+---
+
+## Karşılaştırma
+
+<CentersComparison />
+
+---
+
+## Öne Çıkan Sektörler
+
+En çok merkezin bulunduğu beş sektör ve toplam içindeki payları.
+
+<LeadingCounts of="sector" />
+
+---
+
+## Öne Çıkan İller
+
+En çok merkezin bulunduğu beş il ve toplam içindeki payları.
+
+<LeadingCounts of="province" />
+
+---
+
+## Merkezinizi Kurmayı mı Planlıyorsunuz?
+
+Ar-Ge veya Tasarım Merkezi kurulum sürecinin teknik boyutunda danışmanlık veriyoruz.
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/center-setup" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Merkez Kurulum Danışmanlığı</Button>
+    </Link>
+</div>
+
+---
+
+## Veri Kaynakları
+
+- <a href="https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf" target="_blank" rel="noopener noreferrer">Ar-Ge Merkezi İstatistik 2026 (PDF)</a> - T.C. Sanayi ve Teknoloji Bakanlığı
+- <a href="https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf" target="_blank" rel="noopener noreferrer">Tasarım Merkezi İstatistik 2026 (PDF)</a> - T.C. Sanayi ve Teknoloji Bakanlığı
+
+*İstatistikler 30 Kasım 2026 tarihi itibarıyla derlenmiştir.*

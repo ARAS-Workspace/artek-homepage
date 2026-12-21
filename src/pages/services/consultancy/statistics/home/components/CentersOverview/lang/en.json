@@ -1,0 +1,13 @@
+{
+  "active": "active centers as of {date}",
+  "personnel": "Total personnel",
+  "ongoingProjects": "Ongoing projects",
+  "rd": {
+    "title": "R&D Centers",
+    "link": "Explore R&D Centers"
+  },
+  "design": {
+    "title": "Design Centers",
+    "link": "Explore Design Centers"
+  }
+}

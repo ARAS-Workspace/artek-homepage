@@ -1,0 +1,111 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/statistics · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=tr
+
+# R\&D and Design Center Statistics
+
+We present the private sector R\&D and Design Centers operating in Türkiye under Law No. 5746 side by side. The figures
+are based on the statistics published by the Republic of Türkiye Ministry of Industry and Technology. The sectoral and
+regional distribution of each kind of center, and the list of its centers, are on its own page.
+
+---
+
+## Overview
+
+- [R&D Centers](/services/consultancy/statistics/rd-centers): 1368 (active centers as of 2026-11-30)
+- [Design Centers](/services/consultancy/statistics/design-centers): 348 (active centers as of 2026-11-30)
+
+---
+
+## Comparison
+
+| Figure | R&D | Design |
+|---|---|---|
+| Active centers | 1368 | 348 |
+| Total personnel (support staff included) | 94594 | 8576 |
+| Average personnel per center | 69 | 25 |
+| Personnel with a bachelor's degree | 58095 | 5627 |
+| Personnel with a master's degree | 18623 | 833 |
+| Personnel with a doctorate or above | 2118 | 49 |
+| Completed projects | 80476 | 16740 |
+| Ongoing projects | 16457 | 2476 |
+| Registered patents | 17529 | 402 |
+| Patents at the application stage | 31217 | 648 |
+| Centers with foreign ownership or partnership | 236 | 41 |
+
+---
+
+## Leading Sectors
+
+The five sectors with the most centers, and their share of the total.
+
+### R&D Centers
+
+| Sector | Centers |
+|---|---|
+| Machinery and Equipment Manufacturing | 161 |
+| Automotive Supplier Industry | 134 |
+| Software | 128 |
+| Computer and Communication Technologies | 85 |
+| Chemistry | 80 |
+
+### Design Centers
+
+| Sector | Centers |
+|---|---|
+| Textile | 53 |
+| Engineering/Architecture Activities | 51 |
+| Manufacturing Industry | 46 |
+| Machinery and Equipment Manufacturing | 43 |
+| Automotive Supplier Industry | 23 |
+
+---
+
+## Leading Provinces
+
+The five provinces with the most centers, and their share of the total.
+
+### R&D Centers
+
+| Province | Centers |
+|---|---|
+| İstanbul | 425 |
+| Ankara | 169 |
+| Kocaeli | 140 |
+| Bursa | 133 |
+| İzmir | 103 |
+
+### Design Centers
+
+| Province | Centers |
+|---|---|
+| İstanbul | 154 |
+| Ankara | 40 |
+| Bursa | 30 |
+| İzmir | 28 |
+| Tekirdağ | 16 |
+
+---
+
+## Planning to Establish Your Own Center?
+
+We provide consultancy on the technical side of establishing an R\&D or Design Center.
+
+[Center Setup Consultancy](/services/consultancy/center-setup)
+
+---
+
+## Data Sources
+
+- [R&D Center Statistics 2026 (PDF, in Turkish)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - Republic of Türkiye Ministry of Industry and Technology
+- [Design Center Statistics 2026 (PDF, in Turkish)](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf) - Republic of Türkiye Ministry of Industry and Technology
+
+_The statistics are as of November 30, 2026._

@@ -38,5 +38,6 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — from specialized s
 - [Project Consultancy](https://www.artek.tc/services/consultancy/project/llms.txt?locale=en): funding programs, proposal writing/application, management and reporting.
 - [Technical Training](https://www.artek.tc/services/consultancy/technical-education/llms.txt?locale=en): competency mapping and corporate technical training programs.
 - [Center Establishment](https://www.artek.tc/services/consultancy/center-setup/llms.txt?locale=en): R&D/Design Center establishment process, flow, and self-assessment surveys.
+- [Center Statistics](https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=en): overview and comparison of R&D and design center figures.
 - [R&D Center Statistics](https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt?locale=en): regional/sectoral distribution data of R&D centers in Türkiye.
 - [Design Center Statistics](https://www.artek.tc/services/consultancy/statistics/design-centers/llms.txt?locale=en): regional/sectoral distribution data of design centers in Türkiye.

@@ -1,0 +1,18 @@
+{
+  "figure": "Figure",
+  "rd": "R&D",
+  "design": "Design",
+  "figures": {
+    "centers": "Active centers",
+    "personnel": "Total personnel (support staff included)",
+    "personnelPerCenter": "Average personnel per center",
+    "bachelor": "Personnel with a bachelor's degree",
+    "master": "Personnel with a master's degree",
+    "doctorate": "Personnel with a doctorate or above",
+    "completedProjects": "Completed projects",
+    "ongoingProjects": "Ongoing projects",
+    "registeredPatents": "Registered patents",
+    "appliedPatents": "Patents at the application stage",
+    "foreignPartnership": "Centers with foreign ownership or partnership"
+  }
+}

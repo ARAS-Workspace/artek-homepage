@@ -10,8 +10,7 @@
       "/services/consultancy/centers/statistics/design-centers": "/services/consultancy/statistics/design-centers"
     },
     "temporary": {
-      "/services": "/services/consultancy",
-      "/services/consultancy/statistics": "/services/consultancy/statistics/rd-centers"
+      "/services": "/services/consultancy"
     }
   },
   "themes": {
