@@ -1573,6 +1573,4 @@ The figures are as of 2026-11-30.
 
 ## Data Sources
 
-**Statistics Data:** [R&D Center Statistics 2025 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2025.pdf) - Ministry of Industry and Technology of the Republic of Turkey (_Statistics are compiled as of October 31, 2025._)
-
-**Map Data:** [District Boundaries (GeoJSON)](https://ulasav.csb.gov.tr/dataset/ilce-sinirlari/resource/72485e20-b3a1-4513-9e43-9419c3eb05d6) - Ministry of Environment, Urbanization and Climate Change of the Republic of Turkey ([License](https://ulasav.csb.gov.tr/license))
+**Statistics Data:** [R&D Center Statistics 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - Ministry of Industry and Technology of the Republic of Turkey (_Statistics are compiled as of November 30, 2026._)
