@@ -20,7 +20,7 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
 `ARTEK Homepage` proje mimarisini bütünsel olarak üç ana konsept ile açıklamak mümkündür:
 
 - **React Frontend** son kullanıcı ile etkileşim katmanıdır ve kullanıcı arayüzünü yönetir.
-- **Workers** katmanı sistemin backend servisi olan *Mail Worker* yapısından oluşur.
+- **Workers** katmanı sistemin backend servisi olan *Mail Worker* yapısından oluşur. Kodu bu deponun [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) dalında durur.
 - **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur.
 
 ```mermaid
@@ -64,10 +64,6 @@ artek-homepage/
 │   │   ├── styles/         
 │   │   └── translations/   
 │   └── router/              
-├── workers/                  
-│   └── mail-worker/         
-│       ├── src/            
-│       └── wrangler.jsonc  
 ├── scripts/                  
 │   ├── utils/               
 │   └── dashboard/           

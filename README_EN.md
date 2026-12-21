@@ -21,7 +21,7 @@ The entire system runs on `Cloudflare Pages` and `Workers` in production environ
 The `ARTEK Homepage` project architecture can be explained comprehensively with three main concepts:
 
 - **React Frontend** is the user interaction layer and manages the user interface.
-- **Workers** layer consists of the system's backend service: *Mail Worker*.
+- **Workers** layer consists of the system's backend service: *Mail Worker*. Its code lives on the [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) branch of this repository.
 - **Scripts & Tools** consists of tools supporting development and production processes.
 
 ```mermaid
@@ -65,10 +65,6 @@ artek-homepage/
 │   │   ├── styles/
 │   │   └── translations/
 │   └── router/
-├── workers/
-│   └── mail-worker/
-│       ├── src/
-│       └── wrangler.jsonc
 ├── scripts/
 │   ├── utils/
 │   └── dashboard/
