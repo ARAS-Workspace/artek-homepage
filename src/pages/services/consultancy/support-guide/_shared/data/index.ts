@@ -124,6 +124,9 @@ interface ProvisionEntry {
   where: Text;
   /** The words of the source, in Turkish, letter for letter. */
   quote: string;
+  /** Set when the sentence of the source begins before the words, or goes on after them. */
+  before?: boolean;
+  after?: boolean;
   /** What they say in English. */
   translation: string;
 }

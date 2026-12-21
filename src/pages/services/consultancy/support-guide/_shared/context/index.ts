@@ -2,10 +2,18 @@
 import { createContext, useContext } from 'react';
 import type { PageId, Source } from '../data';
 
-/** What the parts of a page of the guide read of it: its name and its sources. */
+/** A question of a page, the provision its answer rests on (provisions.json), and what the provision means. */
+export interface GuideQuestion {
+  question: string;
+  provision: string;
+  answer: string;
+}
+
+/** What the parts of a page of the guide read of it: its name, its sources and its questions. */
 export interface GuideContext {
   page: PageId;
   sources: Source[];
+  questions: GuideQuestion[];
 }
 
 const Context = createContext<GuideContext | null>(null);

@@ -1,0 +1,31 @@
+// The rules stand under the page's own (.mdx-content), so its rules for ul, li
+// and p do not outweigh the list's.
+@use '@carbon/styles/scss/components/accordion';
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.mdx-content .questions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  .questions__item {
+    margin: 0;
+    padding: 0;
+  }
+
+  .cds--accordion__content {
+    padding-inline-end: spacing.$spacing-05;
+  }
+
+  .provision {
+    margin-top: 0;
+  }
+
+  .questions__answer {
+    @include type.type-style('body-01');
+    margin: 0;
+    color: theme.$text-primary;
+  }
+}

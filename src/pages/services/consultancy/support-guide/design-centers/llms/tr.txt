@@ -31,6 +31,16 @@ Tasarım merkezinde en az **10 tam zaman eşdeğer (TZE) tasarım personeli** ar
 ayırdıkları süreler hesaba katılır. Ekipteki kişilerin başka görevleri de varsa bu ayrım çalışma kayıtlarında
 görünmelidir. [1] [2] [5]
 
+### TZE nasıl hesaplanır?
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 23/1** [2]
+>
+> “Ar-Ge veya tasarım merkezinde çalışan tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısı; çalışan personelin, çalışma sürelerine göre üçer aylık dönemler itibarıyla toplam çalışma süresinin, bir kişinin üç aylık tam zamanlı çalışma süresine bölünmesi suretiyle hesaplanır.”
+
+“Üçer aylık dönemler itibarıyla” ifadesi, hesabın tek bir güne değil üç aylık toplam çalışma süresine bakılarak yapıldığını
+gösterir. Bu süre “bir kişinin üç aylık tam zamanlı çalışma süresine” bölünür. Dönem boyunca yarı zamanlı çalışan bir kişi
+bu bölmede 0,5 TZE eder. [2]
+
 > **Örnek hesap**
 >
 > Sekiz kişinin tam zamanlı, dört kişinin çalışma süresinin yarısı kadar uygun tasarım faaliyeti yürüttüğü varsayımında
@@ -81,6 +91,16 @@ Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir
 istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
 kadardır. [1] [6]
 
+### Destek personeli sınırı
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 10/5** [2]
+>
+> “Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.”
+
+Sınır, merkezdeki tasarım personelinin tam zaman eşdeğeri üzerinden hesaplanır. Örneğin 12 TZE tasarım personeli olan bir
+merkezde %10’luk pay 1,2 eder. “Tama iblağ edilir” ifadesi küsuratın tam sayıya tamamlandığını anlatır, bu yüzden sınır
+**2 TZE** olur. [2]
+
 ---
 
 ## Belge sonrası yükümlülükler
@@ -100,6 +120,42 @@ faaliyet dönemini göstermesi önemlidir. [2]
 
 ---
 
+## Sıkça sorulan sorular
+
+### Tasarım merkezi için kaç kişi gerekir?
+
+> **5746 sayılı Kanun, madde 2/1-k** [1]
+>
+> “… münhasıran yurtiçinde tasarım faaliyetlerinde bulunan ve en az on tam zaman eşdeğer tasarım personeli istihdam eden, yeterli tasarım birikimi ve yeteneği olan birimleri …”
+
+Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer.
+
+### Bu sayı değiştirilebilir mi?
+
+> **5746 sayılı Kanun, madde 4/6** [1]
+>
+> “… elli tam zaman eşdeğer Ar-Ge personeli sayısını on beşe kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya, (k) bendinde belirtilen on tam zaman eşdeğer tasarım personeli sayısını yarısına kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya Cumhurbaşkanı yetkilidir.”
+
+Cümlenin ikinci bölümü, tasarım merkezindeki “on tam zaman eşdeğer” sayısını “yarısına kadar indirmeye” yetki verir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur.
+
+### Personel sayısı alt sınırın altına düşerse ne olur?
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 23/4** [2]
+>
+> “Herhangi bir üç aylık dönemde asgari Ar-Ge veya tasarım personeli çalıştırma şartını ihlal eden işletmeler, şartların ihlal edildiği tarihten tekrar sağlandığı tarihe kadar Kanun kapsamında sağlanan destek ve teşviklerden yararlanamazlar.”
+
+Alt sınır yalnızca başvuruda değil, “herhangi bir üç aylık dönemde” aranır. Sınırın altına düşen işletme, şartı “tekrar sağlandığı tarihe kadar” Kanun’daki destek ve teşviklerden yararlanamaz.
+
+### Yıllık faaliyet raporu ne zaman verilir?
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 21/8** [2]
+>
+> “Ar-Ge merkezlerinde veya tasarım merkezlerinde, yürütülen faaliyetlere ilişkin faaliyet raporu, takvim yılını kapsayacak şekilde ve takip eden yılın en geç mayıs ayı içinde Bakanlığa yazılı veya elektronik ortamda sunulur.”
+
+Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi mayısın son gününü de süreye katar. Örneğin 2026 yılının raporu en geç 31 Mayıs 2027’de sunulur.
+
+---
+
 ## İlgili konular
 
 - [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
@@ -111,7 +167,7 @@ faaliyet dönemini göstermesi önemlidir. [2]
 ## Resmî kaynaklar
 
 - [1] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
-- [2] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15 ve 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [2] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15, 19–21 ve 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
 - [3] Resmî Gazete · [10.01.2023, sayı 32069, 6652 sayılı Cumhurbaşkanı Kararı. İlave indirim ölçütleri ve süre](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Mevzuat Bilgi Sistemi · [3065 sayılı Katma Değer Vergisi Kanunu, m. 13/m ve geçici m. 20/1. Makine ve yazılım](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [5] Yatırıma Destek · [Ar-Ge ve Tasarım Merkezlerine Yönelik Teşvikler, 28.08.2023. Personel tablosu, 2017/10609 ve 6652 sayılı kararların özeti, desteklenecek programlar](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)

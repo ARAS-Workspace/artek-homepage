@@ -30,7 +30,9 @@ const Provision: React.FC<ProvisionProps> = ({ of }) => {
   const t = useLang({ en, tr });
   const { sources } = useGuide();
   const [copied, setCopied] = useState(false);
-  const { source, where, quote, translation } = provisionOf(of);
+  const { source, where, quote, translation, before, after } = provisionOf(of);
+  // The dots stand outside the words that are copied.
+  const shown = (words: string) => `“${before ? '… ' : ''}${words}${after ? ' …' : ''}”`;
 
   const copy = async () => {
     await navigator.clipboard.writeText(quote);
@@ -47,11 +49,11 @@ const Provision: React.FC<ProvisionProps> = ({ of }) => {
         </span>
       </figcaption>
       <blockquote className="provision__quote" lang="tr">
-        <p className="provision__words">“{quote}”</p>
+        <p className="provision__words">{shown(quote)}</p>
       </blockquote>
       {locale !== 'tr' && (
         <p className="provision__translation">
-          {t.translation} “{translation}”
+          {t.translation} {shown(translation)}
         </p>
       )}
       <div className="provision__actions">

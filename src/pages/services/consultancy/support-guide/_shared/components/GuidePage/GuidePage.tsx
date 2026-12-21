@@ -7,7 +7,7 @@ import { SEO, type Schema } from '@shared/seo';
 import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 import { createBreadcrumbSchema, GUIDE_STEP, type BreadcrumbItem } from '../../../../_data/schemas';
-import { GuideProvider } from '../../context';
+import { GuideProvider, type GuideQuestion } from '../../context';
 import { pathOf, sourcesOf, topicOf, type PageId } from '../../data';
 
 interface GuidePageProps {
@@ -16,6 +16,8 @@ interface GuidePageProps {
   meta: Record<Locale, { seo: { title: string; description: string } }>;
   /** The body in each language, loaded when the page is drawn in it. */
   content: Record<Locale, React.ComponentType>;
+  /** The questions of the page in each language, for the page that has them. */
+  questions?: Record<Locale, GuideQuestion[]>;
 }
 
 /** The steps from the consultancy page to this one, for the structured data. */
@@ -25,12 +27,13 @@ function stepsTo(page: PageId): BreadcrumbItem[] {
 }
 
 /** A page of the support guide: its head, and its body with the sources it rests on at hand. */
-const GuidePage: React.FC<GuidePageProps> = ({ page, meta, content }) => {
+const GuidePage: React.FC<GuidePageProps> = ({ page, meta, content, questions }) => {
   const { locale } = useLocale();
   const Content = content[locale];
   const { seo } = meta[locale];
 
-  const guide = useMemo(() => ({ page, sources: sourcesOf(page, locale) }), [page, locale]);
+  const asked = questions?.[locale];
+  const guide = useMemo(() => ({ page, sources: sourcesOf(page, locale), questions: asked ?? [] }), [page, locale, asked]);
   const schemas = useMemo(() => {
     const steps = stepsTo(page);
     const webPageSchema: Schema = (context) => ({
@@ -41,8 +44,16 @@ const GuidePage: React.FC<GuidePageProps> = ({ page, meta, content }) => {
       isPartOf: webSiteRef(context),
       about: { '@type': 'Thing', name: steps[steps.length - 1].name[locale] },
     });
-    return [...siteSchemas, createBreadcrumbSchema(steps), webPageSchema];
-  }, [page, locale, seo]);
+    const faqSchema: Schema = () => ({
+      '@type': 'FAQPage',
+      mainEntity: (asked ?? []).map(({ question, answer }) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer },
+      })),
+    });
+    return [...siteSchemas, createBreadcrumbSchema(steps), webPageSchema, ...(asked ? [faqSchema] : [])];
+  }, [page, locale, seo, asked]);
 
   return (
     <>

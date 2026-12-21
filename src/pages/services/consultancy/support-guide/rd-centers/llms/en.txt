@@ -52,6 +52,18 @@ sectors. [1] [5]
 
 The codes follow the NACE Rev. 2 classification, as in Decision No. 2017/10609. [5]
 
+### How is FTE calculated?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 23/1** [2]
+>
+> “Ar-Ge veya tasarım merkezinde çalışan tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısı; çalışan personelin, çalışma sürelerine göre üçer aylık dönemler itibarıyla toplam çalışma süresinin, bir kişinin üç aylık tam zamanlı çalışma süresine bölünmesi suretiyle hesaplanır.”
+>
+> Our translation: “The number of full-time equivalent R&D or design personnel working in an R&D or design center is calculated by dividing the total working time of the personnel employed, taken according to their working times and for three-month periods, by the three-month full-time working time of one person.”
+
+The words “for three-month periods” show that the calculation looks at the total working time of three months, not at a
+single day. This time is divided by “the three-month full-time working time of one person”. A person who works half-time
+throughout the period counts as 0.5 FTE in this division. [2]
+
 > **Example calculation**
 >
 > Suppose that in the same period 12 employees give all of their time to eligible R&D activities, and 6 employees give half
@@ -94,6 +106,18 @@ Half of the employer's share of the social security premium can be met for the i
 limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
 implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
 
+### Limit on support staff
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 10/5** [2]
+>
+> “Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.”
+>
+> Our translation: “The full-time equivalent number of the support staff who will benefit from the income tax withholding incentive cannot exceed ten percent of the total number of full-time equivalent R&D or design personnel. Fractional numbers are brought up to a whole number.”
+
+The limit is calculated on the full-time equivalent of the R\&D personnel in the center. For example, in a center with 15
+FTE of R\&D personnel, the share of 10% is 1.5. The words “are brought up to a whole number” mean that a fraction is
+rounded up to a whole number, so the limit is **2 FTE**. [2]
+
 ### Graduates of the designated programs
 
 For R\&D personnel who hold at least a bachelor's degree from the relevant programs and are employed in the company for the
@@ -121,6 +145,50 @@ to prepare. [2]
 
 ---
 
+## Frequently asked questions
+
+### Why is 15 used when the Law says 50?
+
+> **Law No. 5746, Article 2/1-c** [1]
+>
+> “… münhasıran yurtiçinde araştırma ve geliştirme faaliyetlerinde bulunan ve en az elli tam zaman eşdeğer Ar-Ge personeli istihdam eden, yeterli Ar-Ge birikimi ve yeteneği olan birimleri …”
+>
+> Our translation: “… units that exclusively carry out research and development activities within the country, employ at least fifty full-time equivalent R&D personnel, and have sufficient R&D experience and capability …”
+
+The number in the Law’s definition is “at least fifty”. Article 4 of the same Law gives the authority to reduce this number to as low as fifteen. Decision No. 2017/10609 sets the general minimum at 15, and at 30 in the sectors it lists. The numbers 15 and 30 in the guide come from this Decision.
+
+### On what authority are the numbers 15 and 30 based?
+
+> **Law No. 5746, Article 4/6** [1]
+>
+> “… elli tam zaman eşdeğer Ar-Ge personeli sayısını on beşe kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya, (k) bendinde belirtilen on tam zaman eşdeğer tasarım personeli sayısını yarısına kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya Cumhurbaşkanı yetkilidir.”
+>
+> Our translation: “… the President is authorized to reduce the number of fifty full-time equivalent R&D personnel to as low as fifteen, to increase it up to its statutory level, or to differentiate it by sector within the limits set, and to reduce the number of ten full-time equivalent design personnel stated in subparagraph (k) to as low as half, to increase it up to its statutory level, or to differentiate it by sector within the limits set.”
+
+The words “to as low as fifteen” are the basis of the general minimum, and the words “to differentiate it by sector” are the basis of the minimum that varies by sector. The codes of the sectors that require 30 FTE are on this page, in the list above the calculator.
+
+### What happens if the number of personnel falls below the minimum?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 23/4** [2]
+>
+> “Herhangi bir üç aylık dönemde asgari Ar-Ge veya tasarım personeli çalıştırma şartını ihlal eden işletmeler, şartların ihlal edildiği tarihten tekrar sağlandığı tarihe kadar Kanun kapsamında sağlanan destek ve teşviklerden yararlanamazlar.”
+>
+> Our translation: “Companies that breach the condition of employing the minimum number of R&D or design personnel in any three-month period cannot benefit from the support and incentives provided under the Law from the date the conditions are breached until the date they are met again.”
+
+The minimum is required not only at the time of application but also “in any three-month period”. A company that falls below it cannot benefit from the support and incentives in the Law until the date the condition is “met again”.
+
+### When is the annual activity report submitted?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 21/8** [2]
+>
+> “Ar-Ge merkezlerinde veya tasarım merkezlerinde, yürütülen faaliyetlere ilişkin faaliyet raporu, takvim yılını kapsayacak şekilde ve takip eden yılın en geç mayıs ayı içinde Bakanlığa yazılı veya elektronik ortamda sunulur.”
+>
+> Our translation: “In R&D centers or design centers, the activity report on the activities carried out is submitted to the Ministry in writing or electronically, covering the calendar year, and at the latest within the month of May of the following year.”
+
+The report covers one calendar year. The words “at the latest within the month of May” mean that the last day of May is also within the time limit. For example, the report for 2026 must be submitted by May 31, 2027 at the latest.
+
+---
+
 ## Related topics
 
 - [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
@@ -132,7 +200,7 @@ to prepare. [2]
 ## Official sources
 
 - [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
-- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15 and 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15, 19–21 and 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
 - [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)

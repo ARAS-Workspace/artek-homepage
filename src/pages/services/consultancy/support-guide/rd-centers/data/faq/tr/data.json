@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Kanunda 50 yazarken neden 15 deniyor?",
+    "provision": "rd-least",
+    "answer": "Kanun’un tanımındaki sayı “en az elli”dir. Aynı Kanun’un 4. maddesi bu sayının on beşe kadar indirilmesine yetki verir. 2017/10609 sayılı Karar genel alt sınırı 15, saydığı sektörlerde 30 olarak belirler. Rehberdeki 15 ve 30 sayıları bu Karar’dan gelir."
+  },
+  {
+    "question": "15 ve 30 sayıları hangi yetkiye dayanıyor?",
+    "provision": "centers-least-power",
+    "answer": "“On beşe kadar indirmeye” ifadesi genel alt sınırın, “sektörler itibarıyla farklılaştırmaya” ifadesi sektöre göre değişen sınırın dayanağıdır. 30 TZE aranan sektörlerin kodları bu sayfada, hesap aracının üstündeki listededir."
+  },
+  {
+    "question": "Personel sayısı alt sınırın altına düşerse ne olur?",
+    "provision": "centers-fte-breach",
+    "answer": "Alt sınır yalnızca başvuruda değil, “herhangi bir üç aylık dönemde” aranır. Sınırın altına düşen işletme, şartı “tekrar sağlandığı tarihe kadar” Kanun’daki destek ve teşviklerden yararlanamaz."
+  },
+  {
+    "question": "Yıllık faaliyet raporu ne zaman verilir?",
+    "provision": "centers-report",
+    "answer": "Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi mayısın son gününü de süreye katar. Örneğin 2026 yılının raporu en geç 31 Mayıs 2027’de sunulur."
+  }
+]

@@ -31,6 +31,18 @@ A design center must have at least **10 full-time equivalent (FTE) design person
 design projects is taken into account. If the people on the team also have other duties, the division of their time must
 be visible in the work records. [1] [2] [5]
 
+### How is FTE calculated?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 23/1** [2]
+>
+> “Ar-Ge veya tasarım merkezinde çalışan tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısı; çalışan personelin, çalışma sürelerine göre üçer aylık dönemler itibarıyla toplam çalışma süresinin, bir kişinin üç aylık tam zamanlı çalışma süresine bölünmesi suretiyle hesaplanır.”
+>
+> Our translation: “The number of full-time equivalent R&D or design personnel working in an R&D or design center is calculated by dividing the total working time of the personnel employed, taken according to their working times and for three-month periods, by the three-month full-time working time of one person.”
+
+The words “for three-month periods” show that the calculation looks at the total working time of three months, not at a
+single day. This time is divided by “the three-month full-time working time of one person”. A person who works half-time
+throughout the period counts as 0.5 FTE in this division. [2]
+
 > **Example calculation**
 >
 > Suppose that eight people carry out eligible design activities full time, and four people for half of their working time.
@@ -83,6 +95,18 @@ Half of the employer's share of the social security premium can be met for the i
 limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
 implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
 
+### Limit on support staff
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 10/5** [2]
+>
+> “Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.”
+>
+> Our translation: “The full-time equivalent number of the support staff who will benefit from the income tax withholding incentive cannot exceed ten percent of the total number of full-time equivalent R&D or design personnel. Fractional numbers are brought up to a whole number.”
+
+The limit is calculated on the full-time equivalent of the design personnel in the center. For example, in a center with 12
+FTE of design personnel, the share of 10% is 1.2. The words “are brought up to a whole number” mean that a fraction is
+rounded up to a whole number, so the limit is **2 FTE**. [2]
+
 ---
 
 ## Obligations after the certificate
@@ -102,6 +126,50 @@ It is important that the project, personnel and expenditure records show the sam
 
 ---
 
+## Frequently asked questions
+
+### How many people does a design center need?
+
+> **Law No. 5746, Article 2/1-k** [1]
+>
+> “… münhasıran yurtiçinde tasarım faaliyetlerinde bulunan ve en az on tam zaman eşdeğer tasarım personeli istihdam eden, yeterli tasarım birikimi ve yeteneği olan birimleri …”
+>
+> Our translation: “… units that exclusively carry out design activities within the country, employ at least ten full-time equivalent design personnel, and have sufficient design experience and capability …”
+
+The number in the Law’s definition is “at least ten”. It is not counted in people but calculated as full-time equivalents. Part-time employees enter this calculation in proportion to their working time.
+
+### Can this number be changed?
+
+> **Law No. 5746, Article 4/6** [1]
+>
+> “… elli tam zaman eşdeğer Ar-Ge personeli sayısını on beşe kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya, (k) bendinde belirtilen on tam zaman eşdeğer tasarım personeli sayısını yarısına kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya Cumhurbaşkanı yetkilidir.”
+>
+> Our translation: “… the President is authorized to reduce the number of fifty full-time equivalent R&D personnel to as low as fifteen, to increase it up to its statutory level, or to differentiate it by sector within the limits set, and to reduce the number of ten full-time equivalent design personnel stated in subparagraph (k) to as low as half, to increase it up to its statutory level, or to differentiate it by sector within the limits set.”
+
+The second part of the sentence gives the authority to reduce the number for a design center, “ten full-time equivalent” design personnel, “to as low as half”. In the document of Yatırıma Destek dated August 28, 2023, the number required is 10.
+
+### What happens if the number of personnel falls below the minimum?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 23/4** [2]
+>
+> “Herhangi bir üç aylık dönemde asgari Ar-Ge veya tasarım personeli çalıştırma şartını ihlal eden işletmeler, şartların ihlal edildiği tarihten tekrar sağlandığı tarihe kadar Kanun kapsamında sağlanan destek ve teşviklerden yararlanamazlar.”
+>
+> Our translation: “Companies that breach the condition of employing the minimum number of R&D or design personnel in any three-month period cannot benefit from the support and incentives provided under the Law from the date the conditions are breached until the date they are met again.”
+
+The minimum is required not only at the time of application but also “in any three-month period”. A company that falls below it cannot benefit from the support and incentives in the Law until the date the condition is “met again”.
+
+### When is the annual activity report submitted?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 21/8** [2]
+>
+> “Ar-Ge merkezlerinde veya tasarım merkezlerinde, yürütülen faaliyetlere ilişkin faaliyet raporu, takvim yılını kapsayacak şekilde ve takip eden yılın en geç mayıs ayı içinde Bakanlığa yazılı veya elektronik ortamda sunulur.”
+>
+> Our translation: “In R&D centers or design centers, the activity report on the activities carried out is submitted to the Ministry in writing or electronically, covering the calendar year, and at the latest within the month of May of the following year.”
+
+The report covers one calendar year. The words “at the latest within the month of May” mean that the last day of May is also within the time limit. For example, the report for 2026 must be submitted by May 31, 2027 at the latest.
+
+---
+
 ## Related topics
 
 - [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
@@ -113,7 +181,7 @@ It is important that the project, personnel and expenditure records show the sam
 ## Official sources
 
 - [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
-- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15 and 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15, 19–21 and 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
 - [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)

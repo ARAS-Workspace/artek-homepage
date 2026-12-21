@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Tasarım merkezi için kaç kişi gerekir?",
+    "provision": "design-least",
+    "answer": "Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer."
+  },
+  {
+    "question": "Bu sayı değiştirilebilir mi?",
+    "provision": "centers-least-power",
+    "answer": "Cümlenin ikinci bölümü, tasarım merkezindeki “on tam zaman eşdeğer” sayısını “yarısına kadar indirmeye” yetki verir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur."
+  },
+  {
+    "question": "Personel sayısı alt sınırın altına düşerse ne olur?",
+    "provision": "centers-fte-breach",
+    "answer": "Alt sınır yalnızca başvuruda değil, “herhangi bir üç aylık dönemde” aranır. Sınırın altına düşen işletme, şartı “tekrar sağlandığı tarihe kadar” Kanun’daki destek ve teşviklerden yararlanamaz."
+  },
+  {
+    "question": "Yıllık faaliyet raporu ne zaman verilir?",
+    "provision": "centers-report",
+    "answer": "Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi mayısın son gününü de süreye katar. Örneğin 2026 yılının raporu en geç 31 Mayıs 2027’de sunulur."
+  }
+]

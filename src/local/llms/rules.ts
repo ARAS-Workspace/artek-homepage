@@ -266,7 +266,8 @@ interface GuideTopics {
   groups: Record<string, GuideText>;
   topics: Record<string, { group: string; asOf?: string; name: GuideText; covers: GuideText }>;
 }
-interface GuideProvision { source: string; where: GuideText; quote: string; translation: string }
+interface GuideProvision { source: string; where: GuideText; quote: string; translation: string; before?: boolean; after?: boolean }
+interface GuideQuestion { question: string; provision: string; answer: string }
 interface GuideSources {
   groups: Record<string, GuideText>;
   sources: Record<string, { group: string; publisher: GuideText; title: GuideText; url: string }>;
@@ -335,6 +336,7 @@ const Sources: RuleFn = (_props, _node, context) => {
   const body = readFileSync(context.sourcePath ?? '', 'utf8');
   const cited = new Set([...body.matchAll(/<(?:Cite|KeyFact|SectorCodes)\b[^>]*\sof="([^"]+)"/g)].flatMap(([, of]) => of.split(' ')));
   for (const [, id] of body.matchAll(/<Provision\b[^>]*\sof="([^"]+)"/g)) cited.add(provisionOf(id).source);
+  if (body.includes('<Questions')) for (const { provision } of questionsOf(context)) cited.add(provisionOf(provision).source);
   const idle = listed.filter((id) => !cited.has(id));
   if (idle.length > 0) throw new Error(`support guide: sources.json lists ${idle.join(', ')} for ${page}, which cites it nowhere`);
   return listed
@@ -375,10 +377,19 @@ const Note: RuleFn = ({ title }, node, context) =>
 /** A sentence of a law or a regulation in its own words, with the article it stands in. */
 const Provision: RuleFn = ({ of }, _node, context) => {
   const { provisionOf, numbers, text } = guideOf(context);
-  const { source, where, quote, translation } = provisionOf(String(of));
-  const translated = context.locale === 'en' ? [`Our translation: “${translation}”`] : [];
-  return [`**${text(where)}** ${numbers(source)}`, `“${quote}”`, ...translated].map((part) => `> ${part}`).join('\n>\n');
+  const { source, where, quote, translation, before, after } = provisionOf(String(of));
+  const shown = (words: string) => `“${before ? '… ' : ''}${words}${after ? ' …' : ''}”`;
+  const translated = context.locale === 'en' ? [`Our translation: ${shown(translation)}`] : [];
+  return [`**${text(where)}** ${numbers(source)}`, shown(quote), ...translated].map((part) => `> ${part}`).join('\n>\n');
 };
+
+/** The questions of a page of the guide, read from the folder the page takes them from: the provision first, then what it means. */
+const questionsOf = (context: RuleContext) =>
+  read<GuideQuestion[]>(path.join(context.sourceDir ?? '', 'data/faq', context.locale === 'en' ? 'en' : 'tr', 'data.json'));
+const Questions: RuleFn = (_props, node, context) =>
+  questionsOf(context)
+    .map(({ question, provision, answer }) => [`### ${question}`, Provision({ of: provision }, node, context), answer].join('\n\n'))
+    .join('\n\n');
 
 /** The sectors with the higher minimum of an R&D centre: each code with its name, under its division. */
 const SectorCodes: RuleFn = ({ of }, _node, context) => {
@@ -424,6 +435,7 @@ export const rules: Record<string, RuleFn> = {
   KeyFacts,
   Note,
   Provision,
+  Questions,
   SectorCodes,
   FteCalculator,
   SupportStaffCalculator,

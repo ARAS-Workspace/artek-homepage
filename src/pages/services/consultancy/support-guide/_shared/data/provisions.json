@@ -1,4 +1,51 @@
 {
+  "rd-least": {
+    "source": "law-5746",
+    "where": { "tr": "5746 sayılı Kanun, madde 2/1-c", "en": "Law No. 5746, Article 2/1-c" },
+    "before": true,
+    "after": true,
+    "quote": "münhasıran yurtiçinde araştırma ve geliştirme faaliyetlerinde bulunan ve en az elli tam zaman eşdeğer Ar-Ge personeli istihdam eden, yeterli Ar-Ge birikimi ve yeteneği olan birimleri",
+    "translation": "units that exclusively carry out research and development activities within the country, employ at least fifty full-time equivalent R&D personnel, and have sufficient R&D experience and capability"
+  },
+  "design-least": {
+    "source": "law-5746",
+    "where": { "tr": "5746 sayılı Kanun, madde 2/1-k", "en": "Law No. 5746, Article 2/1-k" },
+    "before": true,
+    "after": true,
+    "quote": "münhasıran yurtiçinde tasarım faaliyetlerinde bulunan ve en az on tam zaman eşdeğer tasarım personeli istihdam eden, yeterli tasarım birikimi ve yeteneği olan birimleri",
+    "translation": "units that exclusively carry out design activities within the country, employ at least ten full-time equivalent design personnel, and have sufficient design experience and capability"
+  },
+  "centers-least-power": {
+    "source": "law-5746",
+    "where": { "tr": "5746 sayılı Kanun, madde 4/6", "en": "Law No. 5746, Article 4/6" },
+    "before": true,
+    "quote": "elli tam zaman eşdeğer Ar-Ge personeli sayısını on beşe kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya, (k) bendinde belirtilen on tam zaman eşdeğer tasarım personeli sayısını yarısına kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya Cumhurbaşkanı yetkilidir.",
+    "translation": "the President is authorized to reduce the number of fifty full-time equivalent R&D personnel to as low as fifteen, to increase it up to its statutory level, or to differentiate it by sector within the limits set, and to reduce the number of ten full-time equivalent design personnel stated in subparagraph (k) to as low as half, to increase it up to its statutory level, or to differentiate it by sector within the limits set."
+  },
+  "centers-fte": {
+    "source": "regulation-5746",
+    "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 23/1", "en": "Implementation and Audit Regulation of Law No. 5746, Article 23/1" },
+    "quote": "Ar-Ge veya tasarım merkezinde çalışan tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısı; çalışan personelin, çalışma sürelerine göre üçer aylık dönemler itibarıyla toplam çalışma süresinin, bir kişinin üç aylık tam zamanlı çalışma süresine bölünmesi suretiyle hesaplanır.",
+    "translation": "The number of full-time equivalent R&D or design personnel working in an R&D or design center is calculated by dividing the total working time of the personnel employed, taken according to their working times and for three-month periods, by the three-month full-time working time of one person."
+  },
+  "centers-fte-breach": {
+    "source": "regulation-5746",
+    "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 23/4", "en": "Implementation and Audit Regulation of Law No. 5746, Article 23/4" },
+    "quote": "Herhangi bir üç aylık dönemde asgari Ar-Ge veya tasarım personeli çalıştırma şartını ihlal eden işletmeler, şartların ihlal edildiği tarihten tekrar sağlandığı tarihe kadar Kanun kapsamında sağlanan destek ve teşviklerden yararlanamazlar.",
+    "translation": "Companies that breach the condition of employing the minimum number of R&D or design personnel in any three-month period cannot benefit from the support and incentives provided under the Law from the date the conditions are breached until the date they are met again."
+  },
+  "centers-support-staff": {
+    "source": "regulation-5746",
+    "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 10/5", "en": "Implementation and Audit Regulation of Law No. 5746, Article 10/5" },
+    "quote": "Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.",
+    "translation": "The full-time equivalent number of the support staff who will benefit from the income tax withholding incentive cannot exceed ten percent of the total number of full-time equivalent R&D or design personnel. Fractional numbers are brought up to a whole number."
+  },
+  "centers-report": {
+    "source": "regulation-5746",
+    "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 21/8", "en": "Implementation and Audit Regulation of Law No. 5746, Article 21/8" },
+    "quote": "Ar-Ge merkezlerinde veya tasarım merkezlerinde, yürütülen faaliyetlere ilişkin faaliyet raporu, takvim yılını kapsayacak şekilde ve takip eden yılın en geç mayıs ayı içinde Bakanlığa yazılı veya elektronik ortamda sunulur.",
+    "translation": "In R&D centers or design centers, the activity report on the activities carried out is submitted to the Ministry in writing or electronically, covering the calendar year, and at the latest within the month of May of the following year."
+  },
   "zone-small-company-law": {
     "source": "law-4691",
     "where": { "tr": "4691 sayılı Kanun, geçici madde 2", "en": "Law No. 4691, Provisional Article 2" },

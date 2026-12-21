@@ -5,6 +5,8 @@ import { Cite, Sources } from "../_shared/components/Citations";
 import { FteCalculator } from "../_shared/components/FteCalculator";
 import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
 import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { Questions } from "../_shared/components/Questions";
 import { RelatedTopics } from "../_shared/components/RelatedTopics";
 import { TopicTrail } from "../_shared/components/TopicTrail";
 import { SectorCodes } from "./components/SectorCodes";
@@ -32,6 +34,14 @@ Genel alt sınır **15 tam zaman eşdeğer (TZE) Ar-Ge personelidir**. İlgili k
 Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu sektör listesiyle karşılaştırılır. <Cite of="law-5746 centers-guide-2023" />
 
 <SectorCodes of="centers-guide-2023" />
+
+### TZE nasıl hesaplanır?
+
+<Provision of="centers-fte" />
+
+“Üçer aylık dönemler itibarıyla” ifadesi, hesabın tek bir güne değil üç aylık toplam çalışma süresine bakılarak yapıldığını
+gösterir. Bu süre “bir kişinin üç aylık tam zamanlı çalışma süresine” bölünür. Dönem boyunca yarı zamanlı çalışan bir kişi
+bu bölmede 0,5 TZE eder. <Cite of="regulation-5746" />
 
 <Note kind="example" title="Örnek hesap">
 
@@ -77,6 +87,14 @@ Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir
 istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
 kadardır. <Cite of="law-5746 sgk-incentives" />
 
+### Destek personeli sınırı
+
+<Provision of="centers-support-staff" />
+
+Sınır, merkezdeki Ar-Ge personelinin tam zaman eşdeğeri üzerinden hesaplanır. Örneğin 15 TZE Ar-Ge personeli olan bir
+merkezde %10’luk pay 1,5 eder. “Tama iblağ edilir” ifadesi küsuratın tam sayıya tamamlandığını anlatır, bu yüzden sınır
+**2 TZE** olur. <Cite of="regulation-5746" />
+
 ### Desteklenecek programlardan mezun personel
 
 İlgili programlardan en az lisans mezunu olan ve işletmede ilk kez istihdam edilen Ar-Ge personelinin ücretinin aylık
@@ -106,6 +124,12 @@ sayfalardadır. Patent toplamıyla alt kalemlerin toplamı arasında bir adet fa
         <Button size="xl" kind="secondary">Ar-Ge Merkezi İstatistikleri</Button>
     </Link>
 </div>
+
+---
+
+## Sıkça sorulan sorular
+
+<Questions />
 
 ---
 
