@@ -24,3 +24,9 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
+
+// A name that is not in lines does not fit its leaf (fit-labels.ts), or the
+// leaves are still on their way to their size.
+.cds--cc--treemap text:not(:has(tspan)) {
+  visibility: hidden;
+}

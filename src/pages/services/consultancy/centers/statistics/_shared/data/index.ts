@@ -40,7 +40,7 @@ export interface SectorCount extends Count {
 export interface SectorGroup {
   name: string;
   color: string;
-  children: Array<Count & { showLabel: boolean }>;
+  children: Array<Count & { showLabel: true }>;
 }
 
 const DATA = { rd, design } satisfies Record<CenterType, unknown>;
@@ -57,12 +57,6 @@ const GROUPS = sectors.groups as unknown as Group[];
 const GROUP_OF = new Map(
   GROUPS.flatMap((group) => Object.keys(group.sectors).map((sector) => [sector, group]))
 );
-
-/**
- * A leaf of the treemap carries its name when it holds at least this share
- * of the centres: a smaller one is drawn too small for it.
- */
-const LABELLED = 0.015;
 
 /** The order of a count: the largest first, a tie by the name. */
 const largestFirst = (a: Count, b: Count): number =>
@@ -104,7 +98,6 @@ export const bySector = (type: CenterType, locale: Locale): SectorCount[] =>
 
 /** The groups that have centres, in the order of sectors.json, each with its sectors. */
 export function sectorTree(type: CenterType, locale: Locale): SectorGroup[] {
-  const total = DATA[type].centers.length;
   const counted = count(DATA[type].centers.map((center) => center.sector));
   return GROUPS.map((group) => ({
     name: group.name[locale],
@@ -114,7 +107,8 @@ export function sectorTree(type: CenterType, locale: Locale): SectorGroup[] {
       .map(({ name, value }) => ({
         name: sectorName(name, locale),
         value,
-        showLabel: value / total >= LABELLED,
+        // Carbon writes a name where it is asked to. The chart hides one that does not fit.
+        showLabel: true as const,
       })),
   })).filter((group) => group.children.length > 0);
 }
