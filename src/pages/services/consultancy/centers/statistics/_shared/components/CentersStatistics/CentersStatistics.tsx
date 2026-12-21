@@ -1,13 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Tile, Grid, Column } from '@carbon/react';
 import { Education, TaskTools, DocumentTasks, type CarbonIconType } from '@carbon/icons-react';
 import { useLocale } from '@shared/i18n';
-import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
-import type { CenterStatistics as CenterStatisticsType } from '../../utils/statisticsDataFetcher';
+import { summaryOf, type CenterType } from '../../data';
 import './CentersStatistics.scss';
-import { ChartLoader } from '@local/ui/ChartLoader';
 
 // The texts, one file for each language.
 const lang = { en, tr };
@@ -51,47 +49,13 @@ const StatisticGroup: React.FC<StatisticGroupProps> = ({ title, items, icon: Ico
 );
 
 interface CenterStatisticsProps {
-  centerType: 'rd' | 'design';
-  centerStatisticsData: CenterStatisticsType | (() => Promise<CenterStatisticsType>);
+  centerType: CenterType;
 }
 
-const CenterStatistics: React.FC<CenterStatisticsProps> = ({
-  centerType,
-  centerStatisticsData: centerStatisticsDataProp,
-}) => {
-  // Hooks
-  const isClient = useIsClient();
+const CenterStatistics: React.FC<CenterStatisticsProps> = ({ centerType }) => {
   const { locale } = useLocale();
   const t = lang[locale];
-
-  const [centerStatisticsData, setCenterStatisticsData] = useState<CenterStatisticsType | null>(
-    null
-  );
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    if (typeof centerStatisticsDataProp === 'function') {
-      // Async data
-      setIsLoading(true);
-      centerStatisticsDataProp()
-        .then((result) => {
-          setCenterStatisticsData(result);
-          setIsLoading(false);
-        })
-        .catch(() => {
-          setIsLoading(false);
-        });
-    } else {
-      // Sync data
-      setCenterStatisticsData(centerStatisticsDataProp);
-      setIsLoading(false);
-    }
-  }, [centerStatisticsDataProp]);
-
-  // Loading or no data state
-  if (!isClient || isLoading || !centerStatisticsData) {
-    return <ChartLoader></ChartLoader>;
-  }
+  const centerStatisticsData = summaryOf(centerType);
 
   const centerTypeLabel = t.centerType[centerType];
 

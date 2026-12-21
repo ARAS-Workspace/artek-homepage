@@ -70,6 +70,14 @@ jobs:
         if: matrix.build == 'production'
         run: npm run test:structure
 
+      - name: Check the statistics data
+        # scripts/statistics.js reads the data of the two statistics pages and
+        # holds it to what the pages draw: every province on the map, every
+        # sector in a group of sectors.json, the headline figures all there.
+        # It needs Node alone, so it runs before anything is installed.
+        if: matrix.build == 'production'
+        run: npm run statistics -- --check
+
       - name: Create .env.production
         # Vite inlines these at build time. All four are public client-side
         # config (the map's key and ID, the mail worker's URL and the Turnstile

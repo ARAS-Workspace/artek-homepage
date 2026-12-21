@@ -26,7 +26,7 @@
  */
 
 // React
-import React, { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 
 // External libraries
 import {
@@ -48,12 +48,8 @@ import { Download } from '@carbon/icons-react';
 
 // Internal modules
 import { useLocale } from '@shared/i18n';
-import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
-
-// Local components
-import TableLoader from './TableLoader';
 
 // Styles
 import './DataTableWithSearch.scss';
@@ -73,8 +69,7 @@ interface TableRow {
 }
 
 interface DataTableWithSearchProps {
-  // Support both sync data (array) and async data (function returning promise)
-  data: TableRow[] | (() => Promise<TableRow[]>);
+  data: TableRow[];
   headers: TableHeader[];
   searchPlaceholder?: string;
   height?: string;
@@ -92,7 +87,6 @@ interface DataTableWithSearchProps {
  * DataTableWithSearch Component
  *
  * @example
- * // Sync data
  * <DataTableWithSearch
  *   data={myData}
  *   headers={[
@@ -103,25 +97,9 @@ interface DataTableWithSearchProps {
  *   defaultSortKey="name"
  *   defaultSortDirection="ASC"
  * />
- *
- * @example
- * // Async data
- * <DataTableWithSearch
- *   data={() => getCenters('rd-centers', 'tr')}
- *   headers={headers}
- *   client:load
- * />
- *
- * @example
- * // Lazy loading (automatic TableLoader while loading component)
- * <DataTableWithSearch.Lazy
- *   data={myData}
- *   headers={headers}
- *   client:visible
- * />
  */
 const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
-  data: dataProp,
+  data: tableData,
   headers,
   searchPlaceholder,
   height = '600px',
@@ -133,13 +111,8 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
   defaultSortDirection = 'DESC',
   csvValueExtractor,
 }) => {
-  const isClient = useIsClient();
   const { locale } = useLocale();
   const t = lang[locale];
-
-  // State for table data and loading
-  const [tableData, setTableData] = useState<TableRow[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
 
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(defaultPageSize);
@@ -151,27 +124,6 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
     key: defaultSortKey,
     direction: defaultSortDirection,
   });
-
-  // Handle async data fetching
-  useEffect(() => {
-    if (typeof dataProp === 'function') {
-      // Async data - call the function to get promise
-      setIsLoading(true);
-      dataProp()
-        .then((result) => {
-          setTableData(result);
-          setIsLoading(false);
-        })
-        .catch(() => {
-          setTableData([]);
-          setIsLoading(false);
-        });
-    } else {
-      // Sync data - use directly
-      setTableData(dataProp);
-      setIsLoading(false);
-    }
-  }, [dataProp]);
 
   useEffect(() => {
     setCurrentPage(1);
@@ -291,43 +243,6 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
     link.click();
     document.body.removeChild(link);
   };
-
-  if (!isClient) {
-    return (
-      <TableLoader
-        columnCount={headers.length}
-        showToolbar={true}
-        showHeader={true}
-        height={height}
-        rowCount={minRows}
-      />
-    );
-  }
-  // Loading state
-  if (isLoading) {
-    return (
-      <TableLoader
-        columnCount={headers.length}
-        showToolbar={true}
-        showHeader={true}
-        height={height}
-        rowCount={minRows}
-      />
-    );
-  }
-
-  // Show loader if data is empty or invalid (graceful degradation)
-  if (!tableData || tableData.length === 0) {
-    return (
-      <TableLoader
-        columnCount={headers.length}
-        showToolbar={true}
-        showHeader={true}
-        height={height}
-        rowCount={minRows}
-      />
-    );
-  }
 
   return (
     <div style={{ height, display: 'flex', flexDirection: 'column' }}>
@@ -457,35 +372,4 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
   );
 };
 
-// Lazy-loaded version with built-in Suspense boundary and TableLoader
-const LazyDataTableWithSearchComponent = lazy(() =>
-  Promise.resolve({ default: DataTableWithSearch })
-);
-
-const LazyDataTableWithSearch: React.FC<DataTableWithSearchProps> = (props) => (
-  <Suspense
-    fallback={
-      <TableLoader
-        columnCount={props.headers.length}
-        showToolbar={true}
-        showHeader={true}
-        height={props.height || '600px'}
-        rowCount={props.minRows || 10}
-      />
-    }
-  >
-    <LazyDataTableWithSearchComponent {...props} />
-  </Suspense>
-);
-
-// Composition pattern: Attach Lazy as a property
-interface DataTableWithSearchComponent extends React.FC<DataTableWithSearchProps> {
-  Lazy: React.FC<DataTableWithSearchProps>;
-}
-
-// Use Object.assign to properly extend the component
-const DataTableWithSearchWithLazy = Object.assign(DataTableWithSearch, {
-  Lazy: LazyDataTableWithSearch,
-}) as DataTableWithSearchComponent;
-
-export default DataTableWithSearchWithLazy;
+export default DataTableWithSearch;

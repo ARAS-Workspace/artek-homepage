@@ -64,15 +64,144 @@ const survey = (tag: keyof typeof CENTRE): RuleFn => (_props, _node, context) =>
 };
 
 /**
- * The statistics are read by the page while it runs, from the JSON files in
- * public/data. A line names what is drawn and where its data stands. The kind
- * of the centres is the name of the page's folder.
+ * The statistics pages draw their figures from the data beside them
+ * (_shared/data: one file for each kind of centre, sectors.json for the
+ * groups). The text carries the figures themselves, under the labels the
+ * page shows: each component's own lang file. The kind of the centres is the
+ * name of the page's folder. A figure is written without separators, so it
+ * reads the same in both languages.
  */
-const statistics = (say: (file: (name: string) => string, locale: string) => { tr: string; en: string }): RuleFn =>
-  (_props, _node, context) => {
-    const kind = path.basename(context.sourceDir ?? '');
-    return inLanguage(say((name) => `${context.origin}/data/center-statistics/${kind}/${name}.json`, context.locale ?? 'tr'), context);
+interface Statistics {
+  asOf: string;
+  summary: {
+    totalPersonnel: number;
+    educationLevel: { bachelor: number; master: number; doctorate: number };
+    projects: { completed: number; ongoing: number };
+    patents: { total: number; registered: number; applied: number };
+    foreignPartnership: number;
   };
+  centers: { name: string; city: string; sector: string }[];
+}
+interface Sectors {
+  groups: { name: { tr: string; en: string }; sectors: Record<string, string> }[];
+}
+
+const read = <Data,>(file: string): Data => JSON.parse(readFileSync(file, 'utf8'));
+
+/** The data of the page's kind of centre, the groups of sectors, and a reader of the components' texts. */
+function statisticsOf(context: RuleContext) {
+  if (!context.sourceDir) throw new Error('statistics: the rule is given no page folder');
+  const folder = path.basename(context.sourceDir);
+  const shared = path.resolve(context.sourceDir, '../_shared');
+  const locale: 'tr' | 'en' = context.locale === 'en' ? 'en' : 'tr';
+  const kind: 'rd' | 'design' = folder === 'design-centers' ? 'design' : 'rd';
+  const data = read<Statistics>(path.join(shared, 'data', `${folder}.json`));
+  const groups = read<Sectors>(path.join(shared, 'data', 'sectors.json')).groups;
+  const texts = <Texts,>(component: string): Texts => read<Texts>(path.join(shared, 'components', component, 'lang', `${locale}.json`));
+  const groupOf = (sector: string) => groups.find((group) => sector in group.sectors);
+  const sectorName = (sector: string) => (locale === 'en' ? (groupOf(sector)?.sectors[sector] ?? sector) : sector);
+  /** How many centres each name stands for, the most first. */
+  const count = (names: string[]) => {
+    const counted = new Map<string, number>();
+    for (const name of names) counted.set(name, (counted.get(name) ?? 0) + 1);
+    return [...counted].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'));
+  };
+  return { kind, locale, data, groups, texts, groupOf, sectorName, count };
+}
+
+const table = (head: string[], rows: (string | number)[][]): string =>
+  [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map((row) => `| ${row.join(' | ')} |`)].join('\n');
+
+interface CenterTexts {
+  centersStatistics: {
+    activeCenters: string;
+    totalPersonnel: string;
+    educationLevel: { title: string; bachelor: string; master: string; doctorate: string };
+    projects: { title: string; completed: string; ongoing: string };
+    patents: { title: string; total: string; registered: string; applied: string };
+    foreignPartnership: string;
+  };
+  centerType: Record<'rd' | 'design', string>;
+}
+
+/** The headline figures, with the date they are of. */
+const CenterStatistics: RuleFn = (_props, _node, context) => {
+  const { kind, data, texts } = statisticsOf(context);
+  const { centersStatistics: t, centerType } = texts<CenterTexts>('CentersStatistics');
+  const { summary } = data;
+  const of = (text: string) => text.replace('{centerType}', centerType[kind]);
+  return [
+    inLanguage({ tr: `Veriler ${data.asOf} tarihi itibarıyladır.`, en: `The figures are as of ${data.asOf}.` }, context),
+    table([inLanguage({ tr: 'Gösterge', en: 'Figure' }, context), inLanguage({ tr: 'Sayı', en: 'Count' }, context)], [
+      [of(t.activeCenters), data.centers.length],
+      [t.totalPersonnel, summary.totalPersonnel],
+      [`${t.educationLevel.title}: ${t.educationLevel.bachelor}`, summary.educationLevel.bachelor],
+      [`${t.educationLevel.title}: ${t.educationLevel.master}`, summary.educationLevel.master],
+      [`${t.educationLevel.title}: ${t.educationLevel.doctorate}`, summary.educationLevel.doctorate],
+      [t.projects.completed, summary.projects.completed],
+      [t.projects.ongoing, summary.projects.ongoing],
+      [t.patents.total, summary.patents.total],
+      [t.patents.registered, summary.patents.registered],
+      [t.patents.applied, summary.patents.applied],
+      [of(t.foreignPartnership), summary.foreignPartnership],
+    ]),
+  ].join('\n\n');
+};
+
+/** Every centre: its name, its province and its sector. */
+const CentersDataTable: RuleFn = (_props, _node, context) => {
+  const { data, texts, sectorName } = statisticsOf(context);
+  const { headers } = texts<{ centersDataTable: { headers: Record<'companyName' | 'city' | 'sector', string> } }>('CentersDataTable').centersDataTable;
+  return table([headers.companyName, headers.city, headers.sector], data.centers.map((center) => [center.name, center.city, sectorName(center.sector)]));
+};
+
+interface CountTexts {
+  headers: Record<string, string>;
+}
+const centreCount = (texts: CountTexts, centerType: Record<'rd' | 'design', string>, kind: 'rd' | 'design') =>
+  texts.headers.centerCount.replace('{centerType}', centerType[kind]);
+
+/** The provinces that have centres, the most first. */
+const RegionalDistributionTab2: RuleFn = (_props, _node, context) => {
+  const { kind, data, texts, count } = statisticsOf(context);
+  const own = texts<{ regionalDistributionDataTable: CountTexts; centerType: Record<'rd' | 'design', string> }>('RegionalDistributionDataTable');
+  const t = own.regionalDistributionDataTable;
+  return table([t.headers.city, centreCount(t, own.centerType, kind)], count(data.centers.map((center) => center.city)));
+};
+
+/** The map draws the same counts as the table of the next tab. */
+const RegionalDistributionTab1: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [RegionalDistribution] Merkezlerin illere göre dağılımının haritası. İllerin sayıları bir sonraki sekmenin tablosunda.',
+    en: '> [RegionalDistribution] Map of the centres by province. The counts of the provinces are in the table of the next tab.',
+  }, context);
+
+/** The sectors that have centres, the most first. */
+const SectoralDistributionTab2: RuleFn = (_props, _node, context) => {
+  const { kind, data, texts, count, sectorName } = statisticsOf(context);
+  const own = texts<{ sectoralDistributionDataTable: CountTexts; centerType: Record<'rd' | 'design', string> }>('SectoralDistributionDataTable');
+  const t = own.sectoralDistributionDataTable;
+  const rows = count(data.centers.map((center) => center.sector)).map(([sector, value]) => [sectorName(sector), value]);
+  return table([t.headers.sector, centreCount(t, own.centerType, kind)], rows);
+};
+
+/** The treemap draws the sectors in their groups: the groups, with the centres and the sectors of each. */
+const SectoralDistributionTab1: RuleFn = (_props, _node, context) => {
+  const { locale, data, groups, groupOf, sectorName, count } = statisticsOf(context);
+  const rows = groups
+    .map((group) => {
+      const sectors = count(data.centers.filter((center) => groupOf(center.sector) === group).map((center) => center.sector));
+      return [group.name[locale], sectors.reduce((sum, [, value]) => sum + value, 0), sectors.map(([sector]) => sectorName(sector)).join(', ')] as const;
+    })
+    .filter(([, value]) => value > 0);
+  return [
+    inLanguage({
+      tr: '> [SectoralDistribution] Sektörlerin gruplarıyla ağaç grafiği. Sektörlerin sayıları bir sonraki sekmenin tablosunda.',
+      en: '> [SectoralDistribution] Treemap of the sectors in their groups. The counts of the sectors are in the table of the next tab.',
+    }, context),
+    table(inLanguage({ tr: ['Sektör grubu', 'Merkez', 'Sektörler'], en: ['Sector group', 'Centres', 'Sectors'] }, context), rows.map((row) => [...row])),
+  ].join('\n\n');
+};
 
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
@@ -80,28 +209,10 @@ export const rules: Record<string, RuleFn> = {
   SimpleFaq,
   SurveyRD: survey('SurveyRD'),
   SurveyDesign: survey('SurveyDesign'),
-  CenterStatistics: statistics((file) => ({
-    tr: `> [CenterStatistics] Başlıca göstergelerin interaktif panosu (toplam merkez ve personel, eğitim seviyeleri, tamamlanan/devam eden projeler, patentler, yabancı ortaklıklar). Ham veri: ${file('center_statistics')}`,
-    en: `> [CenterStatistics] Interactive dashboard of headline figures (total centres and personnel, education levels, completed/ongoing projects, patents, foreign partnerships). Raw data: ${file('center_statistics')}`,
-  })),
-  CentersDataTable: statistics((file) => ({
-    tr: `> [CentersDataTable] Tüm merkezleri listeleyen aranabilir interaktif tablo (ad, şehir, sektör). Ham veri: ${file('centers')}`,
-    en: `> [CentersDataTable] Interactive searchable table listing every centre (name, city, sector). Raw data: ${file('centers')}. English sector names: ${file('sector_names_map')}.`,
-  })),
-  SectoralDistributionTab1: statistics((file, locale) => ({
-    tr: `> [SectoralDistribution] Merkezlerin sektörel dağılımının interaktif treemap grafiği. Ham veri: ${file(`sectoral_distribution_data.${locale}`)}`,
-    en: `> [SectoralDistribution] Interactive treemap chart of the centres' sectoral distribution. Raw data: ${file(`sectoral_distribution_data.${locale}`)}`,
-  })),
-  SectoralDistributionTab2: statistics((file, locale) => ({
-    tr: `> [SectoralDistribution] Merkezlerin sektörel dağılımının interaktif tablosu. Ham veri: ${file(`sectoral_distribution_data.${locale}`)}`,
-    en: `> [SectoralDistribution] Interactive table of the centres' sectoral distribution. Raw data: ${file(`sectoral_distribution_data.${locale}`)}`,
-  })),
-  RegionalDistributionTab1: statistics((file) => ({
-    tr: `> [RegionalDistribution] Merkezlerin illere göre dağılımının interaktif koroplet haritası. Ham veri: ${file('regional_distribution_raw_data')}`,
-    en: `> [RegionalDistribution] Interactive choropleth map of the centres' distribution by province. Raw data: ${file('regional_distribution_raw_data')}`,
-  })),
-  RegionalDistributionTab2: statistics((file) => ({
-    tr: `> [RegionalDistribution] Merkezlerin illere göre dağılımının interaktif tablosu. Ham veri: ${file('regional_distribution_raw_data')}`,
-    en: `> [RegionalDistribution] Interactive table of the centres' distribution by province. Raw data: ${file('regional_distribution_raw_data')}`,
-  })),
+  CenterStatistics,
+  CentersDataTable,
+  SectoralDistributionTab1,
+  SectoralDistributionTab2,
+  RegionalDistributionTab1,
+  RegionalDistributionTab2,
 };

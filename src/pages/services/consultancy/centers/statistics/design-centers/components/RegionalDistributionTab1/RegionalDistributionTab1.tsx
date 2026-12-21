@@ -1,10 +1,5 @@
 import { ChoroplethChart } from '../../../_shared/components/ChoroplethChart';
-import { getRegionalDistributionData } from '../../../_shared/utils/statisticsDataFetcher';
 
-const RegionalDistributionTab1 = () => {
-  return (
-    <ChoroplethChart data={() => getRegionalDistributionData('design-centers')} options={{}} />
-  );
-};
+const RegionalDistributionTab1 = () => <ChoroplethChart centerType="design" />;
 
 export default RegionalDistributionTab1;

@@ -8,7 +8,6 @@ import { SectoralDistributionTab2 } from './components/SectoralDistributionTab2'
 import { RegionalDistributionTab1 } from './components/RegionalDistributionTab1';
 import { RegionalDistributionTab2 } from './components/RegionalDistributionTab2';
 
-import { getCenterStatistics, getCenters } from "../_shared/utils/statisticsDataFetcher";
 
 # R&D Centers Statistics
 
@@ -32,7 +31,7 @@ For detailed information, please visit <a href="http://agtm.sanayi.gov.tr" targe
 
 ## Key Statistics
 
-<CenterStatistics centerType="rd" centerStatisticsData={() => getCenterStatistics('rd-centers')} client:load />
+<CenterStatistics centerType="rd" />
 
 ---
 
@@ -68,7 +67,7 @@ For detailed information, please visit <a href="http://agtm.sanayi.gov.tr" targe
 
 ## List of R&D Centers
 
-<CentersDataTable centersData={() => getCenters('rd-centers', 'en')} client:load />
+<CentersDataTable centerType="rd" />
 
 ---
 

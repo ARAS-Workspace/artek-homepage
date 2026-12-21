@@ -26,11 +26,11 @@
  */
 
 // React
-import React, { lazy, Suspense, useState, useEffect } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 
 // Types
 import type { ChoroplethChartOptions } from '@carbon/charts';
-import type { Topology } from 'topojson-specification';
+import type { Topology, GeometryCollection } from 'topojson-specification';
 
 // External libraries
 import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
@@ -39,6 +39,7 @@ import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
+import { byProvince, type CenterType } from '../../data';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -52,101 +53,67 @@ import './ChoroplethChart.scss';
 // The texts, one file for each language.
 const lang = { en, tr };
 
+/** The provinces, as public/data/geoData.topojson holds them: the object Carbon reads, each province with its plate code and NAME. */
+type Provinces = Topology<{ countries: GeometryCollection<{ NAME: string }> }>;
+
+/**
+ * Where a province stands on the colour scale. Carbon splits the range of the
+ * values into equal classes, and beside İstanbul's hundreds most provinces
+ * hold a few centres: on the values themselves nearly all of them would share
+ * the lowest class. Their square roots spread them over the classes. Carbon
+ * takes a value of 0 for a province without data, so a province without
+ * centres stands at a tenth before the root: in the lowest class, coloured.
+ */
+const onScale = (count: number): number => Math.sqrt(count === 0 ? 0.1 : count);
+
 interface ChoroplethChartProps {
-  // Support both sync data (array) and async data (function returning promise)
-  data: any[] | (() => Promise<any[]>);
-  options: Partial<ChoroplethChartOptions>;
+  centerType: CenterType;
   height?: string;
 }
 
-const ChoroplethChart: React.FC<ChoroplethChartProps> = ({
-  data: dataProp,
-  options,
-  height = '600px',
-}) => {
+/** The centres of each province on the map of the provinces. Drawn in the browser only. */
+const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = '600px' }) => {
   const isClient = useIsClient();
   const { theme: currentTheme } = useTheme();
   const { locale } = useLocale();
   const t = lang[locale];
 
-  // State for chart data and loading
-  const [chartData, setChartData] = useState<any[]>([]);
-  const [isLoadingData, setIsLoadingData] = useState(true);
-
-  // Async load geoData from public folder (not bundled!)
-  const [geoData, setGeoData] = useState<Topology | null>(null);
+  // The map is a file of its own, fetched once the page runs: it is not in the bundle.
+  const [geoData, setGeoData] = useState<Provinces | null>(null);
   const [geoError, setGeoError] = useState<Error | null>(null);
-
-  // Handle async chart data fetching
   useEffect(() => {
-    if (typeof dataProp === 'function') {
-      // Async data - call the function to get promise
-      setIsLoadingData(true);
-      dataProp()
-        .then((result) => {
-          setChartData(result);
-          setIsLoadingData(false);
-        })
-        .catch(() => {
-          setChartData([]);
-          setIsLoadingData(false);
-        });
-    } else {
-      // Sync data - use directly
-      setChartData(dataProp);
-      setIsLoadingData(false);
-    }
-  }, [dataProp]);
-
-  useEffect(() => {
-    // Fetch TopoJSON data asynchronously (non-blocking, not in bundle)
     fetch('/data/geoData.topojson')
       .then((response) => {
         if (!response.ok) throw new Error('Failed to load geographic data');
         return response.json();
       })
-      .then((data) => setGeoData(data))
+      .then((data: Provinces) => setGeoData(data))
       .catch((error) => setGeoError(error));
   }, []);
 
-  if (!isClient) {
+  // Every province of the map, the ones without centres at 0.
+  const counts = useMemo(
+    () => new Map(byProvince(centerType).map(({ name, value }) => [name, value])),
+    [centerType]
+  );
+  const chartData = useMemo(
+    () =>
+      (geoData?.objects.countries.geometries ?? []).map(({ id, properties }) => {
+        const { NAME: name } = properties as { NAME: string };
+        const count = counts.get(name) ?? 0;
+        return { id, name, value: onScale(count), count };
+      }),
+    [geoData, counts]
+  );
+
+  if (!isClient || !geoData || geoError) {
     return <ChartLoader height={height} />;
   }
-
-  // Loading state (geoData or chart data)
-  if (!geoData || isLoadingData) {
-    return <ChartLoader height={height} />;
-  }
-
-  // Show loader if data is empty or invalid (graceful degradation)
-  if (!chartData || chartData.length === 0) {
-    return <ChartLoader height={height} />;
-  }
-
-  // Show loader if geoData failed to load (graceful degradation)
-  if (geoError) {
-    return <ChartLoader height={height} />;
-  }
-
-  const optimizedData = chartData
-    .map((item: any, index: number) => ({
-      ...item,
-      id: `TR-${String(index + 1).padStart(2, '0')}`,
-    }))
-    .map((item: any) => {
-      const originalValue = item.value;
-      const magicValue = originalValue === 0 ? 0.1 : originalValue;
-      return {
-        ...item,
-        value: Math.sqrt(magicValue), // Square root transformation
-        originalValue: originalValue, // Store original value (for reference)
-      };
-    });
 
   const chartOptions: ChoroplethChartOptions = {
     height: height,
     experimental: true,
-    geoData: geoData as any,
+    geoData: geoData,
     theme: currentTheme,
     locale: {
       code: t.chart.locale.code,
@@ -174,60 +141,28 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({
     },
     tooltip: {
       enabled: true,
-      valueFormatter: (value: number, _label?: string, data?: any) => {
-        const originalValue = data?.originalValue ?? Math.round(value * value);
-        if (originalValue === 0 || value < 0.5) return '0';
-        return `${originalValue}`;
-      },
+      // The province's own count, not its place on the scale.
+      valueFormatter: (_value: number, _label?: string, data?: { count?: number }) =>
+        String(data?.count ?? 0),
     },
     tabularRepModal: {
-      tableHeadingFormatter: (headings: string[]) => {
-        return headings
+      tableHeadingFormatter: (headings: string[]) =>
+        headings
           .filter((heading) => heading !== 'Country ID')
           .map((heading) => {
             if (heading === 'Country Name') return t.language.key;
             if (heading === 'Value') return t.language.value;
             return heading;
-          });
-      },
-      tableCellFormatter: (cells: string[][]) => {
-        const cellsWithoutId = cells.map((row) => {
-          const name = row[1]; // row[0] = id, row[1] = name
-          const transformedValue = parseFloat(row[2]); // Square root value
-          const originalValue = Math.round(transformedValue * transformedValue);
-          const displayValue = originalValue === 0 ? '0' : originalValue.toString();
-          return [name, displayValue];
-        });
-        return cellsWithoutId.sort((a, b) => {
-          const valueA = parseFloat(a[1]);
-          const valueB = parseFloat(b[1]);
-          return valueB - valueA;
-        });
-      },
+          }),
+      // A row is [id, name, value on the scale]: it shows the name and the count, the most first.
+      tableCellFormatter: (cells: string[][]) =>
+        cells
+          .map(([, name]) => [name, String(counts.get(name) ?? 0)])
+          .sort((a, b) => Number(b[1]) - Number(a[1])),
     },
-    ...options,
   };
 
-  return <CarbonChoroplethChart data={optimizedData} options={chartOptions} />;
+  return <CarbonChoroplethChart data={chartData} options={chartOptions} />;
 };
 
-// Lazy-loaded version with built-in Suspense boundary and ChartLoader
-const LazyChoroplethChartComponent = lazy(() => Promise.resolve({ default: ChoroplethChart }));
-
-const LazyChoroplethChart: React.FC<ChoroplethChartProps> = (props) => (
-  <Suspense fallback={<ChartLoader height={props.height || '600px'} />}>
-    <LazyChoroplethChartComponent {...props} />
-  </Suspense>
-);
-
-// Composition pattern: Attach Lazy as a property
-interface ChoroplethChartComponent extends React.FC<ChoroplethChartProps> {
-  Lazy: React.FC<ChoroplethChartProps>;
-}
-
-// Use Object.assign to properly extend the component
-const ChoroplethChartWithLazy = Object.assign(ChoroplethChart, {
-  Lazy: LazyChoroplethChart,
-}) as ChoroplethChartComponent;
-
-export default ChoroplethChartWithLazy;
+export default ChoroplethChart;

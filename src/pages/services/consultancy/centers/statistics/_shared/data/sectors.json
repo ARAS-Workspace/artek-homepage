@@ -1,0 +1,113 @@
+{
+  "renamed": {"Konfeksion ve Hazir Giyim": "Konfeksiyon ve Hazır Giyim"},
+  "groups": [
+    {
+      "name": {"tr": "Teknoloji ve Yazılım", "en": "Technology and Software"},
+      "color": "#e8703e",
+      "sectors": {
+        "Bilgisayar ve İletişim Teknolojileri": "Computer and Communication Technologies",
+        "Elektronik": "Electronics",
+        "Yazılım": "Software"
+      }
+    },
+    {
+      "name": {"tr": "Otomotiv ve Yan Sanayi", "en": "Automotive and Supplier Industry"},
+      "color": "#8e6f20",
+      "sectors": {
+        "Otomotiv": "Automotive",
+        "Otomotiv Tasarımı ve Mühendislik": "Automotive Design and Engineering",
+        "Otomotiv Yan Sanayi": "Automotive Supplier Industry"
+      }
+    },
+    {
+      "name": {"tr": "Makine ve İmalat Endüstrisi", "en": "Machinery and Manufacturing Industry"},
+      "color": "#d73027",
+      "sectors": {
+        "Makine ve Teçhizat İmalatı": "Machinery and Equipment Manufacturing",
+        "İklimlendirme": "HVAC",
+        "İmalat Sanayi": "Manufacturing Industry"
+      }
+    },
+    {
+      "name": {"tr": "Kimya ve Sağlık Sektörü", "en": "Chemistry and Healthcare Sector"},
+      "color": "#71ca36",
+      "sectors": {
+        "Kimya": "Chemistry",
+        "Kozmetik ve Temizlik Ürünleri": "Cosmetics and Cleaning Products",
+        "Medikal": "Medical",
+        "Sağlık": "Healthcare",
+        "İlaç": "Pharmaceuticals"
+      }
+    },
+    {
+      "name": {"tr": "Tüketim ve Gıda Endüstrisi", "en": "Consumer and Food Industry"},
+      "color": "#006837",
+      "sectors": {
+        "Ambalaj": "Packaging",
+        "Dayanıklı Tüketim Malları": "Durable Consumer Goods",
+        "Gıda Sanayi": "Food Industry",
+        "Kağıt ve Kağıt Ürünleri": "Paper and Paper Products",
+        "Konfeksiyon ve Hazır Giyim": "Apparel and Ready-to-Wear",
+        "Mobilya": "Furniture",
+        "Tekstil": "Textile"
+      }
+    },
+    {
+      "name": {"tr": "Savunma ve Güvenlik", "en": "Defense and Security"},
+      "color": "#526313",
+      "sectors": {
+        "Havacılık": "Aviation",
+        "Savunma Sanayi": "Defense Industry",
+        "Silah ve Mühimmat İmalatı": "Weapons and Ammunition Manufacturing"
+      }
+    },
+    {
+      "name": {"tr": "Enerji ve Altyapı", "en": "Energy and Infrastructure"},
+      "color": "#1a9850",
+      "sectors": {
+        "Enerji": "Energy",
+        "Mühendislik/Mimarlık Faaliyetleri": "Engineering/Architecture Activities",
+        "Çimento ve Çimento Ürünleri": "Cement and Cement Products",
+        "İnşaat": "Construction"
+      }
+    },
+    {
+      "name": {"tr": "Metal ve Malzeme", "en": "Metal and Materials"},
+      "color": "#c97a30",
+      "sectors": {
+        "Cam ve Cam Ürünleri": "Glass and Glass Products",
+        "Demir ve Demir Dışı Metaller": "Ferrous and Non-Ferrous Metals",
+        "Dökümcülük": "Foundry",
+        "Lastik-Plastik-Kauçuk": "Rubber-Plastic-Rubber",
+        "Seramik ve Refrakter": "Ceramic and Refractory"
+      }
+    },
+    {
+      "name": {"tr": "Finans ve İletişim", "en": "Finance and Communication"},
+      "color": "#9b5e3c",
+      "sectors": {
+        "Bankacılık ve Finans": "Banking and Finance",
+        "Medya ve İletişim": "Media and Communication",
+        "Telekomünikasyon": "Telecommunication"
+      }
+    },
+    {
+      "name": {"tr": "Diğer Sektörler", "en": "Other Sectors"},
+      "color": "#5a8247",
+      "sectors": {
+        "Denizcilik": "Maritime",
+        "Deri ve Deri Ürünleri": "Leather and Leather Products",
+        "Geri Dönüşüm": "Recycling",
+        "Hayvancılık": "Livestock",
+        "Kuyumculuk": "Jewelry",
+        "Madencilik": "Mining",
+        "Orman Ürünleri": "Forest Products",
+        "Perakendecilik": "Retail",
+        "Petrol ve Petrol Ürünleri": "Oil and Petroleum Products",
+        "Sıvılaştırılmış Likit Petrol Gazı": "Liquefied Petroleum Gas",
+        "Tarım": "Agriculture",
+        "Ulaştırma ve Lojistik": "Transportation and Logistics"
+      }
+    }
+  ]
+}

@@ -34,7 +34,21 @@ Ayrıntılı bilgilere [buradan](https://agtm.sanayi.gov.tr/Tasarim/TasarimDetay
 
 # Temel İstatistikler
 
-> [CenterStatistics] Başlıca göstergelerin interaktif panosu (toplam merkez ve personel, eğitim seviyeleri, tamamlanan/devam eden projeler, patentler, yabancı ortaklıklar). Ham veri: https://www.artek.tc/data/center-statistics/design-centers/center_statistics.json
+Veriler 2026-11-30 tarihi itibarıyladır.
+
+| Gösterge | Sayı |
+|---|---|
+| Faaliyette Olan Tasarım Merkezi Sayısı | 348 |
+| Toplam Personel Sayısı (Destek personeli dahil) | 8576 |
+| Eğitim Seviyesine Göre Personel Dağılımı: Lisans | 5627 |
+| Eğitim Seviyesine Göre Personel Dağılımı: Yüksek Lisans | 833 |
+| Eğitim Seviyesine Göre Personel Dağılımı: Doktora ve Üstü | 49 |
+| Tamamlanan Projeler | 16740 |
+| Devam Eden Projeler | 2476 |
+| Toplam Patent | 1050 |
+| Tescilli Patent | 402 |
+| Başvuru Aşaması | 648 |
+| Yabancı/Yabancı Ortaklı Tasarım Merkezi Sayısı | 41 |
 
 ---
 
@@ -42,13 +56,57 @@ Ayrıntılı bilgilere [buradan](https://agtm.sanayi.gov.tr/Tasarim/TasarimDetay
 
 **Tab: Grafik Gösterimi**
 
-> [SectoralDistribution] Merkezlerin sektörel dağılımının interaktif treemap grafiği. Ham veri: https://www.artek.tc/data/center-statistics/design-centers/sectoral_distribution_data.tr.json
+> [SectoralDistribution] Sektörlerin gruplarıyla ağaç grafiği. Sektörlerin sayıları bir sonraki sekmenin tablosunda.
+
+| Sektör grubu | Merkez | Sektörler |
+|---|---|---|
+| Teknoloji ve Yazılım | 12 | Elektronik, Yazılım, Bilgisayar ve İletişim Teknolojileri |
+| Otomotiv ve Yan Sanayi | 38 | Otomotiv Yan Sanayi, Otomotiv, Otomotiv Tasarımı ve Mühendislik |
+| Makine ve İmalat Endüstrisi | 94 | İmalat Sanayi, Makine ve Teçhizat İmalatı, İklimlendirme |
+| Tüketim ve Gıda Endüstrisi | 82 | Tekstil, Mobilya, Konfeksiyon ve Hazır Giyim, Dayanıklı Tüketim Malları, Gıda Sanayi, Kağıt ve Kağıt Ürünleri |
+| Savunma ve Güvenlik | 13 | Savunma Sanayi, Havacılık |
+| Enerji ve Altyapı | 67 | Mühendislik/Mimarlık Faaliyetleri, İnşaat, Enerji |
+| Metal ve Malzeme | 17 | Seramik ve Refrakter, Demir ve Demir Dışı Metaller, Dökümcülük, Cam ve Cam Ürünleri, Lastik-Plastik-Kauçuk |
+| Finans ve İletişim | 15 | Medya ve İletişim |
+| Diğer Sektörler | 10 | Denizcilik, Perakendecilik, Madencilik, Kuyumculuk, Tarım |
 
 ---
 
 **Tab: Tablo Gösterimi**
 
-> [SectoralDistribution] Merkezlerin sektörel dağılımının interaktif tablosu. Ham veri: https://www.artek.tc/data/center-statistics/design-centers/sectoral_distribution_data.tr.json
+| Sektör | Tasarım Merkezi Sayısı |
+|---|---|
+| Tekstil | 53 |
+| Mühendislik/Mimarlık Faaliyetleri | 51 |
+| İmalat Sanayi | 46 |
+| Makine ve Teçhizat İmalatı | 43 |
+| Otomotiv Yan Sanayi | 23 |
+| Medya ve İletişim | 15 |
+| Mobilya | 14 |
+| Otomotiv | 13 |
+| İnşaat | 12 |
+| Savunma Sanayi | 10 |
+| Elektronik | 7 |
+| Konfeksiyon ve Hazır Giyim | 7 |
+| İklimlendirme | 5 |
+| Seramik ve Refrakter | 5 |
+| Dayanıklı Tüketim Malları | 4 |
+| Demir ve Demir Dışı Metaller | 4 |
+| Dökümcülük | 4 |
+| Enerji | 4 |
+| Cam ve Cam Ürünleri | 3 |
+| Denizcilik | 3 |
+| Havacılık | 3 |
+| Perakendecilik | 3 |
+| Yazılım | 3 |
+| Bilgisayar ve İletişim Teknolojileri | 2 |
+| Gıda Sanayi | 2 |
+| Kağıt ve Kağıt Ürünleri | 2 |
+| Madencilik | 2 |
+| Otomotiv Tasarımı ve Mühendislik | 2 |
+| Kuyumculuk | 1 |
+| Lastik-Plastik-Kauçuk | 1 |
+| Tarım | 1 |
 
 ---
 
@@ -56,19 +114,398 @@ Ayrıntılı bilgilere [buradan](https://agtm.sanayi.gov.tr/Tasarim/TasarimDetay
 
 **Tab: Grafik Gösterimi**
 
-> [RegionalDistribution] Merkezlerin illere göre dağılımının interaktif koroplet haritası. Ham veri: https://www.artek.tc/data/center-statistics/design-centers/regional_distribution_raw_data.json
+> [RegionalDistribution] Merkezlerin illere göre dağılımının haritası. İllerin sayıları bir sonraki sekmenin tablosunda.
 
 ---
 
 **Tab: Tablo Gösterimi**
 
-> [RegionalDistribution] Merkezlerin illere göre dağılımının interaktif tablosu. Ham veri: https://www.artek.tc/data/center-statistics/design-centers/regional_distribution_raw_data.json
+| Şehir | Tasarım Merkezi Sayısı |
+|---|---|
+| İstanbul | 154 |
+| Ankara | 40 |
+| Bursa | 30 |
+| İzmir | 28 |
+| Tekirdağ | 16 |
+| Kocaeli | 15 |
+| Denizli | 10 |
+| Adana | 8 |
+| Manisa | 8 |
+| Aydın | 4 |
+| Eskişehir | 4 |
+| Kayseri | 4 |
+| Sakarya | 4 |
+| Kütahya | 3 |
+| Antalya | 2 |
+| Düzce | 2 |
+| Konya | 2 |
+| Mersin | 2 |
+| Zonguldak | 2 |
+| Çanakkale | 1 |
+| Gaziantep | 1 |
+| Hatay | 1 |
+| Kahramanmaraş | 1 |
+| Karabük | 1 |
+| Kırklareli | 1 |
+| Malatya | 1 |
+| Ordu | 1 |
+| Sivas | 1 |
+| Yalova | 1 |
 
 ---
 
 ## Tasarım Merkezleri Listesi
 
-> [CentersDataTable] Tüm merkezleri listeleyen aranabilir interaktif tablo (ad, şehir, sektör). Ham veri: https://www.artek.tc/data/center-statistics/design-centers/centers.json
+| Şirketin Adı | Şehir | Sektör |
+|---|---|---|
+| 1000 Volt Film Prodüksiyon Ve Tasarım San. Ve Tic. Ltd. Şti. | İstanbul | Medya ve İletişim |
+| 4a Elektrik Elektronik Teknoloji San. A.ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| A Raymond Bağlantı Elemanları Sanayi ve Ticaret Ltd. Sti. | Kocaeli | Otomotiv |
+| A Tasarım Mimarlık Uygulama Danışmanlık İnş. San. Ve Tic. Ltd. Şti. | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Ace Mimarlık Mühendislik Müşavirlik ve İnşaat Anonim Şirketi | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| ACTİO MOBİLİTE TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | İstanbul | Otomotiv |
+| Aisin Otomotiv Parçaları San. Tic. A.ş. | İstanbul | Otomotiv Yan Sanayi |
+| Akgün Elektrik Elektronik Mühendislik Taahhütlük San. Tic. Ltd. Şti. | Denizli | Enerji |
+| Akın Tekstil A.Ş. | Kırklareli | Tekstil |
+| Aksan Kalıp Sanayi ve Ticaret Anonim Şirketi | İstanbul | İmalat Sanayi |
+| Alba Plastik Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | İmalat Sanayi |
+| ALMİLA MOBİLYA A.Ş. | Kayseri | Mobilya |
+| Almodo Altunlar Tekstil Sanayi Ve Ticaret A.ş. | Tekirdağ | Tekstil |
+| Altınyıldız Tekstil Ve Konfeksiyon A. Ş. | Tekirdağ | Tekstil |
+| Anima İstanbul Film Yapım Sanayi Ve Ticaret Limited Şirketi | İstanbul | Medya ve İletişim |
+| Ankutsan Ambalaj ve Kağıt Sanayi Ticaret Anonim Şirketi | Antalya | Kağıt ve Kağıt Ürünleri |
+| Arçelik A.ş. | İstanbul | Dayanıklı Tüketim Malları |
+| ARKEN JENERATÖR ANONİM ŞİRKETİ | İstanbul | Enerji |
+| Arketipo Design İç Mimarlık Uyg. Ve Dan. A.Ş. | İstanbul | İnşaat |
+| Arnes Mekanik Makina San. Ve Tic. Ltd. Şti. | İzmir | Makine ve Teçhizat İmalatı |
+| Arobus Araç İmalat San. Ve Tic. A.Ş. | İstanbul | Otomotiv |
+| Artıdoksan Hızlı İmalat Teknolojileri San. ve Tic. A.Ş. | İstanbul | İmalat Sanayi |
+| Aselsan Sivas Hassas Optik Sanayi ve Ticaret Anonim Şirketi (Ankara Yerleşkesi) | Ankara | Savunma Sanayi |
+| Askon Demir Çelik San. Ve Tic. A.ş. | Denizli | Demir ve Demir Dışı Metaller |
+| Aslı Mimarlık Sanayi ve Ticaret Limited Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Aspilsan Enerji Sanayi ve Tic. A.Ş.-TASARIM MERKEZİ | Kayseri | Elektronik |
+| ASTAŞ ALÜMİNYUM SANAYİ VE TİCARET ANONİM ŞİRKETİ | Tekirdağ | İmalat Sanayi |
+| Aster Tekstil San Ve Dış Tic. A.ş | İstanbul | Tekstil |
+| Ata Silah San. A. Ş. | İstanbul | Savunma Sanayi |
+| Atasan Metal Sanayi Ve Ticaret Anonim Şirketi | Sakarya | İmalat Sanayi |
+| Atlasdenim Tekstil Sanayi Ve Ticaret Anonim Şirketi | Adana | Tekstil |
+| ATM Isı Transfer San. ve Tic. A.Ş | Kocaeli | İmalat Sanayi |
+| Atölye Kostüm Tekstil Sanayi ve Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| Atölye Mekatronik ve Danışmanlık A.Ş. | İstanbul | İmalat Sanayi |
+| Att Tekstil Sanayi Ve Ticaret Anonim Şirketi İstanbul Şubesi | İstanbul | Tekstil |
+| Autoban Mimarlık İnş.Taah. Tic. A.Ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| AVRASYA TAAHHÜT LOJİSTİK A.Ş. | İzmir | Mobilya |
+| Ay Marka Mağazacılık A.ş. | İstanbul | Konfeksiyon ve Hazır Giyim |
+| Ay Sanat Prodüksiyon ve Yapım Anonim Şirketi | İstanbul | Medya ve İletişim |
+| AYDIN PELİN-CAN BİNZET MÜŞAVİR MÜHENDİSLİK A.Ş. | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Aydın Yazılım Ve Elektronik Sanayi A.ş. | Ankara | Savunma Sanayi |
+| Aygersan Aydınlatma Gereçleri Sanayi Ve Ticaret A.ş. | Ankara | Otomotiv Yan Sanayi |
+| Aytek Soğutma İç Ve Dış Tic. A.Ş. | İstanbul | Makine ve Teçhizat İmalatı |
+| Baibars Mekatronik Havacılık Sanayi A.Ş. | Mersin | Makine ve Teçhizat İmalatı |
+| Barış Endüstriyel Enerji Sistemleri A.Ş. | Adana | İmalat Sanayi |
+| Bestimage Reklam Tanıtım ve Danışmanlık Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Betapak Makine A.Ş. | İstanbul | Makine ve Teçhizat İmalatı |
+| Beyçelik Gestamp Otomotiv Sanayi A. Ş. | Bursa | Otomotiv Yan Sanayi |
+| Beymen Perakende Ve Tekstil Yatırımları A.ş. | İstanbul | Tekstil |
+| Birikim Mühendislik ve Endüstriyel Yüklenim A.Ş. | Ankara | Makine ve Teçhizat İmalatı |
+| Birim Makina Sanayi Ve Ticaret A.ş. | İzmir | Makine ve Teçhizat İmalatı |
+| Boğaziçi Hediyelik Eşya Ve El Sanatları San. Ve Tic. A.ş. | İstanbul | Kuyumculuk |
+| Bony Tekstil İşletmeleri San Ve Tic A.ş | Tekirdağ | Konfeksiyon ve Hazır Giyim |
+| Bora Çelik Eşya Ve Mobilya İnşaat Malzemeleri Sanayi Tic. Ltd. Şti. | Eskişehir | Demir ve Demir Dışı Metaller |
+| Bosch Rexroth Otomasyon Sanayi ve Ticaret A.Ş. | Bursa | Makine ve Teçhizat İmalatı |
+| Bosch Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Otomotiv Yan Sanayi |
+| Boyner Büyük Mağazacılık A.ş. | İstanbul | Tekstil |
+| Boytorun Mimarlık Mühendislik İnş. San. Ve Tic. Ltd. Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Bozdağ Film Yapım Prodüksiyon Reklam İnşaat Turizm Sanayi Ticaret Anonim Şirketi | İstanbul | Medya ve İletişim |
+| Br Mağazacılık Ticaret Anonim Şirketi | İzmir | Tekstil |
+| Canlar Mekatronik Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Makine ve Teçhizat İmalatı |
+| Canray Ulaşım Sistemleri Anonim Şirketi | Bursa | İmalat Sanayi |
+| Cemer Kent Ekipmanları San. Ve Tic. A.ş. | İzmir | İmalat Sanayi |
+| CNC İleri Teknoloji Mühendislik San. ve Tic. Ltd. Şti. | İstanbul | Makine ve Teçhizat İmalatı |
+| Cnk Havacılık Sanayi ve Tic. Ltd.Şti. | İstanbul | Savunma Sanayi |
+| Cofle Tk Otomotiv Kontrol Sistemleri San. Ve Tic. A.ş. | İstanbul | Otomotiv Yan Sanayi |
+| Conrad Mühendislik Sanayi ve Ticaret Limited Şirketi | İstanbul | Elektronik |
+| Ctn Makina Sanayi Ve Ticaret Anonim Şirketi | Adana | İmalat Sanayi |
+| Çağdaş Cam San. Ve Tic. A.ş | Aydın | Cam ve Cam Ürünleri |
+| Çanakcılar Seramik Sanayi ve Ticaret A.Ş. | Zonguldak | Seramik ve Refrakter |
+| Çeksan Yol Süpürme Araçları Makina Sanayi ve Ticaret A.Ş. | İzmir | İmalat Sanayi |
+| Çelikiş Dişli Otomotiv Sanayi Ve Ticaret A.ş. | İzmir | Otomotiv Yan Sanayi |
+| Çelsan Ziraat Aletleri Sanayi Ve Ticaret Anonim Şirketi Manisa Osb Şubesi | Manisa | Tarım |
+| Çgs Çetinkaya Giyim San ve Tic. A.Ş. | İstanbul | Tekstil |
+| Çilek Mobilya Anonim Şirketi | Bursa | Mobilya |
+| Çukurova İnşaat Makinaları San. Ve Tic. A.ş. | Mersin | Otomotiv |
+| Çukurova Silo İşletmeciliği Ve Mak. San. İnş. Tic. Ltd. Şti. | Adana | İmalat Sanayi |
+| Dagi Giyim Sanayi ve Ticaret A.Ş. | İstanbul | Tekstil |
+| Dallı Makine Sanayi Ticaret Limited Şirketi | Adana | İmalat Sanayi |
+| Ddf Tanıtım Tasarım Danış Ve Org İç Ve Dış Tic. A.ş. | İstanbul | Medya ve İletişim |
+| DeFacto Perakende Ticaret Anonim Şirketi | İstanbul | Perakendecilik |
+| Deha Tech Makina San Ve Tic A.ş | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Deniz Tekstil San. Ve Tic. A.Ş. | Denizli | Tekstil |
+| Denizli Rateks Tekstil San. Tic. A.ş. | Denizli | Tekstil |
+| Dentaş Ambalaj Ve Kağıt Sanayi A.ş. | Denizli | Kağıt ve Kağıt Ürünleri |
+| DESİGNİST MİMARLIK TASARIM TİCARET ANONİM ŞİRKETİ | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Devanlay - Eren Tekstil Sanayi Anonim Şirketi | Tekirdağ | Tekstil |
+| Digital Panorama Bilgi Ve İletişim Teknolojileri Sistem Ve Hizmetleri A.ş. | İstanbul | Medya ve İletişim |
+| DİNEX EGZOZ VE EMİSYON TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | Tekirdağ | Otomotiv |
+| Dirinler Döküm Sanayi Ve Ticaret Anonim Şirketi | İzmir | Dökümcülük |
+| Diyenem Kumaş Global San.ve Tic. A.ş. | İstanbul | Tekstil |
+| Dizayn Optimum Mühendislik A.Ş | Manisa | Makine ve Teçhizat İmalatı |
+| Dizaynvip Otomotiv Mühendisliği Tasarımı Ve Üretimi A.ş. | İstanbul | Otomotiv |
+| Dogo Tasarım Sanayi Ve Ticaret A.ş. | İzmir | Tekstil |
+| Doğanlar Mobilya Grubu İmalat Sanayi ve Ticaret Anonim Şirketi - Çanakkale | Çanakkale | Mobilya |
+| Doğanlar Mobilya Grubu İmalat Sanayi ve Ticaret Anonim Şirketi - Düzce | Düzce | Mobilya |
+| Doğanlar Mobilya Grubu İmalat Sanayi ve Ticaret Anonim Şirketi - İstanbul | İstanbul | Mobilya |
+| Dokuteks Halı Tekstil Sanayi ve Ticaret Anonim Şirketi | Gaziantep | Tekstil |
+| Domeks Makine Anonim Şirketi | Tekirdağ | Makine ve Teçhizat İmalatı |
+| Doqu Ev Tekstili Sanayi ve Ticaret Anonim Şirketi | Kayseri | Tekstil |
+| Dorçe Prefabrik Yapı Ve İnşaat Sanayi Ticaret A.ş. | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Döktaş Dökümcülük Ticaret Ve Sanayi A.Ş. Manisa Jant Döküm Tesisleri Şubesi | Manisa | Dökümcülük |
+| DS Mimarlık Restorasyon Peyzaj Mimarlığı San.tic.ltd.şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Durak Tekstil Sanayi ve Ticaret Anonim Şirketi | Bursa | Tekstil |
+| Eaa Emre Arolat Mimarlık Mühendislik Ve Danışmanlık Limited Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Eae Makina Sanayi Ve Ticaret A.ş | Kocaeli | Makine ve Teçhizat İmalatı |
+| Efe Endüstri Ve Ticaret A. Ş. | İzmir | Otomotiv Yan Sanayi |
+| EFEMMAK İtfaiye Araçları Araç Üstü Ekipman San. Tic. Ltd. Şti. | İzmir | İmalat Sanayi |
+| Egemet Ege Metal Dövme San. Tic. Ltd. Şti. | İzmir | İmalat Sanayi |
+| EHM MAĞAZACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ | İstanbul | Perakendecilik |
+| Ekinler Endüstri Sanayi Ve Ticaret Anonim Şirketi | Manisa | İmalat Sanayi |
+| Eko Endüstri Kalıp Otomotiv Plastik Ve Spor Aletleri Sanayi Dış. Tıc. Ltd. Ştı. | İzmir | İmalat Sanayi |
+| Eksenal Alüminyum Ekstrüzyon Teknolojileri Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | İmalat Sanayi |
+| Em Elektrik Malzemeleri Yüklenim Sanayi Ticaret A.ş. | İstanbul | İmalat Sanayi |
+| Emas Elektroteknik Makina San. Ve Tic. A.ş. | İstanbul | İmalat Sanayi |
+| Enka İnşaat Ve Sanayi Anonim Şirketi | İstanbul | İnşaat |
+| Epsilon Solentek Raylı Sistemler Anonim Şirketi (Eskişehir Şb.) | Eskişehir | İmalat Sanayi |
+| Erciyas Çelik Boru San. A.ş. | Düzce | İmalat Sanayi |
+| Erdemir Mühendislik Yönetim Ve Danışmanlık Hizmetleri Anonim Şirketi Ereğli | Zonguldak | Mühendislik/Mimarlık Faaliyetleri |
+| Erdemir Mühendislik Yönetim Ve Danışmanlık Hizmetleri Anonim Şirketi İskenderun | Hatay | Mühendislik/Mimarlık Faaliyetleri |
+| Erginoğlu Çalışlar Mimarlık İnş. Tic. Ve Turizm A.ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Ergün Mimarlık Ltd. Şti. | İstanbul | İnşaat |
+| Erk Pazarlama Ve Giyim San. Tic. A.ş. | İstanbul | Tekstil |
+| Eroğlu Giyim San. Tic. A.ş. | İstanbul | Tekstil |
+| Ersa Mobilya Sanayi ve Ticaret A.Ş. | Ankara | Mobilya |
+| Esli Endüstriyel Ürünler Pazarlama Sanayi ve Ticaret Anonim Şirketi | Antalya | Makine ve Teçhizat İmalatı |
+| Etkilab Ar-Ge Kullanıcı Araştırmaları Danışmanlık Ve Tasarım A.Ş. | İstanbul | Bilgisayar ve İletişim Teknolojileri |
+| EUREKA YACHTS TURİZM TİCARET ANONİM ŞİRKETİ | İstanbul | Denizcilik |
+| Evi Metal İnoks Yapı Çözümleri Ltd.şti | İstanbul | İmalat Sanayi |
+| FB Dış Ticaret Anonim Şirketi | İzmir | Konfeksiyon ve Hazır Giyim |
+| FELTOUCH YAPI TASARIM SAN TİC A.Ş. | İstanbul | Tekstil |
+| Festo Sanayi Ve Ticaret A.ş. | İstanbul | Makine ve Teçhizat İmalatı |
+| Fetih Tekstil San. Ve Tic. Ltd. Şti . | İstanbul | Tekstil |
+| Fibrobeton Yapı Elemanları San. İnş. Ve Tic. A.Ş. | İstanbul | İnşaat |
+| Flo Mağazacılık ve Pazarlama A.Ş. | İstanbul | Tekstil |
+| Frea Mimarlık Limited Şirketi | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Frenoks Endüstriyel Soğutma Sanayi Ve Ticaret A. Ş. | İstanbul | İklimlendirme |
+| Gad Mimarlık Danışmanlık Ticaret Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Gelişim Tekstil San.ve Tic. A.ş. | İstanbul | Tekstil |
+| Geoid Konsept ve Danışmanlık Ticaret Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Gizia Moda Tekstil Sanayi ve Dış Ticaret Limited Şirketi | İstanbul | Tekstil |
+| Göker İş Makinaları Sanayi ve Ticaret Anonim Şirketi | Ankara | İmalat Sanayi |
+| Gökhan Aksoy Mimarlık Müh Müş İnş Taah Tic Ltd Şti | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Gönye Proje Tasarım Mim. İnş. San. Ve Tic. Ltd. Şti. | İstanbul | İnşaat |
+| Grafi2000 Prodüksiyon Reklamcılık Yay. Ve Tic. A.Ş. | İstanbul | Medya ve İletişim |
+| Grebo Otomotiv San. A.Ş. | Ankara | Otomotiv Yan Sanayi |
+| Gri Kreatif Ve Dijital Teknolojiler A. Ş. | İstanbul | Medya ve İletişim |
+| Gülle Entegre Tekstil İşletmeleri Eml. Dan. San. Ve Tic. A.ş. Çorlu Şubesi İplikhane | Tekirdağ | Tekstil |
+| Güneş Plastik Kalıp Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | Dayanıklı Tüketim Malları |
+| Gürmen Giyim Sanayi Ve Ticaret A.ş. | İstanbul | Tekstil |
+| Gürmen Giyim Sanayi Ve Ticaret A.ş. Safranbolu | Karabük | Tekstil |
+| GÜROK TURİZM VE MADENCİLİK A.Ş. LAV ŞUBESİ | Kütahya | Cam ve Cam Ürünleri |
+| Hasan Sözüneri Mimarlık Mühendislik Müş. Kont. İnş. San. Ve Tic. Ltd. Şti | Bursa | Mühendislik/Mimarlık Faaliyetleri |
+| Hascevher Metal Sanayi Ve Ticaret Anonim Şirketi | Kahramanmaraş | Demir ve Demir Dışı Metaller |
+| Hd Kauçuk Sanayi Ve Ticaret A.Ş. | Denizli | Otomotiv Yan Sanayi |
+| Hidkom Mühendislik Mümessillik Taahhüt Makina San. Tic. Ltd. Şti. | Bursa | İmalat Sanayi |
+| Hidropar İzmir Hidrolik Elektronik Makine Aksamı Donanımları Pazarlama Sanayi Ve Ticaret Anonim Şirketi | İzmir | Makine ve Teçhizat İmalatı |
+| Hidroser Hidrolik Pnömatik Ekip. San. Tic A.ş. | Tekirdağ | Makine ve Teçhizat İmalatı |
+| Hilmi Güner Mimarlık Mühendislik Müşavirlik Ltd. Şti. | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Hipaş Hidrolik ve Pnömatik San. ve Tic. A.Ş. | İstanbul | Makine ve Teçhizat İmalatı |
+| Hpp International Turkey Mimarlık Ve Danışmanlık Hizmetleri Ltd. Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Hps Hidrolik Proje Sistem Teknolojileri San. Tic. A.Ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Hünel Kalıp Sanayi Ve Ticaret Ltd.şti. | Bursa | Otomotiv |
+| I-AM Associates İstanbul Mimarlık Tasarım İnşaat Sanayi ve Ticaret A.Ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Idearc Uluslararası Mühendislik ve Müşavirlik Limited Şirketi (İstanbul Şubesi) | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Iottech Bilişim Danışmanlık Limited Şirketi | İstanbul | Yazılım |
+| Ism Makine Elektrik Sanayi Ve Ticaret Anonim Şirketi | Manisa | Dayanıklı Tüketim Malları |
+| Isrınghausen Oto Yan Sanayi Yedek Parça Ve Koltuk Sistemleri Sanayi Ve Ticaret A.ş. | Bursa | Otomotiv Yan Sanayi |
+| İllüzyon İstanbul Prodüksiyon Reklam Ve Görüntü Ürünleri San. Tic. A.ş. | İstanbul | Medya ve İletişim |
+| İNAN PLASTİK MAKİNALARI SANAYİ VE TİCARET ANONİM ŞİRKETİ | Tekirdağ | Makine ve Teçhizat İmalatı |
+| İndes Mühendislik Sanayi ve Ticaret A.Ş. | Ankara | Savunma Sanayi |
+| İnka Yapı Bağlantı Elemanları Sanayi Ve Ticaret Anonim Şirketi | İstanbul | İmalat Sanayi |
+| İnova Koltuk Sistemleri Araç Tas. Otomotiv San. Ve Tic. A.ş. | Bursa | Otomotiv Yan Sanayi |
+| İntem Triko Sanayi ve Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| İpekyol Giyim San. Paz. Ve Tic. A.ş. | İstanbul | Tekstil |
+| İSF Film Prodüksiyon Reklam Yayıncılık İnşaat Taahhüt Sanayi Ve Ticaret Limited Şirketi | Ankara | Medya ve İletişim |
+| İston İstanbul Beton Elemanları ve Hazır Beton Fabrikaları Sanayi ve Ticaret A.Ş. | İstanbul | İnşaat |
+| Jantsa Jant Sanayi Ve Tic. A. Ş. | Aydın | Otomotiv Yan Sanayi |
+| Jeyan Ülkü Mimarlık Proje Ve Uygulama Ltd.Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| JW Jant Sanayi ve Ticaret Anonim Şirketi | Aydın | Otomotiv Yan Sanayi |
+| Kademe Atık Teknolojileri San. Anonim Şirketi | Konya | Makine ve Teçhizat İmalatı |
+| Kadifeteks Mensucat San. A.Ş. | İstanbul | Tekstil |
+| Kaft Tasarım Tekstil Sanayi ve Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| Kalyon İnşaat San. ve Tic. A.Ş. | İstanbul | İnşaat |
+| Kaplam Otomotiv Plastik Sanayi Ve Ticaret A.Ş. | Bursa | Otomotiv |
+| Karaca Züccaciye Tic.san. A. Ş | İstanbul | Seramik ve Refrakter |
+| Karyer Isı Transfer Sanayi Ve Ticaret Anonim Şirketi | İstanbul | İklimlendirme |
+| Kasktaş Kayar Kalıp Altyapı Sondaj Kazık Ve Tecrit Anonim Şirketi | İstanbul | İnşaat |
+| Kasso Mühendislik Sanayi Ve Ticaret Anonim Şirketi | İstanbul | İmalat Sanayi |
+| Kaya Yapı İç Mimarlık Tasarım İnş. Deniz Taah. San. Ve Tic. A.ş. | Kocaeli | İmalat Sanayi |
+| KEMİSAN KLOR ALKALİ TEKNOLOJİLERİ AŞ | İzmir | Makine ve Teçhizat İmalatı |
+| Kıvanç Tekstil San. Ve Tic. A.ş. | Adana | Tekstil |
+| Kiğılı Giyim Ticaret A.Ş. | İstanbul | Tekstil |
+| Kimteks Tekstil İnşaat Tic.ve San. A.ş. | Adana | Tekstil |
+| Kitoko Aydınlatma Ve Mühendislik İnşaat A.Ş | İstanbul | Elektronik |
+| KLİSEF İNŞAAT MAKİNA HAVALANDIRMA SANAYİ TİCARET LİMİTED ŞİRKETİ | Ankara | İklimlendirme |
+| KM Kümsan Vinç Sistemleri Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Makine ve Teçhizat İmalatı |
+| KNS Otomotiv Sanayi ve Ticaret Anonim Şirketi | Sakarya | Otomotiv Yan Sanayi |
+| Kodsan Isı Teknolojileri San. Ve Tic. Aş | Ankara | İmalat Sanayi |
+| Koleksiyon Mobilya San. A.Ş. | Tekirdağ | Mobilya |
+| Kolt Mühendislik A.Ş. | Ankara | Savunma Sanayi |
+| KONTRA MİMARLIK DANIŞMANLIK VE İNŞAAT SAN.TİC.LTD. ŞTİ. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Koton Mağazacılık Tekstil Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| Kumkaya Makina Gıda Tekstil İnşaat San. Ve Tic. Ltd. Şti. | İstanbul | Makine ve Teçhizat İmalatı |
+| Kütahya Porselen Sanayi A.Ş. | Kütahya | Seramik ve Refrakter |
+| Labris Maden Ve Makina Sanayi A.ş. | Ankara | Madencilik |
+| Lh Post Prodüksiyon Yapım Sanayi Ve Ticaret Ltd. Şti. | İstanbul | Medya ve İletişim |
+| Link Yapı Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | İmalat Sanayi |
+| Loft Mağazacılık A.ş. | İstanbul | Tekstil |
+| LUX TECH TEKNOLOJİ SAN. TİC. LTD. ŞTİ. | İstanbul | Elektronik |
+| Manisa Kardan Cemmer Otomotiv Makine Aksamı San. Ve Tic. A.ş. | Manisa | Otomotiv Yan Sanayi |
+| Masomo Oyun Teknolojileri Anonim Şirketi | İzmir | Yazılım |
+| Mavi Giyim San.ve Tic. A. Ş. | İstanbul | Konfeksiyon ve Hazır Giyim |
+| Mdk Makina Dizayn Kalıp San. Ve Tic. A.ş. | İzmir | Makine ve Teçhizat İmalatı |
+| Med Marine Kılavuzluk Ve Römorkör Hizmetleri İnşaat Sanayi ve Ticaret Anonim Şirketi | İstanbul | Denizcilik |
+| Menderes Tekstil San. Ve Tic. A.ş. | Denizli | Tekstil |
+| Merkad Makina Kalıp San. Ve Tic. Ltd. Şti. | İstanbul | İmalat Sanayi |
+| Mertay Metal Saç Makina Sanayi Ve Ticaret Limited Şirketi | Bursa | İmalat Sanayi |
+| Mertoğlu Kent Mobilyaları Anonim Şirketi | Ankara | Mobilya |
+| Mesan Plastik Ve Metal Sanayi A. Ş. | İstanbul | Mobilya |
+| Metisafe Temiz Oda Ve Biyogüvenlik Sistemleri İmalat Ve San. Tic. A.Ş. | Ankara | Makine ve Teçhizat İmalatı |
+| MİB Mağazacılık Ticaret Anonim Şirketi | İstanbul | Perakendecilik |
+| Miksan Motor Sanayi ve Ticaret A.Ş. | İstanbul | İmalat Sanayi |
+| Milmast Yükseltme Sistemleri A. Ş. | Ankara | Savunma Sanayi |
+| Mimarlar İnşaat Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Mimsan Endüstri Kazanları San. Ve Tic. A.Ş. | Malatya | Makine ve Teçhizat İmalatı |
+| Mitaş Endüstri Sanayi Ticaret Anonim Şirketi - Poligon | Ankara | İmalat Sanayi |
+| Mk Aydınlatma Pazarlama Ltd. Şti. | İstanbul | Enerji |
+| Mojo Prodüksiyon Ve Görsel Teknoloji Ltd.şti. | İstanbul | Medya ve İletişim |
+| Mondi Mobilya Sanayi ve Ticaret Anonim Şirketi | Kayseri | Mobilya |
+| Mudo Satış Mağazaları Anonim Şirketi | İstanbul | Konfeksiyon ve Hazır Giyim |
+| Muse Görsel Sanatlar Anonim Şirketi | İstanbul | Medya ve İletişim |
+| Narkonteks Tekstil İhracat İthalat Sanayi Ve Ticaret Anonim Şirketi | İzmir | Konfeksiyon ve Hazır Giyim |
+| Nesan Otomotiv Anonim Şirketi | İzmir | Otomotiv Yan Sanayi |
+| Nestle Türkiye Gıda Sanayi A.ş. | Bursa | Gıda Sanayi |
+| Netco Prodüksiyon Animasyon Organizasyon Bilgisayar Yazılım Elektrik Elektronik Kırtasiye Taah. Tic. Ltd. Şti. | Ankara | Medya ve İletişim |
+| Norm Somun San. Ve Tic. A.ş. | İzmir | İmalat Sanayi |
+| NSK OTOMOTİV SANAYİ VE TİCARET ANONİM ŞİRKETİ | Bursa | Otomotiv Yan Sanayi |
+| Nurdil Teknik Soğutma Ticaret A.ş. | Ankara | İklimlendirme |
+| Odak Kompozit Teknolojileri A.ş. | Ankara | İmalat Sanayi |
+| Ofisline Mobilya Sanayi ve Ticaret Anonim Şirketi | Sivas | Mobilya |
+| Oğuz Tekstil Sanayi Ticaret Anonim Şirketi | Adana | Tekstil |
+| OMURGA MİMARLIK İNŞAAT RESTORASYON VE PLANLAMA SAN. TİC. LTD. ŞTİ. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| On Tasarım Kentsel Tasarım Peyzaj Mimarlığı Mimarlık Mühendislik İnşaat Turizm Ticaret Limited Şirketi | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Onka Elektrik Malzemeleri Sanayi ve Ticaret Anonim Şirketi | Kocaeli | İmalat Sanayi |
+| Optima Mühendislik Anonim Şirketi | Ankara | Makine ve Teçhizat İmalatı |
+| Orakçı Makina İmalat İth. İht. San. Ve Tic. A.ş. | Bursa | Otomotiv |
+| Orbit Mühendislik Ve Makina San. A.Ş. | Ankara | Gıda Sanayi |
+| Orsav Ordu Savunma Sanayi Yatırımları A.Ş. Ulubey Şubesi | Ordu | Savunma Sanayi |
+| Otm Plastik Otomotiv Yan San. Ve Tic. Ltd. Şti. | Bursa | Otomotiv Yan Sanayi |
+| ÖNALLAR TARIM MAKİNELERİ ANONİM ŞİRKETİ | Konya | Makine ve Teçhizat İmalatı |
+| Önder Grup Makine İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Manisa | Makine ve Teçhizat İmalatı |
+| Özçelik Makina San. Ve Tic. A.ş. | İstanbul | Makine ve Teçhizat İmalatı |
+| Özer Ve Ürger Mimarlık Mühendislik Müşavirlik İnşaat Ticaret Limited Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Özgüven Tasarım Mimarlık İnşaat San.ve Tic. A.ş. İstanbul Şubesi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Öztuğ Endüstri Ve Otomotiv Anonim Şirketi | Bursa | Otomotiv |
+| Penti Giyim Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| Pilotcar Otomotiv San. ve Tic. A.Ş. | Bursa | Otomotiv |
+| PİMEKS ALÜMİNYUM PVC VE METAL SAN. TİC. A.Ş. | Ankara | İnşaat |
+| Plascam Plastik Oto Cam Sanayi Ticaret A.Ş. | Kocaeli | Otomotiv Tasarımı ve Mühendislik |
+| POLAT GROUP REDÜKTÖR SANAYİ VE TİCARET ANONİM ŞİRKETİ | Aydın | Makine ve Teçhizat İmalatı |
+| Politeknik Elektronik San. Tic. Ltd. Şti. | İzmir | Elektronik |
+| Promeda Endüstri A.Ş. | İzmir | Elektronik |
+| Proton Otomasyon Elektrik Makina İnşaat Taahhüt Sanayi ve Ticaret Limited Şirketi | Denizli | Makine ve Teçhizat İmalatı |
+| Putzmeister Makine San. Tic. A.Ş. | Tekirdağ | İmalat Sanayi |
+| Rafineri Reklamcılık Hizm. Ve Tic. A. Ş. | İstanbul | Medya ve İletişim |
+| Rem Mimarlık Dek. Rest. Proje Taah. Hizm. Ltd. Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Rönesans Endüstri Tesisleri İnşaat Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Rönesans Proje Mühendislik Mimarlık Danışmanlık Yönetim Anonim Şirketi | İstanbul | İnşaat |
+| RÖNESANS STRATEJİK VE ÖZELLİKLİ YAPILAR İNŞAAT VE TAAHHÜT ANONİM ŞİRKETİ | Ankara | İnşaat |
+| Rs Cta Tekstil Sanayi Ticaret Anonim Şirketi | İstanbul | Tekstil |
+| RTC Tec Bağlantı Elemanları Sanayi ve Ticaret Anonim Şirketi | İstanbul | Demir ve Demir Dışı Metaller |
+| S.İ.F.F. Elektromekanik San. Ve Tic. Ltd. Şti. | Bursa | Makine ve Teçhizat İmalatı |
+| S2 Otomasyon Sanayi Ve Ticaret A.ş. | İzmir | Makine ve Teçhizat İmalatı |
+| Sanem Plastik Sanayi ve Ticaret Anonim Şirketi 1 Torbalı Şubesi | İzmir | Makine ve Teçhizat İmalatı |
+| Sanver Mühendislik Elektrik Elektronik Bilgisayar Sistemleri Makina Sanayi Ve Ticaret Limited Şirketi | Bursa | Makine ve Teçhizat İmalatı |
+| Sarar Giyim Tekstil Enerji Sanayi ve Ticaret A.Ş. | Eskişehir | Konfeksiyon ve Hazır Giyim |
+| Secant Savunma ve Havacılık A.Ş. | Eskişehir | Savunma Sanayi |
+| Seger Ses ve Elektrikli Gereçler Sanayi Anonim Şirketi | Bursa | Otomotiv |
+| SEGULA TECHNOLOGIES TURKEY MÜHENDİSLİK ANONİM ŞİRKETİ BURSA ŞUBESİ | Bursa | Mühendislik/Mimarlık Faaliyetleri |
+| Sigma Mühendislik Hizmetleri Dek. İnş. Ltd. Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Simetrik Dizayn Sanayi Ve Ticaret Anonim Şirketi | Bursa | Makine ve Teçhizat İmalatı |
+| Sirmersan Mermer San. A.ş. | Denizli | Madencilik |
+| Skipsteknisk Mühendislik A.ş. | İstanbul | Denizcilik |
+| Skyart Havacılık San. Tic. A.Ş. | İstanbul | Havacılık |
+| SLN TEKSTİL VE MODA SANAYİ TİCARET ANONİM ŞİRKETİ | İstanbul | Tekstil |
+| Smm Tekstil AŞ. | İstanbul | Tekstil |
+| SMS Sanayi Malzemeleri Üretim ve Satışı Anonim Şirketi | Kocaeli | Makine ve Teçhizat İmalatı |
+| Step Tasarım Mühendislik Ve Danışmanlık Hiz.tic. A.ş. | Bursa | Otomotiv Tasarımı ve Mühendislik |
+| STUDİO 86 İÇ MİMARLIK TASARIM İNŞAAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Studio Erk Mimarlık ve Ticaret A.Ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Sunparadise Alüminyum Sanayi Ve Ticaret Anonim Şirketi | Sakarya | İmalat Sanayi |
+| Şafak Döküm Makina Parça San. Ve Tic. A.ş. | İzmir | Dökümcülük |
+| Şara Enerji İnşaat Ticaret ve Sanayi A. Ş. | Ankara | İmalat Sanayi |
+| Tabanlıoğlu Mimarlık Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Tago Mimarlık Müh. Müşv. Ve Tic. Ltd. Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Tamsan Bağlantı Elemanları Yedek Parça ve Makine Ekipmanları Turizm İnşaat Sanayi ve Ticaret A.Ş. | Kocaeli | Makine ve Teçhizat İmalatı |
+| Tayeks Dış Ticaret Ve Tekstil Sanayi A. Ş. | İstanbul | Tekstil |
+| Team Proje Mimarlık Mühendislik İnşaat Ticaret ve Sanayi Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Technopc Teknoloji San. Ve Tic. A.Ş. | İstanbul | Bilgisayar ve İletişim Teknolojileri |
+| Teğet Tasarım Ve İç Mimari Sanayi Ticaret Limited Şirketi | İstanbul | İnşaat |
+| Teknogon Teşhir Elemanları Sanayi A.Ş Teknogon 4 Şubesi | Tekirdağ | İmalat Sanayi |
+| Teknomak İmalat Sanayi Ve Ticaret Anonim Şirketi | Ankara | Makine ve Teçhizat İmalatı |
+| Teknopro Mühendislik ve Endüstri Tesisleri Üretimi A.Ş. | Yalova | İmalat Sanayi |
+| Tepta Aydınlatma San. Ve Tic. Anonim Şti. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Termo Isı Sistemleri Ticaret Ve Sanayi Anonim Şirketi | Tekirdağ | İmalat Sanayi |
+| Tezmaksan Robot ve Otomasyon Teknolojileri Sanayi Ticaret Anonim Şirket | İstanbul | İmalat Sanayi |
+| TİBET MAKİNA SANAYİ VE TİCARET A.Ş. | İzmir | İmalat Sanayi |
+| Tigloos Games Teknoloji ve Yazılım Pazarlama A.Ş. | İstanbul | Yazılım |
+| Timsan Taahhüt İmalat Montaj San. Ve Tic. A. Ş. | İstanbul | Havacılık |
+| Timur Gayrimenkul Geliştirme Yapı Ve Yatırım A.ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Tls Teknoloji Sistemleri San Ve Dış Tic. A.ş. | İstanbul | Elektronik |
+| Tms Endüstriyel Soğutma Sanayi Ticaret Anonim Şirketi | İstanbul | İklimlendirme |
+| Toner Mimarlık İnşaat Ve Ticaret A.ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Tosunoğlu Tekstil San. Ve Tic. A. Ş. | Denizli | Tekstil |
+| Tosunoğulları Mobilya Sanayi Ve Ticaret A.ş. | İstanbul | Mobilya |
+| Tredin Oto Donanım Sanayi ve Ticaret A.Ş. | Bursa | Otomotiv Yan Sanayi |
+| Trima Otomasyon Sistemleri ve Müh. Hizm. Tic. Ltd. Şti. | İstanbul | Makine ve Teçhizat İmalatı |
+| Tura Tasarım Ve Mühendislik Ltd. Şti. | Ankara | Savunma Sanayi |
+| Tusaş Motor Sanayii Anonim Şirketi Kartal Şubesi | İstanbul | Havacılık |
+| Türkiye Elektromekanik Sanayi A.Ş | Ankara | Enerji |
+| Türkiye Şişe Ve Cam Fabrikaları A.Ş. | Kocaeli | Cam ve Cam Ürünleri |
+| U.K. Cast Seramik Kalıp Döküm Tek. Araş. Gel. Mak. İmal. San. ve Tic. Ltd. Şti. | İzmir | Seramik ve Refrakter |
+| UPK Otomotiv Yan San. ve Tic. A.Ş. | Bursa | Otomotiv Yan Sanayi |
+| Urbanista Avcı Gayrimenkul Mimarlık Danışmanlık Limited Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Ünimetal Hassas Döküm Makina Ve Yedek Parça San. Ve Tic. A.ş. | İstanbul | Dökümcülük |
+| Ünsa Madencilik Turizm Enerji Seramik Orman Ürünleri Elektrik Üretim San. Ve Tic. A.Ş. | Kütahya | Seramik ve Refrakter |
+| Vakko Tekstil Ve Hazır Giyim Sanayi İşletmeleri A.ş. | İstanbul | Tekstil |
+| Vakko Tekstil Ve Hazır Giyim Sanayi İşletmeleri Anonim Şirketi (Nakkaştepe Moda Merkezi) | İstanbul | Tekstil |
+| Valeo Otomotiv Sanayi Ve Ticaret A.ş. | Bursa | Otomotiv Yan Sanayi |
+| Vanelli Tekstil Sanayi ve Tic. A.Ş. | Bursa | Tekstil |
+| Vestel Ticaret A.Ş | Manisa | Dayanıklı Tüketim Malları |
+| Yalın Tan İç Mimarlık Tasarım Uygulama LTD. ŞTİ | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Yataş Yatak Ve Yorgan Sanayi Ticaret A.Ş. | İstanbul | Mobilya |
+| YAZAKİ SYSTEMS TECHNOLOGİES TURKEY OTOMOTİV SANAYİ VE TİCARET LİMİTED ŞİRKETİ | Bursa | Otomotiv |
+| Yazgan Tasarım Mimarlık İnş. San. Ve Tic. A.Ş. | Ankara | Mühendislik/Mimarlık Faaliyetleri |
+| Yektamak Makine Mühendislik İmalat San. ve Tic. A.Ş. | Sakarya | Makine ve Teçhizat İmalatı |
+| Yeşim Kozanlı Mimarlık A.Ş. | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Yeter Makina Mühendislik Tasarım İmalat Otomasyon Sanayi ve Ticaret A.Ş | Ankara | Makine ve Teçhizat İmalatı |
+| Yıltem Konfeksiyon San. Ve Tic. A. Ş. | İstanbul | Tekstil |
+| Ykc Plastik Ambalaj ve Kapak Sanayi Ticaret A.Ş. | Ankara | Lastik-Plastik-Kauçuk |
+| Ykk Metal Ve Plastik Ürünleri San. Tic. A.ş. | Tekirdağ | Tekstil |
+| YKK Metal ve Plastik Ürünleri Sanayi Ticaret Anonim Şirketi Teknik Çözümler Şubesi | İstanbul | Makine ve Teçhizat İmalatı |
+| Yps Otomotiv Sanayi Ve Ticaret A.ş. | Bursa | Otomotiv Yan Sanayi |
+| Zf Sachs Süspansiyon Sistemleri Sanayi Ve Ticaret A.ş. | Kocaeli | Otomotiv Yan Sanayi |
+| ZKLD Aydınlatma Tasarım ve Ticaret Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Zoom Mimari Tasarım Proje Uygulama Anonim Şirketi | İstanbul | Mühendislik/Mimarlık Faaliyetleri |
+| Zorluteks Tekstil Ticaret Ve Sanayi A.Ş. İstanbul | İstanbul | Tekstil |
 
 ---
 

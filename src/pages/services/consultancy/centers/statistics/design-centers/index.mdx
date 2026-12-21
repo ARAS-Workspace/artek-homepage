@@ -8,7 +8,6 @@ import { SectoralDistributionTab2 } from './components/SectoralDistributionTab2'
 import { RegionalDistributionTab1 } from './components/RegionalDistributionTab1';
 import { RegionalDistributionTab2 } from './components/RegionalDistributionTab2';
 
-import { getCenterStatistics, getCenters } from "../_shared/utils/statisticsDataFetcher";
 
 # Tasarım Merkezleri İstatistikleri
 
@@ -34,7 +33,7 @@ Ayrıntılı bilgilere <a href="https://agtm.sanayi.gov.tr/Tasarim/TasarimDetay"
 
 # Temel İstatistikler
 
-<CenterStatistics centerType="design" centerStatisticsData={() => getCenterStatistics('design-centers')} client:load />
+<CenterStatistics centerType="design" />
 
 ---
 
@@ -70,7 +69,7 @@ Ayrıntılı bilgilere <a href="https://agtm.sanayi.gov.tr/Tasarim/TasarimDetay"
 
 ## Tasarım Merkezleri Listesi
 
-<CentersDataTable centersData={() => getCenters('design-centers', 'tr')} client:load />
+<CentersDataTable centerType="design" />
 
 ---
 

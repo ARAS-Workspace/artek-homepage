@@ -8,7 +8,6 @@ import { SectoralDistributionTab2 } from './components/SectoralDistributionTab2'
 import { RegionalDistributionTab1 } from './components/RegionalDistributionTab1';
 import { RegionalDistributionTab2 } from './components/RegionalDistributionTab2';
 
-import { getCenterStatistics, getCenters } from "../_shared/utils/statisticsDataFetcher";
 
 # Design Centers Statistics
 
@@ -35,7 +34,7 @@ For detailed information, please visit <a href="https://agtm.sanayi.gov.tr/Tasar
 
 # Key Statistics
 
-<CenterStatistics centerType="design" centerStatisticsData={() => getCenterStatistics('design-centers')} client:load />
+<CenterStatistics centerType="design" />
 
 ---
 
@@ -71,7 +70,7 @@ For detailed information, please visit <a href="https://agtm.sanayi.gov.tr/Tasar
 
 ## List of Design Centers
 
-<CentersDataTable centersData={() => getCenters('design-centers', 'en')} client:load />
+<CentersDataTable centerType="design" />
 
 ---
 

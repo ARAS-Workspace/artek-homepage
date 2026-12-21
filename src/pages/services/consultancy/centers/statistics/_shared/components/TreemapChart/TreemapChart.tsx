@@ -26,7 +26,7 @@
  */
 
 // React
-import React, { lazy, Suspense, useEffect, useState } from 'react';
+import React, { useMemo } from 'react';
 
 // Types
 import type { TreemapChartOptions } from '@carbon/charts';
@@ -38,6 +38,7 @@ import { TreemapChart as CarbonTreemapChart } from '@carbon/charts-react';
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
+import { groupColors, sectorTree, type CenterType } from '../../data';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -52,58 +53,19 @@ import './TreemapChart.scss';
 const lang = { en, tr };
 
 interface TreemapChartProps {
-  // Support both sync data (array) and async data (function returning promise)
-  data: any[] | (() => Promise<any[]>);
-  options?: Partial<TreemapChartOptions>;
+  centerType: CenterType;
   height?: string;
 }
 
-const TreemapChart: React.FC<TreemapChartProps> = ({
-  data: dataProp,
-  options = {},
-  height = '600px',
-}) => {
+/** The sectors of the centres, in their groups. Drawn in the browser only. */
+const TreemapChart: React.FC<TreemapChartProps> = ({ centerType, height = '600px' }) => {
   const isClient = useIsClient();
   const { theme: currentTheme } = useTheme();
   const { locale } = useLocale();
   const t = lang[locale];
-
-  // State for chart data and loading
-  const [chartData, setChartData] = useState<any[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-
-  // Handle async data fetching
-  useEffect(() => {
-    if (typeof dataProp === 'function') {
-      // Async data - call the function to get promise
-      setIsLoading(true);
-      dataProp()
-        .then((result) => {
-          setChartData(result);
-          setIsLoading(false);
-        })
-        .catch(() => {
-          setChartData([]);
-          setIsLoading(false);
-        });
-    } else {
-      // Sync data - use directly
-      setChartData(dataProp);
-      setIsLoading(false);
-    }
-  }, [dataProp]);
+  const chartData = useMemo(() => sectorTree(centerType, locale), [centerType, locale]);
 
   if (!isClient) {
-    return <ChartLoader height={height} />;
-  }
-
-  // Loading state
-  if (isLoading) {
-    return <ChartLoader height={height} />;
-  }
-
-  // Show loader if data is empty or invalid (graceful degradation)
-  if (!chartData || chartData.length === 0) {
     return <ChartLoader height={height} />;
   }
 
@@ -161,29 +123,12 @@ const TreemapChart: React.FC<TreemapChartProps> = ({
         });
       },
     },
-    ...options,
+    color: {
+      scale: groupColors(locale),
+    },
   };
 
   return <CarbonTreemapChart data={chartData} options={chartOptions} />;
 };
 
-// Lazy-loaded version with built-in Suspense boundary and ChartLoader
-const LazyTreemapChartComponent = lazy(() => Promise.resolve({ default: TreemapChart }));
-
-const LazyTreemapChart: React.FC<TreemapChartProps> = (props) => (
-  <Suspense fallback={<ChartLoader height={props.height || '600px'} />}>
-    <LazyTreemapChartComponent {...props} />
-  </Suspense>
-);
-
-// Composition pattern: Attach Lazy as a property
-interface TreemapChartComponent extends React.FC<TreemapChartProps> {
-  Lazy: React.FC<TreemapChartProps>;
-}
-
-// Use Object.assign to properly extend the component
-const TreemapChartWithLazy = Object.assign(TreemapChart, {
-  Lazy: LazyTreemapChart,
-}) as TreemapChartComponent;
-
-export default TreemapChartWithLazy;
+export default TreemapChart;

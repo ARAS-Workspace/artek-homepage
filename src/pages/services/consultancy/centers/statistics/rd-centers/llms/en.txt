@@ -32,7 +32,21 @@ For detailed information, please visit [here](http://agtm.sanayi.gov.tr).
 
 ## Key Statistics
 
-> [CenterStatistics] Interactive dashboard of headline figures (total centres and personnel, education levels, completed/ongoing projects, patents, foreign partnerships). Raw data: https://www.artek.tc/data/center-statistics/rd-centers/center_statistics.json
+The figures are as of 2026-11-30.
+
+| Figure | Count |
+|---|---|
+| Number of Active R&D Centers | 1368 |
+| Total Personnel (Including support staff) | 94594 |
+| Personnel Distribution by Education Level: Bachelor's Degree | 58095 |
+| Personnel Distribution by Education Level: Master's Degree | 18623 |
+| Personnel Distribution by Education Level: Doctorate and Above | 2118 |
+| Completed Projects | 80476 |
+| Ongoing Projects | 16457 |
+| Total Patents | 48747 |
+| Registered Patents | 17529 |
+| In Application | 31217 |
+| Foreign/Foreign Partnership R&D Centers | 236 |
 
 ---
 
@@ -40,13 +54,73 @@ For detailed information, please visit [here](http://agtm.sanayi.gov.tr).
 
 **Tab: Graphical View**
 
-> [SectoralDistribution] Interactive treemap chart of the centres' sectoral distribution. Raw data: https://www.artek.tc/data/center-statistics/rd-centers/sectoral_distribution_data.en.json
+> [SectoralDistribution] Treemap of the sectors in their groups. The counts of the sectors are in the table of the next tab.
+
+| Sector group | Centres | Sectors |
+|---|---|---|
+| Technology and Software | 289 | Software, Computer and Communication Technologies, Electronics |
+| Automotive and Supplier Industry | 164 | Automotive Supplier Industry, Automotive, Automotive Design and Engineering |
+| Machinery and Manufacturing Industry | 222 | Machinery and Equipment Manufacturing, Manufacturing Industry, HVAC |
+| Chemistry and Healthcare Sector | 167 | Chemistry, Pharmaceuticals, Healthcare, Cosmetics and Cleaning Products, Medical |
+| Consumer and Food Industry | 195 | Textile, Food Industry, Durable Consumer Goods, Furniture, Packaging, Paper and Paper Products |
+| Defense and Security | 76 | Defense Industry, Aviation, Weapons and Ammunition Manufacturing |
+| Energy and Infrastructure | 66 | Energy, Engineering/Architecture Activities, Cement and Cement Products, Construction |
+| Metal and Materials | 76 | Ferrous and Non-Ferrous Metals, Rubber-Plastic-Rubber, Ceramic and Refractory, Foundry, Glass and Glass Products |
+| Finance and Communication | 37 | Banking and Finance, Telecommunication, Media and Communication |
+| Other Sectors | 76 | Agriculture, Transportation and Logistics, Maritime, Retail, Oil and Petroleum Products, Mining, Forest Products, Livestock, Leather and Leather Products, Recycling, Liquefied Petroleum Gas |
 
 ---
 
 **Tab: Table View**
 
-> [SectoralDistribution] Interactive table of the centres' sectoral distribution. Raw data: https://www.artek.tc/data/center-statistics/rd-centers/sectoral_distribution_data.en.json
+| Sector | Number of R&D Centers |
+|---|---|
+| Machinery and Equipment Manufacturing | 161 |
+| Automotive Supplier Industry | 134 |
+| Software | 128 |
+| Computer and Communication Technologies | 85 |
+| Chemistry | 80 |
+| Textile | 77 |
+| Electronics | 76 |
+| Food Industry | 67 |
+| Defense Industry | 65 |
+| Manufacturing Industry | 44 |
+| Energy | 41 |
+| Pharmaceuticals | 40 |
+| Agriculture | 29 |
+| Ferrous and Non-Ferrous Metals | 28 |
+| Healthcare | 27 |
+| Automotive | 25 |
+| Durable Consumer Goods | 21 |
+| Rubber-Plastic-Rubber | 21 |
+| Banking and Finance | 18 |
+| HVAC | 17 |
+| Transportation and Logistics | 16 |
+| Ceramic and Refractory | 15 |
+| Telecommunication | 15 |
+| Furniture | 13 |
+| Packaging | 10 |
+| Foundry | 10 |
+| Cosmetics and Cleaning Products | 10 |
+| Medical | 10 |
+| Aviation | 9 |
+| Engineering/Architecture Activities | 9 |
+| Cement and Cement Products | 8 |
+| Construction | 8 |
+| Maritime | 7 |
+| Paper and Paper Products | 7 |
+| Retail | 6 |
+| Oil and Petroleum Products | 6 |
+| Automotive Design and Engineering | 5 |
+| Mining | 4 |
+| Media and Communication | 4 |
+| Forest Products | 3 |
+| Glass and Glass Products | 2 |
+| Livestock | 2 |
+| Weapons and Ammunition Manufacturing | 2 |
+| Leather and Leather Products | 1 |
+| Recycling | 1 |
+| Liquefied Petroleum Gas | 1 |
 
 ---
 
@@ -54,19 +128,1446 @@ For detailed information, please visit [here](http://agtm.sanayi.gov.tr).
 
 **Tab: Graphical View**
 
-> [RegionalDistribution] Interactive choropleth map of the centres' distribution by province. Raw data: https://www.artek.tc/data/center-statistics/rd-centers/regional_distribution_raw_data.json
+> [RegionalDistribution] Map of the centres by province. The counts of the provinces are in the table of the next tab.
 
 ---
 
 **Tab: Table View**
 
-> [RegionalDistribution] Interactive table of the centres' distribution by province. Raw data: https://www.artek.tc/data/center-statistics/rd-centers/regional_distribution_raw_data.json
+| City | Number of R&D Centers |
+|---|---|
+| İstanbul | 425 |
+| Ankara | 169 |
+| Kocaeli | 140 |
+| Bursa | 133 |
+| İzmir | 103 |
+| Tekirdağ | 54 |
+| Manisa | 34 |
+| Konya | 27 |
+| Sakarya | 25 |
+| Antalya | 21 |
+| Eskişehir | 19 |
+| Balıkesir | 18 |
+| Denizli | 17 |
+| Adana | 15 |
+| Kahramanmaraş | 14 |
+| Kayseri | 12 |
+| Aydın | 11 |
+| Düzce | 11 |
+| Gaziantep | 11 |
+| Kütahya | 10 |
+| Mersin | 10 |
+| Samsun | 9 |
+| Kırklareli | 6 |
+| Bilecik | 5 |
+| Niğde | 5 |
+| Uşak | 5 |
+| Bolu | 4 |
+| Malatya | 4 |
+| Sivas | 4 |
+| Yalova | 4 |
+| Zonguldak | 4 |
+| Diyarbakır | 3 |
+| Hatay | 3 |
+| Aksaray | 2 |
+| Batman | 2 |
+| Çanakkale | 2 |
+| Elazığ | 2 |
+| Isparta | 2 |
+| Karaman | 2 |
+| Ordu | 2 |
+| Osmaniye | 2 |
+| Trabzon | 2 |
+| Adıyaman | 1 |
+| Afyonkarahisar | 1 |
+| Amasya | 1 |
+| Burdur | 1 |
+| Çankırı | 1 |
+| Çorum | 1 |
+| Erzincan | 1 |
+| Giresun | 1 |
+| Karabük | 1 |
+| Kastamonu | 1 |
+| Kırşehir | 1 |
+| Muğla | 1 |
+| Nevşehir | 1 |
+| Şanlıurfa | 1 |
+| Yozgat | 1 |
 
 ---
 
 ## List of R\&D Centers
 
-> [CentersDataTable] Interactive searchable table listing every centre (name, city, sector). Raw data: https://www.artek.tc/data/center-statistics/rd-centers/centers.json. English sector names: https://www.artek.tc/data/center-statistics/rd-centers/sector_names_map.json.
+| Company Name | City | Sector |
+|---|---|---|
+| 2m Kablo Sanayi ve Ticaret A.Ş. | Tekirdağ | Electronics |
+| 2N Medya Anonim Şirketi | İstanbul | Media and Communication |
+| 3-S Mühendislik Müşavirlik San. ve Tic. A.Ş. | Düzce | Chemistry |
+| 3BFAB Teknoloji Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| 3E Elektro Optik Sistemler Sanayi ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| 3EN Savunma ve Havacılık Sistemleri A.Ş. | Ankara | Defense Industry |
+| A-plas Genel Otomotiv Mamülleri San. ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Abalıoğlu Lezita Gıda Sanayi A.Ş. | İzmir | Food Industry |
+| Abalıoğlu Yağ Sanayi ve Ticaret A.Ş. | İzmir | Food Industry |
+| Abc Deterjan San. ve Tic. A.Ş. | Osmaniye | Cosmetics and Cleaning Products |
+| Abdi İbrahim İlaç Sanayi ve Ticaret A.Ş. (Abdibio Şubesi) | İstanbul | Pharmaceuticals |
+| Abdi İbrahim İlaç Sanayi ve Ticaret A.Ş. (Esenyurt Şubesi) | İstanbul | Pharmaceuticals |
+| Abdulkadir Özcan Otomotiv Lastik Sanayi Ve Ticaret Anonim Şirketi | Çankırı | Automotive Supplier Industry |
+| Achitex Minerva Kimya Ltd. Şti. | İstanbul | Chemistry |
+| Acıbadem Teknoloji Anonim Şirketi | İstanbul | Software |
+| ACV Süspansiyon Sistemleri Anonim Şirketi | Konya | Automotive Supplier Industry |
+| Adel Kalemcilik Ticaret Ve Sanayi Anonim Şirketi | Kocaeli | Chemistry |
+| Adesso Turkey Bilgi Teknolojileri Ltd. Şti. | İstanbul | Computer and Communication Technologies |
+| Adm Elektrik Dağıtım Anonim Şirketi | Denizli | Energy |
+| Adresgezgini Yazılım Tasarım Bilişim İletişim ve Reklam Hizmetleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Computer and Communication Technologies |
+| Aep Anadolu Etap Penkon Gıda ve Tarım Ürünleri San. ve Tic. A.Ş. | Balıkesir | Agriculture |
+| AGM Teknoloji Yatırım Sanayi Ticaret A.Ş. | İstanbul | Telecommunication |
+| AGRA Fintech Yazılım Çözümleri A.Ş. | İstanbul | Software |
+| Agrobest Grup Tarım İlaçları Tohumculuk İmalat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Manisa | Chemistry |
+| Agromar Marmara Tarım Ürünleri San. ve Tic. A.Ş. | Bursa | Agriculture |
+| Ağaoğlu Tekstil San. ve Tic. A.Ş. | Uşak | Textile |
+| Ağteks Örme Ve Tekstil Endüstrileri Sanayi Ve Ticaret Limited Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Ak Doruk Makine İnşaat Nakliye San. Ve Tic. A. Ş. | Bursa | Automotive Supplier Industry |
+| Ak Gıda San. Tic. A.Ş. | Sakarya | Food Industry |
+| Ak-Pres Metal Yedek Parça Makine Sanayi ve Ticaret Anonim Şirketi | Sakarya | Automotive Supplier Industry |
+| Aka Otomotiv Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Akademi Çevre Entegre Atık Yönetimi Endüstri Anonim Şirketi | İstanbul | Recycling |
+| Akafor Membran Sistemleri Sanayi Ve Ticaret Limited Şirketi | Düzce | Food Industry |
+| Akana Mühendislik ve Ticaret A.Ş. | Ankara | Defense Industry |
+| Akbaşlar Tekstil Enerji San. ve Tic. A.Ş. | Bursa | Textile |
+| Akcoat İleri Kimyasal Kaplama Malzemeleri San. ve Tic. A.Ş. | Sakarya | Chemistry |
+| Akdaş Döküm San. Ve Tic. A.Ş. | Ankara | Foundry |
+| Akdaş Silah Anonim Şirketi | Konya | Manufacturing Industry |
+| Akdeniz Chemson Kimya San. Ve Tic. A.Ş. | İzmir | Chemistry |
+| Akedaş Elektrik Dağıtım Anonim Şirketi | Kahramanmaraş | Energy |
+| Akgün Bilgisayar Program Ve Hizmetleri Sanayi Ticaret Anonim Şirketi | Ankara | Software |
+| Akım Metal Sanayi Ve Ticaret A.Ş. | İstanbul | Manufacturing Industry |
+| Akın Yazılım Bilgisayar İthalat İhracat Sanayi ve Ticaret Limited Şirketi | Konya | Machinery and Equipment Manufacturing |
+| Akkim Kimya Sanayi ve Ticaret A.Ş. | Yalova | Chemistry |
+| Akkim Yapı Kimyasalları San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| Akko Makina Sanayi ve Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
+| Akpa Kimya Ambalaj San. ve Tic. A.Ş. | Tekirdağ | Chemistry |
+| Aksa Akrilik Kimya San. A.Ş. | Yalova | Textile |
+| Aksa İleri Kompozit Teknolojileri ve Havacılık Sanayi Anonim Şirketi Malıköy OSB 2 Şubesi | Ankara | Manufacturing Industry |
+| Aksa Jeneratör San. A.Ş. | Tekirdağ | Energy |
+| Aksuvital Doğal Ürünler Gıda San. Ve Tic. A.Ş. | İstanbul | Food Industry |
+| Aktaş Hava Süspansiyon Sistemleri Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Akyapak Uluslararası Dış Tic. Makina San. ve Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Akzo Nobel Server Boya Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Chemistry |
+| Akzonobel Kemipol A.Ş. | İzmir | Chemistry |
+| Al-kor Makine Kalıp Sanayi Ve Ticaret A.Ş. | İstanbul | Automotive Supplier Industry |
+| Alapala Makina Gıda San. ve Tic. A.Ş. | Çorum | Machinery and Equipment Manufacturing |
+| Alarko Carrier Sanayi ve Ticaret A.Ş. | Kocaeli | HVAC |
+| Alcatel Lucent Teletaş Telekomünikasyon Anonim Şirketi | İstanbul | Telecommunication |
+| Alfa Kimya Anonim Şirketi | İstanbul | Chemistry |
+| Alfa Tohum Tarım Gıda İnşaat Hayvancılık Pazarlama San. ve Tic. Ltd. Şti. | Balıkesir | Agriculture |
+| Alışan Lojistik A.Ş. | İstanbul | Transportation and Logistics |
+| Ali Raif İlaç Sanayi A.Ş. | İstanbul | Pharmaceuticals |
+| Alkın Kompresör San. ve Tic. Ltd. Şti. | İzmir | Machinery and Equipment Manufacturing |
+| All Alçı San. ve Tic. A.Ş. | Batman | Chemistry |
+| Almaxtex Tekstil Sanayi ve Ticaret A.Ş. | Bursa | Textile |
+| AloTech İletişim Teknolojileri Ticaret A.Ş. | İstanbul | Software |
+| Alp Havacılık Sanayi ve Ticaret A.Ş. | Eskişehir | Aviation |
+| Alpler Ziraat Aletleri San. ve Tic. A.Ş. | Aydın | Machinery and Equipment Manufacturing |
+| Alpplas Endüstriyel Yatırımlar A.Ş. | İstanbul | Electronics |
+| Altan Hidrolik Mühendislik San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Altay Yazılım Savunma Endüstriyel Sanayi ve Ticaret A.Ş. | Ankara | Software |
+| Alterna Gıda Sanayi Pazarlama Ve Ticaret A.Ş. | İstanbul | Food Industry |
+| Altınay Robot Teknolojileri San.ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Altıparmak Gıda San. ve Tic. A.Ş. | İstanbul | Food Industry |
+| Altium International Laboratuvar Cihazları A.Ş. | İstanbul | Chemistry |
+| Amadeus Bilgi Teknolojisi Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Anadolu Ajansı Türk A.Ş. | Ankara | Media and Communication |
+| Anadolu Anonim Türk Sigorta Şirketi | İstanbul | Banking and Finance |
+| Anadolu Etap Penkon Gıda ve İçecek Ürünleri Sanayi ve Ticaret Anonim Şirketi | Mersin | Food Industry |
+| Anadolu Isuzu Otomotiv Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive |
+| Analythinx Bilişim Hizmetleri Ticaret Anonim Şirketi | İstanbul | Software |
+| Anamas Tarım Üretim Pazarlama San. Tic. Ltd. Şti. | Antalya | Agriculture |
+| Anatolia Tanı Ve Biyoteknoloji Ürünleri Araştırma Geliştirme Sanayi Ve Ticaret A.Ş. | İstanbul | Healthcare |
+| Andromeda Tv Dijital Platform İşletmeciliği A.Ş. | İstanbul | Media and Communication |
+| Angst Pfister Gelişmiş Teknik Çözümler A.Ş. | Bursa | Automotive Supplier Industry |
+| Ankara Seramik Porselen Sanayi ve Ticaret A.Ş. | Ankara | Ceramic and Refractory |
+| Ankutsan Ambalaj ve Kağıt Sanayi Ticaret Anonim Şirketi Adana Şubesi | Adana | Paper and Paper Products |
+| Anlaş Anadolu Lastik Sanayi ve Ticaret Anonim Şirketi | Düzce | Rubber-Plastic-Rubber |
+| Antalya Tarım Üretim Danışmanlık ve Pazarlama A.Ş. | Antalya | Agriculture |
+| Apsiyon Bilişim Sistemleri Sanayi ve Ticaret A.Ş. | İstanbul | Software |
+| Arabam Com İnternet ve Bilgi Hizmetleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Archem Sağlık Sanayi ve Ticaret A.Ş. | İstanbul | Healthcare |
+| Arçelik A.Ş. (Dijital Dönüşüm, Büyük Veri Ve Yapay Zeka) | İstanbul | Durable Consumer Goods |
+| Arçelik A.Ş. (ODTÜ Teknokent) | Ankara | Durable Consumer Goods |
+| Arçelik A.Ş. Ar-Ge Direktörlüğü | İstanbul | Durable Consumer Goods |
+| Arçelik A.Ş. Bulaşık Makinası İşletmesi | Ankara | Durable Consumer Goods |
+| Arçelik A.Ş. Buzdolabı Ve Kompresör İşletmesi | Eskişehir | Durable Consumer Goods |
+| Arçelik A.Ş. Elektronik İşletmesi | Tekirdağ | Electronics |
+| Arçelik A.Ş. Kurutma Makinası İşletmesi | Tekirdağ | Durable Consumer Goods |
+| Arçelik A.Ş. Küçük Ev Aletleri İşletmesi | İstanbul | Durable Consumer Goods |
+| Arçelik A.Ş. Manisa İşletmesi | Manisa | Durable Consumer Goods |
+| Arçelik A.Ş. Pişirici Cihazlar İşletmesi | Bolu | Durable Consumer Goods |
+| Arçelik A.Ş. Üretim Teknolojileri | İstanbul | Durable Consumer Goods |
+| Arçelik-LG Klima Sanayi ve Ticaret A.Ş. | Kocaeli | HVAC |
+| ARD Grup Bilişim Teknolojileri A.Ş. | Ankara | Software |
+| Arena Bilgisayar Sanayi ve Ticaret Anonim Şirketi | İstanbul | Software |
+| Arıkan Kriko Ve Makina Sanayi Ticaret Anonim Şirketi | Eskişehir | Automotive Supplier Industry |
+| Arion İlaç Sanayi ve Ticaret A.Ş. | İstanbul | Pharmaceuticals |
+| Ark Pres Emniyet Kemeri San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Armut Teknoloji A.Ş. | İstanbul | Software |
+| Aromsa Besin Aroma ve Katkı Maddeleri Sanayi ve Ticaret A.Ş. | Kocaeli | Food Industry |
+| Arsan Kauçuk Plastik Makina A.Ş. | Sakarya | Rubber-Plastic-Rubber |
+| Arvato Lojistik A.Ş. | İstanbul | Transportation and Logistics |
+| Asaş Alüminyum San. ve Tic. A.Ş. | Sakarya | Ferrous and Non-Ferrous Metals |
+| Asaş Filtre Sanayi ve Ticaret A.Ş. | Hatay | Automotive Supplier Industry |
+| Asee Bilişim Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Aselsan A.Ş. - Aviyonik ve Güdüm Sistemleri Sektör Başkanlığı (AGS) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Haberleşme ve Bilgi Teknolojileri Sektör Başkanlığı -(HBT-Satgeb) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Haberleşme ve Bilgi Teknolojileri Sektör Başkanlığı (HBT - Macunköy) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Haberleşme ve Bilgi Teknolojileri Sektör Başkanlığı (HBT-Titanyum) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Mikroelektronik ve Elektro-Optik Sistemler Sektör Başkanlığı (MEOS) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Radar ve Elektronik Harp Sistemleri Sektör Başkanlığı (REHİS) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Savunma Sistem Teknolojileri Sektör Başkanlığı (SST-Ankara) | Ankara | Defense Industry |
+| Aselsan A.Ş. - Savunma Sistem Teknolojileri Sektör Başkanlığı (SST-İstanbul) | İstanbul | Defense Industry |
+| Aselsan A.Ş. Ulaşım, Güvenlik, Enerji, Otomasyon ve Sağlık Sistemleri Sektör Başkanlığı (UGES-İstanbul) | İstanbul | Defense Industry |
+| Aselsan A.Ş.- Ulaşım, Güvenlik, Enerji, Otomasyon ve Sağlık Sistemleri Sektör Başkanlığı (UGES-Ankara) | Ankara | Defense Industry |
+| Aselsan A.Ş.(Bilişim Şubesi) | Ankara | Defense Industry |
+| Aselsan Konya Silah Sistemleri Anonim Şirketi | Konya | Defense Industry |
+| Aselsan Sivas Hassas Optik Sanayi ve Ticaret A.Ş. | Sivas | Defense Industry |
+| Aselsannet Elektronik Ve Haberleşme Sistemleri Sanayi Ticaret İnşaat Ve Taahhüt Limited Şirketi | Ankara | Defense Industry |
+| Asis Otomasyon ve Akaryakıt Sistemleri A.Ş. | İstanbul | Electronics |
+| ASKO Sınai ve Teknoloji Üretim Sanayi Ticaret Anonim Şirketi (Başak Traktör Şubesi) | Sakarya | Machinery and Equipment Manufacturing |
+| ASKO Sınai ve Teknoloji Üretim Sanayi Ticaret Anonim Şirketi (Gaziantep Şubesi) | Gaziantep | Machinery and Equipment Manufacturing |
+| Aslı Tekstil Giyim Sanayi Ticaret A.Ş. Ar-Ge Merkezi | Denizli | Textile |
+| Asos Proses Makina Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Machinery and Equipment Manufacturing |
+| Aspilsan Enerji Sanayi ve Tic. A.Ş. | Ankara | Defense Industry |
+| Assan Alüminyum Sanayi Ve Ticaret A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Assan Group Makine Savunma Sanayi A.Ş. | Ankara | Defense Industry |
+| Assan Hanıl Oto San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Astor Enerji A.Ş. | Ankara | Energy |
+| Atabay Kimya Sanayi ve Ticaret Anonim Şirketi (Gebze Şubesi) | Kocaeli | Pharmaceuticals |
+| Atabay Kimya Sanayi Ve Ticaret Anonim Şirketi (İstanbul Şubesi) | İstanbul | Pharmaceuticals |
+| Atel Teknoloji ve Savunma Sanayi A.Ş. | Ankara | Defense Industry |
+| Ateş Çelik İnşaat Taahhüt Proje Mühendislik Sanayi ve Ticaret Anonim Şirketi | İzmir | Energy |
+| Atez Yazılım Teknolojileri Anonim Şirketi | İstanbul | Software |
+| Atha Makina A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Atmaca Elektronik San. ve Tic. A.Ş. | İstanbul | Electronics |
+| ATP Yazılım ve Teknoloji A.Ş. | İstanbul | Software |
+| Avl Araştırma Ve Mühendislik San. Tic. Ltd. Şti. (İstanbul Şubesi) | İstanbul | Automotive Design and Engineering |
+| Avl Araştırma Ve Mühendislik Sanayi Ve Ticaret Limited Şirketi (Sancaktepe Şubesi) | İstanbul | Automotive Design and Engineering |
+| Aybey Elektronik Sanayi Ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Ayd Otomotiv Endüstri San. ve Tic. A.Ş. | Konya | Automotive Supplier Industry |
+| Aydın Endüstri San. Tic. A.Ş. | Sakarya | Furniture |
+| Aydın Mensucat Döşemelik Kumaş Sanayi ve Ticaret A.Ş. (İstanbul Şubesi) | İstanbul | Textile |
+| Aydın Mensucat Döşemelik Kumaş Sanayi ve Ticaret Anonim Şirketi (Kayseri Şubesi) | Kayseri | Textile |
+| Aydın Mensucat Döşemelik Kumaş Sanayi ve Ticaret Anonim Şirketi (Sakarya Şube) | Sakarya | Textile |
+| Aydın Yazılım ve Elektronik Sanayi A.Ş. | Ankara | Defense Industry |
+| Aygaz A.Ş. | Kocaeli | Liquefied Petroleum Gas |
+| Aygün Cerrahi Aletler Sanayi ve Ticaret Anonim Şirketi | Samsun | Medical |
+| Aymas Makina San. Ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Ayşenur Ve Turan Gıda Kontrol Laboratuvarı A.Ş. | İstanbul | Food Industry |
+| B-plas Bursa Plastik, Metal, İnşaat, Enerji, Madencilik, Jeotermal, Turizm, Sivil Havacılık ve Tarım Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Bahçıvan Gıda Sanayi ve Ticaret A.Ş. | Kırklareli | Food Industry |
+| Bak Ambalaj San. Tic. A.Ş. | İzmir | Packaging |
+| Balıkesir Elektromekanik Sanayi Tesisleri A.Ş. | Balıkesir | Energy |
+| Balıkesir Yem Sanayi Ve Ticaret A.Ş. | Balıkesir | Livestock |
+| Bankalararası Kart Merkezi A.Ş. | İstanbul | Banking and Finance |
+| Bant Boru Sanayi Ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Barida Makina San. Tic. Ltd. Şti. | Bursa | Machinery and Equipment Manufacturing |
+| Barikat İnternet Güvenliği Bilişim Ticaret Anonim Şirketi (Ankara) | Ankara | Computer and Communication Technologies |
+| Barikat İnternet Güvenliği Bilişim Ticaret Anonim Şirketi (İstanbul) | İstanbul | Computer and Communication Technologies |
+| Barkom Grup Sondaj Makine ve Ekipmanları San. Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Barmak Barutçuoğlu Gıda Makinaları San. Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Barsan Global Lojistik A.Ş. | İstanbul | Transportation and Logistics |
+| Barutçu Tekstil San. ve Tic. A.Ş. | Bursa | Textile |
+| Base Studio Arge ve Teknoloji San. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Bastak Teknoloji Sistemleri A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Başarıarge Enerji Teknolojileri Elektrik Elektronik Yazılım Makina Sanayi ve Taahhüt Ticaret A.Ş. | Ankara | Energy |
+| Başarsoft Bilgi Teknolojileri A.Ş. (Ankara Şubesi) | Ankara | Software |
+| Başarsoft Bilgi Teknolojileri A.Ş. (İstanbul Şubesi) | İstanbul | Software |
+| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(I) | Bolu | Rubber-Plastic-Rubber |
+| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(II) | Bolu | Rubber-Plastic-Rubber |
+| Baştaş-Başkent Çimento Sanayi ve Ticaret Anonim Şirketi | Ankara | Cement and Cement Products |
+| Batek Makina Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | Machinery and Equipment Manufacturing |
+| Batıçim Çimento Sanayi Anonim Şirketi | İzmir | Cement and Cement Products |
+| Baykal Makine Sanayi Ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Baykan Denim Konfeksiyon Anonim Şirketi | Malatya | Textile |
+| Baykar Makina Sanayi ve Ticaret A.Ş. | İstanbul | Defense Industry |
+| Baykon Endüstriyel Kontrol Sistemleri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Baylan Ölçü Aletleri Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Bayramoğlu Endüstriyel Çelik Anonim Şirketi | Bursa | Manufacturing Industry |
+| Bekamak Makina Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Belgin Madeni Yağlar Tic. ve San. A.Ş. | Kocaeli | Chemistry |
+| Bellona Mobilya Sanayi ve Ticaret A.Ş. | Kayseri | Furniture |
+| Bentaş Bentonit Madencilik Sanayi ve Ticaret Anonim Şirketi | Ordu | Manufacturing Industry |
+| Berdan Cıvata Enerji İmalat Savunma Sanayi ve Laboratuar Hizmetleri Ticaret Anonim Şirketi | Mersin | Machinery and Equipment Manufacturing |
+| Bericap Kapak Sanayi Anonim Şirketi | Kocaeli | Packaging |
+| Berko İlaç ve Kimya Sanayi A.Ş. | İstanbul | Pharmaceuticals |
+| Berteks Tekstil Sanayi ve Ticaret A.Ş. | Bursa | Textile |
+| Besler Gıda ve Kimya Sanayii ve Tic. A.Ş. (Bursa) | Bursa | Food Industry |
+| Besler Gıda ve Kimya Sanayii ve Tic. A.Ş. (Kurtköy-İstanbul) | İstanbul | Food Industry |
+| Besmak Laboratuvar ve İnşaat Test Makinaları San. ve Tic. Ltd. Şti. | Ankara | Machinery and Equipment Manufacturing |
+| Bestaş Elektronik Optik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Beta Enerji ve Teknoloji Anonim Şirketi | Adana | Energy |
+| Beta Gıda Sanayi ve Ticaret A.Ş. | Adana | Food Industry |
+| Betek Boya Ve Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Beyaz Kağıt ve Hijyenik Ürünler Tem. İnş. San. Tic. A.Ş. | Adana | Cosmetics and Cleaning Products |
+| Beyçelik Gestamp Şasi Otomotiv Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Bıçakcılar Tıbbi Cihazlar Sanayi ve Ticaret A.Ş. (Çamlıca Şubesi) | İstanbul | Medical |
+| Bıçakcılar Tıbbi Cihazlar Sanayi ve Ticaret A.Ş. (Esenyurt Şubesi) | İstanbul | Healthcare |
+| Bias Mühendislik Limited Şirketi (İstanbul Şubesi) | İstanbul | Software |
+| Bias Mühendislik Ltd. Şti. (Gebze Şubesi) | Kocaeli | Machinery and Equipment Manufacturing |
+| Biges Güvenli Hayat Teknolojileri Elektronik Anonim Şirketi | İstanbul | Software |
+| Bilim İlaç Sanayi ve Ticaret A.Ş. | Kocaeli | Pharmaceuticals |
+| Bilmed Bilgisayar ve Yazılım A.Ş. | İstanbul | Software |
+| Bimed Teknik Aletler Sanayi ve Ticaret A.Ş. | İstanbul | Manufacturing Industry |
+| Biofarma İlaç Sanayi ve Ticaret A.Ş. | İstanbul | Pharmaceuticals |
+| Biosys Bİyomedikal Mühendislik San. ve Tic. A.Ş. | Batman | Healthcare |
+| Birikim Pilleri Batarya Teknolojileri A.Ş. | İstanbul | Energy |
+| Birinci Otomotiv San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Bis Çözüm Bilgisayar ve Entegrasyon Hizmetleri Ticaret A.Ş. | İstanbul | Software |
+| Bitaksi Mobil Teknoloji A.Ş. | İstanbul | Software |
+| Bma Teknoloji Anonim Şirketi | Kocaeli | Electronics |
+| Bmc Otomotiv Sanayi ve Ticaret A.Ş. | İzmir | Automotive |
+| BMC Power Motor ve Kontrol Teknolojileri Anonim Şirketi | Ankara | Defense Industry |
+| Bolt Bağlantı Elemanları Sanayi Ticaret Anonim Şirketi | Bursa | Ferrous and Non-Ferrous Metals |
+| Bome Trivitron Sanayi Ürünleri Dış Ticaret A.Ş. | Ankara | Healthcare |
+| Bor Şeker Anonim Şirketi | Niğde | Food Industry |
+| Borçelik Çelik Sanayii Ticaret A.Ş. | Bursa | Ferrous and Non-Ferrous Metals |
+| Borsa İstanbul A.Ş. | İstanbul | Computer and Communication Technologies |
+| Borsan Kablo Elektrik Aydınlatma İnşaat Sanayi ve Ticaret A.Ş. | Samsun | Electronics |
+| Borusan Makina ve Güç Sistemleri San. ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Borusan Otomotiv İthalat ve Dağıtım A.Ş. | İstanbul | Computer and Communication Technologies |
+| Bosch Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Bosch Sanayi ve Ticaret Anonim Şirketi (Benzinli ve Hidrojen Sistemler) | Bursa | Automotive Supplier Industry |
+| Bosch Sanayi ve Ticaret Anonim Şirketi (BMG-8TR) | Bursa | Automotive Supplier Industry |
+| Bosch Termoteknik Isıtma ve Klima San. Tic. A.Ş. | Manisa | HVAC |
+| Bossa Ticaret ve Sanayi İşletmeleri T. A.Ş. | Adana | Textile |
+| BOTEK Ar-Ge Kimya A.Ş. | Ankara | Chemistry |
+| Boyner Büyük Mağazacılık A.Ş. | İstanbul | Software |
+| Bozankaya Raylı Sistemler A.Ş. | Ankara | Automotive |
+| Brisa Bridgestone Sabancı Lastik Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Bsh Ev Aletleri Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Durable Consumer Goods |
+| BTC Bilişim Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Btm Bitümlü Tecrit Maddeleri Sanayi ve Ticaret A.Ş. | İzmir | Chemistry |
+| BTS Kurumsal Bilişim Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Butkon Asansör Mühendislik İnşaat Doğalgaz Gıda Sanayi ve Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
+| BVS Bülbüloğlu Vinç San. ve Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| C.E.S İleri Kompozit Ve Savunma Teknolojileri A.Ş. (Ar-Ge-1) | Ankara | Manufacturing Industry |
+| C.E.S. İleri Kompozit ve Savunma Teknolojileri A.Ş. (Ar-Ge-2) | Ankara | Defense Industry |
+| Calculus Market Yazılım Ticaret ve Anonim Şirketi | Ankara | Software |
+| Can Klima Teknik Sanayi ve Ticaret Ltd.Şti. | İstanbul | HVAC |
+| Canovate Elektronik Endüstri Ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Caretta Yazılım Ve Danışmanlık Hizmetleri Limited Şirketi | İstanbul | Software |
+| CarrefourSA Carrefour Sabancı Ticaret Merkezi A.Ş. | İstanbul | Retail |
+| Casper Bilgisayar Sistemleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Cavo Otomotiv Ticaret ve Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Cengiz Makina Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Centurion İlaç San. ve Tic. A.Ş. | Ankara | Pharmaceuticals |
+| Ceva Lojistik Limited Şirketi | İstanbul | Transportation and Logistics |
+| Ceva Tedarik Zinciri Çözümleri ve Teknoloji A.Ş | İstanbul | Transportation and Logistics |
+| Cezeri Yapay Zeka Robotik Teknolojileri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Cimri Bilgi Teknolojileri ve Sistemleri A.Ş. | İstanbul | Software |
+| Cmc İletişim ve Çağrı Merkezi Hizmetleri A.Ş. | İstanbul | Telecommunication |
+| Cms Jant ve Makina San. A.Ş. (II) | İzmir | Automotive Supplier Industry |
+| Cms Jant ve Makine Sanayi A.Ş. (I) | İzmir | Automotive Supplier Industry |
+| Cms Makine San. ve Tic. A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Commencis Teknoloji A.Ş. | Ankara | Software |
+| Continental Confectionery Company Gıda Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Food Industry |
+| COPA Isı Sistemleri San. ve Tic. A.Ş. | Bursa | HVAC |
+| Core Bina Otomasyon Teknolojileri Sanayi ve Ticaret Limited Şirketi | İzmir | Computer and Communication Technologies |
+| Coşkunöz Metal Form Makina Endüstri ve Ticaret Anonim Şirketi-1 | Bursa | Automotive Supplier Industry |
+| Coşkunöz Metal Form Makina Endüstri ve Ticaret Anonim Şirketi-2 | Bursa | Automotive Supplier Industry |
+| Cw Enerji Mühendislik Ticaret Ve Sanayi Anonim Şirketi | Antalya | Energy |
+| CW Solar Cell Enerji Anonim Şirketi | Antalya | Energy |
+| Çağlayan Soğutma Anonim Şirketi | Konya | HVAC |
+| Çalık Denim Tekstil Sanayi Ve Ticaret A.Ş. | Malatya | Textile |
+| Çamsan Ordu Ağaç Sanayi ve Ticaret A.Ş. | Ordu | Furniture |
+| Çanakcılar Seramik Sanayi ve Ticaret A.Ş. | Zonguldak | Ceramic and Refractory |
+| Çelik Halat ve Tel Sanayii A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Çelikform Gestamp Otomotiv A.Ş. | Bursa | Automotive Supplier Industry |
+| Çemtaş Çelik Makina Sanayi ve Ticaret A.Ş. | Bursa | Ferrous and Non-Ferrous Metals |
+| Çetin Civata Sanayi ve Ticaret Anonim Şirketi | İstanbul | Manufacturing Industry |
+| Çilek Mobilya A.Ş. | Bursa | Furniture |
+| Çimsa Çimento Sanayi ve Ticaret A.Ş. | Mersin | Cement and Cement Products |
+| Çizgi Teknoloji Elektronik Tasarım ve Üretim A.Ş. | İstanbul | Computer and Communication Technologies |
+| Çolakoğlu Mühendislik Makina San. Ve Tic. Ltd. Şti. | Trabzon | Machinery and Equipment Manufacturing |
+| Çözüm Makina Sanayi ve Ticaret Ltd. Şti. | İstanbul | Computer and Communication Technologies |
+| Çözümevi Yönetim Danışmanlığı ve Bilgisayar Yazılım Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Çuhadaroğlu Metal Sanayi ve Pazarlama A.Ş. | İstanbul | Ferrous and Non-Ferrous Metals |
+| Çukurova Kimya Endüstrisi A.Ş. | Manisa | Chemistry |
+| Çukurova Makina İmalat ve Ticaret A.Ş. | Mersin | Machinery and Equipment Manufacturing |
+| D Fast Dağıtım Hizmetleri Ve Lojistik Anonim Şirketi | İstanbul | Transportation and Logistics |
+| D Ödeme Elektronik Para ve Ödeme Hizmetleri A.Ş. | İstanbul | Software |
+| D-Market Elektronik Hizmetler ve Tic. A.Ş. (Sancaktepe) | İstanbul | Software |
+| D-Market Elektronik Hizmetler ve Tic. A.Ş. (Şişli) | İstanbul | Software |
+| DAIKIN Isıtma ve Soğutma Sistemleri San. Tic. A.Ş. | Sakarya | HVAC |
+| Daiichi Elektronik San. ve Tic. A.Ş. | Kocaeli | Engineering/Architecture Activities |
+| Dalgakıran Makina Sanayi ve Ticaret A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Danfoss Polimer Sanayi A.Ş. | Tekirdağ | Chemistry |
+| Danone Tikveşli Gıda Ve İçecek San. Ve Tic. A.Ş. | Kırklareli | Food Industry |
+| Datamind Bilişim Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| David Walker Kozmetik Sanayi ve Ticaret Anonim Şirketi | Ankara | Cosmetics and Cleaning Products |
+| Dedem Elektrik Taahhüt Otomasyon Elektronik San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Defacto Perakende Ticaret Anonim Şirketi | İstanbul | Retail |
+| Defne Telekomünikasyon A.Ş. | İstanbul | Telecommunication |
+| Deka Elektronik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Deka Teknoloji Bilişim Hizmetleri ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Dekor Ahşap Ürünleri Sanayii A.Ş. | Kocaeli | Furniture |
+| Deltav Uzay Teknolojileri A.Ş. | İstanbul | Defense Industry |
+| Demir Export A.Ş. | Ankara | Mining |
+| Demircioğlu Şase Endüstriyel Yağ Otomotiv Tekstil Gıda İnşaat San. Ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Demisaş Döküm Emaye Mamulleri Sanayi A.Ş. | Bilecik | Foundry |
+| Demo Plastik Ürünleri San. ve Tic. A.Ş. | Bursa | Rubber-Plastic-Rubber |
+| Demsay Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Dener Makina Sanayi ve Ticaret Anonim Şirketi | Kayseri | Machinery and Equipment Manufacturing |
+| Denge Kimya ve Tekstil San. Tic. A.Ş. | Tekirdağ | Chemistry |
+| Dentaş Kağıt Sanayi A.Ş. | Denizli | Paper and Paper Products |
+| Desi Alarm Ve Güvenlik Sistemleri Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Desird Tasarım Arge Anonim Şirketi | Antalya | Engineering/Architecture Activities |
+| Destek Otomotiv Yan Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Detay Danışmanlık Bilgisayar Hizmetleri Sanayi ve Dış Ticaret Anonim Şirketi | İstanbul | Software |
+| Detay Gıda Sanayi ve Ticaret A.Ş. | İstanbul | Food Industry |
+| Deva Holding A.Ş. | Tekirdağ | Pharmaceuticals |
+| Dfds Denizcilik ve Taşımacılık A.Ş. | İstanbul | Transportation and Logistics |
+| DHL SUPPLY CHAIN LOJİSTİK HİZMETLERİ A.Ş. | İstanbul | Transportation and Logistics |
+| DHL Worldwide Express Taşımacılık ve Ticaret A.Ş. | İstanbul | Computer and Communication Technologies |
+| Dia Pro Tıbbi Ürünler Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Healthcare |
+| Dicle Elektrik Dağıtım A.Ş. (Diyarbakır) | Diyarbakır | Energy |
+| Dicle Elektrik Dağıtım A.Ş. (İstanbul) | İstanbul | Energy |
+| Digitale Bilişim ve Menajerlik Hizmetleri Ticaret Anonim Şirketi | İstanbul | Software |
+| Dikkan Gemi Ve Endüstriyel Vana Sanayi Ticaret Anonim Şirketi | İzmir | Machinery and Equipment Manufacturing |
+| Dimes Gıda San. ve Tic. A.Ş. | İzmir | Food Industry |
+| Dinçer Bilişim Teknoloji ve Eğitim Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Diniz Adient Oto Donanım Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Dip Bilgisayar Yazılım Ticaret Anonim Şirketi | İstanbul | Software |
+| Dirinler Makina Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Ditaş BDY Yedek Parça İmalat ve Teknik A.Ş. | Niğde | Automotive Supplier Industry |
+| Dlt Turizm Ve Ticaret Anonim Şirketi | İstanbul | Software |
+| Dms Dilmenler Makina ve Tekstil San. Tic. A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
+| Dmy Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Dof Robotik Sanayi Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Doğu İklimlendirme San. ve Tic. A.Ş. | İzmir | HVAC |
+| Doğu Pres Otomotiv Ve Teknik Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Doğuş Bilgi İşlem Ve Teknoloji Hizmetleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Doğuş Vana ve Döküm San. Tic. A.Ş. | Manisa | Machinery and Equipment Manufacturing |
+| Dok-San Denizli Dokuma Sanayi ve Ticaret A.Ş. | Denizli | Textile |
+| Doktor Tarsa Tarım Sanayi ve Ticaret A.Ş. | Antalya | Agriculture |
+| Dollvet Biyoteknoloji Anonim Şirketi | Şanlıurfa | Healthcare |
+| Donanım Haber Elektronik Yayıncılık Ltd. Şti. | İstanbul | Media and Communication |
+| Doruk İletişim Ve Otomasyon Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Telecommunication |
+| Döhler Gıda Sanayi A.Ş. (Karaman) | Karaman | Food Industry |
+| Döhler Gıda Sanayi Anonim Şirketi (İstanbul) | İstanbul | Food Industry |
+| Döksan Isıl İşlem ve Ar-Ge Merkezi A.Ş. | Ankara | Manufacturing Industry |
+| Döktaş Dökümcülük Ticaret ve Sanayi A.Ş. (Bursa) | Bursa | Foundry |
+| Döktaş Dökümcülük Ticaret ve Sanayi A.Ş. (Manisa) | Manisa | Foundry |
+| Dönmez Debriyaj Sanayi ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
+| Drc Kauçuk Sanayi Ticaret Anonim Şirketi | Sakarya | Rubber-Plastic-Rubber |
+| Drone Tech Savunma Sanayi ve Ticaret Anonim Şirketi | Giresun | Defense Industry |
+| Dsm Grup Danışmanlık İletişim ve Satış Ticaret A.Ş. (İstanbul) | İstanbul | Computer and Communication Technologies |
+| Dsm Grup Danışmanlık İletişim ve Satış Ticaret A.Ş. (Kocaeli) | Kocaeli | Transportation and Logistics |
+| Durmazlar Makine Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Durukan Şekerleme San. ve Tic. A.Ş. | Ankara | Food Industry |
+| Durum Gıda Sanayi ve Ticaret Anonim Şirketi (Arbella) | Mersin | Food Industry |
+| Dyo Boya Fabrikaları San. ve Tic. A.Ş. (Kocaeli) | Kocaeli | Chemistry |
+| Dyo Boya Fabrikaları Sanayi ve Ticaret A.Ş. (İzmir) | İzmir | Chemistry |
+| E Data Elektronik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| E-berk Makina Metalurji İnşaat Turizm Danışmanlık İthalat İhracat Sanayi Ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| E-Kalite Yazılım Donanım Mühendislik Tasarım Ve İnternet Hizmetleri Sanayi Ticaret Limited Şirketi | Ankara | Computer and Communication Technologies |
+| Eae Elektrik Asansör Endüstrisi İnşaat San. ve Tic. A.Ş. | İstanbul | Electronics |
+| EAE Elektrik Aydınlatma Endüstri Sanayi ve Ticaret A.Ş. | Kocaeli | Electronics |
+| Eae Teknoloji Araştırma Geliştirme Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Ece Boya Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Eczacıbaşı Bilişim Sanayi ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Eczacıbaşı Yapı Gereçleri Sanayi ve Ticaret A.Ş. | Bilecik | Ceramic and Refractory |
+| Eds Elektronik Destek Sanayi Ve Ticaret Limited Şirketi | İstanbul | Electronics |
+| Effe Endüstri Otomasyon A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
+| EFG Elektrik Enerji Anonim Şirketi | Diyarbakır | Energy |
+| Ege Dinamik Mühendislik Elektromekanik Enerji Ve Robot Sistemleri Sanayi Ve Ticaret Anonim Şirketi | İzmir | Defense Industry |
+| Ege Fren Sanayii ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
+| Ege Profil Tic. ve San. A.Ş. | İzmir | Chemistry |
+| Egger Dekor Anonim Şirketi | Kocaeli | Forest Products |
+| Eker Süt Ürünleri Gıda San. Ve Tic. A.Ş. | Bursa | Food Industry |
+| Ekol Lojistik A.Ş. | İstanbul | Transportation and Logistics |
+| Eksagate Elektronik Mühendislik ve Bilgisayar San. Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Eksoy Kimya Sanayi ve Ticaret A.Ş. | Adana | Chemistry |
+| Eksun Gıda Tarım Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Food Industry |
+| Ektam Makine Sanayi ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Elatek Kauçuk Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Elekse Elektronik Para ve Ödeme Kuruluşu Anonim Şirketi | İstanbul | Banking and Finance |
+| Elektra Elektronik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Elektral Elektromekanik San. ve Tic. A.Ş. | İzmir | Defense Industry |
+| Elf Prefabrik Beton Yapı Elemanları İnşaat Sanayi ve Ticaret Anonim Şirketi | Ankara | Manufacturing Industry |
+| ELFATEK TEKNOLOJİ ANONİM ŞİRKETİ | Konya | Electronics |
+| Eliar Elektronik Sanayi A.Ş. | İstanbul | Electronics |
+| Elixir İlaç Araştırma ve Geliştirme A.Ş. | Ankara | Pharmaceuticals |
+| Elk Motor San. ve Tic. A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
+| Elkon Elektrik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Elkon Elevatör Konveyör ve Makina San. ve Tic. A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
+| Elsis Elektronik Sistemler Sanayi A.Ş. | Ankara | Electronics |
+| Elso Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Eltaş Transformatör San. ve Tic. A.Ş. | İzmir | Energy |
+| Elvan Gıda Sanayi Ve Ticaret A.Ş. | İstanbul | Food Industry |
+| Elyaf Tekstil Sanayi ve Ticaret Anonim Şirketi | Bursa | Textile |
+| Emas Makina Sanayi A.Ş. | Manisa | Machinery and Equipment Manufacturing |
+| Emin Evim Tasarruf Finansmanı Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Emirali Tekstil Konfeksiyon Sanayi ve Ticaret Anonim Şirketi | Bursa | Textile |
+| Emko Elektronik Sanayi ve Ticaret A.Ş. | Bursa | Electronics |
+| Emlak Konut Asansör Sistemleri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Construction |
+| Emlakjet İnternet Hizmetleri ve Gayrimenkul Danışmanlık A.Ş. | İstanbul | Software |
+| Empa Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Endoks Enerji A.Ş. | Ankara | Energy |
+| Endüstriyel Elektrik Elektronik San. ve Tic. A.Ş. | Konya | Electronics |
+| Eneko Havalandırma ve Isı Ekonomisi Sist. Tekn. Mak. San. ve Tic. A.Ş. | İzmir | HVAC |
+| Enel Enerji Elektronik Sanayi ve Ticaret A.Ş. | Kütahya | Energy |
+| Enmos Endüstriyel Otomasyon Elektronik İmalat San. Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Entegro Enerji Sistemleri Sanayi ve Ticaret Ltd. Şti | İzmir | Energy |
+| Entes Elektronik Cihazlar İmalat ve Tic. A.Ş. | İstanbul | Electronics |
+| Enuygun Com İnternet Bilgi Hiz. Tek. ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Enza Zaden Tarım Araştırma Geliştirme Taşımacılık ve Ticaret Anonim Şirketi | Antalya | Agriculture |
+| Epsan Plastik Sanayi ve Ticaret A.Ş. | Bursa | Rubber-Plastic-Rubber |
+| Epsilon Elektronik Sanayi ve Tic. A.Ş. | İstanbul | Medical |
+| Er-Bakır Elektrolitik Bakır Mamulleri A.Ş. | Denizli | Foundry |
+| Era Pharma Analitik Çöz. ve İlaç San. Tic. A.Ş. | İstanbul | Pharmaceuticals |
+| Erak Giyim Sanayi ve Ticaret A.Ş. | Tekirdağ | Textile |
+| Eralp Makine Kazan Kimya Ve Ekipmanları Sanayi Ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
+| Erbay Alüminyum İnş. San. ve Tic. A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Erca Group Kimya San. ve Tic. A.Ş. | Tekirdağ | Chemistry |
+| Ereğli Demir Ve Çelik Fabrikaları T. A.Ş. | Zonguldak | Ferrous and Non-Ferrous Metals |
+| Eren Balatacılık Sanayi Ve Ticaret Anonim Şirketi | İzmir | Automotive Supplier Industry |
+| Eren Perakende ve Tekstil A.Ş. (Ar-Ge-1) | Tekirdağ | Textile |
+| Eren Perakende ve Tekstil A.Ş. (Ar-Ge-2) | Tekirdağ | Textile |
+| Eren Transformatör Sanayi ve Ticaret Anonim Şirketi | Ankara | Energy |
+| Erenli Saç Profil Kauçuk ve Plastik A.Ş. | İzmir | Rubber-Plastic-Rubber |
+| Eretim Bilgisayar Hizmetleri ve Danışmanlık Limited Şirketi | İstanbul | Software |
+| Ergin Otomasyon Proses Makina Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Erikoğlu Emaye Bakır Tel San. A.Ş. | Denizli | Ferrous and Non-Ferrous Metals |
+| Erin Motor Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Erişler Gıda Sanayi ve Ticaret A.Ş. | Tekirdağ | Food Industry |
+| ERKA Etkinlik ve Turizm A.Ş- BİZİGO | İstanbul | Software |
+| Erkunt Sanayi Anonim Şirketi | Ankara | Foundry |
+| Erkunt Traktör Sanayii A.Ş. | Ankara | Automotive |
+| Ermaksan Makine Sanayi Ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Ermetal Otomotiv ve Eşya San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Erse Kablo San. Ve Tic. A.Ş. | İstanbul | Electronics |
+| Erstream Yayıncılık A.Ş. | İstanbul | Software |
+| Ertunç Özcan Sağlık Tesisleri Ve Tıbbi Cihazlar İnşaat Sanayi Ticaret A.Ş. | Ankara | Healthcare |
+| Eryiğit Endüstriyel Makina Ve Tıbbi Cihazlar İmalat İthalat İhracat İnşaat Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Esalba Metal Sanayi ve Ticaret A.Ş. | Eskişehir | Manufacturing Industry |
+| Esan Akümülatör ve Malzemeleri San. Tic. A.Ş. | Kocaeli | Energy |
+| Esan Eczacıbaşı Endüstriyel Hammaddeler Sanayi ve Ticaret A.Ş. | İstanbul | Mining |
+| Esit Elektronik Anonim Şirketi | İstanbul | Electronics |
+| Eska Valve Anonim Şirketi | Sakarya | Manufacturing Industry |
+| Eskim Kimya Sanayi ve Ticaret Anonim Şirketi | Eskişehir | Chemistry |
+| Estaş Eksantrik Sanayi Ve Ticaret A.Ş. | Sivas | Automotive Supplier Industry |
+| Eti Bakır Anonim Şirketi | Samsun | Mining |
+| Eti Gıda Sanayi ve Ticaret A.Ş. | Eskişehir | Food Industry |
+| Eti Krom A.Ş. | Elazığ | Mining |
+| Eti Makine Sanayi ve Ticaret A.Ş. | Eskişehir | Machinery and Equipment Manufacturing |
+| Etka-D Otomotiv Plastik Kalıp Sanayi ve Ticaret Limited Şirketi | Bursa | Rubber-Plastic-Rubber |
+| Etkin Tıbbi Cihazlar Sanayi ve Ticaret Anonim Şirketi | İzmir | Healthcare |
+| Euro Gıda Sanayi ve Ticaret Anonim Şirketi | İzmir | Food Industry |
+| Europower Enerji Ve Otomasyon Teknolojileri Sanayi Ve Ticaret A.Ş. | Ankara | Energy |
+| Eurotec Mühendislik Plastikleri San. ve Tic. A.Ş. | Tekirdağ | Rubber-Plastic-Rubber |
+| Evam Yazılım Danışmanlık A.Ş. | İstanbul | Software |
+| Eve Mağazacılık A.Ş. | İstanbul | Retail |
+| Evinoks Servis Ekipmanları San. Tic. A.Ş. | Bursa | Furniture |
+| Evyap Sabun, Yağ Gliserin Sanayi ve Ticaret A.Ş. | İstanbul | Cosmetics and Cleaning Products |
+| Exeltis İlaç Sanayii ve Ticaret Anonim Şirketi | Tekirdağ | Pharmaceuticals |
+| Eys Endüstri Makina San. ve Tic. A.Ş. | Aydın | Machinery and Equipment Manufacturing |
+| Ezel Kozmetik İth. İhr. Tic. ve San. A.Ş. | Sivas | Cosmetics and Cleaning Products |
+| F.I.T. Bilgi İşlem Sistemleri Serv. San. ve Tic. A.Ş. | İstanbul | Software |
+| F.S.S. Fren Sistemleri Sanayi ve Ticaret Ltd. Şti. | Bursa | Automotive Supplier Industry |
+| Fada Mühendislik ve Makina San. ve Tic. A.Ş. | Sakarya | Machinery and Equipment Manufacturing |
+| Farba Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Farel Plastik Elektrik ve Elektronik İmalat Sanayi A.Ş. | Tekirdağ | Rubber-Plastic-Rubber |
+| Farform Otomotiv Sanayi Ve Ticaret A.ş. | Kocaeli | Automotive Supplier Industry |
+| Farmatek İlaç Sanayi Ve Ticaret A.ş. | Kırklareli | Pharmaceuticals |
+| Farplas Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Faz Elektrik Motor Makina San. ve Ticaret A.Ş. | İzmir | Electronics |
+| Federal Elektrik Yatırım ve Ticaret A.Ş. | Sakarya | Electronics |
+| Feka Otomotiv Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Fergani Uzay Teknolojileri Bilişim San. ve Tic. A.Ş. | İstanbul | Aviation |
+| Ferkan Yedek Parça Ve Makine Sanayii Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Ferro Döküm San. ve Dış. Tic. A.Ş. | Kocaeli | Foundry |
+| Fersan Fermantasyon Ürünleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Food Industry |
+| Fibabanka A.Ş. | İstanbul | Banking and Finance |
+| Fiberr Fiber Reinforced Resins Kompozit Teknolojileri Dış Ticaret Anonim Şirketi | Manisa | Manufacturing Industry |
+| Fibrobeton Yapı Elemanları Sanayi İnşaat Ve Ticaret Anonim Şirketi | Düzce | Manufacturing Industry |
+| Fimak Fırın Makinaları İmalatı Sanayi ve Ticaret A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Fkt Koltuk Sistemleri A.Ş. | Bursa | Automotive Supplier Industry |
+| Flokser Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Floteks Plastik Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| FNSS Savunma Sistemleri A.Ş. | Ankara | Defense Industry |
+| Fompak Ambalaj Ve Poliüretan Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Fonet Bilgi Teknolojileri A.Ş. | Ankara | Software |
+| Ford Otomotiv Sanayi A.Ş. (Ankara) | Ankara | Automotive |
+| Ford Otomotiv Sanayi A.Ş. (Gölcük) | Kocaeli | Automotive |
+| Ford Otomotiv Sanayi A.Ş. (İnönü) | Eskişehir | Automotive |
+| Ford Otomotiv Sanayi A.Ş. (Sancaktepe) | İstanbul | Automotive |
+| Form Endüstri Ürünleri Ticaret A.Ş | İzmir | Manufacturing Industry |
+| Formfleks Otomotiv Yan Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Franke Mutfak ve Banyo Sistemleri Sanayi ve Ticaret Anonim Şirketi | Manisa | HVAC |
+| Freudenberg Sealing Technologies Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Frimpeks Kimya ve Etiket Sanayi Ticaret Anonim Şirketi | Tekirdağ | Packaging |
+| Friterm Termik Cihazlar Sanayi ve Ticaret A.Ş. | İstanbul | HVAC |
+| Fts Filtrasyon, Arıtım Sis. San. ve Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| G Teknoloji Bilişim Sanayi ve Ticaret Anonim Şirketi | İstanbul | Software |
+| Galsan Plastik Ve Kalıp Sanayi Anonim Şirketi | Kocaeli | Automotive Supplier Industry |
+| Gamak Makine Sanayi A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Gamateks Tekstil Sanayi Ve Ticaret A.Ş. | Denizli | Textile |
+| Garanti Giyim Kompozit Teknolojileri Sanayi ve Ticaret A.Ş. | Yozgat | Textile |
+| Gardiyan Sistem Güvenlik Teknolojileri Anonim Şirketi | Ankara | Software |
+| Gates Endüstriyel Metal Kauçuk Sanayi ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
+| GE Marmara Technology Center Mühendislik Hizmetleri Limited Şirketi | İstanbul | Engineering/Architecture Activities |
+| Gedik Kaynak San. ve Tic. A.Ş. | Sakarya | Ferrous and Non-Ferrous Metals |
+| Gedik Tavukçuluk Ve Tarım Ürünleri Ticaret San. A.Ş. | Uşak | Food Industry |
+| Gemak Gemi İnş. San. ve Tic. A.Ş. | İstanbul | Maritime |
+| Gemak Gıda Endüstri Makinaları Ve Ticaret Anonim Şirketi | Ankara | Manufacturing Industry |
+| Gemciler Güven Metal San. ve Tic. A.Ş. | Kahramanmaraş | Ferrous and Non-Ferrous Metals |
+| Gen İlaç ve Sağlık Ürünleri Sanayi Ticaret Anonim Şirketi | Ankara | Pharmaceuticals |
+| GENETİKA Tohum Tarım İthalat İhracat Tic. Ltd. Şti. | Antalya | Agriculture |
+| Gensenta İlaç Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Pharmaceuticals |
+| Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. | Kocaeli | Chemistry |
+| Genveon İlaç Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Pharmaceuticals |
+| Ges Teknik Klima Kontrol Ve Otomasyon Sistemleri Sanayi Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Gesbey Enerji Türbini Kule Üretim Sanayi ve Ticaret Anonim Şirketi | Balıkesir | Energy |
+| Getir Perakende Lojistik Anonim Şirketi | İstanbul | Software |
+| Getir Teknolojik Hizmetler A.Ş. | İstanbul | Software |
+| GG Soft Yazılım Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Global Bilgi Pazarlama Danışmanlık ve Çağrı Servisi Hizm. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Golive Yazılım Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Göknur Gıda Maddeleri Enerji İml. İth. İhr. Tic. ve San. A.Ş. | Niğde | Food Industry |
+| Grammer Koltuk Sistemleri Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Green Chemicals Kimyasal Maddeler Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Green Transfo Energy Turkey Enerji Endüstrisi San. ve Tic. A.Ş. | Kocaeli | Energy |
+| Grid Solutions Enerji Endüstrisi Anonim Şirketi | Kocaeli | Energy |
+| GST Elektronik A.Ş. | Uşak | Electronics |
+| Gtc Güneş Sanayi Ve Ticaret A.Ş. | Niğde | Energy |
+| Gübre Fabrikaları T. A.Ş. | Kocaeli | Chemistry |
+| Gülçiçek Kimya ve Uçanyağlar Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Güleryüz Karoseri Otomotiv Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive |
+| Gülle Entegre Tekstil İşletmeleri Eml. Dan. San. ve Tic. A.Ş. | Tekirdağ | Textile |
+| Gümüş Arslan Genel Mak. İmal. Ener. ve Isı Sis. San. Tic. Ltd. Şti. | Bursa | Machinery and Equipment Manufacturing |
+| Güney Agripark Tarımsal Araştırmalar San. ve Tic. A.Ş. | Antalya | Agriculture |
+| Güralp Vinç Ve Makine Konstrüksiyon Sanayi Ve Ticaret Anonim Şirketi | İzmir | Machinery and Equipment Manufacturing |
+| Gürdesan Gemi Makine Sanayi Ve Ticaret Anonim Şti. | Kocaeli | Maritime |
+| Gürgenler Metal Şekillendirme İşleme Sanayi ve Tic. A.Ş. | Ankara | Manufacturing Industry |
+| Gürmat Elektrik Üretim A.Ş. | Aydın | Energy |
+| Gürok Turizm ve Madencilik A.Ş. | Kütahya | Machinery and Equipment Manufacturing |
+| Güven Mühendislik Makina Kimya ve Elektronik Anonim Şirketi | Kayseri | Machinery and Equipment Manufacturing |
+| Güzelcan Suni Deri Tekstil Sanayi ve Ticaret Anonim Şirketi | İzmir | Textile |
+| Gvg Danışmanlık Anonim Şirketi | İstanbul | Software |
+| Hacı Ayvaz End. Mam. San. ve Tic. A.Ş. | İstanbul | Ferrous and Non-Ferrous Metals |
+| Haffner Makina San. Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Halmer Tekstil Baskı Boya Sanayi ve Ticaret Anonim Şirketi | Denizli | Textile |
+| Hangisi İnternet ve Bilgi Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Harput Tekstil Sanayi ve Ticaret Anonim Şirketi | Bursa | Textile |
+| Has Fasteners Vida Bağlantı Elemanları A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Hasçelik Kablo Sanayi ve Ticaret A.Ş. | Kayseri | Energy |
+| Hassan Tekstil San. ve Tic. A.Ş. | İstanbul | Textile |
+| Hastavuk Gıda Tarım Hayvancılık San. ve Tic. A.Ş. | Balıkesir | Livestock |
+| Hatko Teknik Donanımlar Mümessilik Ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Haus Makina Sanayi Ticaret Anonim Şirketi | Aydın | Machinery and Equipment Manufacturing |
+| Havelsan Hava Elektronik Sanayi Ve Ticaret A.Ş. (Ankara) | Ankara | Defense Industry |
+| Havelsan Hava Elektronik Sanayi Ve Ticaret A.Ş. (İstanbul) | İstanbul | Defense Industry |
+| Havelsan Teknoloji Radar (HTR) Sanayi Ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| Hayat Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Hektaş Ticaret Türk A.Ş. (Ankara - Yüksek Teknoloji) | Ankara | Agriculture |
+| Hektaş Ticaret Türk A.Ş. (Gebze Şubesi) | Kocaeli | Agriculture |
+| Hektaş Ticaret Türk A.Ş. (Orhangazi Şubesi) | Bursa | Agriculture |
+| Hema Endüstri A.Ş. | Tekirdağ | Automotive Supplier Industry |
+| Heriş Seramik ve Turizm San. A.Ş. | Kütahya | Ceramic and Refractory |
+| Hey Teknoloji Yazılım Danışmanlık Sanayi ve Ticaret Limited Şirketi | Kahramanmaraş | Software |
+| Hid-Tek Mak. San. Tic. Ltd. Şti. | Bursa | Machinery and Equipment Manufacturing |
+| Hidroan Ankara Hidrolik Makina Sanayi Ticaret Ltd. Şti. | Ankara | Machinery and Equipment Manufacturing |
+| Hidromek - Hidrolik ve Mekanik Makina İmalat Sanayi ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | Machinery and Equipment Manufacturing |
+| Hipermak Makina Sanayi ve Ticaret Anonim Şirketi | İzmir | Machinery and Equipment Manufacturing |
+| Hisar Sağlık Hizmetleri Eğt. Araş. ve Tıbbi Cihaz İnşaat San. ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| Hisarlar Makina Sanayi ve Ticaret A.Ş. | Eskişehir | Machinery and Equipment Manufacturing |
+| Hit Bilişim Danışmanlık Hizmetleri Sanayi ve Ticaret A.Ş. | İstanbul | Software |
+| Hks Has Asansör A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Hometech Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Horoz Lojistik Kargo Hizmetleri ve Ticaret Anonim Şirketi | İstanbul | Transportation and Logistics |
+| Huawei Telekomünikasyon Dış Ticaret Ltd. Şti. | İstanbul | Telecommunication |
+| Hugin Ödeme Sistemleri Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Humanis Sağlık A.Ş. | Tekirdağ | Pharmaceuticals |
+| Ibtech Uluslararası Bilişim Ve İletişim Teknolojileri Araştırma, Geliştirme, Danışmanlık, Destek San. ve Tic. A.Ş. | İstanbul | Software |
+| Ibtech Uluslararası Bilişim Ve İletişim Teknolojileri Araştırma, Geliştirme, Danışmanlık, Destek San. ve Tic. A.Ş. (Ankara) | Ankara | Software |
+| Icm Makina Ve Mühendislik Ltd.şti. | Kocaeli | Machinery and Equipment Manufacturing |
+| Ideasoft Yazılım San. ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
+| IFF Aroma Esans Sanayi ve Ticaret A.Ş. | Kocaeli | Food Industry |
+| Ihı Dalgakıran Makina Sanayi ve Ticaret A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Ilsan Tekstil San. ve Tic. A.Ş. | Malatya | Textile |
+| Inavitas Enerji A.Ş. | Ankara | Energy |
+| Ind Yazılım Bilişim Teknolojileri San. ve Tic. A.Ş. | İstanbul | Software |
+| Innosa Yazılım Teknolojileri Anonim Şirketi | İzmir | Software |
+| Innovance Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Inomera Arge ve Bilişim Hizmetleri A.Ş. | İstanbul | Software |
+| Intecon Bilişim Ve Danışmanlık Hizm. Tic. Ltd. Şti. | İzmir | Computer and Communication Technologies |
+| Intecro Robotik, Otomasyon, Arge, Mühendislik, Makina San. Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Interprobe Bilgi Teknolojileri A.Ş. | Ankara | Software |
+| Inveon Bilgi Teknolojileri Dan. Ve Tic. A.Ş. | İstanbul | Software |
+| Işık Plastik San. ve Dış Tic. Paz. A.Ş. | Kocaeli | Rubber-Plastic-Rubber |
+| Işık Tarım Ürünleri San. Ve Tic. A.Ş. | İzmir | Agriculture |
+| Işıksoy Tekstil A.Ş. | Bursa | Textile |
+| İba Kimya Sanayi ve Ticaret A.Ş. | Ankara | Chemistry |
+| İbraş Kauçuk Otomotiv Yan Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| İçdaş Çelik Enerji Tersane ve Ulaşım Sanayi Anonim Şirketi | Çanakkale | Ferrous and Non-Ferrous Metals |
+| İdea Teknoloji Çözümleri Bilgisayar San. ve Tic. A.Ş. | İstanbul | Software |
+| İGDAŞ-İstanbul Gaz Dağıtım Sanayi ve Ticaret A.Ş. | İstanbul | Engineering/Architecture Activities |
+| İğrek Makina Sanayi Ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| İhlas Ev Aletleri İmalat San. ve Tic. A.Ş. | İstanbul | Durable Consumer Goods |
+| İlab Holding A.Ş. | İstanbul | Computer and Communication Technologies |
+| İleri Pencere Kapı Sistemleri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| İletişim Bilgisayar Yazılım Sistemleri İhracat İthalat Sanayi Ticaret Anonim Şirketi | Bursa | Computer and Communication Technologies |
+| İlka Plastik Ambalaj Gıda Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Packaging |
+| İlko İlaç San. ve Tic. A.Ş. | Ankara | Pharmaceuticals |
+| İmaş Makina San A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| İmbat Soğutma Isıtma Makina San. Tic. A.Ş. | İzmir | HVAC |
+| İnan Makina Sanayi ve Ticaret A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
+| İnci Akü Sanayi ve Ticaret A.Ş. | Manisa | Automotive Supplier Industry |
+| İnfina Yazılım A.Ş. | İstanbul | Computer and Communication Technologies |
+| İnform Elektronik San. ve Tic. A.Ş. | Kocaeli | Electronics |
+| İnnova Bilişim Çözümleri A.Ş. (Ankara) | Ankara | Software |
+| İnnova Bilişim Çözümleri A.Ş. (İstanbul) | İstanbul | Computer and Communication Technologies |
+| İnoksan Mutfak Sanayi Ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| İnsu Teknik Makine Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| İntergen Genetik ve Nadir Hastalıklar Tanı Araştırma ve Uygulama Merkezi A.Ş. | Ankara | Healthcare |
+| İnterplast Kimya San. Ve Tic. A.Ş. | İstanbul | Chemistry |
+| İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş. | İstanbul | Electronics |
+| İskur Denim İşletmeleri San. ve Tic. A.Ş. | Kahramanmaraş | Textile |
+| İskur Tekstil Enerji Ticaret ve Sanayi A.Ş. | Kahramanmaraş | Textile |
+| İsnet İstanbul Nettelekomünikasyon Elektronik Servis Hizmetleri Ticaret ve Sanayi A.Ş. | İstanbul | Telecommunication |
+| İspak Esnek Ambalaj Sanayi Anonim Şirketi | Kocaeli | Packaging |
+| İstanbul Gübre Sanayii Anonim Şirketi (Kütahya) | Kütahya | Chemistry |
+| İstanbul Takas ve Saklama Bankası A.Ş. | İstanbul | Banking and Finance |
+| İstanbul Tarım San. ve Tic. A.Ş. | Antalya | Agriculture |
+| İstanbul Teknik İnşaat San. ve Tic. A.Ş. | İstanbul | Construction |
+| İstikbal Mobilya Sanayi Ve Ticaret Anonim Şirketi | Kayseri | Furniture |
+| İş Zekası Yazılım Danışmanlık Hizmetleri Tic. A.ş. | İstanbul | Software |
+| İşbir Elektrik Sanayi A.Ş. | Balıkesir | Energy |
+| İşbir Sentetik Dokuma Sanayi A.Ş. | Balıkesir | Textile |
+| İtech Robotik Otomasyon Yen. Enerji Eğt. Med. Taah. San. Ve Tic. Ltd. Şti. | Isparta | Software |
+| İzmir Doğalgaz Dağıtım Ticaret ve Taahhüt Anonim Şirketi | İzmir | Energy |
+| İzmir Eğitim Sağlık Sanayi Yatırım A.Ş. | Manisa | Chemistry |
+| İzsal Bilgi Sistemleri ve Gayrimenkul Geliştirme A.Ş. | İstanbul | Computer and Communication Technologies |
+| Jforce Bilişim Teknolojileri Anonim Şirketi | İstanbul | Software |
+| Jotun Boya Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Chemistry |
+| K.f.c. Gıda A.Ş. | İzmir | Food Industry |
+| Kadifeteks Mensucat Sanayi A.Ş. (İstanbul Şubesi) | İstanbul | Textile |
+| Kadifeteks Mensucat Sanayi A.Ş. (Kuzuluk Şubesi) | Sakarya | Textile |
+| Kahramanmaraş Kağıt Sanayi ve Ticaret A.Ş. | Kahramanmaraş | Paper and Paper Products |
+| Kale Bağlantı Teknolojileri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Automotive Supplier Industry |
+| Kale Care Chemicals Kimyevi Maddeler Anonim Şirketi | Kocaeli | Chemistry |
+| Kale Jet Motorları Sanayi A.Ş. | İstanbul | Aviation |
+| Kale Kilit ve Kalıp Sanayi Anonim Şirketi | Tekirdağ | Manufacturing Industry |
+| Kale Oto Radyatör Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Automotive Supplier Industry |
+| Kalekalıp Makina Ve Kalıp Sanayi Anonim Şirketi | İstanbul | Defense Industry |
+| Kalekim Kimyevi Maddeler Sanayi Ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Kaleseramik Çanakkale Kalebodur Seramik San. A.Ş. | Çanakkale | Ceramic and Refractory |
+| Kalibre Boru San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Kalyon Güneş Teknolojileri Üretim Anonim Şirketi | Ankara | Energy |
+| Kambeton A.Ş. | Adana | Construction |
+| Kanat Boyacılık Ticaret ve Sanayi A.Ş. | İzmir | Chemistry |
+| Kanca El Aletleri Dövme Çelik ve Makine Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Kansai Altan Boya Sanayi ve Ticaret A.Ş. | İzmir | Chemistry |
+| Kansan Makina Kağıt San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Kaplanlar Soğutma San. ve Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Kar Metal Sanayi Ve Ticaret Limited Şirketi | Sakarya | Machinery and Equipment Manufacturing |
+| Karacasu Tekstil Tic. ve San. A.Ş. | Kahramanmaraş | Textile |
+| Karafiber Tekstil Sanayi ve Ticaret A.Ş. | Gaziantep | Textile |
+| Karakaya 86 Katoforez Kaplama Sanayi Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Karbonsan Basınçlı Kaplar Sanayi ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
+| Karcan Kesici Takım San. ve Tic. A.Ş. | Eskişehir | Machinery and Equipment Manufacturing |
+| Kardemir Çelik San. A.Ş. | İzmir | Ferrous and Non-Ferrous Metals |
+| Kardemir Karabük Demir Çelik Sanayi Ve Ticaret Anonim Şirketi | Karabük | Ferrous and Non-Ferrous Metals |
+| Kare Hızlı Teknoloji Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Karel Elektronik Sanayi ve Ticaret A.Ş. | Ankara | Telecommunication |
+| Karel Kalıp Sanayi A.Ş. | İstanbul | Automotive Supplier Industry |
+| KAREL TEL SANAYİ ANONİM ŞİRKETİ | İzmir | Manufacturing Industry |
+| Karesi Polyester ve Petrokimya Sanayi A.Ş. | Bursa | Textile |
+| Kariyer.net Elektronik Yayın Ve İletişim Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Karluna Mühendislik Sanayi ve Ticaret A.Ş. | İzmir | Electronics |
+| Karsan Otomotiv Sanayi ve Ticaret A.Ş. | Bursa | Automotive |
+| Kastamonu Entegre Ağaç Sanayi ve Ticaret A.Ş. | İstanbul | Forest Products |
+| Kastaş Sızdırmazlık Teknolojileri San. ve Tic. A.Ş. | İzmir | Rubber-Plastic-Rubber |
+| Katmerciler Araç Üstü Ekipman San. ve Tic. A.Ş. | İzmir | Automotive |
+| Kayalar Bakır Alaşımları San. ve Tic. A.Ş. | Tekirdağ | Ferrous and Non-Ferrous Metals |
+| Kayalar Kimya San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| Kayhan Ertuğrul Makina Sanayi ve Ticaret A.Ş. | Burdur | Machinery and Equipment Manufacturing |
+| Kayseri Şeker Fabrikası A.Ş. | Kayseri | Food Industry |
+| Kazlıçeşme Deri Ürünleri Araştırma Geliştirme San. ve Tic. Ltd. Şti | İstanbul | Leather and Leather Products |
+| Kempropol Kimyasal Ve Polimer Maddeler Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Chemistry |
+| Kent Kart Ege Elektronik San. ve Tic. A.Ş. | İzmir | Electronics |
+| Kentpar Otomotiv Yedek Parça A.Ş. | Konya | Automotive Design and Engineering |
+| Keramik Makina Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Machinery and Equipment Manufacturing |
+| Kervan Gıda San. ve Tic. A.Ş. | Manisa | Food Industry |
+| Keskinoğlu Tavukçuluk ve Damızlık İşletmeleri Sanayi Ticaret Anonim Şirketi | Manisa | Food Industry |
+| Keydata Bilgi İşlem Teknoloji Sistemleri Anonim Şirketi | Ankara | Computer and Communication Technologies |
+| Kırayteks Tekstil Sanayi Ve Ticaret A.Ş. | Bursa | Textile |
+| Kırpart Otomotiv Parçaları San. Ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Kızılay İçecek A.Ş. | Afyonkarahisar | Food Industry |
+| KİM Kayseri İleri Malzemeler Sanayi ve Teknoloji A.Ş. | Kayseri | Defense Industry |
+| Kimteks Poliüretan Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| KİPAŞ Kağıt Sanayi İşletmeleri A.Ş. | Kahramanmaraş | Paper and Paper Products |
+| Kipaş Mensucat İşletmeleri A.Ş. | Kahramanmaraş | Textile |
+| KKB Kredi Kayıt Bürosu Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Klemsan Elektrik Elektronik Sanayi Ve Ticaret Anonim Şirketi | İzmir | Manufacturing Industry |
+| Klimasan A.Ş. | Manisa | Durable Consumer Goods |
+| Kobay Deney Hayvanları Laboratuarı Sanayi ve Ticaret Anonim Şirketi | Ankara | Healthcare |
+| Kobil Teknoloji Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Koç Bilgi ve Savunma Teknolojileri Anonim Şirketi | Ankara | Defense Industry |
+| Koç Finansman Anonim Şirketi | İstanbul | Banking and Finance |
+| Koçak Farma İlaç ve Kimya Sanayi A.Ş. | Tekirdağ | Pharmaceuticals |
+| Koçdigital Çözümler A.Ş. | İstanbul | Computer and Communication Technologies |
+| KoçSistem Bilgi ve İletişim Hizmetleri A.Ş. | İstanbul | Software |
+| Koçtaş Yapı Marketleri Tic. A.Ş. | İstanbul | Retail |
+| KOFS MAKİNA ANONİM ŞİRKETİ | Isparta | Weapons and Ammunition Manufacturing |
+| Kokteyl Bilgi Teknolojisi Hizmetleri A.Ş. | İstanbul | Software |
+| Koluman Otomotiv Endüstri A.Ş. | Mersin | Automotive |
+| Konfides Bilgi Teknolojileri Ticaret A.Ş. | İstanbul | Software |
+| Konya Şeker Sanayi Ve Ticaret A.Ş. | Konya | Food Industry |
+| Kor Metal Sanayi ve Ticaret A.Ş. | İstanbul | Automotive Supplier Industry |
+| Kord Endüstriyel İp ve İplik San. ve Tic. A.Ş. | Kırklareli | Textile |
+| Kordsa Teknik Tekstil A.Ş. | Kocaeli | Textile |
+| Korkmaz Mutfak Eşyaları San. ve Tic. A.Ş. | İstanbul | Durable Consumer Goods |
+| Kormas Elektrikli Motor Sanayi ve Ticaret A.Ş. | Kocaeli | Electronics |
+| Korteks Mensucat San. ve Tic. A.Ş. | Bursa | Textile |
+| Koruma Klor Alkali Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Kosan Kozmetik Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Cosmetics and Cleaning Products |
+| Kösedağ Tel Örme Çit Sanayi ve Ticaret İthalat İhracat Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Krea İçerik Hizmetleri Ve Prodüksiyon A.Ş. | İstanbul | Computer and Communication Technologies |
+| Kristal Endüstriyel Mutfak Çamaşırhane Makine Pazarlama San. ve Tic. A.Ş. | Antalya | Machinery and Equipment Manufacturing |
+| Kromel Makina Sanayi Ve Ticaret Anonim Şirketi | Sakarya | Machinery and Equipment Manufacturing |
+| Kron Teknoloji Anonim Şirketi | İzmir | Software |
+| Krone Ticari Araçlar Sanayi ve Ticaret Anonim Şirketi | İzmir | Automotive Supplier Industry |
+| Ksb Pompa Armatür Sanayi ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Kumtel Dayanıklı Tüketim Malları Plastik San. ve Tic. A.Ş. | Kayseri | Durable Consumer Goods |
+| Kurtsan İlaçları A.Ş. | Balıkesir | Pharmaceuticals |
+| Kurtsan Tarım Endüstri Makineleri San. ve Tic. A.Ş. | İstanbul | Agriculture |
+| Kuzey Boru Anonim Şirketi | Aksaray | Manufacturing Industry |
+| Küçükçalık Tekstil San. Ve Tic. A.Ş. (Bursa Şubesi) | Bursa | Textile |
+| Küçükçalık Tekstil San. Ve Tic. A.Ş. (Sakarya Şubesi) | Sakarya | Textile |
+| Küçüker Tekstil San. ve Tic. A.Ş. | Denizli | Textile |
+| Küçükler Tekstil Sanayi ve Ticaret A.Ş. | Kayseri | Textile |
+| Kümaş Manyezit Sanayi A.Ş. | Kütahya | Ceramic and Refractory |
+| Kütahya Porselen Sanayi A.Ş. | Kütahya | Ceramic and Refractory |
+| Latro Kimya Dış Ticaret A.Ş. | İstanbul | Chemistry |
+| Lentatek Uzay Havacılık ve Teknoloji A.Ş. | Ankara | Defense Industry |
+| Lettra Teknoloji Anonim Şirketi | Ankara | Software |
+| Lidersan Sağlık ve Gıda A.Ş. | Gaziantep | Healthcare |
+| LİLA KOZMETİK VE İLAÇ SANAYİ ANONİM ŞİRKETİ | Diyarbakır | Cosmetics and Cleaning Products |
+| Limak Çimento Sanayi ve Ticaret Anonim Şirketi | Ankara | Cement and Cement Products |
+| Linkas Teknoloji San. Tic. A.Ş. | Ankara | Electronics |
+| Litum Bilgi Teknolojileri Sanayi ve Dış Ticaret Anonim Şirketi | İzmir | Computer and Communication Technologies |
+| Livzym Biyoteknoloji Araştırma Geliştirme Sanayi ve Ticaret Anonim Şirketi | İstanbul | Chemistry |
+| Logos Kimya Teknolojileri Sanayi ve Ticaret Ltd. Şti. | Ankara | Machinery and Equipment Manufacturing |
+| Loodos Teknoloji Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Lotte Chemical Turkey Yüzey Tasarımları Sanayi ve Ticaret A.Ş. | Manisa | Construction |
+| LÖSEV Sağlık Tanıtım ve Reklamcılık Turizm Hizmetleri Tarım Hayvancılık Ticaret Anonim Şirketi | Ankara | Healthcare |
+| Lubratek Endüstriyel Yağlar ve Kimyasal Maddeler San. Tic. A.Ş. | Düzce | Oil and Petroleum Products |
+| Luna Elektrik Elektronik Sanayi ve Ticaret A.Ş. | İzmir | Electronics |
+| Lupamat Makina Sanayii A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| M.B.İ.S. Bilgisayar Otomasyon Danışmanlık ve Eğitim Hizmetleri Sanayi Ticaret A.Ş. | İstanbul | Software |
+| M.F.K. Makina Freze Kalıp Oto Yan Sanayi İmalat ve İnşaat Paz. San. Tic. Ltd. Şti. (Ankara) | Ankara | Manufacturing Industry |
+| M.F.K. Makina Freze Kalıp Oto Yan Sanayi İmalat ve İnşaat Paz. San. Tic. Ltd. Şti. (Yenişehir) | Bursa | Manufacturing Industry |
+| MA-PA Makina Parçaları Endüstrisi A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Macellan Bilişim Danışmanlık Tic. Ltd. Şti. | İstanbul | Software |
+| Magna Otomotiv Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Makel Elektrik Malzemeleri Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Makersan Makina Otomotiv Sanayi Ticaret Anonim Şirketi | Kocaeli | Automotive Supplier Industry |
+| Makine ve Kimya Endüstrisi A.Ş. | Ankara | Defense Industry |
+| Maksan Malatya Makina Sanayii A.Ş. | Malatya | Machinery and Equipment Manufacturing |
+| Mamur Teknoloji Sistemleri Sanayi A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| MAN Türkiye A.Ş. (Ar-Ge -1) | Ankara | Automotive |
+| MAN Türkiye A.Ş. (Ar-Ge-2) | Ankara | Automotive |
+| Manier Tohumculuk Ziraat Kimya San. ve Tic. Ltd. Şti. | Adana | Agriculture |
+| Maptriks Bilişim Teknolojileri Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Marelli Mako Turkey Elektrik Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Maritaş Denim San. Tic. A.Ş. | Kahramanmaraş | Textile |
+| Marlateks Teknoloji Tekstil Makine Ve Kimya San. Tic. A.ş. | İstanbul | Chemistry |
+| Marshall Boya ve Vernik San. A.Ş. | Kocaeli | Chemistry |
+| Martur Sünger ve Koltuk Tesisleri Tic. ve San. A.Ş. | Bursa | Automotive Supplier Industry |
+| Maspo Enerji San. ve Tic. A.Ş. | Manisa | Energy |
+| Master Savunma ve Bilişim Teknolojileri Sanayi Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| Matel Hammadde Sanayi ve Ticaret Anonim Şirketi | Manisa | Ceramic and Refractory |
+| Matil Malzeme Test Ve İnovasyon Laboratuvarları A.Ş. | İstanbul | Ferrous and Non-Ferrous Metals |
+| Maxen Enerji sistemleri Sanayi Ticaret Anonim Şirketi | Aydın | Energy |
+| Maysa Gıda Sanayi ve Ticaret A.Ş. | İstanbul | Food Industry |
+| Maysan Mando Otomotiv Parçaları Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Mayteks Örme Sanayi Ve Ticaret Anonim Şirketi | Manisa | Textile |
+| MC Filtre Sanayi ve Ticaret Anonim Şirketi | Samsun | Automotive Supplier Industry |
+| MDP TR Teknoloji Limited Şirketi | İstanbul | Software |
+| Me-ge Teknik Elektronik Sanayi Ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| Medianova İnternet Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Meditera Tıbbi Malzeme San. Tic. A.Ş. | İzmir | Medical |
+| Medyasoft Danışmanlık ve Eğitim A.Ş. | İstanbul | Software |
+| Mefar İlaç Sanayi A.Ş. | İstanbul | Pharmaceuticals |
+| Meg Gemi Ve Makine San. Tic Ltd. Şti. | Kocaeli | Machinery and Equipment Manufacturing |
+| Mega Endüstri Kontrol Sistemleri Ticaret Limited Şirketi | Ankara | Software |
+| Meka Global Makine İmalat Sanayi ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Meko Metal Sanayi ve Ticaret Anonim Şirketi | İzmir | Ferrous and Non-Ferrous Metals |
+| MEM Tekstil Sanayi ve Ticaret A.Ş. | Kahramanmaraş | Textile |
+| Memak Plastik Gıda Makina Sanayi Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
+| Menderes Tekstil Sanayi ve Ticaret A.Ş. | Denizli | Textile |
+| Mepsan Petrol Cih. San. ve Tic. A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Mercan Kimya San. Tic. Anonim Şirketi | Denizli | Chemistry |
+| Mercedes Benz Türk A.Ş. (Aksaray) | Aksaray | Automotive |
+| Mercedes Benz Türk A.Ş. (İstanbul) | İstanbul | Automotive |
+| Merih Asansör Sanayi Ve Ticaret Anonim Şirketi | Ankara | Machinery and Equipment Manufacturing |
+| Merkez Anadolu Kimya Sanayi Üretim Pazarlama A.Ş. | Antalya | Agriculture |
+| Merkezi Kayıt Kuruluşu A.Ş. | İstanbul | Banking and Finance |
+| Mert Teknik Fabrika Malzemeleri Tic. Ve San. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Mesa Makina Döküm Gıda Sanayi Ve Ticaret A.Ş. | Konya | Automotive Supplier Industry |
+| Mesan Kilit Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Metal Ve Yapı Sistemleri Ticaret A.Ş. | İstanbul | Construction |
+| Metaltek Teknoloji Laboratuvarı Eğitim ve Danışmanlık Hizmetleri Sanayi Ticaret Limited Şirketi | Ankara | Chemistry |
+| Metrik Bilgisayar Yaz. Dan. Ser. San. Tic. Ltd. Şti. | İstanbul | Software |
+| Metro İstanbul Sanayi ve Ticaret Anonim Şirketi | İstanbul | Transportation and Logistics |
+| Metropal Kurumsal Hizmetler Anonim Şirketi | İstanbul | Software |
+| MFA İş Güvenliği Medikal Anonim Şirketi | Zonguldak | Medical |
+| Microsoft Bilgisayar Yazılım Hizm.Ltd.Şti. | İstanbul | Software |
+| Migros Ticaret A.Ş. | İstanbul | Retail |
+| Milvus Robotics Teknoloji Anonim Şirketi | Ankara | Machinery and Equipment Manufacturing |
+| Mirsis Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Mks Devo Kimya Sanayi Ticaret A.Ş. | Balıkesir | Chemistry |
+| MLP Sağlık Hizmetleri A.Ş. | İstanbul | Healthcare |
+| MMM ERBA Makina Otomotiv Proje Çelik Müh. Eğitim Ve Dan. İnş. Enerji Taah. Sanayi Ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| MND İzolasyon ve Teknoloji Sanayi Ticaret Anonim Şirketi | Manisa | Machinery and Equipment Manufacturing |
+| Mng Kargo Yurtiçi ve Yurtdışı Taşımacılık A.Ş. | İstanbul | Software |
+| Mnm Teknoloji Anonim Şirketi | İstanbul | Software |
+| Mobildev İletişim Hizmetleri Sanayi ve Ticaret A.Ş. | İstanbul | Telecommunication |
+| Mobiliva Mobil Bilişim Hizmetleri Sanayi Ve Ticaret Ltd. Şti. | İstanbul | Software |
+| Modern Karton San. ve Tic. A.Ş. | Tekirdağ | Paper and Paper Products |
+| Mogul Tekstil San. ve Tic. A.Ş. | Gaziantep | Textile |
+| Moka United Ödeme Hizmetleri ve Elektronik Para Kuruluşu A.Ş. | İstanbul | Banking and Finance |
+| Moneypay Ödeme ve Elektronik Para Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Moonlight Aydınlatma San. Tic. A.Ş. | Ankara | Electronics |
+| Mosaş Akıllı Ulaşım Teknolojileri Anonim Şirketi | Konya | Electronics |
+| Mpg Makine Prodüksiyon Grubu Makine İmalat Sanayi ve Ticaret A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Mrc Arge Enerji Mühendisliği Kontrol ve Test Hizmetleri Anonim Şirketi | Ankara | Energy |
+| Mro Teknik Servis San. Tic. A.Ş. | İstanbul | Aviation |
+| MSK Forge Metal A.Ş. | Bursa | Automotive Supplier Industry |
+| MTN Kalıp Sanayi A.Ş. | İstanbul | Manufacturing Industry |
+| Multi Tohum Tarım Sanayi Ticaret A.Ş. | Antalya | Agriculture |
+| Multitek Elektronik San. ve Tic. A.Ş. | İstanbul | Electronics |
+| Muratbey Gıda San. Tic. A.Ş. (Ar-Ge-1) | Uşak | Food Industry |
+| Muratbey Gıda San. Tic. A.Ş. (Ar-Ge-2) | Uşak | Food Industry |
+| Mutlu Akü ve Malzemeleri San. A.Ş. | İstanbul | Manufacturing Industry |
+| Mutlusan Plastik Elektrik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Manufacturing Industry |
+| Mvd Makina Sanayi A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Namet Gıda Sanayi ve Ticaret A.Ş. | Kocaeli | Food Industry |
+| Nar Sistem Teknoloji Anonim Şirketi | İstanbul | Software |
+| Nazar Tekstil Sanayi ve Ticaret Anonim Şirketi | Kahramanmaraş | Textile |
+| Nedu Bağlantı Elemanları Sanayi ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
+| Nemak İzmir Döküm Sanayi A.Ş. | İzmir | Foundry |
+| Nero Endüstri Savunma Sanayi A.Ş. | Ankara | Defense Industry |
+| Neta Elektronik Cihazlar Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
+| Netbt Danışmanlık Hizmetleri Anonim Şirketi | İstanbul | Software |
+| Netcad Yazılım A.Ş. | İstanbul | Computer and Communication Technologies |
+| Netgsm İletişim ve Bilgi Teknolojileri A.Ş. | Ankara | Computer and Communication Technologies |
+| Netzr Teknoloji A.Ş. | Kocaeli | Manufacturing Industry |
+| Nexans Türkiye Endüstri Ve Ticaret A.Ş. (Denizli) | Denizli | Electronics |
+| Nexans Türkiye Endüstri Ve Ticaret A.Ş. (İstanbul) | İstanbul | Electronics |
+| Next4biz Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| NF Kimya Sanayi ve Dış Ticaret Anonim Şirketi | Denizli | Chemistry |
+| NG Kütahya Seramik Anonim Şirketi | Kütahya | Ceramic and Refractory |
+| Ng Lojistik Pazarlama Yatırım ve Gayrimenkul A.Ş. | Kütahya | Machinery and Equipment Manufacturing |
+| Nit Örme Tekstil Sanayi ve Ticaret Ltd. Şti. | İstanbul | Machinery and Equipment Manufacturing |
+| Nitrocare Medikal Mobilya Sanayi ve Ticaret Anonim Şirketi | Sivas | Medical |
+| Nobel İlaç Sanayi Ve Ticaret A.Ş. (Düzce Şubesi) | Düzce | Pharmaceuticals |
+| Nobel İlaç Sanayii Ve Ticaret A.Ş. (Gebze Şubesi) | Kocaeli | Pharmaceuticals |
+| Nokta Mühendislik A.Ş. | İstanbul | Electronics |
+| Norm İzmir Civata San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Nova Kalıp Sanayi A.Ş. | Eskişehir | Rubber-Plastic-Rubber |
+| NOVAGENİX BİO ANALİTİK İLAÇ ARAŞTIRMA GELİŞTİRME MERKEZİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | Ankara | Pharmaceuticals |
+| Ntg Plastik San. ve Tic. A.Ş. | Sakarya | Manufacturing Industry |
+| NTT DATA Business Solutions Bilgi Sistemleri A.Ş. | İstanbul | Software |
+| Nuh Yapı Ürünleri Anonim Şirketi | Kocaeli | Cement and Cement Products |
+| Numaş Teknoloji Üretim A.Ş. | Ankara | Furniture |
+| Nurel Tekstil Apre ve Boya Sanayi Ticaret Anonim Şirketi | Bursa | Textile |
+| Nurol Makina ve Sanayi A.Ş. | Ankara | Defense Industry |
+| Nurol Teknoloji Sanayi ve Madencilik Ticaret A.Ş. | Ankara | Defense Industry |
+| Nursan Kablo Donanımları A.Ş. | Kütahya | Automotive Supplier Industry |
+| Nuvita İlaç Ve Kimya Sanayi Ticaret A.Ş. | İstanbul | Pharmaceuticals |
+| Nüve Sanayi Malzemeleri İmalat ve Ticaret Anonim Şirketi | Ankara | Machinery and Equipment Manufacturing |
+| Oba Perdesan Teknik Tekstil A.Ş. | Zonguldak | Textile |
+| Obase Bilgisayar ve Danışmanlık Hizmetleri Ticaret A.Ş. | İstanbul | Software |
+| Obel Cıvata Sanayi Ve Ticaret A.Ş. | İzmir | Manufacturing Industry |
+| OBSS Teknoloji A.Ş. | Ankara | Software |
+| Odc İş Çözümleri Danışmanlık Ticaret A. Ş. | İstanbul | Computer and Communication Technologies |
+| Odelo Otomotiv Aydınlatma Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Ok Kardeşler Treyler San. ve Tic. A.Ş. | Aydın | Automotive Design and Engineering |
+| Oksid Bilişim Teknoloji Sanayi ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Okuman Medikal Sistemler Anonim Şirketi | Ankara | Medical |
+| Olgun Çelik Sanayi ve Ticaret A.Ş. (I) | Manisa | Automotive Supplier Industry |
+| Olgun Çelik Sanayi ve Ticaret A.Ş. (II) | Manisa | Automotive Supplier Industry |
+| OMS Makina İmalat Sanayi ve Ticaret Limited Şirketi | Nevşehir | Automotive Supplier Industry |
+| Onaran Fidecilik Ve Tarım Ürünleri Sanayi Ticaret Limited Şirketi | Antalya | Agriculture |
+| Ones Bilişim Teknolojileri Anonim Şirketi | Ankara | Computer and Communication Technologies |
+| Onko İlaç Sanayi ve Ticaret A.Ş. | Kocaeli | Pharmaceuticals |
+| Onur Yüksek Teknoloji A.Ş. | Ankara | Software |
+| Opsan Orijinal Sac Parça Sanayi Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Optdcom Teknoloji Yatırım A.Ş. | İstanbul | Computer and Communication Technologies |
+| Optimum Süreç Tasarımı ve Uygulamaları Anonim Şirketi | Sakarya | Machinery and Equipment Manufacturing |
+| Optimus Solutions Teknoloji Üretim Sanayi Tic. A.Ş. | İstanbul | Electronics |
+| Orau Orhan Otomotiv Kontrol Sistemleri Sanayi A.Ş. | Bursa | Automotive Supplier Industry |
+| Ordulu Teknoloji Anonim Şirketi | Ankara | Software |
+| Organik Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Orge Grup Yapı Mobilya Anonim Şirketi | Aydın | Furniture |
+| Orion Innovation Bilgi Teknolojileri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Ormo Yün İplik Sanayi ve Ticaret A.Ş. | Bursa | Textile |
+| Ortadoğu Rulman Sanayi ve Tic. A.Ş. | Ankara | Automotive Supplier Industry |
+| Ortana Elektronik Yazılım Taahhüt Sanayi ve Ticaret A.Ş. | Ankara | Electronics |
+| Ortem Elektronik A.Ş. | Kocaeli | Electronics |
+| Oskim Otomotiv San. ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Otokar Otomotiv ve Savunma Sanayi A.Ş. | Sakarya | Automotive |
+| Otomatik Otopark Sistemleri San. Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Ototrim Panel Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Ottonom Mühendislik Çözümleri Tasarım Otomasyon Danışmanlık Anonim Şirketi | Bursa | Engineering/Architecture Activities |
+| OYAK - Renault Otomobil Fabrikaları A.Ş. | Bursa | Automotive |
+| OYAK Çimento Fabrikaları A.Ş. | Denizli | Cement and Cement Products |
+| OYAK Horse Makine Ekipmanları Tic. San. A.Ş. | Bursa | Automotive |
+| Ozanteks Tekstil San. ve Tic. A.Ş. | Denizli | Textile |
+| Özdilek Ev Tekstil Sanayi ve Ticaret A.Ş. | Bursa | Software |
+| Özkan Demir Çelik Sanayi A.Ş. | İzmir | Ferrous and Non-Ferrous Metals |
+| Özkoç Hidrolik Makina San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Özler Plastik San. ve Tic. A.Ş. | İstanbul | Rubber-Plastic-Rubber |
+| Özlü Mühendislik Proje Taahhüt Makine San.Tic.Ltd.Şti. | Bursa | Manufacturing Industry |
+| Özsar Tekstil Gıda İnşaat Nak. San. ve Dış Tic. Ltd. Şti. | Tekirdağ | Textile |
+| Öztaş Global Soğutma Teknolojileri ve Metal Sanayi Ticaret Anonim Şirketi | Manisa | Manufacturing Industry |
+| Öztiryakiler Madeni Eşya Sanayi Ticaret Anonim Şirketi | İstanbul | Durable Consumer Goods |
+| Özyaşar Tel ve Galvanizleme Sanayi Anonim Şirketi | İstanbul | Ferrous and Non-Ferrous Metals |
+| P.M.S. Metal Profil Alüminyum San. ve Tic. A.Ş. | Bursa | Manufacturing Industry |
+| Pak Gıda Üretim ve Pazarlama A.Ş. | Kocaeli | Food Industry |
+| Paksan Makina Sanayi ve Ticaret A.Ş. | Balıkesir | Agriculture |
+| Pakten Sağlık Ürünleri San. Ve Tic. A.Ş. | Gaziantep | Paper and Paper Products |
+| Panasonic Electric Works Elektrik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Papilon Savunma Teknoloji ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| Parkim Parfüm Plastik ve Kimya San. Ltd. Şti. | Kocaeli | Cosmetics and Cleaning Products |
+| Pars Ar Ge Bilgi Teknolojileri Elektronik Mühendislik ve Danışmanlık Hizmetleri Sanayi ve Ticaret Limited Şirketi | Kocaeli | Electronics |
+| Pars Kalite Kontrol Mühendislik Sanayi ve Ticaret Ltd. Şti. | Ankara | Engineering/Architecture Activities |
+| Parsan Makina Parçaları Sanayii A.Ş. (Dilovası Şubesi) | Kocaeli | Automotive Supplier Industry |
+| Parsan Makina Parçaları Sanayii A.Ş. (Gebze Şubesi) | Kocaeli | Automotive Supplier Industry |
+| Pas South East Europe San. ve Tic. Ltd. Şti. | Tekirdağ | Manufacturing Industry |
+| Patika Global Teknoloji Bilgi Sistemleri ve Danışmanlık Hizmetleri A.Ş. | İstanbul | Software |
+| PayTR Ödeme ve Elektronik Para Kuruluşu A.Ş. | İzmir | Banking and Finance |
+| Pe-ga Otomotiv Süspansiyon, Enerji, İnşaat, Gıda, Tarım ve Hayvancılık San. ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| PEAKUP Teknoloji A.Ş. | İstanbul | Software |
+| Pelsan Tekstil Ürünleri San. ve Tic. A.Ş. | Tekirdağ | Textile |
+| Penti Çorap San. Tic. A.Ş. | Tekirdağ | Textile |
+| Petektar Tohum Sanayi Ticaret Anonim Şirketi | Antalya | Agriculture |
+| Petlas Lastik Sanayi ve Ticaret A.Ş. | Kırşehir | Rubber-Plastic-Rubber |
+| Petrol Ofisi Anonim Şirketi | Kocaeli | Oil and Petroleum Products |
+| Petroyağ ve Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Chemistry |
+| Phi Metal San. Ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Pınar Entegre Et ve Un Sanayii Anonim Şirketi | İzmir | Food Industry |
+| Pınar Süt Mamulleri Sanayii A.Ş. | İzmir | Food Industry |
+| Pilenpak Ambalaj San. ve Tic. A.Ş. | Manisa | Packaging |
+| Pilot Taşıt Koltukları Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Pimsa Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Pimtaş Plastik İnşaat Malzemeleri San. Tic. A.Ş. | Kocaeli | Chemistry |
+| Pirelli Otomobil Lastikleri A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Plastay Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Plasti-Med Plastik Medikal Ürn. San. Tic. Ltd. Şti. | İstanbul | Healthcare |
+| Pleksan Plastik Eşya Kalıp Sanayi A.Ş. | İstanbul | Rubber-Plastic-Rubber |
+| Poelsan Plastik Sanayi ve Ticaret Anonim Şirketi | Samsun | Rubber-Plastic-Rubber |
+| Poıntr Bilişim A.Ş. | İstanbul | Software |
+| Polat Makina Sanayi ve Ticaret A.Ş. | Aydın | Machinery and Equipment Manufacturing |
+| Poleks Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Polen Un ve Gıda Katkı Maddeleri San. ve Tic. A.Ş. | İstanbul | Food Industry |
+| Polgün Su Kaydırakları Oyun Parkları Ahşap Sanayii İnşaat Turizm İthalat İhracat Pazarlama Limited Şirketi | Muğla | Machinery and Equipment Manufacturing |
+| Polifarma İlaç Sanayi Ve Ticaret A.Ş. | Tekirdağ | Pharmaceuticals |
+| Polin Su Parkları Ve Havuz Sistemleri A.Ş. | Kocaeli | Manufacturing Industry |
+| Polisan Kansai Boya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Polisan Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Poloptech Optik ve Uzay Sanayi Ticaret Anonim Şirketi | Ankara | Defense Industry |
+| Polyteks Tekstil Sanayi Araştırma ve Eğitim A.Ş. | Bursa | Textile |
+| Porland Porselen San. ve Tic. A.Ş. | Bilecik | Ceramic and Refractory |
+| Power Elektronik San. ve Tic. A.Ş. | Kocaeli | Electronics |
+| Probel Yazılım ve Bilişim Sistemleri Anonim Şirketi | İzmir | Software |
+| Prof Sentetik Dokuma Sanayi ve Ticaret Limited Şirketi | Gaziantep | Textile |
+| Profen Teknoloji Sanayi ve Ticaret Anonim Şirketi | İstanbul | Defense Industry |
+| Professionals Müh. ve Dan. Ltd. Şti. | İstanbul | Engineering/Architecture Activities |
+| Progen Tohum A.Ş. | Hatay | Agriculture |
+| Proimtech Sağlık Ürünleri A.Ş. | İstanbul | Healthcare |
+| Proline Bilişim Sistemleri ve Ticaret A.Ş. | İstanbul | Computer and Communication Technologies |
+| PROMEC MEKANİK ARGE MÜHENDİSLİK TEKNOLOJİ SAN. VE TİC. A.Ş | Ankara | Defense Industry |
+| Prometal Hafif Metaller Doküm San. ve Tic. Ltd. Şti. | Bursa | Foundry |
+| Prometeon Turkey Endüstriyel ve Ticari Lastikler Anonim Şirketi | Kocaeli | Rubber-Plastic-Rubber |
+| Pronet Güvenlik Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Prosense Teknoloji Sanayi A.Ş. | İstanbul | Electronics |
+| Proted Protez Ortez Anonim Şirketi | Ankara | Healthcare |
+| Protel Bilgisayar A.Ş. | İstanbul | Computer and Communication Technologies |
+| Psl Elek. San. ve Tic. A.Ş. | Antalya | Machinery and Equipment Manufacturing |
+| Pulver Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Pusula Kurumsal İş Çözümleri Yazılım Danışmanlık Ve Ticaret Anonim Şirketi | İstanbul | Software |
+| Pürplast Otomotiv Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Qnb Bank Anonim Şirketi | İstanbul | Banking and Finance |
+| RADİM RADYATÖR SANAYİ VE TİCARET ANONİM ŞİRKETİ | Eskişehir | HVAC |
+| Radkor Eğitim-Öğretim Sağlık Ürünleri Enerji Elektrik Elektronik ve Bilişim Teknolojileri Limited Şirketi | Ankara | Machinery and Equipment Manufacturing |
+| Rapsodo Yazılım Anonim Şirketi | İzmir | Computer and Communication Technologies |
+| Ravago Petrokimya Üretim A.Ş. | Kocaeli | Chemistry |
+| RC Endüstri Ulaşım Araçları A.Ş. | Sakarya | Machinery and Equipment Manufacturing |
+| Reaksiyon Kimya A.Ş. | Kocaeli | Oil and Petroleum Products |
+| Rebul Kozmetik Sanayi ve Ticaret A.Ş. | Tekirdağ | Cosmetics and Cleaning Products |
+| Reeder Teknoloji Sanayi ve Tic. A.Ş. | Samsun | Computer and Communication Technologies |
+| Rem Araştırma Hizmetleri Bilişim Sanayi Ticaret Anonim Şirketi | İstanbul | Software |
+| Renpro Enerji Mühendislik Ar-Ge Yazılım İç ve Dış Ticaret Limited Şirketi | Ankara | Electronics |
+| Renta Elektrikli Ev Aletleri San. ve Dış Tic. Ltd. Şti. | Eskişehir | Durable Consumer Goods |
+| Repkon Makina ve Kalıp San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Robo Otomasyon Mühendislik Elektrik Makina Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | Electronics |
+| Rokeron Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Roketsan Roket Sanayii ve Ticaret A.Ş. (Bilkent Cyberpark) | Ankara | Defense Industry |
+| Roketsan Roket Sanayii ve Ticaret A.Ş. (Elmadağ) | Ankara | Defense Industry |
+| Roketsan Roket Sanayii ve Ticaret A.Ş. (Lalahan) | Ankara | Defense Industry |
+| Roketsan Roket Sanayii ve Ticaret A.Ş. (Teknopark İstanbul) | İstanbul | Defense Industry |
+| Rollmech Automotive San. ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Roteks Tekstil İhracat Sanayi Ve Ticaret A.Ş. | İzmir | Textile |
+| Rönesans Holding A.Ş. | Ankara | Construction |
+| Rs İnternet Pazarlama Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Rta Laboratuvarları Biyolojik Ürünler İlaç ve Makine San. Tic. A.Ş. | Kocaeli | Healthcare |
+| RTC Kimya İthalat İhracat Sanayi ve Ticaret Ltd. Şti. | Kocaeli | Chemistry |
+| Rudolf Duraner Kimyevi Madde Tic. San. A.Ş. | Bursa | Chemistry |
+| S.y.k. Tekstil Sanayi Ve Ticaret Anonim Şirketi | Bursa | Textile |
+| Saattek Yazılım Danışmanlık ve Ticaret Ltd. Şti. | Kastamonu | Computer and Communication Technologies |
+| Sabancı Dijital Teknoloji Hizmetleri A.Ş. | İstanbul | Software |
+| Safa Tarım A.Ş. | Konya | Chemistry |
+| Sağlam Metal Sanayi ve Ticaret A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Sahabt Yazılım Danışmanlık ve Eğitim Anonim Şirketi | İstanbul | Software |
+| Sahibinden Bilgi Teknolojileri Paz. ve Tic. A.Ş. | İstanbul | Software |
+| Sahibinden Bilgi Teknolojileri Paz. ve Tic. A.Ş. (Ankara Şube) | Ankara | Software |
+| Salmex Isı Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Samet Kalıp Ve Madeni Eşya San. Ve Tic. A.Ş. | İstanbul | Furniture |
+| Samm Teknoloji İletişim San. ve Tic. A.Ş. | Kocaeli | Computer and Communication Technologies |
+| Sampa Otomotiv Sanayi ve Ticaret A.Ş. | Samsun | Automotive Supplier Industry |
+| Samsun Yurt Savunma Sanayi ve Ticaret Anonim Şirketi (Nuri Killigil) | Samsun | Defense Industry |
+| Samsung Electronics Elektronik San. ve Tic. Ltd. Şti. | Tekirdağ | Telecommunication |
+| Sanel Sanayi Elektroniği İmalat Ve Ticaret Anonim Şirketi | İstanbul | Automotive Supplier Industry |
+| Sanipak Sağlıklı Yaşam Ürünleri Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (Gaziantep Şubesi) | Gaziantep | Textile |
+| Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (Havlu Şubesi) | Gaziantep | Textile |
+| Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (İsko Şubesi) | Bursa | Textile |
+| Sanovel İlaç San. ve Tic. A.Ş. | İstanbul | Pharmaceuticals |
+| Santa Farma İlaç Sanayi A.Ş. | Kocaeli | Pharmaceuticals |
+| Sarıbekir Ambalaj Sanayi ve Ticaret Anonim Şirketi | Balıkesir | Packaging |
+| Sarıgözoğlu Hidrolik Makine ve Kalıp Sanayi ve Ticaret A.Ş. | Manisa | Automotive Supplier Industry |
+| Sarkuysan Elektrolitik Bakır Sanayi Ve Ticaret A.Ş. | Kocaeli | Foundry |
+| Sarsılmaz Silah Sanayi A.Ş. | Düzce | Defense Industry |
+| Sarten Ambalaj Sanayi ve Ticaret A.Ş. | İstanbul | Packaging |
+| Saruhan Kimya ve Temizlik Ürünleri San. Tic. A.Ş. | Tekirdağ | Chemistry |
+| Sasa Polyester Sanayi A.Ş. | Adana | Manufacturing Industry |
+| Savronik Elektronik Sanayi ve Ticaret A.Ş. (Ankara) | Ankara | Electronics |
+| Savronik Elektronik Sanayi ve Ticaret A.Ş. (Eskişehir) | Eskişehir | Electronics |
+| Sazcılar Otomotiv Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Sbs Bilimsel Bio Çözümler San. Ve Tic. A.Ş. | İstanbul | Food Industry |
+| Secen Unlu Mamüller Tarım Gıda Turizm İnşaat Taahhüt Ticaret ve Sanayi Limited Şirketi | Antalya | Food Industry |
+| Securitas Teknoloji Hizmetleri Ticaret A.Ş. | İstanbul | Software |
+| Seçil Kauçuk Sanayi ve Ticaret Anonim Şirketi | Mersin | Manufacturing Industry |
+| Sedef Gemi İnşaatı Anonim Şirketi | İstanbul | Maritime |
+| Sefine Denizcilik Tersanecilik Turizm San. ve Tic. A.Ş. | Yalova | Maritime |
+| Segmentify Yazılım Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Seluz Kimya ve Kozmetik Sanayi A.Ş. | İstanbul | Chemistry |
+| Sem-As Gıda Turizm Sanayi ve Ticaret Limited Şirketi | Ankara | Food Industry |
+| Sempa Pompa Makina A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Sentes-Bir Metalurji Kimya Enerji Üretim ve Geri Dönüşüm Teknolojileri Sanayi Ticaret Anonim Şirketi | İzmir | Ferrous and Non-Ferrous Metals |
+| Sentez Sağlık Hizmetleri Anonim Şirketi | İzmir | Healthcare |
+| Serdar Plastik San. ve Tic. A.Ş. | Ankara | Manufacturing Industry |
+| Serkon Makina Sanayi ve Ticaret Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Sertplas Oto Yan Sanayi ve Ticaret Anonim Şirketi | İstanbul | Automotive Supplier Industry |
+| Sertrans Uluslararası Nakliyat Ticaret Anonim Şirketi | İstanbul | Transportation and Logistics |
+| Sestek Ses ve İletişim Bilgisayar Tek. San. ve Tic. A.Ş. (Ankara) | Ankara | Software |
+| Sestek Ses ve İletişim Bilgisayar Tek. San. ve Tic. A.Ş. (İstanbul) | İstanbul | Computer and Communication Technologies |
+| Set Medikal Sanayi ve Ticaret A.Ş. | İstanbul | Medical |
+| Setaş Kimya Sanayi A.Ş. (Çerkezköy Şubesi) | Tekirdağ | Chemistry |
+| Setaş Kimya Sanayi A.Ş. (Gebze Şubesi) | Kocaeli | Chemistry |
+| Setur Servis Turistik A.Ş. | İstanbul | Software |
+| Seval Kablo Aydınlatma Cihazları İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Aydın | Energy |
+| Seyir Mobil Yazılım Elektronik Otomasyon Sistemleri Sanayi ve Ticaret A.Ş. | Kocaeli | Software |
+| Seyir Savunma Anonim Şirketi | Ankara | Defense Industry |
+| SIEGWERK Baskı Mürekkepleri San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| Sıo Automotıve Taşıt Yedek Parça Sanayi ve Ticaret A.Ş. | Tekirdağ | Automotive Supplier Industry |
+| Sibernetik Makina ve Otomasyon Uygulamaları San. Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Siemens Gamesa Renewable Enerji Anonim Şirketi | İzmir | Energy |
+| Siemens Sanayi ve Ticaret A.Ş. (Ankara Şubesi) | Ankara | Software |
+| Siemens Sanayi ve Ticaret A.Ş. (İstanbul Şubesi) | İstanbul | Software |
+| Silverline Endüstri ve Ticaret A.Ş. | Amasya | Durable Consumer Goods |
+| Sinter Metal İmalat Sanayi A.Ş. | İstanbul | Automotive Supplier Industry |
+| Sipay Elektronik Para ve Ödeme Hizmetleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Sirena Marine Denizcilik Sanayi ve Ticaret A.Ş. | Bursa | Maritime |
+| Sisoft Sağlık Bilgi Sistemleri A.Ş. | Ankara | Software |
+| Sistem Teknik Endüstriyel Fırınlar A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Sistem Teknik Makina Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Sistem Teknik Sanayi Fırınları A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Skt Yedek Parça ve Makina Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Smartup Teknoloji Araştırma ve Geliştirme Anonim Şirketi | İstanbul | Manufacturing Industry |
+| SOCAR Turkey Araştırma Geliştirme ve İnovasyon Anonim Şirketi | İzmir | Oil and Petroleum Products |
+| Softtech Yazılım Teknolojileri Araştırma Geliştirme ve Pazarlama Tic. A.Ş. | İstanbul | Software |
+| Solıdıct Yazılım Danışmanlık Ve Bilişim Teknolojileri Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Solmaz Gümrük Müşavirliği Anonim Şirketi | İstanbul | Transportation and Logistics |
+| Sora Kozmetik San. Tic. A.Ş. | İstanbul | Cosmetics and Cleaning Products |
+| Sosyo Plus Bilgi Bilişim Teknolojileri Danışmanlık Hizmetleri Ticaret Anonim Şirketi | İstanbul | Software |
+| Sönmez Transformatör Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Energy |
+| Sözal Kimya Sanayi ve Ticaret Anonim Şirketi | Bursa | Chemistry |
+| Standard Profil Ege Otomotiv San. ve Tic. A.Ş. (Düzce Şubesi) | Düzce | Automotive Supplier Industry |
+| Standard Profil Ege Otomotiv San. ve Tic. A.Ş. (Manisa Şubesi) | Manisa | Automotive Supplier Industry |
+| Standart Pompa ve Makina Sanayi Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| STG Mühendislik Stratejik Teknolojiler Geliştirme ve Üretim A.Ş. | Ankara | Defense Industry |
+| STM Savunma Teknolojileri Mühendislik ve Ticaret A.Ş. (Ankara Savunma ve Entegrasyon Teknolojileri Şubesi) | Ankara | Defense Industry |
+| STM Savunma Teknolojileri Mühendislik Ve Ticaret A.Ş. (Ankara Şube) | Ankara | Defense Industry |
+| STM Savunma Teknolojileri Mühendislik ve Ticaret A.Ş. (İstanbul Şube) | İstanbul | Defense Industry |
+| STM Savunma Teknolojileri Mühendislik ve Ticaret. A.Ş. (Ankara İleri Teknolojiler Ofisi) | Ankara | Defense Industry |
+| Su Biyomedikal Sistemler ve Sağlık Hizmetleri Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Healthcare |
+| Sun Chemical Matbaa Mürekkepleri ve Gereçleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Chemistry |
+| Sun Tekstil Sanayi ve Ticaret A.Ş. | İzmir | Textile |
+| Sunar Mısır Entegre Tesisleri San. ve Tic. A.Ş. | Adana | Food Industry |
+| Supply Chain Wizard Teknolojı̇ Lı̇mı̇ted Şı̇rketi | İzmir | Software |
+| Supsan Motor Supapları Sanayii ve Ticaret A.Ş. | İstanbul | Automotive Supplier Industry |
+| Süper Film Ambalaj Sanayi ve Ticaret A.Ş. | Gaziantep | Packaging |
+| Süperpar Otomotiv San. Tic. A.Ş. | İzmir | Automotive Supplier Industry |
+| Sütaş Süt Ürünleri A.Ş. | Bursa | Food Industry |
+| SYCS İnşaat Çimento Sanayi ve Ticaret Anonim Şirketi | Elazığ | Cement and Cement Products |
+| Synbiotik Biyoteknoloji Biyomedikal Teknoloji Sanayi Ve Ticaret Anonim Şirketi | Ankara | Healthcare |
+| Systemair Hsk Havalandırma Endüstri Sanayi ve Ticaret Anonim Şirketi | Kocaeli | HVAC |
+| Şa-Ra Enerji İnş. Tic. ve San. A.Ş. | Adana | Ferrous and Non-Ferrous Metals |
+| Şafak Makina Yedek Parça San. ve Tic. A.Ş. | Düzce | Machinery and Equipment Manufacturing |
+| Şahinkul Makina ve Yedek Parça San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Şampiyon Filtre Paz. Tic. ve San. A.Ş. | Hatay | Automotive Supplier Industry |
+| Şanmak Makina Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
+| Şekeroğlu Kimya ve Plastik San. ve Tic. A.Ş. | Konya | Packaging |
+| Şem Lastik Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Şenmak Makina Sanayi Ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Şiteks Şişmanlar Tekstil Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Manufacturing Industry |
+| Şölen Çikolata Gıda San. ve Tic. A.Ş. (Gaziantep) | Gaziantep | Food Industry |
+| Şölen Çikolata Gıda San. ve Tic. A.Ş. (İstanbul) | İstanbul | Food Industry |
+| T.K.G Otomotiv Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| T.T.G. Uluslararası Telekomünikasyon İletişim Hizmetleri ve Elekt. Tic. Ltd. Şti. | İstanbul | Software |
+| TAB İlaç Sanayi Anonim Şirketi | İstanbul | Pharmaceuticals |
+| Takosan Otomobil Göstergeleri Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Tam Finans Faktoring Anonim Şirketi | İstanbul | Banking and Finance |
+| Tanatar Kalıp Pres İşleri San. ve Tic. Ltd. Şti. | Eskişehir | Manufacturing Industry |
+| Tanpera Teknoloji Ve Endüstriyel Ürünler Sanayi Ve Ticaret Anonim Şirketi | Sakarya | Energy |
+| Tarım Kredi Tohumculuk A.Ş. | Balıkesir | Agriculture |
+| Tasaco Tarım Sanayi Ve Ticaret A.Ş. | Antalya | Agriculture |
+| Tat Gıda Sanayi A.Ş. (Bilgi Teknolojileri ve Dijital Dönüşüm Ofisi) | İstanbul | Computer and Communication Technologies |
+| Tat Gıda Sanayi A.Ş. (Bursa Şubesi) | Bursa | Food Industry |
+| Tatilbudur Seyahat Acenteliği ve Turizm A.Ş. | İstanbul | Software |
+| Tav Bilişim Hizmetleri A.Ş. | İstanbul | Aviation |
+| Tayaş Gıda San. ve Tic. A.Ş. | Kocaeli | Food Industry |
+| Tayeks Dış Tic. ve Tekstil San. A.Ş. Ergene Şubesi | Tekirdağ | Textile |
+| TCI Kabin İçi Sistemleri Sanayi ve Ticaret A.Ş. | İstanbul | Aviation |
+| Tece Dekor Kağıt Baskı Emprenye San. ve Tic. A.Ş. | Bursa | Furniture |
+| Techmax Technology Yazılım San. ve Tic. A.Ş. | İzmir | Electronics |
+| Tectone Teknoloji Sanayi ve Ticaret Anonim Şirketi | Mersin | Durable Consumer Goods |
+| TEI Alaşım Sanayi ve Ticaret Anonim Şirketi | İzmir | Defense Industry |
+| Tekaydınlar Otomotiv Motorlu Araçlar ve Karoser San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Tekkan Plastik Sanayi ve Ticaret A.Ş. | Kocaeli | Rubber-Plastic-Rubber |
+| Teknik Malzeme A.Ş. | Bursa | Automotive Supplier Industry |
+| Tekno Kauçuk Sanayii A.Ş. | Kocaeli | Manufacturing Industry |
+| Tekno Yapı Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Cement and Cement Products |
+| Teknokar Savunma ve Havacılık A.Ş. | Ankara | Defense Industry |
+| Teknomelt Teknik Mensucat San. ve Tic. A.Ş. | Kahramanmaraş | Textile |
+| Teknopalas Yüksek Teknoloji Sistemleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Teknopanel Çatı ve Cephe Panelleri Üretim Sanayi ve Ticaret Anonim Şirketi | Mersin | Construction |
+| Teknopar Endüstriyel Otomasyon A.Ş. | Ankara | Machinery and Equipment Manufacturing |
+| Teknorot Otomotiv Ürünleri San. Ve Tic. A.Ş. | Düzce | Automotive Supplier Industry |
+| Teknovet İlaç Sanayi ve Ticaret A.Ş. | Tekirdağ | Pharmaceuticals |
+| Teksan Jeneratör Elektrik Sanayi ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Telateks Tekstil Ürünleri Sanayi ve Ticaret Anonim Şirketi | Manisa | Textile |
+| Telcoset İleri Teknoloji Stratejik İş Geliştirme Danışmanlık Anonim Şirketi | İstanbul | Software |
+| TELLİOĞLU YEM-GIDA ENTEGRE TESİSLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | Balıkesir | Food Industry |
+| Temsa Skoda Sabancı Ulaşım Araçları A.Ş. | Adana | Automotive |
+| Temsan Makina ve Tekstil San. Tic. A.Ş. | Kahramanmaraş | Machinery and Equipment Manufacturing |
+| Tepe Betopan Yapı Malzemeleri Sanayi ve Ticaret Anonim Şirketi | Ankara | Manufacturing Industry |
+| Teracity Yazılım Teknolojileri San. ve Tic. A.Ş. | Bursa | Software |
+| Tersan Tersanecilik San. ve Tic. A.Ş. | Yalova | Maritime |
+| Tescom Elektronik Sanayi Ve Ticaret Anonim Şirketi | İzmir | Electronics |
+| Testinium Teknoloji Yazılım A.Ş. | İstanbul | Software |
+| Thales Bilişim Yazılım ve Danışmanlık Ticaret Limited Şirketi | Ankara | Computer and Communication Technologies |
+| THY Teknoloji ve Bilişim Anonim Şirketi (AHL Terminal Şubesi) | İstanbul | Software |
+| THY Teknoloji ve Bilişim Anonim Şirketi (Kentpark Şubesi) | Ankara | Computer and Communication Technologies |
+| THY Teknoloji ve Bilişim Anonim Şirketi (Libadiye Şubesi) | İstanbul | Software |
+| Tırsan Treyler Sanayi ve Ticaret A.Ş. (Kocaeli Şubesi) | Kocaeli | Automotive Supplier Industry |
+| Tırsan Treyler Sanayi ve Ticaret A.Ş. (Sakarya Şubesi) | Sakarya | Automotive Supplier Industry |
+| Tirsan Kardan Sanayi ve Ticaret A.Ş. | Manisa | Automotive Supplier Industry |
+| Tisan Mühendislik Plastikleri Sanayi ve Ticaret A.Ş. | İstanbul | Rubber-Plastic-Rubber |
+| Titan Makina Madencilik İnşaat İmalat İthalat İhracat Ve Ticaret Limited Şirketi | Ankara | Machinery and Equipment Manufacturing |
+| TLS Lojistik Anonim Şirketi | İstanbul | Transportation and Logistics |
+| TMRS Enerji Teknolojileri San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Tms Tüfekçioğlu Mühendislik Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| TOFAŞ Türk Otomobil Fabrikası A.Ş. (Bursa Şubesi) | Bursa | Automotive |
+| TOFAŞ Türk Otomobil Fabrikası A.Ş. (İzmir Şubesi) | İzmir | Software |
+| Token Finansal Teknolojiler Anonim Şirketi (Ankara) | Ankara | Computer and Communication Technologies |
+| Token Finansal Teknolojiler Anonim Şirketi (İstanbul) | İstanbul | Computer and Communication Technologies |
+| Token Ödeme Hizmetleri ve Elektronik Para A.Ş. | İstanbul | Banking and Finance |
+| Toksan Yedek Parça İmalat Ticaret ve Sanayi A.Ş. | Bursa | Automotive Supplier Industry |
+| Tolkar Makina Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Toraman Tekstil Sanayi ve Ticaret A.Ş. | Tekirdağ | Textile |
+| Toros Tarım Sanayi ve Ticaret Anonim Şirketi (Adana Şubesi) | Adana | Agriculture |
+| Toros Tarım Sanayi ve Ticaret Anonim Şirketi (Mersin Şubesi) | Mersin | Agriculture |
+| Torun Metal Anonim Şirketi | Kocaeli | Ferrous and Non-Ferrous Metals |
+| Tosçelik Profil ve Sac Endüstrisi A.Ş. | Osmaniye | Ferrous and Non-Ferrous Metals |
+| Tosunoğulları Mobilya Sanayi ve Ticaret A.Ş. | Konya | Furniture |
+| Toyo Matbaa Mürekkepleri San. ve Tic. A.Ş. | Manisa | Chemistry |
+| Toyotetsu Otomotiv Parçaları San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Tören Gıda Sanayi ve Ticaret A.Ş. | Gaziantep | Food Industry |
+| TR Mekatronik Sistemler Sanayi ve Ticaret A.Ş. | Düzce | Defense Industry |
+| Trabzon Silah Sanayi A.Ş. | Trabzon | Weapons and Ammunition Manufacturing |
+| Transvaro Elektron Aletleri San. ve Tic. A.Ş. (İstanbul Şubesi) | İstanbul | Defense Industry |
+| Transvaro Elektron Aletleri San. ve Tic. A.Ş. (Kahramankazan Şubesi) | Ankara | Defense Industry |
+| Trex Dijital Akıllı Üretim Sistemleri Anonim Şirketi | Bursa | Software |
+| Triatech Tıbbi Sistemler San. ve Tic. A.Ş. | İzmir | Healthcare |
+| Trio Mobil Bilişim Sistemleri A.Ş. | İstanbul | Automotive Supplier Industry |
+| Triodor Araştırma Geliştirme Yazılım Ve Bilişim Tic. Ltd. Şti. | İstanbul | Software |
+| Tron Elektronik Sistemler Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Troya Tohum Üretim Araş. ve Paz. Tic. A.Ş. | Antalya | Agriculture |
+| Trustlife Ventures Lab Sağlık Teknolojileri A.Ş. | İstanbul | Pharmaceuticals |
+| Tst Rakor ve Tıbbi Alet. San. ve Tic. Ltd. Şti. | İstanbul | Healthcare |
+| TT Mobil İletişim Hizmetleri A.Ş. | İstanbul | Telecommunication |
+| Tttech Auto Turkey Yazılım A.Ş. | İzmir | Computer and Communication Technologies |
+| Tualcom Elektronik Anonim Şirketi | Ankara | Electronics |
+| Tunay Gıda Sanayi ve Ticaret A.Ş. | Erzincan | Food Industry |
+| Turaş Gaz Armatürleri San. Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Turgut İlaçları A.Ş. | Kocaeli | Pharmaceuticals |
+| Turkcell Ödeme ve Elektronik Para Hizmetleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Turkcell Teknoloji Araştırma ve Geliştirme A.Ş. | İstanbul | Software |
+| Turknet İletişim Hizmetleri A.Ş. | İstanbul | Telecommunication |
+| Turktıpsan Sağlık Turizm Eğitim ve Ticaret A.Ş. | Ankara | Pharmaceuticals |
+| Turkuaz Sağlık Hizmetleri Medikal Temizlik Kimyasal Ürünler San. ve Tic. A.Ş. | İstanbul | Healthcare |
+| Turkuaz Seramik Sanayi Ve Ticaret A.Ş. | Kayseri | Ceramic and Refractory |
+| Turkuaz Tekstil San. ve Tic. A.Ş. | Bursa | Textile |
+| Turkuvaz Haberleşme ve Yayıncılık A.Ş. | İstanbul | Computer and Communication Technologies |
+| Tusaş - Türk Havacılık ve Uzay Sanayii A.Ş. | Ankara | Aviation |
+| Tusaş Motor Sanayii A.Ş. (TEİ) | Eskişehir | Aviation |
+| Tüfekçioğulları Mak. Gıda İml. San. Ve Tic. Ltd. Şti. | Karaman | Machinery and Equipment Manufacturing |
+| Tüm Elektronik Mühendislik Sanayi Ve Ticaret Limited Şirketi | İstanbul | Electronics |
+| Tümosan Teknoloji Mühendislik Sanayi Ticaret A.Ş. | İstanbul | Engineering/Architecture Activities |
+| Türk Demirdöküm Fabrikaları A.Ş. | Bilecik | HVAC |
+| Türk Hava Yolları Teknik A.Ş. | İstanbul | Aviation |
+| Türk Loydu Uygunluk Değerlendirme Hizmetleri A.Ş. | İstanbul | Maritime |
+| Türk Prysmian Kablo Ve Sistemleri A.Ş. | Bursa | Energy |
+| Türk Telekomünikasyon A.Ş. (Ankara Şubesi) | Ankara | Telecommunication |
+| Türk Telekomünikasyon A.Ş. (İstanbul Şubesi) | İstanbul | Telecommunication |
+| Türk Ticaret Bankası Anonim Şirketi | İstanbul | Banking and Finance |
+| Türk Traktör ve Ziraat Makineleri A.Ş. (Ankara) | Ankara | Automotive |
+| Türk Traktör ve Ziraat Makineleri A.Ş. (İstanbul) | İstanbul | Automotive |
+| Türkiye Finans Katılım Bankası A.Ş. | İstanbul | Banking and Finance |
+| Türkiye Petrol Rafinerileri A.Ş. (TÜPRAŞ) | Kocaeli | Oil and Petroleum Products |
+| Türkiye Petrolleri Anonim Ortaklığı | Ankara | Oil and Petroleum Products |
+| Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi (Eskişehir Bölge Müdürlüğü) | Eskişehir | Machinery and Equipment Manufacturing |
+| Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi (Sakarya Bölge Müdürlüğü) | Sakarya | Machinery and Equipment Manufacturing |
+| Türkiye Şişe Ve Cam Fabrikaları A.Ş. | Kocaeli | Glass and Glass Products |
+| Türkiye Ürün İhtisas Borsası Anonim Şirketi | Ankara | Banking and Finance |
+| Türkiye Vakıflar Bankası T.A.O. | İstanbul | Banking and Finance |
+| Türkkep Kayıtlı Elektronik Posta Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Türktrust Bilgi, İletişim ve Bilişim Güvenliği Hizmetleri A.Ş. | Ankara | Computer and Communication Technologies |
+| TVF İFM Gayrimenkul İnşaat ve Yönetim A.Ş. | İstanbul | Computer and Communication Technologies |
+| Uestco Enerji Sistemleri Ltd. Şti. | İstanbul | Electronics |
+| Uğur Soğutma Makinaları Sanayi ve Ticaret A.Ş. | Aydın | HVAC |
+| Uğurlular Tekstil San. ve Tic. A.Ş. | Denizli | Textile |
+| Ulak Haberleşme A.Ş. | Ankara | Telecommunication |
+| Ulaşım İç ve Dış Ticaret Anonim Şirketi | Bursa | Automotive |
+| Ulkar Kimya Sanayi ve Ticaret A.Ş. | Tekirdağ | Pharmaceuticals |
+| Ultrapak Makina Sanayi ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Uludağ İçecek Türk A.Ş. | Bursa | Food Industry |
+| Ulus Metal Sanayi Ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
+| Ulusoy Elektrik İmalat Taahhüt ve Tic. A.Ş. | Ankara | Energy |
+| Ulusoy Tekstil Sanayi ve Ticaret A.Ş. | Adana | Textile |
+| Unilever Sanayi ve Ticaret Türk A.Ş. (Sarıgazi) | İstanbul | Chemistry |
+| Unilever Sanayi ve Ticaret Türk A.Ş. (Ümraniye) | İstanbul | Food Industry |
+| Unimak Makina Sanayi Ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
+| Unirobotics Robotik Sistemler Sanayi ve Ticaret Anonim Şirketi | İstanbul | Defense Industry |
+| United Genetics Turkey Tohum Fide A.Ş. | Bursa | Agriculture |
+| Univera Bilgisayar Sistemleri San. ve Tic. A.Ş. | İzmir | Software |
+| Universal Yazılım A.Ş. | İstanbul | Computer and Communication Technologies |
+| Unmaş Unlu Mamüller Sanayi ve Ticaret A.Ş. | İstanbul | Food Industry |
+| Unvest Araştırma Geliştirme Danışmanlık ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| UYSAL MAKİNA SANAYİ İTHALAT İHRACAT VE TİCARET ANONİM ŞİRKETİ UYSAL 2 ŞUBESİ | İzmir | Chemistry |
+| Uzer Makina ve Kalıp Sanayi A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Uzman Bilişim Danışmanlık Anonim Şirketi | İstanbul | Software |
+| Uzman Kataforez Yüzey Kaplama San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
+| Uzun Hidrolik Sanayi ve Ticaret A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Üçge Mağaza Ekipmanları Pazarlama Sanayi ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
+| Ülker Bisküvi San. A.Ş. Topkapı-1 | İstanbul | Food Industry |
+| Ülker Bisküvi Sanayi A.Ş. | Kocaeli | Food Industry |
+| Ünika Üniversal Kablo San. ve Tic. A.Ş. | Tekirdağ | Electronics |
+| Üniteks Tekstil Gıda Sanayi Dış Ticaret A.Ş. | İzmir | Textile |
+| Ünsa Madencilik, Turizm, Enerji, Seramik, Orman Ürünleri, Elektrik Üretim San. ve Tic. A.Ş. | Kütahya | Ceramic and Refractory |
+| Ünsped Gümrük Müşavirliği ve Lojistik Hizmetler A.Ş. | İstanbul | Software |
+| Üntel Kabloları Sanayii ve Ticaret Anonim Şirketi | Kocaeli | Manufacturing Industry |
+| Üntes Isıtma Klima Soğutma San. ve Tic. A.Ş. | Ankara | HVAC |
+| Ünver Grup Otomotiv Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Üstünel Pompa ve Makine San. Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Vaden Otomotiv Sanayi ve Ticaret A.Ş. | Konya | Automotive Supplier Industry |
+| Vakıf Katılım Bankası A.Ş. | İstanbul | Banking and Finance |
+| Valeo Otomotiv Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
+| Valf Sanayii A.Ş. | Manisa | Machinery and Equipment Manufacturing |
+| Valfsel Armatür Sanayi A.Ş. | Manisa | Machinery and Equipment Manufacturing |
+| Vamet Medikal Sağlık Ürünleri ve Hizmetleri İthalat İhracat Sanayi ve Ticaret A.Ş. | Ankara | Medical |
+| Vansan Makina San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Varaka Kağıt Sanayi A.Ş. | Balıkesir | Paper and Paper Products |
+| Vatan Kablo Metal End. ve Tic. A.Ş. | Tekirdağ | Electronics |
+| VBT Yazılım A.Ş. | İstanbul | Software |
+| Vefa İlaç Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Pharmaceuticals |
+| Vega Network Teknolojileri San. ve Tic. Ltd. Şti. | İstanbul | Software |
+| Vektora Yazılım Teknolojileri A.Ş. | İstanbul | Software |
+| Vektör Teknoloji A.Ş. | İstanbul | Software |
+| Veli Akgün Seramik İnşaat Sanayi ve Ticaret A.Ş. | Eskişehir | Ceramic and Refractory |
+| Vem İlaç Sanayi ve Ticaret A.Ş. | Kırklareli | Pharmaceuticals |
+| Ventura Yazılım A.Ş. | Ankara | Software |
+| Veritas Tekstil Konfeksiyon Pazarlama Sanayi Ticaret A.Ş. | Denizli | Textile |
+| Vestel Beyaz Eşya Sanayi Ve Ticaret A.Ş. | Manisa | Durable Consumer Goods |
+| Vestel Elektronik Sanayi ve Ticaret A.Ş.(1) | Manisa | Electronics |
+| Vestel Elektronik Sanayi Ve Ticaret A.Ş.(2) | Manisa | Electronics |
+| Vestel Mobilite Sanayi ve Ticaret A.Ş. | Manisa | Electronics |
+| Vestel Mobilite Sanayi Ve Ticaret Anonim Şirketi | İzmir | Electronics |
+| Vetal Hayvan Sağlığı Ürünleri Anonim Şirketi | Adıyaman | Healthcare |
+| Vezirköprü Orman Ürünleri ve Kağıt Sanayi A.Ş. | Samsun | Forest Products |
+| Viking Temizlik ve Kozmetik Ürün. Paz. San. ve Tic. A.Ş. | İzmir | Chemistry |
+| Virgosol Bilişim ve Yazılım Çözümleri Anonim Şirketi | İstanbul | Software |
+| Visan Vinç ve Hareket Sistemleri Sanayi ve Ticaret Limited Şirketi | Bilecik | Machinery and Equipment Manufacturing |
+| Vispera Bilgi Teknolojileri San. İç ve Dış Tic. A.Ş. | İstanbul | Software |
+| Vitrosens Biyoteknoloji Anonim Şirketi | İstanbul | Medical |
+| Vizyoneks Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
+| Volkan İtfaiye Araçları Sanayi ve Ticaret A.Ş. | İzmir | Automotive |
+| VOLO Kompozit ve Mühendislik Limited Şirketi | Ankara | Defense Industry |
+| Volt Elektrik Motor Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
+| Vrlab Academy Yazılım Anonim Şirketi | İstanbul | Computer and Communication Technologies |
+| Vsy Biyoteknoloji Ve İlaç San. A.Ş. | İstanbul | Healthcare |
+| Wat Motor Sanayi ve Ticaret A.Ş. (Çerkezköy Şubesi) | Tekirdağ | Durable Consumer Goods |
+| Wat Motor Sanayi ve Ticaret A.Ş. (Tuzla Şubesi) | İstanbul | Electronics |
+| Wipelot Teknoloji Sanayi Anonim Şirketi | İstanbul | Electronics |
+| World Medicine İlaç San. ve Tic. A.Ş. | İstanbul | Pharmaceuticals |
+| Yamas Yaşar Makina Kalıp Oto Yedek Parça Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
+| Yapı Merkezi İdis Mühendislik Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Automotive Design and Engineering |
+| Yapı Ve Kredi Bankası A.Ş. | Kocaeli | Banking and Finance |
+| Yataş Yatak ve Yorgan San. Tic. A.Ş. | Kayseri | Furniture |
+| Yayla Agro Gıda Sanayi ve Ticaret A.Ş. | Niğde | Food Industry |
+| Yeditepe Ar-Ge ve Analiz Merkezi Ticaret A.Ş. | İstanbul | Healthcare |
+| Yelken Kalıp Pencere Kapı Aksesuarları ve Metal Sanayi Ticaret Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
+| Yemmak Makina San. Tic. A.Ş. | Balıkesir | Machinery and Equipment Manufacturing |
+| Yemtar Makina San. ve Tic. A.Ş. | Balıkesir | Machinery and Equipment Manufacturing |
+| Yenar Döküm Sanayi ve Ticaret A.Ş. | Konya | Machinery and Equipment Manufacturing |
+| Yeni Mağazacılık Anonim Şirketi (A101) | İstanbul | Retail |
+| YEO Teknoloji Enerji ve Endüstri A.Ş. | İstanbul | Energy |
+| Yeşilova Holding A.Ş. | Bursa | Ferrous and Non-Ferrous Metals |
+| Yıldız Kalıp ve Teknoloji Anonim Şirketi | İstanbul | Automotive Supplier Industry |
+| Yılmaz Makine Sanayi ve Ticaret A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
+| Yılmaz Redüktör Sanayi ve Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
+| Yiğit Akü Malzemeleri Nakliyat Turizm İnşaat Sanayi ve Ticaret A.Ş. | Ankara | Automotive Supplier Industry |
+| Yorglass Endüstriyel Cam San. ve Tic. A.Ş. | Bolu | Glass and Glass Products |
+| Yönnet Bilişim Yazılım Eğitim Ve Danışmanlık Hizmetleri Ticaret Anonim Şirketi | İstanbul | Electronics |
+| Yörsan Süt ve Süt Ürünleri Sanayi ve Ticaret Anonim Şirketi | Balıkesir | Food Industry |
+| Yörükoğlu Süt ve Ürünleri San. Tic. A.Ş. | Antalya | Food Industry |
+| Yumak Otomotiv Mamülleri San. Ve Tic. Ltd. Şti. | Konya | Automotive Supplier Industry |
+| Yurtbay Seramik San. ve Tic. A.Ş. | Eskişehir | Ceramic and Refractory |
+| Yurtiçi Kargo Servisi A.Ş. | İstanbul | Transportation and Logistics |
+| Yüksel Proje A.Ş. (Ankara) | Ankara | Construction |
+| Yüksel Proje A.Ş. (İstanbul) | İstanbul | Engineering/Architecture Activities |
+| Yüksel Seramik Sanayi ve Ticaret A.Ş. | Aydın | Ceramic and Refractory |
+| Yüksel Tohum Tarım San. ve Tic. A.Ş. | Antalya | Agriculture |
+| Yünsa Yünlü Sanayi ve Ticaret A.Ş. | Tekirdağ | Textile |
+| Zahit Alüminyum San. ve Tic. A.Ş. | Adana | Manufacturing Industry |
+| Zf Lemförder Aks Modülleri Sanayi Ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
+| Zorluteks Tekstil Ticaret Ve Sanayi A.Ş. | Kırklareli | Textile |
 
 ---
 

@@ -8,7 +8,6 @@ import { SectoralDistributionTab2 } from './components/SectoralDistributionTab2'
 import { RegionalDistributionTab1 } from './components/RegionalDistributionTab1';
 import { RegionalDistributionTab2 } from './components/RegionalDistributionTab2';
 
-import { getCenterStatistics, getCenters } from "../_shared/utils/statisticsDataFetcher";
 
 # Ar-Ge Merkezleri İstatistikleri
 
@@ -33,7 +32,7 @@ Ayrıntılı bilgilere <a href="http://agtm.sanayi.gov.tr" target="_blank" rel="
 
 ## Temel İstatistikler
 
-<CenterStatistics centerType="rd" centerStatisticsData={() => getCenterStatistics('rd-centers')} client:load />
+<CenterStatistics centerType="rd" />
 
 ---
 
@@ -72,7 +71,7 @@ Ayrıntılı bilgilere <a href="http://agtm.sanayi.gov.tr" target="_blank" rel="
 
 ## Ar-Ge Merkezleri Listesi
 
-<CentersDataTable centersData={() => getCenters('rd-centers', 'tr')} client:load />
+<CentersDataTable centerType="rd" />
 
 ---
 
