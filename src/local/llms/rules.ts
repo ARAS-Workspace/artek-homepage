@@ -266,6 +266,7 @@ interface GuideTopics {
   groups: Record<string, GuideText>;
   topics: Record<string, { group: string; asOf?: string; name: GuideText; covers: GuideText }>;
 }
+interface GuideProvision { source: string; where: GuideText; quote: string; translation: string }
 interface GuideSources {
   groups: Record<string, GuideText>;
   sources: Record<string, { group: string; publisher: GuideText; title: GuideText; url: string }>;
@@ -291,6 +292,11 @@ function guideOf(context: RuleContext) {
         return `[${listed.indexOf(id) + 1}]`;
       })
       .join(' ');
+  const provisions = read<Record<string, GuideProvision>>(file('provisions.json'));
+  const provisionOf = (id: string) => {
+    if (!provisions[id]) throw new Error(`support guide: provisions.json holds no provision ${id}`);
+    return provisions[id];
+  };
   /** A topic as a list item: a link once it has a page. */
   const item = (id: string) => {
     const topic = topics[id];
@@ -300,7 +306,7 @@ function guideOf(context: RuleContext) {
     return `- ${name}: ${text(topic.covers)}`;
   };
   const asOf = page === 'home' ? overview.asOf : topics[page]?.asOf;
-  return { page, asOf, groups, topics, given, listed, text, numbers, item };
+  return { page, asOf, groups, topics, given, listed, text, numbers, item, provisionOf };
 }
 
 /** The way back to the overview and the day the page is of. */
@@ -325,8 +331,10 @@ const Cite: RuleFn = ({ of }, _node, context) => guideOf(context).numbers(of);
 
 /** Every source of the page under its number. One that nothing on the page cites stops the run. */
 const Sources: RuleFn = (_props, _node, context) => {
-  const { page, given, listed, text } = guideOf(context);
-  const cited = new Set([...readFileSync(context.sourcePath ?? '', 'utf8').matchAll(/<(?:Cite|KeyFact|SectorCodes)\b[^>]*\sof="([^"]+)"/g)].flatMap(([, of]) => of.split(' ')));
+  const { page, given, listed, text, provisionOf } = guideOf(context);
+  const body = readFileSync(context.sourcePath ?? '', 'utf8');
+  const cited = new Set([...body.matchAll(/<(?:Cite|KeyFact|SectorCodes)\b[^>]*\sof="([^"]+)"/g)].flatMap(([, of]) => of.split(' ')));
+  for (const [, id] of body.matchAll(/<Provision\b[^>]*\sof="([^"]+)"/g)) cited.add(provisionOf(id).source);
   const idle = listed.filter((id) => !cited.has(id));
   if (idle.length > 0) throw new Error(`support guide: sources.json lists ${idle.join(', ')} for ${page}, which cites it nowhere`);
   return listed
@@ -364,6 +372,14 @@ const KeyFacts: RuleFn = (_props, node, context) =>
 const Note: RuleFn = ({ title }, node, context) =>
   [`**${title}**`, ...inside(node.children, context).trim().split('\n\n')].map((part) => `> ${part.replace(/\n/g, '\n> ')}`).join('\n>\n');
 
+/** A sentence of a law or a regulation in its own words, with the article it stands in. */
+const Provision: RuleFn = ({ of }, _node, context) => {
+  const { provisionOf, numbers, text } = guideOf(context);
+  const { source, where, quote, translation } = provisionOf(String(of));
+  const translated = context.locale === 'en' ? [`Our translation: “${translation}”`] : [];
+  return [`**${text(where)}** ${numbers(source)}`, `“${quote}”`, ...translated].map((part) => `> ${part}`).join('\n>\n');
+};
+
 /** The sectors with the higher minimum of an R&D centre: each code with its name, under its division. */
 const SectorCodes: RuleFn = ({ of }, _node, context) => {
   const file = path.join(context.sourceDir ?? '', 'components/SectorCodes/lang', `${context.locale === 'en' ? 'en' : 'tr'}.json`);
@@ -377,6 +393,12 @@ const FteCalculator: RuleFn = (_props, _node, context) =>
   inLanguage({
     tr: '> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.',
     en: '> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.',
+  }, context);
+
+const SupportStaffCalculator: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [SupportStaffCalculator] Toplam çalışan ile Ar-Ge ve tasarım personeli sayısını alıp teşvikten yararlanabilecek destek personeli sınırını hesaplayan araç. Canlı sayfada kullanılabilir.',
+    en: '> [SupportStaffCalculator] A tool that takes the total number of employees and the number of R&D and design personnel and calculates the limit on support staff who can benefit from the incentive. It can be used on the live page.',
   }, context);
 
 export const rules: Record<string, RuleFn> = {
@@ -401,6 +423,8 @@ export const rules: Record<string, RuleFn> = {
   Sources,
   KeyFacts,
   Note,
+  Provision,
   SectorCodes,
   FteCalculator,
+  SupportStaffCalculator,
 };

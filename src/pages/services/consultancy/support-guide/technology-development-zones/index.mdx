@@ -1,0 +1,119 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { SupportStaffCalculator } from "./components/SupportStaffCalculator";
+
+<TopicTrail />
+
+# Teknoloji Geliştirme Bölgeleri
+
+Teknoloji geliştirme bölgesinde, diğer adıyla teknoparkta, aynı yazılım projesi birden fazla vergi uygulamasını
+ilgilendirebilir. Şirketin projeden elde ettiği kazanç, çalışanlara ödediği ücret ve müşteriye yaptığı teslim için farklı
+koşullar aranır. <Cite of="law-4691 law-5746 law-3065" />
+
+<KeyFacts>
+    <KeyFact label="Kazanç istisnasının sonu" value="31.12.2028" note="Bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar" of="law-4691" />
+    <KeyFact label="Ücret sınırı" value="40 kat" note="Gelir vergisi ve damga vergisinde brüt asgari ücrete göre hesaplanır" of="law-4691" />
+    <KeyFact label="İşveren primi" value="%50" note="Kapsama giren personelde işveren hissesinin yarısı karşılanır" of="law-5746 sgk-incentives" />
+    <KeyFact label="Destek personeli sınırı" value="%10" note="Toplam personeli 15’ten az olan bölge firmalarında %20" of="law-4691 regulation-4691" />
+</KeyFacts>
+
+---
+
+## Faaliyetin ve gelirin ayrılması
+
+Örneğin bir işletme teknoparkta yazılım geliştirirken başka bir biriminde donanım satabilir. Kazanç istisnası
+değerlendirilirken bölgedeki uygun yazılım faaliyetinden doğan kazanç ayrı incelenir. Yazılımın müşteriye tesliminde
+ayrıca KDV Kanunu’ndaki ürün kapsamına bakılır. <Cite of="law-4691 law-3065" />
+
+---
+
+## Vergi ve prim uygulamaları
+
+| Konu | Koşul | Dayanak |
+| --- | --- | --- |
+| Gelir ve kurumlar vergisi | Münhasıran bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar 31 Aralık 2028’e kadar istisna kapsamındadır. Şirketin diğer gelirleri kendiliğinden kapsama girmez. | <Cite of="law-4691" /> |
+| Ücretlerde gelir vergisi | Uygun Ar-Ge, tasarım ve destek personelinin görevle ilgili ücretinin brüt asgari ücretin 40 katını aşmayan kısmı esas alınır. Asgari ücret istisnasına düşen vergi çıkarıldıktan sonra kalan tutar beyanname üzerinde terkin edilir. | <Cite of="law-4691" /> |
+| Ücretlerde damga vergisi | Ücret kâğıtlarında aynı 40 kat sınırı uygulanır. Ücretle ilgili bu hükümler 31 Aralık 2028’e kadardır. | <Cite of="law-4691" /> |
+| SGK | Kapsama giren personel için işveren prim hissesinin yarısı 31 Aralık 2028’e kadar karşılanır. | <Cite of="law-5746 sgk-incentives" /> |
+| Yazılımda KDV | Kazanç istisnası süresince münhasıran bölgede üretilen sistem ve veri yönetimi, iş, sektörel, internet, oyun, mobil ve askerî komuta kontrol uygulama yazılımlarına ilişkin kanunda sayılan teslim ve hizmetler kapsamdadır. | <Cite of="law-3065" /> |
+| Makine ve teçhizatta KDV | Yalnız Ar-Ge, yenilik veya tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimi için ayrı bir istisna vardır. | <Cite of="law-3065" /> |
+| İthalat | Projeyle ilgili araştırmalarda kullanılacak eşya gümrük vergisi ve fonlardan, ilgili kâğıt ve işlemler damga vergisi ve harçtan istisnadır. | <Cite of="law-4691" /> |
+
+---
+
+## Destek personeli hesabı
+
+Stopaj ve işveren primi teşviklerinde destek personeli için genel sınır Ar-Ge ve tasarım personeli sayısının
+**%10’u**dur. Toplam personel sayısı 15’ten az olan bölge firmalarında oran **%20** olarak uygulanır. Oranı belirlerken
+işletmenin toplam çalışan sayısı, sınırı hesaplarken Ar-Ge ve tasarım personeli sayısı kullanılır. <Cite of="law-4691 regulation-4691" />
+
+### Sınır kanunda ve yönetmelikte nasıl yazılı?
+
+<Provision of="zone-small-company-law" />
+
+<Provision of="zone-small-company-regulation" />
+
+Kanun’daki “on beşe kadar” ifadesi, toplam personeli tam 15 olan firmanın durumunu tek başına göstermez. Yönetmelik aynı
+cümleye “(hariç)” sözcüğünü ekleyerek 15’i sınırın dışında bırakır. Buna göre %20 oranı **toplam 14 kişiye kadar**
+geçerlidir. Toplam personeli 15 olan firmada oran %10’dur. <Cite of="law-4691 regulation-4691" />
+
+<Provision of="zone-support-staff-fraction" />
+
+“İblağ edilir” ifadesi, küsuratın bir üst tam sayıya tamamlandığını anlatır. Örneğin toplam 40 çalışanı olan bir firmada
+11 kişi Ar-Ge ve tasarım personeliyse 11 × %10 = 1,1 sonucu **2 kişi** olarak uygulanır. <Cite of="regulation-4691" />
+
+<Provision of="zone-support-staff-excess" />
+
+Sınırdan fazla destek personeli çalıştıran firmada teşvikin kimlere uygulanacağını bu cümle belirler. Sıralama “brüt
+ücreti en az olan” personelden başlar. <Cite of="regulation-4691" />
+
+### Örnek ve hesap aracı
+
+<Note kind="example" title="Örnek hesap">
+
+Örneğin toplam 12 çalışanı olan bir bölge firmasında 10 kişi Ar-Ge ve tasarım personeliyse hesap 10 × %20 = 2 kişi
+üzerinden yapılır. Destek personelinin diğer uygunluk koşulları da aranır. <Cite of="law-4691" />
+
+</Note>
+
+<SupportStaffCalculator />
+
+---
+
+## Proje ve mali kayıtlar
+
+Uygulamada önce gelirin hangi projeden doğduğu, sonra ücretin hangi görevle ilgili olduğu belirlenir. Yazılım teslimleri,
+yeni makine alımları ve ithalat işlemleri kendi belgeleriyle incelenir. Böylece aynı projeye ait farklı işlemlerde hangi
+istisnanın değerlendirileceği görülebilir. <Cite of="law-4691 law-5746 law-3065 sgk-incentives" />
+
+<Note kind="info" title="İlgili istatistikler">
+
+Bakanlığın Kasım 2026 bülteninde kurulan ve faaliyete geçen bölgeler 1. sayfada, firma ve personel sayıları 2. sayfada yer
+alır. <Cite of="zones-bulletin" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Proje Danışmanlığı</Button>
+    </Link>
+</div>
+
+---
+
+## İlgili konular
+
+<RelatedTopics of="tekmer rd-centers design-centers" />
+
+---
+
+## Resmî kaynaklar
+
+<Sources />

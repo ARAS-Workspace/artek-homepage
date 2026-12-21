@@ -1,0 +1,11 @@
+{
+  "title": "Calculate your support staff limit",
+  "total": "Total number of employees",
+  "research": "Number of R&D and design personnel",
+  "tooMany": "The R&D and design personnel cannot exceed the total number of employees.",
+  "result": "Support staff who can benefit from the incentive",
+  "value": "At most {value}",
+  "small": "The rate is {rate}% because the company has fewer than {least} employees in total.",
+  "general": "The rate is {rate}% because the company has {least} or more employees in total.",
+  "caution": "A fractional result is rounded up to the next whole number. The tool shows only the numerical limit. Support staff must also meet the other eligibility conditions."
+}

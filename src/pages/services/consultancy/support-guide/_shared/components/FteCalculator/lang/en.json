@@ -5,11 +5,8 @@
     "rd": "Time given to R&D (%)",
     "design": "Time given to design (%)"
   },
-  "shareLimit": "Enter a share between 0 and 100.",
   "add": "Add a group",
   "remove": "Remove the group",
-  "increase": "Increase",
-  "decrease": "Decrease",
   "listed": "The activity code of the company is on the list above ({least} FTE)",
   "result": "The team amounts to",
   "value": "{value} FTE",

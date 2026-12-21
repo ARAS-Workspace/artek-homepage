@@ -1,0 +1,125 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/technology-development-zones · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/technology-development-zones/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Teknoloji Geliştirme Bölgeleri. 2026-12-21 tarihi itibarıyladır.
+
+# Teknoloji Geliştirme Bölgeleri
+
+Teknoloji geliştirme bölgesinde, diğer adıyla teknoparkta, aynı yazılım projesi birden fazla vergi uygulamasını
+ilgilendirebilir. Şirketin projeden elde ettiği kazanç, çalışanlara ödediği ücret ve müşteriye yaptığı teslim için farklı
+koşullar aranır. [1] [2] [3]
+
+- **Kazanç istisnasının sonu:** 31.12.2028. Bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar. [1]
+- **Ücret sınırı:** 40 kat. Gelir vergisi ve damga vergisinde brüt asgari ücrete göre hesaplanır. [1]
+- **İşveren primi:** %50. Kapsama giren personelde işveren hissesinin yarısı karşılanır. [2] [4]
+- **Destek personeli sınırı:** %10. Toplam personeli 15’ten az olan bölge firmalarında %20. [1] [6]
+
+---
+
+## Faaliyetin ve gelirin ayrılması
+
+Örneğin bir işletme teknoparkta yazılım geliştirirken başka bir biriminde donanım satabilir. Kazanç istisnası
+değerlendirilirken bölgedeki uygun yazılım faaliyetinden doğan kazanç ayrı incelenir. Yazılımın müşteriye tesliminde
+ayrıca KDV Kanunu’ndaki ürün kapsamına bakılır. [1] [3]
+
+---
+
+## Vergi ve prim uygulamaları
+
+| Konu                      | Koşul                                                                                                                                                                                                                                | Dayanak |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| Gelir ve kurumlar vergisi | Münhasıran bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar 31 Aralık 2028’e kadar istisna kapsamındadır. Şirketin diğer gelirleri kendiliğinden kapsama girmez.                                                 | [1]     |
+| Ücretlerde gelir vergisi  | Uygun Ar-Ge, tasarım ve destek personelinin görevle ilgili ücretinin brüt asgari ücretin 40 katını aşmayan kısmı esas alınır. Asgari ücret istisnasına düşen vergi çıkarıldıktan sonra kalan tutar beyanname üzerinde terkin edilir. | [1]     |
+| Ücretlerde damga vergisi  | Ücret kâğıtlarında aynı 40 kat sınırı uygulanır. Ücretle ilgili bu hükümler 31 Aralık 2028’e kadardır.                                                                                                                               | [1]     |
+| SGK                       | Kapsama giren personel için işveren prim hissesinin yarısı 31 Aralık 2028’e kadar karşılanır.                                                                                                                                        | [2] [4] |
+| Yazılımda KDV             | Kazanç istisnası süresince münhasıran bölgede üretilen sistem ve veri yönetimi, iş, sektörel, internet, oyun, mobil ve askerî komuta kontrol uygulama yazılımlarına ilişkin kanunda sayılan teslim ve hizmetler kapsamdadır.         | [3]     |
+| Makine ve teçhizatta KDV  | Yalnız Ar-Ge, yenilik veya tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimi için ayrı bir istisna vardır.                                                                                                        | [3]     |
+| İthalat                   | Projeyle ilgili araştırmalarda kullanılacak eşya gümrük vergisi ve fonlardan, ilgili kâğıt ve işlemler damga vergisi ve harçtan istisnadır.                                                                                          | [1]     |
+
+---
+
+## Destek personeli hesabı
+
+Stopaj ve işveren primi teşviklerinde destek personeli için genel sınır Ar-Ge ve tasarım personeli sayısının
+**%10’u**dur. Toplam personel sayısı 15’ten az olan bölge firmalarında oran **%20** olarak uygulanır. Oranı belirlerken
+işletmenin toplam çalışan sayısı, sınırı hesaplarken Ar-Ge ve tasarım personeli sayısı kullanılır. [1] [6]
+
+### Sınır kanunda ve yönetmelikte nasıl yazılı?
+
+> **4691 sayılı Kanun, geçici madde 2** [1]
+>
+> “Toplam personel sayısı on beşe kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.”
+
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+>
+> “Toplam personel sayısı on beşe (hariç) kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.”
+
+Kanun’daki “on beşe kadar” ifadesi, toplam personeli tam 15 olan firmanın durumunu tek başına göstermez. Yönetmelik aynı
+cümleye “(hariç)” sözcüğünü ekleyerek 15’i sınırın dışında bırakır. Buna göre %20 oranı **toplam 14 kişiye kadar**
+geçerlidir. Toplam personeli 15 olan firmada oran %10’dur. [1] [6]
+
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+>
+> “Destek personeli sayısı hesabında küsuratlı sayılar bir üst tamsayıya iblağ edilir.”
+
+“İblağ edilir” ifadesi, küsuratın bir üst tam sayıya tamamlandığını anlatır. Örneğin toplam 40 çalışanı olan bir firmada
+11 kişi Ar-Ge ve tasarım personeliyse 11 × %10 = 1,1 sonucu **2 kişi** olarak uygulanır. [6]
+
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+>
+> “Destek personeli sayısının toplam Ar-Ge ve tasarım personeli sayısının yüzde onunu aşması hâlinde, brüt ücreti en az olan destek personelinin ücretinden başlamak üzere teşvik uygulanır.”
+
+Sınırdan fazla destek personeli çalıştıran firmada teşvikin kimlere uygulanacağını bu cümle belirler. Sıralama “brüt
+ücreti en az olan” personelden başlar. [6]
+
+### Örnek ve hesap aracı
+
+> **Örnek hesap**
+>
+> Örneğin toplam 12 çalışanı olan bir bölge firmasında 10 kişi Ar-Ge ve tasarım personeliyse hesap 10 × %20 = 2 kişi
+> üzerinden yapılır. Destek personelinin diğer uygunluk koşulları da aranır. [1]
+
+> [SupportStaffCalculator] Toplam çalışan ile Ar-Ge ve tasarım personeli sayısını alıp teşvikten yararlanabilecek destek personeli sınırını hesaplayan araç. Canlı sayfada kullanılabilir.
+
+---
+
+## Proje ve mali kayıtlar
+
+Uygulamada önce gelirin hangi projeden doğduğu, sonra ücretin hangi görevle ilgili olduğu belirlenir. Yazılım teslimleri,
+yeni makine alımları ve ithalat işlemleri kendi belgeleriyle incelenir. Böylece aynı projeye ait farklı işlemlerde hangi
+istisnanın değerlendirileceği görülebilir. [1] [2] [3] [4]
+
+> **İlgili istatistikler**
+>
+> Bakanlığın Kasım 2026 bülteninde kurulan ve faaliyete geçen bölgeler 1. sayfada, firma ve personel sayıları 2. sayfada yer
+> alır. [5]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## İlgili konular
+
+- Teknoloji Merkezleri (TEKMER): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
+- [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
+- [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+
+---
+
+## Resmî kaynaklar
+
+- [1] Mevzuat Bilgi Sistemi · [4691 sayılı Kanun, m. 3, ek m. 2 ve geçici m. 2. Faaliyet, ithalat, kazanç ve ücretler](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=4691&MevzuatTertip=5&MevzuatTur=1)
+- [2] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [3] Mevzuat Bilgi Sistemi · [3065 sayılı Katma Değer Vergisi Kanunu, m. 13/m ve geçici m. 20/1. Makine ve yazılım](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
+- [4] SGK · [Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [5] Sanayi ve Teknoloji Bakanlığı · [Teknoloji geliştirme bölgeleri, Kasım 2026. Bölge sayısı, iller, firmalar ve istihdam](https://www.sanayi.gov.tr/assets/pdf/istatistik/TGBIstatistikiBilgiler2026.pdf?1784628899286=)
+- [6] Mevzuat Bilgi Sistemi · [Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, m. 35. Destek personeli sınırı, küsurat ve sınırın aşılması](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22742&MevzuatTertip=5&MevzuatTur=7)

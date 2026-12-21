@@ -124,7 +124,7 @@ to prepare. [2]
 ## Related topics
 
 - [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
-- Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
+- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
 - TÜBİTAK Support: R&D projects of companies, university collaborations and scientific research
 
 ---
@@ -136,5 +136,5 @@ to prepare. [2]
 - [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
-- [6] SGK · [Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [6] SGK · [Social security premium incentives, table of supports coded 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
 - [7] Ministry of Industry and Technology · [R&D centers, November 30, 2026. General indicators, sectors and provinces](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf?1778371200050=)

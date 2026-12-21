@@ -5,11 +5,8 @@
     "rd": "Ar-Ge’ye ayrılan süre (%)",
     "design": "Tasarıma ayrılan süre (%)"
   },
-  "shareLimit": "0 ile 100 arasında bir oran yazın.",
   "add": "Grup ekle",
   "remove": "Grubu çıkar",
-  "increase": "Artır",
-  "decrease": "Azalt",
   "listed": "İşletmenin faaliyet kodu yukarıdaki listede ({least} TZE)",
   "result": "Ekibin karşılığı",
   "value": "{value} TZE",

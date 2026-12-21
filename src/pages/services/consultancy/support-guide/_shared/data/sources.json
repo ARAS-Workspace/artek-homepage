@@ -48,6 +48,18 @@
       "title": { "tr": "3065 sayılı Katma Değer Vergisi Kanunu, m. 13/m ve geçici m. 20/1. Makine ve yazılım", "en": "Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software" },
       "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm"
     },
+    "law-4691": {
+      "group": "legislation",
+      "publisher": { "tr": "Mevzuat Bilgi Sistemi", "en": "Legislation Information System" },
+      "title": { "tr": "4691 sayılı Kanun, m. 3, ek m. 2 ve geçici m. 2. Faaliyet, ithalat, kazanç ve ücretler", "en": "Law No. 4691, Art. 3, Additional Art. 2 and Provisional Art. 2. Activity, import, earnings and wages" },
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=4691&MevzuatTertip=5&MevzuatTur=1"
+    },
+    "regulation-4691": {
+      "group": "legislation",
+      "publisher": { "tr": "Mevzuat Bilgi Sistemi", "en": "Legislation Information System" },
+      "title": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, m. 35. Destek personeli sınırı, küsurat ve sınırın aşılması", "en": "Implementing Regulation on Technology Development Zones, Art. 35. Support staff limit, fractions and exceeding the limit" },
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22742&MevzuatTertip=5&MevzuatTur=7"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -75,7 +87,7 @@
     "sgk-incentives": {
       "group": "programs",
       "publisher": { "tr": "SGK", "en": "SGK" },
-      "title": { "tr": "Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi", "en": "Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share" },
+      "title": { "tr": "Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi", "en": "Social security premium incentives, table of supports coded 5746 and 15746. Duration and employer's share" },
       "url": "https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf"
     },
     "ipard-call-11": {
@@ -95,6 +107,12 @@
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
       "title": { "tr": "Tasarım merkezleri, 30 Kasım 2026. Genel göstergeler, sektörler ve iller", "en": "Design centers, November 30, 2026. General indicators, sectors and provinces" },
       "url": "https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf?1781209675984="
+    },
+    "zones-bulletin": {
+      "group": "figures",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Teknoloji geliştirme bölgeleri, Kasım 2026. Bölge sayısı, iller, firmalar ve istihdam", "en": "Technology development zones, November 2026. Number of zones, provinces, companies and employment" },
+      "url": "https://www.sanayi.gov.tr/assets/pdf/istatistik/TGBIstatistikiBilgiler2026.pdf?1784628899286="
     }
   },
   "pages": {
@@ -124,6 +142,14 @@
       "centers-guide-2023",
       "sgk-incentives",
       "design-centers-bulletin"
+    ],
+    "technology-development-zones": [
+      "law-4691",
+      "law-5746",
+      "law-3065",
+      "sgk-incentives",
+      "zones-bulletin",
+      "regulation-4691"
     ]
   }
 }

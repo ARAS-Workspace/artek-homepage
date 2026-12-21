@@ -12,7 +12,7 @@
       "goals": ["establish"],
       "asOf": "2026-12-21",
       "name": { "tr": "Ar-Ge Merkezleri", "en": "R&D Centers" },
-      "covers": { "tr": "İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları", "en": "Setting up an R&D unit within the company, the FTE calculation for personnel, and research expenditures" }
+      "covers": { "tr": "İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları", "en": "Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures" }
     },
     "design-centers": {
       "group": "centers",
@@ -24,6 +24,7 @@
     "technology-development-zones": {
       "group": "centers",
       "goals": ["establish"],
+      "asOf": "2026-12-21",
       "name": { "tr": "Teknoloji Geliştirme Bölgeleri", "en": "Technology Development Zones" },
       "covers": { "tr": "Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri", "en": "Software income, personnel wages and product deliveries in a technopark" }
     },

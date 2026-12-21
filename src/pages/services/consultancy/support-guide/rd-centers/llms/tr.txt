@@ -121,7 +121,7 @@ dönem boyunca eşleştirmek yıllık raporun hazırlanmasını kolaylaştırır
 ## İlgili konular
 
 - [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
-- Teknoloji Geliştirme Bölgeleri: Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
 - TÜBİTAK Destekleri: Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
 
 ---

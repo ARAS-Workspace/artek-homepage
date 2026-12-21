@@ -1,0 +1,119 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { SupportStaffCalculator } from "./components/SupportStaffCalculator";
+
+<TopicTrail />
+
+# Technology Development Zones
+
+In a technology development zone, also called a technopark, the same software project can concern more than one tax rule.
+Different conditions apply to the earnings the company derives from the project, the wages it pays to its employees and the
+deliveries it makes to the customer. <Cite of="law-4691 law-5746 law-3065" />
+
+<KeyFacts>
+    <KeyFact label="End of the earnings exemption" value="Dec 31, 2028" note="Earnings from software, design and R&D activities in the zone" of="law-4691" />
+    <KeyFact label="Wage limit" value="40 times" note="Calculated on the gross minimum wage, for income tax and stamp duty" of="law-4691" />
+    <KeyFact label="Employer's premium" value="50%" note="Half of the employer's share is met for the personnel covered" of="law-5746 sgk-incentives" />
+    <KeyFact label="Support staff limit" value="10%" note="20% in zone companies with fewer than 15 personnel in total" of="law-4691 regulation-4691" />
+</KeyFacts>
+
+---
+
+## Separating the activity and the income
+
+For example, a company may develop software in the technopark and sell hardware in another of its units. When the earnings
+exemption is assessed, the earnings arising from the eligible software activity in the zone are examined separately. For
+the delivery of the software to the customer, the product scope in the Value Added Tax Law is also considered. <Cite of="law-4691 law-3065" />
+
+---
+
+## Tax and premium rules
+
+| Subject | Condition | Basis |
+| --- | --- | --- |
+| Income and corporate tax | Earnings arising exclusively from software, design and R&D activities in the zone are exempt until December 31, 2028. The other income of the company is not covered automatically. | <Cite of="law-4691" /> |
+| Income tax on wages | The basis is the part of the wage of eligible R&D, design and support staff that relates to their duties and does not exceed 40 times the gross minimum wage. After the tax that corresponds to the minimum wage exemption is deducted, the remaining tax is cancelled on the tax return. | <Cite of="law-4691" /> |
+| Stamp duty on wages | The same limit of 40 times applies to wage documents. These provisions on wages apply until December 31, 2028. | <Cite of="law-4691" /> |
+| Social security (SGK) | Until December 31, 2028, half of the employer's share of the social security premium is met for the personnel covered. | <Cite of="law-5746 sgk-incentives" /> |
+| VAT on software | For the period of the earnings exemption, the deliveries and services listed in the Law are covered for system and data management, business, sectoral, internet, game, mobile and military command-control application software produced exclusively in the zone. | <Cite of="law-3065" /> |
+| VAT on machinery and equipment | There is a separate exemption for deliveries of new machinery and equipment to be used solely in R&D, innovation or design activities. | <Cite of="law-3065" /> |
+| Import | Goods to be used in research related to the project are exempt from customs duty and fund levies, and the related documents and transactions are exempt from stamp duty and fees. | <Cite of="law-4691" /> |
+
+---
+
+## Calculating the support staff limit
+
+For the withholding and employer's premium incentives, the general limit for support staff is **10%** of the number of R&D
+and design personnel. In zone companies with fewer than 15 personnel in total, the rate is **20%**. The total number of
+employees of the company determines the rate, and the number of R&D and design personnel is used to calculate the limit. <Cite of="law-4691 regulation-4691" />
+
+### How do the law and the regulation word the limit?
+
+<Provision of="zone-small-company-law" />
+
+<Provision of="zone-small-company-regulation" />
+
+The words “up to fifteen” in the Law do not by themselves show the position of a company with exactly 15 personnel in
+total. By adding the word “(exclusive)” to the same sentence, the Regulation leaves 15 outside the limit. The rate of 20%
+therefore applies to **up to 14 people in total**. In a company with 15 personnel in total, the rate is 10%. <Cite of="law-4691 regulation-4691" />
+
+<Provision of="zone-support-staff-fraction" />
+
+The words “are brought up” mean that a fraction is rounded up to the next whole number. For example, if 11 people are R&D
+and design personnel in a company with 40 employees in total, the result of 11 × 10% = 1.1 is applied as **2 people**. <Cite of="regulation-4691" />
+
+<Provision of="zone-support-staff-excess" />
+
+This sentence determines to whom the incentive is applied in a company that employs more support staff than the limit. The
+order starts from the support staff member “with the lowest gross wage”. <Cite of="regulation-4691" />
+
+### Example and calculator
+
+<Note kind="example" title="Example calculation">
+
+For example, in a zone company with 12 employees in total, 10 of whom are R&D and design personnel, the calculation is
+10 × 20% = 2 people. Support staff must also meet the other eligibility conditions. <Cite of="law-4691" />
+
+</Note>
+
+<SupportStaffCalculator />
+
+---
+
+## Project and financial records
+
+In practice, it is first determined which project the income arises from, and then which duty the wage relates to. Software
+deliveries, purchases of new machinery and import transactions are examined with their own documents. This makes it
+possible to see which exemption is to be considered for the different transactions of the same project. <Cite of="law-4691 law-5746 law-3065 sgk-incentives" />
+
+<Note kind="info" title="Related statistics">
+
+In the November 2026 bulletin of the Ministry, the zones established and the zones in operation are on page 1, and the
+numbers of companies and personnel are on page 2. <Cite of="zones-bulletin" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Project Consultancy</Button>
+    </Link>
+</div>
+
+---
+
+## Related topics
+
+<RelatedTopics of="tekmer rd-centers design-centers" />
+
+---
+
+## Official sources
+
+<Sources />

@@ -1,0 +1,26 @@
+{
+  "zone-small-company-law": {
+    "source": "law-4691",
+    "where": { "tr": "4691 sayılı Kanun, geçici madde 2", "en": "Law No. 4691, Provisional Article 2" },
+    "quote": "Toplam personel sayısı on beşe kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.",
+    "translation": "For Zone companies with a total number of personnel of up to fifteen, this rate is applied as twenty percent."
+  },
+  "zone-small-company-regulation": {
+    "source": "regulation-4691",
+    "where": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35", "en": "Implementing Regulation on Technology Development Zones, Article 35" },
+    "quote": "Toplam personel sayısı on beşe (hariç) kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.",
+    "translation": "For Zone companies with a total number of personnel of up to fifteen (exclusive), this rate is applied as twenty percent."
+  },
+  "zone-support-staff-fraction": {
+    "source": "regulation-4691",
+    "where": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35", "en": "Implementing Regulation on Technology Development Zones, Article 35" },
+    "quote": "Destek personeli sayısı hesabında küsuratlı sayılar bir üst tamsayıya iblağ edilir.",
+    "translation": "In the calculation of the number of support staff, fractional numbers are brought up to the next whole number."
+  },
+  "zone-support-staff-excess": {
+    "source": "regulation-4691",
+    "where": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35", "en": "Implementing Regulation on Technology Development Zones, Article 35" },
+    "quote": "Destek personeli sayısının toplam Ar-Ge ve tasarım personeli sayısının yüzde onunu aşması hâlinde, brüt ücreti en az olan destek personelinin ücretinden başlamak üzere teşvik uygulanır.",
+    "translation": "If the number of support staff exceeds ten percent of the total number of R&D and design personnel, the incentive is applied starting from the wage of the support staff member with the lowest gross wage."
+  }
+}

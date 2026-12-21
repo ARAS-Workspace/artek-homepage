@@ -104,8 +104,8 @@ It is important that the project, personnel and expenditure records show the sam
 
 ## Related topics
 
-- [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the FTE calculation for personnel, and research expenditures
-- Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
+- [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
+- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
 - Technology Centers (TEKMER): Admission to incubation, project monitoring and the support given to the operator of the center
 
 ---
@@ -117,5 +117,5 @@ It is important that the project, personnel and expenditure records show the sam
 - [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
-- [6] SGK · [Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [6] SGK · [Social security premium incentives, table of supports coded 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
 - [7] Ministry of Industry and Technology · [Design centers, November 30, 2026. General indicators, sectors and provinces](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf?1781209675984=)

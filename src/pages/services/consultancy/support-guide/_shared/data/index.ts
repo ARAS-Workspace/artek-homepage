@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import type { Locale } from '@shared/i18n';
 import { GUIDE_STEP } from '../../../_data/schemas';
+import provisionsFile from './provisions.json';
 import sourcesFile from './sources.json';
 import topicsFile from './topics.json';
 
 /**
- * The data of the support guide, in two files.
+ * The data of the support guide, in three files.
  *
  * topics.json holds the topics in the order the guide lists them: the group a
  * topic stands in, the goals it serves, its name and what it covers. A topic
@@ -14,6 +15,9 @@ import topicsFile from './topics.json';
  *
  * sources.json holds every official source once, and for each page the ones
  * it rests on, in the order of their numbers. A page is named by its folder.
+ *
+ * provisions.json holds the sentences of the laws and regulations the pages
+ * quote: the words of the source as they stand there, and their translation.
  */
 
 /** A text of the guide in every language. A text one language lacks does not pass the type check. */
@@ -110,3 +114,24 @@ export const groupedSources = (sources: Source[], locale: Locale): { name: strin
   Object.entries(sourcesFile.groups)
     .map(([group, name]) => ({ name: textIn(name, locale), sources: sources.filter((source) => source.group === group) }))
     .filter((group) => group.sources.length > 0);
+
+// ── Provisions ───────────────────────────────────────────────────────────────
+
+interface ProvisionEntry {
+  /** The id of its source in sources.json. */
+  source: string;
+  /** The law or the regulation, and the article. */
+  where: Text;
+  /** The words of the source, in Turkish, letter for letter. */
+  quote: string;
+  /** What they say in English. */
+  translation: string;
+}
+
+const PROVISIONS: Record<string, ProvisionEntry | undefined> = provisionsFile;
+
+export function provisionOf(id: string): ProvisionEntry {
+  const provision = PROVISIONS[id];
+  if (!provision) throw new Error(`support-guide: provisions.json holds no provision ${id}`);
+  return provision;
+}

@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import React, { useId, useState } from 'react';
-import { Button, Checkbox, IconButton, NumberInput } from '@carbon/react';
+import { Button, Checkbox, IconButton } from '@carbon/react';
 import { Add, TrashCan } from '@carbon/icons-react';
 
 import { fill, useLang, useLocale } from '@shared/i18n';
+import { Calculator, NumberField } from '../Calculator';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 import './FteCalculator.scss';
@@ -56,83 +57,53 @@ const FteCalculator: React.FC<FteCalculatorProps> = ({ of }) => {
   const add = () =>
     setRows((given) => [...given, { key: Math.max(...given.map((row) => row.key)) + 1, people: 1, share: 100 }]);
   const remove = (key: number) => setRows((given) => given.filter((row) => row.key !== key));
-  const steppers = (step: 'increment.number' | 'decrement.number') =>
-    step === 'increment.number' ? t.increase : t.decrease;
 
   return (
-    <section className="fte-calculator" aria-labelledby={`${id}-title`}>
-      <h3 id={`${id}-title`} className="fte-calculator__title">
-        {t.title}
-      </h3>
-      <div className="fte-calculator__columns">
-        <div className="fte-calculator__team">
-          {rows.map(({ key, people, share }) => (
-            <div key={key} className="fte-calculator__row">
-              <NumberInput
-                id={`${id}-people-${key}`}
-                label={t.people}
-                value={people}
-                min={0}
-                allowEmpty
-                disableWheel
-                translateWithId={steppers}
-                onChange={(_event, { value }) => change(key, { people: value })}
-              />
-              <NumberInput
-                id={`${id}-share-${key}`}
-                label={t.share[of]}
-                value={share}
-                min={0}
-                max={100}
-                step={5}
-                allowEmpty
-                disableWheel
-                translateWithId={steppers}
-                invalidText={t.shareLimit}
-                onChange={(_event, { value }) => change(key, { share: value })}
-              />
-              <IconButton
-                kind="ghost"
-                label={t.remove}
-                align="top-end"
-                disabled={rows.length === 1}
-                onClick={() => remove(key)}
-              >
-                <TrashCan />
-              </IconButton>
-            </div>
-          ))}
-          <Button kind="tertiary" size="md" renderIcon={Add} disabled={rows.length === MOST_ROWS} onClick={add}>
-            {t.add}
-          </Button>
-          {leastInListed !== null && (
-            <Checkbox
-              id={`${id}-listed`}
-              className="fte-calculator__listed"
-              labelText={fill(t.listed, { least: leastInListed })}
-              checked={listed}
-              onChange={(_event, { checked }) => setListed(checked)}
-            />
-          )}
+    <Calculator
+      title={t.title}
+      result={{
+        label: t.result,
+        value: fill(t.value, { value: number(equivalent) }),
+        note:
+          missing > 0 ? fill(t.short, { least: needed, missing: number(missing) }) : fill(t.reached, { least: needed }),
+      }}
+      reached={equivalent / needed}
+      caution={t.caution}
+    >
+      {rows.map(({ key, people, share }) => (
+        <div key={key} className="fte-calculator__row">
+          <NumberField label={t.people} value={people} onChange={(value) => change(key, { people: value })} />
+          <NumberField
+            label={t.share[of]}
+            value={share}
+            max={100}
+            step={5}
+            onChange={(value) => change(key, { share: value })}
+          />
+          <IconButton
+            kind="ghost"
+            label={t.remove}
+            align="top-end"
+            disabled={rows.length === 1}
+            onClick={() => remove(key)}
+          >
+            <TrashCan />
+          </IconButton>
         </div>
-        <div className="fte-calculator__result" role="status">
-          <p className="fte-calculator__label">{t.result}</p>
-          <p className="fte-calculator__value">{fill(t.value, { value: number(equivalent) })}</p>
-          <div className="fte-calculator__track" aria-hidden="true">
-            <div
-              className="fte-calculator__bar"
-              style={{ inlineSize: `${Math.min(equivalent / needed, 1) * 100}%` }}
-            />
-          </div>
-          <p className="fte-calculator__note">
-            {missing > 0
-              ? fill(t.short, { least: needed, missing: number(missing) })
-              : fill(t.reached, { least: needed })}
-          </p>
-        </div>
-      </div>
-      <p className="fte-calculator__caution">{t.caution}</p>
-    </section>
+      ))}
+      <Button kind="tertiary" size="md" renderIcon={Add} disabled={rows.length === MOST_ROWS} onClick={add}>
+        {t.add}
+      </Button>
+      {leastInListed !== null && (
+        <Checkbox
+          id={`${id}-listed`}
+          className="fte-calculator__listed"
+          labelText={fill(t.listed, { least: leastInListed })}
+          checked={listed}
+          onChange={(_event, { checked }) => setListed(checked)}
+        />
+      )}
+    </Calculator>
   );
 };
 
