@@ -40,6 +40,7 @@ import {
 import { Light, Asleep, RotateClockwise } from '@carbon/icons-react';
 
 // Internal modules
+import { plainPath } from '@local/nav';
 import { FlagIcon, useLocale } from '@shared/i18n';
 import { isLightTheme, type AppTheme } from '@shared/theme';
 import en from './lang/en.json';
@@ -159,7 +160,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
   path,
 }) => {
   const location = useLocation();
-  const pathname = path ?? location.pathname;
+  const pathname = plainPath(path ?? location.pathname);
 
   const isMenuItemActive = (href: string): boolean => {
     // Exact match for root

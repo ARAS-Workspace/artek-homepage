@@ -40,14 +40,11 @@ import { useLocale } from '@shared/i18n';
 import { useTheme } from '@shared/theme';
 
 // Local data
-import { HEADER_CONTENT_MAP } from '@local/nav';
+import { HEADER_CONTENT_MAP, plainPath } from '@local/nav';
 
 interface MainLayoutProps {
   navContent?: NavbarContent;
 }
-
-/** A path without its trailing slash, for consistent comparison. */
-const normalize = (pathname: string): string => pathname.replace(/\/$/, '') || '/';
 
 /**
  * MainLayout Component
@@ -71,13 +68,13 @@ const MainLayout: React.FC<MainLayoutProps> = ({ navContent: navContentProp }) =
   const [documentPath, setDocumentPath] = useState<string | null>(() => {
     if (typeof document === 'undefined') return null;
     const rendered = document.documentElement.getAttribute('data-route');
-    return rendered !== null && normalize(rendered) !== normalize(location.pathname) ? rendered : null;
+    return rendered !== null && plainPath(rendered) !== plainPath(location.pathname) ? rendered : null;
   });
   useEffect(() => {
     document.documentElement.removeAttribute('data-route');
     setDocumentPath(null);
   }, []);
-  const path = documentPath ?? location.pathname;
+  const path = plainPath(documentPath ?? location.pathname);
 
   const navContent = useMemo(() => {
     return navContentProp || HEADER_CONTENT_MAP[locale];

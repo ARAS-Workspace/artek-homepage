@@ -48,6 +48,7 @@ import {
 import { ImproveRelevance } from '@carbon/icons-react';
 
 // Internal modules
+import { plainPath } from '@local/nav';
 import type { AppTheme } from '@shared/theme';
 import {
   NavbarContent,
@@ -75,17 +76,17 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
   sideNavContent,
   navContent,
 }) => {
-  const location = useLocation();
+  const pathname = plainPath(useLocation().pathname);
 
   const isMenuItemActive = (href: string): boolean => {
-    return location.pathname === href;
+    return pathname === href;
   };
 
   const isMenuItemActivePrefix = (href: string): boolean => {
     if (href === '/') {
-      return location.pathname === '/';
+      return pathname === '/';
     }
-    return location.pathname === href || location.pathname.startsWith(href + '/');
+    return pathname === href || pathname.startsWith(href + '/');
   };
 
   const hasActiveChild = (item: any): boolean => {
