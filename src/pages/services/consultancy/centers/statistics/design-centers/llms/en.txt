@@ -67,7 +67,7 @@ The figures are as of 2026-11-30.
 | Consumer and Food Industry | 82 | Textile, Furniture, Apparel and Ready-to-Wear, Durable Consumer Goods, Food Industry, Paper and Paper Products |
 | Defense and Security | 13 | Defense Industry, Aviation |
 | Energy and Infrastructure | 67 | Engineering/Architecture Activities, Construction, Energy |
-| Metal and Materials | 17 | Ceramic and Refractory, Ferrous and Non-Ferrous Metals, Foundry, Glass and Glass Products, Rubber-Plastic-Rubber |
+| Metal and Materials | 17 | Ceramic and Refractory, Ferrous and Non-Ferrous Metals, Foundry, Glass and Glass Products, Tire-Plastic-Rubber |
 | Finance and Communication | 15 | Media and Communication |
 | Other Sectors | 10 | Maritime, Retail, Mining, Jewelry, Agriculture |
 
@@ -106,7 +106,7 @@ The figures are as of 2026-11-30.
 | Mining | 2 |
 | Automotive Design and Engineering | 2 |
 | Jewelry | 1 |
-| Rubber-Plastic-Rubber | 1 |
+| Tire-Plastic-Rubber | 1 |
 | Agriculture | 1 |
 
 ---
@@ -499,7 +499,7 @@ The figures are as of 2026-11-30.
 | Yeşim Kozanlı Mimarlık A.Ş. | İstanbul | Engineering/Architecture Activities |
 | Yeter Makina Mühendislik Tasarım İmalat Otomasyon Sanayi ve Ticaret A.Ş | Ankara | Machinery and Equipment Manufacturing |
 | Yıltem Konfeksiyon San. Ve Tic. A. Ş. | İstanbul | Textile |
-| Ykc Plastik Ambalaj ve Kapak Sanayi Ticaret A.Ş. | Ankara | Rubber-Plastic-Rubber |
+| Ykc Plastik Ambalaj ve Kapak Sanayi Ticaret A.Ş. | Ankara | Tire-Plastic-Rubber |
 | Ykk Metal Ve Plastik Ürünleri San. Tic. A.ş. | Tekirdağ | Textile |
 | YKK Metal ve Plastik Ürünleri Sanayi Ticaret Anonim Şirketi Teknik Çözümler Şubesi | İstanbul | Machinery and Equipment Manufacturing |
 | Yps Otomotiv Sanayi Ve Ticaret A.ş. | Bursa | Automotive Supplier Industry |

@@ -65,7 +65,7 @@ The figures are as of 2026-11-30.
 | Consumer and Food Industry | 195 | Textile, Food Industry, Durable Consumer Goods, Furniture, Packaging, Paper and Paper Products |
 | Defense and Security | 76 | Defense Industry, Aviation, Weapons and Ammunition Manufacturing |
 | Energy and Infrastructure | 66 | Energy, Engineering/Architecture Activities, Cement and Cement Products, Construction |
-| Metal and Materials | 76 | Ferrous and Non-Ferrous Metals, Rubber-Plastic-Rubber, Ceramic and Refractory, Foundry, Glass and Glass Products |
+| Metal and Materials | 76 | Ferrous and Non-Ferrous Metals, Tire-Plastic-Rubber, Ceramic and Refractory, Foundry, Glass and Glass Products |
 | Finance and Communication | 37 | Banking and Finance, Telecommunication, Media and Communication |
 | Other Sectors | 76 | Agriculture, Transportation and Logistics, Maritime, Retail, Oil and Petroleum Products, Mining, Forest Products, Livestock, Leather and Leather Products, Recycling, Liquefied Petroleum Gas |
 
@@ -92,7 +92,7 @@ The figures are as of 2026-11-30.
 | Healthcare | 27 |
 | Automotive | 25 |
 | Durable Consumer Goods | 21 |
-| Rubber-Plastic-Rubber | 21 |
+| Tire-Plastic-Rubber | 21 |
 | Banking and Finance | 18 |
 | HVAC | 17 |
 | Transportation and Logistics | 16 |
@@ -288,7 +288,7 @@ The figures are as of 2026-11-30.
 | Angst Pfister Gelişmiş Teknik Çözümler A.Ş. | Bursa | Automotive Supplier Industry |
 | Ankara Seramik Porselen Sanayi ve Ticaret A.Ş. | Ankara | Ceramic and Refractory |
 | Ankutsan Ambalaj ve Kağıt Sanayi Ticaret Anonim Şirketi Adana Şubesi | Adana | Paper and Paper Products |
-| Anlaş Anadolu Lastik Sanayi ve Ticaret Anonim Şirketi | Düzce | Rubber-Plastic-Rubber |
+| Anlaş Anadolu Lastik Sanayi ve Ticaret Anonim Şirketi | Düzce | Tire-Plastic-Rubber |
 | Antalya Tarım Üretim Danışmanlık ve Pazarlama A.Ş. | Antalya | Agriculture |
 | Apsiyon Bilişim Sistemleri Sanayi ve Ticaret A.Ş. | İstanbul | Software |
 | Arabam Com İnternet ve Bilgi Hizmetleri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
@@ -312,7 +312,7 @@ The figures are as of 2026-11-30.
 | Ark Pres Emniyet Kemeri San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Armut Teknoloji A.Ş. | İstanbul | Software |
 | Aromsa Besin Aroma ve Katkı Maddeleri Sanayi ve Ticaret A.Ş. | Kocaeli | Food Industry |
-| Arsan Kauçuk Plastik Makina A.Ş. | Sakarya | Rubber-Plastic-Rubber |
+| Arsan Kauçuk Plastik Makina A.Ş. | Sakarya | Tire-Plastic-Rubber |
 | Arvato Lojistik A.Ş. | İstanbul | Transportation and Logistics |
 | Asaş Alüminyum San. ve Tic. A.Ş. | Sakarya | Ferrous and Non-Ferrous Metals |
 | Asaş Filtre Sanayi ve Ticaret A.Ş. | Hatay | Automotive Supplier Industry |
@@ -381,8 +381,8 @@ The figures are as of 2026-11-30.
 | Başarıarge Enerji Teknolojileri Elektrik Elektronik Yazılım Makina Sanayi ve Taahhüt Ticaret A.Ş. | Ankara | Energy |
 | Başarsoft Bilgi Teknolojileri A.Ş. (Ankara Şubesi) | Ankara | Software |
 | Başarsoft Bilgi Teknolojileri A.Ş. (İstanbul Şubesi) | İstanbul | Software |
-| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(I) | Bolu | Rubber-Plastic-Rubber |
-| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(II) | Bolu | Rubber-Plastic-Rubber |
+| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(I) | Bolu | Tire-Plastic-Rubber |
+| Başoğlu Kablo ve Profil San. ve Tic. A.Ş.(II) | Bolu | Tire-Plastic-Rubber |
 | Baştaş-Başkent Çimento Sanayi ve Ticaret Anonim Şirketi | Ankara | Cement and Cement Products |
 | Batek Makina Sanayi Ve Ticaret Anonim Şirketi | Kocaeli | Machinery and Equipment Manufacturing |
 | Batıçim Çimento Sanayi Anonim Şirketi | İzmir | Cement and Cement Products |
@@ -514,7 +514,7 @@ The figures are as of 2026-11-30.
 | Demir Export A.Ş. | Ankara | Mining |
 | Demircioğlu Şase Endüstriyel Yağ Otomotiv Tekstil Gıda İnşaat San. Ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
 | Demisaş Döküm Emaye Mamulleri Sanayi A.Ş. | Bilecik | Foundry |
-| Demo Plastik Ürünleri San. ve Tic. A.Ş. | Bursa | Rubber-Plastic-Rubber |
+| Demo Plastik Ürünleri San. ve Tic. A.Ş. | Bursa | Tire-Plastic-Rubber |
 | Demsay Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
 | Dener Makina Sanayi ve Ticaret Anonim Şirketi | Kayseri | Machinery and Equipment Manufacturing |
 | Denge Kimya ve Tekstil San. Tic. A.Ş. | Tekirdağ | Chemistry |
@@ -558,7 +558,7 @@ The figures are as of 2026-11-30.
 | Döktaş Dökümcülük Ticaret ve Sanayi A.Ş. (Bursa) | Bursa | Foundry |
 | Döktaş Dökümcülük Ticaret ve Sanayi A.Ş. (Manisa) | Manisa | Foundry |
 | Dönmez Debriyaj Sanayi ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
-| Drc Kauçuk Sanayi Ticaret Anonim Şirketi | Sakarya | Rubber-Plastic-Rubber |
+| Drc Kauçuk Sanayi Ticaret Anonim Şirketi | Sakarya | Tire-Plastic-Rubber |
 | Drone Tech Savunma Sanayi ve Ticaret Anonim Şirketi | Giresun | Defense Industry |
 | Dsm Grup Danışmanlık İletişim ve Satış Ticaret A.Ş. (İstanbul) | İstanbul | Computer and Communication Technologies |
 | Dsm Grup Danışmanlık İletişim ve Satış Ticaret A.Ş. (Kocaeli) | Kocaeli | Transportation and Logistics |
@@ -621,7 +621,7 @@ The figures are as of 2026-11-30.
 | Entes Elektronik Cihazlar İmalat ve Tic. A.Ş. | İstanbul | Electronics |
 | Enuygun Com İnternet Bilgi Hiz. Tek. ve Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
 | Enza Zaden Tarım Araştırma Geliştirme Taşımacılık ve Ticaret Anonim Şirketi | Antalya | Agriculture |
-| Epsan Plastik Sanayi ve Ticaret A.Ş. | Bursa | Rubber-Plastic-Rubber |
+| Epsan Plastik Sanayi ve Ticaret A.Ş. | Bursa | Tire-Plastic-Rubber |
 | Epsilon Elektronik Sanayi ve Tic. A.Ş. | İstanbul | Medical |
 | Er-Bakır Elektrolitik Bakır Mamulleri A.Ş. | Denizli | Foundry |
 | Era Pharma Analitik Çöz. ve İlaç San. Tic. A.Ş. | İstanbul | Pharmaceuticals |
@@ -634,7 +634,7 @@ The figures are as of 2026-11-30.
 | Eren Perakende ve Tekstil A.Ş. (Ar-Ge-1) | Tekirdağ | Textile |
 | Eren Perakende ve Tekstil A.Ş. (Ar-Ge-2) | Tekirdağ | Textile |
 | Eren Transformatör Sanayi ve Ticaret Anonim Şirketi | Ankara | Energy |
-| Erenli Saç Profil Kauçuk ve Plastik A.Ş. | İzmir | Rubber-Plastic-Rubber |
+| Erenli Saç Profil Kauçuk ve Plastik A.Ş. | İzmir | Tire-Plastic-Rubber |
 | Eretim Bilgisayar Hizmetleri ve Danışmanlık Limited Şirketi | İstanbul | Software |
 | Ergin Otomasyon Proses Makina Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
 | Erikoğlu Emaye Bakır Tel San. A.Ş. | Denizli | Ferrous and Non-Ferrous Metals |
@@ -660,11 +660,11 @@ The figures are as of 2026-11-30.
 | Eti Gıda Sanayi ve Ticaret A.Ş. | Eskişehir | Food Industry |
 | Eti Krom A.Ş. | Elazığ | Mining |
 | Eti Makine Sanayi ve Ticaret A.Ş. | Eskişehir | Machinery and Equipment Manufacturing |
-| Etka-D Otomotiv Plastik Kalıp Sanayi ve Ticaret Limited Şirketi | Bursa | Rubber-Plastic-Rubber |
+| Etka-D Otomotiv Plastik Kalıp Sanayi ve Ticaret Limited Şirketi | Bursa | Tire-Plastic-Rubber |
 | Etkin Tıbbi Cihazlar Sanayi ve Ticaret Anonim Şirketi | İzmir | Healthcare |
 | Euro Gıda Sanayi ve Ticaret Anonim Şirketi | İzmir | Food Industry |
 | Europower Enerji Ve Otomasyon Teknolojileri Sanayi Ve Ticaret A.Ş. | Ankara | Energy |
-| Eurotec Mühendislik Plastikleri San. ve Tic. A.Ş. | Tekirdağ | Rubber-Plastic-Rubber |
+| Eurotec Mühendislik Plastikleri San. ve Tic. A.Ş. | Tekirdağ | Tire-Plastic-Rubber |
 | Evam Yazılım Danışmanlık A.Ş. | İstanbul | Software |
 | Eve Mağazacılık A.Ş. | İstanbul | Retail |
 | Evinoks Servis Ekipmanları San. Tic. A.Ş. | Bursa | Furniture |
@@ -676,7 +676,7 @@ The figures are as of 2026-11-30.
 | F.S.S. Fren Sistemleri Sanayi ve Ticaret Ltd. Şti. | Bursa | Automotive Supplier Industry |
 | Fada Mühendislik ve Makina San. ve Tic. A.Ş. | Sakarya | Machinery and Equipment Manufacturing |
 | Farba Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
-| Farel Plastik Elektrik ve Elektronik İmalat Sanayi A.Ş. | Tekirdağ | Rubber-Plastic-Rubber |
+| Farel Plastik Elektrik ve Elektronik İmalat Sanayi A.Ş. | Tekirdağ | Tire-Plastic-Rubber |
 | Farform Otomotiv Sanayi Ve Ticaret A.ş. | Kocaeli | Automotive Supplier Industry |
 | Farmatek İlaç Sanayi Ve Ticaret A.ş. | Kırklareli | Pharmaceuticals |
 | Farplas Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
@@ -805,7 +805,7 @@ The figures are as of 2026-11-30.
 | Intecro Robotik, Otomasyon, Arge, Mühendislik, Makina San. Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
 | Interprobe Bilgi Teknolojileri A.Ş. | Ankara | Software |
 | Inveon Bilgi Teknolojileri Dan. Ve Tic. A.Ş. | İstanbul | Software |
-| Işık Plastik San. ve Dış Tic. Paz. A.Ş. | Kocaeli | Rubber-Plastic-Rubber |
+| Işık Plastik San. ve Dış Tic. Paz. A.Ş. | Kocaeli | Tire-Plastic-Rubber |
 | Işık Tarım Ürünleri San. Ve Tic. A.Ş. | İzmir | Agriculture |
 | Işıksoy Tekstil A.Ş. | Bursa | Textile |
 | İba Kimya Sanayi ve Ticaret A.Ş. | Ankara | Chemistry |
@@ -888,7 +888,7 @@ The figures are as of 2026-11-30.
 | Karluna Mühendislik Sanayi ve Ticaret A.Ş. | İzmir | Electronics |
 | Karsan Otomotiv Sanayi ve Ticaret A.Ş. | Bursa | Automotive |
 | Kastamonu Entegre Ağaç Sanayi ve Ticaret A.Ş. | İstanbul | Forest Products |
-| Kastaş Sızdırmazlık Teknolojileri San. ve Tic. A.Ş. | İzmir | Rubber-Plastic-Rubber |
+| Kastaş Sızdırmazlık Teknolojileri San. ve Tic. A.Ş. | İzmir | Tire-Plastic-Rubber |
 | Katmerciler Araç Üstü Ekipman San. ve Tic. A.Ş. | İzmir | Automotive |
 | Kayalar Bakır Alaşımları San. ve Tic. A.Ş. | Tekirdağ | Ferrous and Non-Ferrous Metals |
 | Kayalar Kimya San. ve Tic. A.Ş. | İstanbul | Chemistry |
@@ -1077,7 +1077,7 @@ The figures are as of 2026-11-30.
 | Nobel İlaç Sanayii Ve Ticaret A.Ş. (Gebze Şubesi) | Kocaeli | Pharmaceuticals |
 | Nokta Mühendislik A.Ş. | İstanbul | Electronics |
 | Norm İzmir Civata San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
-| Nova Kalıp Sanayi A.Ş. | Eskişehir | Rubber-Plastic-Rubber |
+| Nova Kalıp Sanayi A.Ş. | Eskişehir | Tire-Plastic-Rubber |
 | NOVAGENİX BİO ANALİTİK İLAÇ ARAŞTIRMA GELİŞTİRME MERKEZİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | Ankara | Pharmaceuticals |
 | Ntg Plastik San. ve Tic. A.Ş. | Sakarya | Manufacturing Industry |
 | NTT DATA Business Solutions Bilgi Sistemleri A.Ş. | İstanbul | Software |
@@ -1130,7 +1130,7 @@ The figures are as of 2026-11-30.
 | Özdilek Ev Tekstil Sanayi ve Ticaret A.Ş. | Bursa | Software |
 | Özkan Demir Çelik Sanayi A.Ş. | İzmir | Ferrous and Non-Ferrous Metals |
 | Özkoç Hidrolik Makina San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
-| Özler Plastik San. ve Tic. A.Ş. | İstanbul | Rubber-Plastic-Rubber |
+| Özler Plastik San. ve Tic. A.Ş. | İstanbul | Tire-Plastic-Rubber |
 | Özlü Mühendislik Proje Taahhüt Makine San.Tic.Ltd.Şti. | Bursa | Manufacturing Industry |
 | Özsar Tekstil Gıda İnşaat Nak. San. ve Dış Tic. Ltd. Şti. | Tekirdağ | Textile |
 | Öztaş Global Soğutma Teknolojileri ve Metal Sanayi Ticaret Anonim Şirketi | Manisa | Manufacturing Industry |
@@ -1155,7 +1155,7 @@ The figures are as of 2026-11-30.
 | Pelsan Tekstil Ürünleri San. ve Tic. A.Ş. | Tekirdağ | Textile |
 | Penti Çorap San. Tic. A.Ş. | Tekirdağ | Textile |
 | Petektar Tohum Sanayi Ticaret Anonim Şirketi | Antalya | Agriculture |
-| Petlas Lastik Sanayi ve Ticaret A.Ş. | Kırşehir | Rubber-Plastic-Rubber |
+| Petlas Lastik Sanayi ve Ticaret A.Ş. | Kırşehir | Tire-Plastic-Rubber |
 | Petrol Ofisi Anonim Şirketi | Kocaeli | Oil and Petroleum Products |
 | Petroyağ ve Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Chemistry |
 | Phi Metal San. Ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
@@ -1168,8 +1168,8 @@ The figures are as of 2026-11-30.
 | Pirelli Otomobil Lastikleri A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Plastay Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
 | Plasti-Med Plastik Medikal Ürn. San. Tic. Ltd. Şti. | İstanbul | Healthcare |
-| Pleksan Plastik Eşya Kalıp Sanayi A.Ş. | İstanbul | Rubber-Plastic-Rubber |
-| Poelsan Plastik Sanayi ve Ticaret Anonim Şirketi | Samsun | Rubber-Plastic-Rubber |
+| Pleksan Plastik Eşya Kalıp Sanayi A.Ş. | İstanbul | Tire-Plastic-Rubber |
+| Poelsan Plastik Sanayi ve Ticaret Anonim Şirketi | Samsun | Tire-Plastic-Rubber |
 | Poıntr Bilişim A.Ş. | İstanbul | Software |
 | Polat Makina Sanayi ve Ticaret A.Ş. | Aydın | Machinery and Equipment Manufacturing |
 | Poleks Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
@@ -1192,7 +1192,7 @@ The figures are as of 2026-11-30.
 | Proline Bilişim Sistemleri ve Ticaret A.Ş. | İstanbul | Computer and Communication Technologies |
 | PROMEC MEKANİK ARGE MÜHENDİSLİK TEKNOLOJİ SAN. VE TİC. A.Ş | Ankara | Defense Industry |
 | Prometal Hafif Metaller Doküm San. ve Tic. Ltd. Şti. | Bursa | Foundry |
-| Prometeon Turkey Endüstriyel ve Ticari Lastikler Anonim Şirketi | Kocaeli | Rubber-Plastic-Rubber |
+| Prometeon Turkey Endüstriyel ve Ticari Lastikler Anonim Şirketi | Kocaeli | Tire-Plastic-Rubber |
 | Pronet Güvenlik Hizmetleri A.Ş. | İstanbul | Computer and Communication Technologies |
 | Prosense Teknoloji Sanayi A.Ş. | İstanbul | Electronics |
 | Proted Protez Ortez Anonim Şirketi | Ankara | Healthcare |
@@ -1359,7 +1359,7 @@ The figures are as of 2026-11-30.
 | Tectone Teknoloji Sanayi ve Ticaret Anonim Şirketi | Mersin | Durable Consumer Goods |
 | TEI Alaşım Sanayi ve Ticaret Anonim Şirketi | İzmir | Defense Industry |
 | Tekaydınlar Otomotiv Motorlu Araçlar ve Karoser San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
-| Tekkan Plastik Sanayi ve Ticaret A.Ş. | Kocaeli | Rubber-Plastic-Rubber |
+| Tekkan Plastik Sanayi ve Ticaret A.Ş. | Kocaeli | Tire-Plastic-Rubber |
 | Teknik Malzeme A.Ş. | Bursa | Automotive Supplier Industry |
 | Tekno Kauçuk Sanayii A.Ş. | Kocaeli | Manufacturing Industry |
 | Tekno Yapı Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Cement and Cement Products |
@@ -1388,7 +1388,7 @@ The figures are as of 2026-11-30.
 | Tırsan Treyler Sanayi ve Ticaret A.Ş. (Kocaeli Şubesi) | Kocaeli | Automotive Supplier Industry |
 | Tırsan Treyler Sanayi ve Ticaret A.Ş. (Sakarya Şubesi) | Sakarya | Automotive Supplier Industry |
 | Tirsan Kardan Sanayi ve Ticaret A.Ş. | Manisa | Automotive Supplier Industry |
-| Tisan Mühendislik Plastikleri Sanayi ve Ticaret A.Ş. | İstanbul | Rubber-Plastic-Rubber |
+| Tisan Mühendislik Plastikleri Sanayi ve Ticaret A.Ş. | İstanbul | Tire-Plastic-Rubber |
 | Titan Makina Madencilik İnşaat İmalat İthalat İhracat Ve Ticaret Limited Şirketi | Ankara | Machinery and Equipment Manufacturing |
 | TLS Lojistik Anonim Şirketi | İstanbul | Transportation and Logistics |
 | TMRS Enerji Teknolojileri San. ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
