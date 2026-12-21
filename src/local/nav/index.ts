@@ -1,1 +1,2 @@
-export { HEADER_CONTENT_MAP, getSideNavContent } from './nav';
+export { HEADER_CONTENT_MAP } from './nav';
+export { labelled, type MenuEntry } from './menu';

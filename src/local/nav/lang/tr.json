@@ -30,14 +30,5 @@
         "themeToggle": "Tema değiştir"
       }
     }
-  },
-  "sideNav": {
-    "intro": "Giriş",
-    "setup": "Merkez Kurulum Danışmanlığı",
-    "project": "Proje Danışmanlığı",
-    "education": "Teknik Eğitim",
-    "statistics": "İstatistikler",
-    "rdCenters": "Ar-Ge Merkezleri",
-    "designCenters": "Tasarım Merkezleri"
   }
 }

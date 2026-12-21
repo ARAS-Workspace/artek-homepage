@@ -1,0 +1,60 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+/**
+ *  █████╗ ██████╗  █████╗ ███████╗
+ * ██╔══██╗██╔══██╗██╔══██╗██╔════╝
+ * ███████║██████╔╝███████║███████╗
+ * ██╔══██║██╔══██╗██╔══██║╚════██║
+ * ██║  ██║██║  ██║██║  ██║███████║
+ * ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
+ *
+ * Copyright (C) 2025 Rıza Emre ARAS <r.emrearas@proton.me>
+ *
+ * This file is part of ARTEK Homepage.
+ *
+ * ARTEK Homepage is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU Affero General Public License for more details.
+ *
+ * You should have received a copy of the GNU Affero General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+
+import type { SideNavContent } from '@local/layout/HeaderGlobals';
+import { labelled, type MenuEntry } from '@local/nav';
+import type { Locale } from '@shared/i18n';
+import en from './lang/en.json';
+import tr from './lang/tr.json';
+
+// The texts of the menu, one file for each language.
+const lang = { en, tr } satisfies Record<Locale, unknown>;
+
+/**
+ * The menu at the side of the consultancy pages, in the order it is drawn. A
+ * label is named by its key in the texts. A page joins the menu with a line
+ * here and its label in both languages.
+ */
+const MENU: MenuEntry<keyof typeof tr>[] = [
+  { label: 'intro', href: '/services/consultancy' },
+  { label: 'setup', href: '/services/consultancy/centers/setup' },
+  { label: 'project', href: '/services/consultancy/project' },
+  { label: 'education', href: '/services/consultancy/technical-education' },
+  {
+    label: 'statistics',
+    defaultExpanded: true,
+    children: [
+      { label: 'rdCenters', href: '/services/consultancy/centers/statistics/rd-centers' },
+      { label: 'designCenters', href: '/services/consultancy/centers/statistics/design-centers' },
+    ],
+  },
+];
+
+/** The menu in one language, for the layout of the section (ConsultancyLayout). */
+export const consultancySideNav = (locale: Locale): SideNavContent => ({
+  items: labelled(MENU, lang[locale]),
+});

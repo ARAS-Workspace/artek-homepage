@@ -30,14 +30,5 @@
         "themeToggle": "Toggle theme"
       }
     }
-  },
-  "sideNav": {
-    "intro": "Introduction",
-    "setup": "Center Setup Consultancy",
-    "project": "Project Consultancy",
-    "education": "Technical Education",
-    "statistics": "Statistics",
-    "rdCenters": "R&D Centers",
-    "designCenters": "Design Centers"
   }
 }

@@ -41,7 +41,8 @@ import { useLocale } from '@shared/i18n';
 import { useTheme } from '@shared/theme';
 
 // Local data
-import { HEADER_CONTENT_MAP, getSideNavContent } from '@local/nav';
+import { HEADER_CONTENT_MAP } from '@local/nav';
+import { consultancySideNav } from '@local/sidenav/consultancy';
 
 interface ConsultancyLayoutProps {
   navContent?: NavbarContent;
@@ -65,7 +66,7 @@ const ConsultancyLayout: React.FC<ConsultancyLayoutProps> = ({ navContent: navCo
   }, [navContentProp, locale]);
 
   const sideNavContent = useMemo(() => {
-    return getSideNavContent(locale);
+    return consultancySideNav(locale);
   }, [locale]);
 
   return (
