@@ -21,7 +21,7 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
 
 - **React Frontend** son kullanıcı ile etkileşim katmanıdır ve kullanıcı arayüzünü yönetir.
 - **Workers** katmanı sistemin backend servisi olan *Mail Worker* yapısından oluşur. Kodu bu deponun [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) dalında durur.
-- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur.
+- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. İstatistik verisini ve marka görsellerini hazırlayan betikler sitenin kendisine aittir ve `scripts/` altında durur.
 
 ```mermaid
   graph LR
@@ -54,23 +54,56 @@ flowchart TB
 
 ## 📁 Proje Yapısı
 
+Sitenin kaynağı `src/` altında üç alana ayrılır: paylaşılan modüller, sitenin kendine özgü dosyaları ve sayfalar.
+
 ```
 artek-homepage/
-├── src/                      
-│   ├── pages/               
-│   ├── shared/              
-│   │   ├── components/     
-│   │   ├── hooks/          
-│   │   ├── styles/         
-│   │   └── translations/   
-│   └── router/              
-├── scripts/                  
-│   ├── utils/               
-│   └── dashboard/           
-├── public/                   
-│   └── data/               
-└── dist/                     
+├── base/          ortak paketler, Vite ve TypeScript ayarları, giriş dosyaları (www-framework)
+├── src/
+│   ├── shared/    paylaşılan modüller (www-framework)
+│   ├── local/     sitenin değerleri, düzeni, menüsü, SEO ve llms kuralları
+│   ├── pages/     sayfalar, kendi bileşenleri ve içerikleri
+│   └── router/    rota tablosu
+├── tools/         derleme betikleri, prerender ve testler (www-framework)
+├── scripts/       istatistik verisi ve marka görselleri betikleri
+├── public/        görseller, fontlar ve il haritası
+├── framework.sh   ortak dalları getirir
+└── dist/          derleme çıktısı
 ```
+
+`src/shared` sitenin dosyalarından bir şey almaz. `src/local` de sayfalardan bir şey almaz. Bu yönü ve klasörlerin düzenini `npm run test:structure` denetler.
+
+### Ortak Modüller
+
+Siteye özgü olmayan parçalar [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunda durur. Her parça orada ayrı bir daldır ve bu depoda bir submodule olarak yer alır.
+
+| Klasör       | Dal      | İçinde duranlar                                                         |
+|--------------|----------|-------------------------------------------------------------------------|
+| `src/shared` | `shared` | Bileşenler, metinleri ve stilleri, dil ve tema modülleri.               |
+| `tools`      | `tools`  | Derleme betikleri, prerender ve testler.                                |
+| `base`       | `base`   | Ortak paketlerin listesi, Vite ve TypeScript ayarları, giriş dosyaları. |
+
+Yeni bir klonda bu üç klasör boştur. Önce klasörler doldurulur, ardından paketler kurulur.
+
+```bash
+./framework.sh
+```
+
+```bash
+npm ci
+```
+
+Derleme betiklerinin ve `llms` üreticisinin kendi paketleri vardır.
+
+```bash
+npm --prefix tools/scripts ci
+```
+
+```bash
+npm --prefix tools/agentic-data-builder ci
+```
+
+`./framework.sh update` her dalın en yeni commit'ini getirir. Betiğin öteki işlevleri ve ortak bir parçanın nasıl değiştirileceği www-framework'ün [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README-TR.md) dosyasında yazılıdır.
 
 ---
 

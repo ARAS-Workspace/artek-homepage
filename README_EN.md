@@ -4,7 +4,6 @@
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare)](https://workers.cloudflare.com/)
-[![Claude AI](https://img.shields.io/badge/Claude-Sonnet%204-8B5CF6)](https://www.anthropic.com/claude)
 
 ***ARTEK Homepage*** is a modern enterprise website project built with *React* and *Carbon Design System*, featuring multi-language support.
 
@@ -22,7 +21,7 @@ The `ARTEK Homepage` project architecture can be explained comprehensively with 
 
 - **React Frontend** is the user interaction layer and manages the user interface.
 - **Workers** layer consists of the system's backend service: *Mail Worker*. Its code lives on the [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) branch of this repository.
-- **Scripts & Tools** consists of tools supporting development and production processes.
+- **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The scripts that prepare the statistics data and the brand assets are the site's own and stand under `scripts/`.
 
 ```mermaid
   graph LR
@@ -55,23 +54,56 @@ flowchart TB
 
 ## 📁 Project Structure
 
+The source of the site is split into three areas under `src/`: the shared modules, the site's own files and the pages.
+
 ```
 artek-homepage/
+├── base/          shared packages, Vite and TypeScript configuration, entry files (www-framework)
 ├── src/
-│   ├── pages/
-│   ├── shared/
-│   │   ├── components/
-│   │   ├── hooks/
-│   │   ├── styles/
-│   │   └── translations/
-│   └── router/
-├── scripts/
-│   ├── utils/
-│   └── dashboard/
-├── public/
-│   └── data/
-└── dist/
+│   ├── shared/    shared modules (www-framework)
+│   ├── local/     the site's values, layout, menu, SEO and llms rules
+│   ├── pages/     the pages, their own components and their content
+│   └── router/    the route table
+├── tools/         build scripts, the prerender and the tests (www-framework)
+├── scripts/       scripts for the statistics data and the brand assets
+├── public/        images, fonts and the province map
+├── framework.sh   brings the shared branches
+└── dist/          build output
 ```
+
+`src/shared` takes nothing from the site's files, and `src/local` takes nothing from the pages. `npm run test:structure` checks this direction and the layout of the folders.
+
+### Shared Modules
+
+The parts that are not specific to the site live in the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. Each part is a branch of its own there, and it is a submodule in this repository.
+
+| Folder       | Branch   | What it holds                                                                        |
+|--------------|----------|--------------------------------------------------------------------------------------|
+| `src/shared` | `shared` | Components, their texts and styles, the language and theme modules.                  |
+| `tools`      | `tools`  | Build scripts, the prerender, the tests.                                             |
+| `base`       | `base`   | The list of shared packages, the Vite and TypeScript configuration, the entry files. |
+
+In a new clone these three folders are empty. The folders are filled first, then the packages are installed.
+
+```bash
+./framework.sh
+```
+
+```bash
+npm ci
+```
+
+The build scripts and the `llms` generator have packages of their own.
+
+```bash
+npm --prefix tools/scripts ci
+```
+
+```bash
+npm --prefix tools/agentic-data-builder ci
+```
+
+`./framework.sh update` brings the newest commit of each branch. The script's other functions, and how to change a shared part, are written in the [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README.md) of www-framework.
 
 ---
 
