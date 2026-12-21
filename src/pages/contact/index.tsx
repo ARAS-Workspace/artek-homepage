@@ -2,15 +2,14 @@ import React, { lazy, Suspense, useMemo } from 'react';
 import { SEO, type Schema } from '@shared/seo';
 import { Grid, Column, SkeletonPlaceholder } from '@carbon/react';
 import { Email, Phone, Location } from '@carbon/icons-react';
-import { useLocale } from '@shared/i18n';
+import { useLocale, type Locale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
-// SEO configurations
-import seoConfigTr from './data/seo/tr/data.json';
-import seoConfigEn from './data/seo/en/data.json';
+import metaEn from './meta/en.json';
+import metaTr from './meta/tr.json';
 
 // Components
 import { ContactForm } from './components/ContactForm';
@@ -30,10 +29,7 @@ const GoogleMapComponent = lazy(() =>
 // The page's own address: the structured data names it.
 const PATH = '/contact';
 
-const SEO_MAP = {
-  tr: seoConfigTr,
-  en: seoConfigEn,
-};
+const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 
 const ContactPage: React.FC = () => {
   const isClient = useIsClient(); // Pre-rendering aware hook
@@ -41,19 +37,13 @@ const ContactPage: React.FC = () => {
   const { locale } = useLocale();
   const t = lang[locale];
 
-  // SEO configuration
-  const seoConfig = useMemo(
-    () => ({
-      ...(SEO_MAP[locale] || SEO_MAP.tr),
-    }),
-    [locale]
-  );
+  const { seo } = META_MAP[locale];
 
   const schemas = useMemo(() => {
     const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
-      name: seoConfig.title,
-      description: seoConfig.description,
+      name: seo.title,
+      description: seo.description,
       url: context.url(PATH),
       isPartOf: webSiteRef(context),
       about: {
@@ -62,11 +52,11 @@ const ContactPage: React.FC = () => {
       },
     });
     return [...siteSchemas, webPageSchema];
-  }, [locale, seoConfig.title, seoConfig.description]);
+  }, [locale, seo.title, seo.description]);
 
   return (
     <>
-      <SEO {...seoConfig} schemas={schemas} />
+      <SEO {...seo} schemas={schemas} />
       <section className="contact-page">
         <Grid className="contact_page">
           <Column lg={16} md={8} sm={4}>

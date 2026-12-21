@@ -6,8 +6,8 @@ import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
-import seoConfigTr from './data/seo/tr/data.json';
-import seoConfigEn from './data/seo/en/data.json';
+import metaEn from './meta/en.json';
+import metaTr from './meta/tr.json';
 
 import { useLocale, type Locale } from '@shared/i18n';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
@@ -16,10 +16,7 @@ import { createBreadcrumbSchema } from '../../../_data/schemas';
 // The page's own address: the structured data names it.
 const PATH = '/services/consultancy/centers/statistics/design-centers';
 
-const SEO_MAP = {
-  tr: seoConfigTr,
-  en: seoConfigEn,
-};
+const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 
 // The body in each language, loaded when the page is drawn in it. One entry
 // for each language (Locale): a language without its entry does not pass
@@ -35,13 +32,7 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   // Get content for current locale
   const Content = CONTENT_MAP[locale];
 
-  // SEO configuration
-  const seoConfig = useMemo(
-    () => ({
-      ...(SEO_MAP[locale] || SEO_MAP.tr),
-    }),
-    [locale]
-  );
+  const { seo } = META_MAP[locale];
 
   // Page-specific schemas
   const schemas = useMemo(() => {
@@ -54,7 +45,7 @@ const CentersStatisticsDesignCenters: React.FC = () => {
     const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
       name: locale === 'tr' ? 'Tasarım Merkezleri İstatistikleri' : 'Design Centers Statistics',
-      description: seoConfig.description,
+      description: seo.description,
       url: context.url(PATH),
       isPartOf: webSiteRef(context),
       about: {
@@ -95,11 +86,11 @@ const CentersStatisticsDesignCenters: React.FC = () => {
       webPageSchema,
       datasetSchema,
     ];
-  }, [locale, seoConfig.description]);
+  }, [locale, seo.description]);
 
   return (
     <>
-      <SEO {...seoConfig} schemas={schemas} />
+      <SEO {...seo} schemas={schemas} />
       <Suspense fallback={<LoadingSpinner fullpage />}>
         <MDXPageRenderer content={Content} />
       </Suspense>

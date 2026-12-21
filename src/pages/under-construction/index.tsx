@@ -25,33 +25,28 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-import React, { useMemo } from 'react';
+import React from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import { Button } from '@carbon/react';
 import { ArrowLeft, Construction } from '@carbon/icons-react';
 
 import { SEO } from '@shared/seo';
-import { useLocale } from '@shared/i18n';
+import { useLocale, type Locale } from '@shared/i18n';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
 import { DinoGame } from '@shared/games/DinoGame';
 
-// SEO configurations
-import seoConfigTr from './data/seo/tr/data.json';
-import seoConfigEn from './data/seo/en/data.json';
+import metaEn from './meta/en.json';
+import metaTr from './meta/tr.json';
 
 import './styles/main.scss';
 
 // The texts, one file for each language.
 const lang = { en, tr };
 
-// SEO content map
-const SEO_MAP = {
-  tr: seoConfigTr,
-  en: seoConfigEn,
-};
+const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 
 /**
  * Under Construction Page
@@ -62,13 +57,12 @@ const UnderConstructionPage: React.FC = () => {
   const { locale } = useLocale();
   const t = lang[locale];
 
-  // SEO configuration
-  const seoConfig = useMemo(() => SEO_MAP[locale] || SEO_MAP.tr, [locale]);
+  const { seo } = META_MAP[locale];
 
   // noIndex page: structured data would never be consumed, so none is emitted.
   return (
     <>
-      <SEO {...seoConfig} noIndex />
+      <SEO {...seo} noIndex />
       <div className="under-construction-container">
         <div className="under-construction-content">
           <div className="under-construction-icon-wrapper">

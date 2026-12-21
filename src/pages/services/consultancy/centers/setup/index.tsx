@@ -7,8 +7,8 @@ import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
-import seoConfigTr from './data/seo/tr/data.json';
-import seoConfigEn from './data/seo/en/data.json';
+import metaEn from './meta/en.json';
+import metaTr from './meta/tr.json';
 
 
 import { useLocale, type Locale } from '@shared/i18n';
@@ -29,10 +29,7 @@ import {
 // The page's own address: the structured data names it.
 const PATH = '/services/consultancy/centers/setup';
 
-const SEO_MAP = {
-  tr: seoConfigTr,
-  en: seoConfigEn,
-};
+const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 // The body in each language, loaded when the page is drawn in it. One entry
 // for each language (Locale): a language without its entry does not pass
 // the type check.
@@ -66,12 +63,7 @@ const CentersSetup: React.FC = () => {
   );
   const Content = CONTENT_MAP[locale];
 
-  const seoConfig = useMemo(
-    () => ({
-      ...(SEO_MAP[locale] || SEO_MAP.tr),
-    }),
-    [locale]
-  );
+  const { seo } = META_MAP[locale];
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema([
       {
@@ -85,7 +77,7 @@ const CentersSetup: React.FC = () => {
         locale === 'tr'
           ? 'Ar-Ge ve Tasarım Merkezi Kurulum Danışmanlığı'
           : 'R&D and Design Center Setup Consultancy',
-      description: seoConfig.description,
+      description: seo.description,
       url: context.url(PATH),
       isPartOf: webSiteRef(context),
       about: {
@@ -117,11 +109,11 @@ const CentersSetup: React.FC = () => {
     surveyDesignContent,
     surveyRdContent,
     locale,
-    seoConfig.description,
+    seo.description,
   ]);
   return (
     <>
-      <SEO {...seoConfig} schemas={schemas} />
+      <SEO {...seo} schemas={schemas} />
       <Suspense fallback={<LoadingSpinner fullpage />}>
         <MDXPageRenderer content={Content} />
       </Suspense>
