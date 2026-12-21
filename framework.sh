@@ -40,7 +40,16 @@ if [ "${1:-}" = update ]; then
   git submodule update --remote -- "${PARTS[@]}"
   # The list of shared packages may have moved: the lock file follows it. The
   # main branch of www-framework is no site and has none.
-  if [ -f package.json ]; then npm install --no-audit --no-fund; fi
+  if [ -f package.json ]; then
+    npm install --no-audit --no-fund
+    # npm can put a second React beside the one base/ names, for the packages
+    # that ask for any version of it. A page takes one. The first pass may
+    # leave two still, the second ends it.
+    for _ in 1 2; do
+      [ "$(grep -cE '^    "(.+/)?node_modules/react": \{' package-lock.json)" -gt 1 ] || break
+      npm dedupe --no-audit --no-fund
+    done
+  fi
 fi
 
 for part in "${PARTS[@]}"; do
