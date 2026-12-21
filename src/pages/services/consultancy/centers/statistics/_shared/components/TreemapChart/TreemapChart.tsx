@@ -38,7 +38,7 @@ import { ChartEvent, TreemapChart as CarbonTreemapChart } from '@carbon/charts-r
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
-import { groupColors, sectorTree, type CenterType } from '../../data';
+import { sectorTree, type CenterType } from '../../data';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -138,7 +138,7 @@ const TreemapChart: React.FC<TreemapChartProps> = ({ centerType, height = '600px
       },
     },
     color: {
-      scale: groupColors(locale),
+      scale: Object.fromEntries(chartData.map((group) => [group.name, group.color])),
     },
   };
 

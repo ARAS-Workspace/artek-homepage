@@ -112,7 +112,3 @@ export function sectorTree(type: CenterType, locale: Locale): SectorGroup[] {
       })),
   })).filter((group) => group.children.length > 0);
 }
-
-/** The colour of each group, by its name in the language. */
-export const groupColors = (locale: Locale): Record<string, string> =>
-  Object.fromEntries(GROUPS.map((group) => [group.name[locale], group.color]));
