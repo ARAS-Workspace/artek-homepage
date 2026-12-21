@@ -21,8 +21,8 @@ import './styles/main.scss';
 const lang = { en, tr };
 
 // Lazy load Google Map for performance
-const GoogleMapComponent = lazy(() =>
-  import('./components/GoogleMap').then((module) => ({ default: module.GoogleMap }))
+const LocationMap = lazy(() =>
+  import('./components/LocationMap').then((module) => ({ default: module.LocationMap }))
 );
 
 // Content maps
@@ -66,7 +66,7 @@ const ContactPage: React.FC = () => {
 
           <Column lg={16} md={8} sm={4}>
             <div className="map-container">
-              {/* Skip GoogleMap during pre-rendering */}
+              {/* Skip the map during pre-rendering */}
               {isClient ? (
                 <Suspense
                   fallback={
@@ -75,7 +75,7 @@ const ContactPage: React.FC = () => {
                     </div>
                   }
                 >
-                  <GoogleMapComponent
+                  <LocationMap
                     lat={39.4414677}
                     lng={29.9819526}
                     zoom={13}

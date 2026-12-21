@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "@carbon/charts-react": "1.27.2",
-    "@vis.gl/react-google-maps": "1.7.1",
+    "maplibre-gl": "6.23.0",
     "react-markdown": "10.1.0"
   },
   "devDependencies": {

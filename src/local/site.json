@@ -18,12 +18,9 @@
     "dark": "g90"
   },
   "contentSecurityPolicy": {
-    "script-src": ["'unsafe-eval'", "blob:"],
-    "style-src": ["https://fonts.googleapis.com"],
-    "img-src": ["https://*.googleapis.com", "https://*.gstatic.com", "*.google.com", "*.googleusercontent.com"],
-    "font-src": ["https://fonts.gstatic.com"],
-    "connect-src": ["https://*.googleapis.com", "*.google.com", "https://*.gstatic.com", "data:", "blob:", "%VITE_MAIL_WORKER_ENDPOINT%"],
-    "frame-src": ["*.google.com", "https://challenges.cloudflare.com"],
-    "worker-src": ["blob:"]
+    "img-src": ["blob:"],
+    "connect-src": ["https://tiles.openfreemap.org", "%VITE_MAIL_WORKER_ENDPOINT%"],
+    "frame-src": ["https://challenges.cloudflare.com"],
+    "worker-src": ["'self'"]
   }
 }

@@ -31,6 +31,25 @@
     border-radius: 4px;
     overflow: hidden;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    // The controls of the map take the colours of the theme.
+    .maplibregl-ctrl-group,
+    .maplibregl-ctrl-attrib {
+      background-color: var(--cds-layer-01);
+      color: var(--cds-text-secondary);
+    }
+
+    .maplibregl-ctrl-attrib a {
+      color: var(--cds-text-secondary);
+    }
+
+    [data-carbon-theme='g90'] &,
+    [data-carbon-theme='g100'] & {
+      .maplibregl-ctrl-icon,
+      .maplibregl-ctrl-attrib-button {
+        filter: invert(1);
+      }
+    }
   }
 
   .contact-form {
