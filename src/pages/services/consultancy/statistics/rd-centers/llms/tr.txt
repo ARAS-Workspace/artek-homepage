@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/centers/statistics/rd-centers · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/centers/statistics/rd-centers/llms.txt?locale=en
+**path:** /services/consultancy/statistics/rd-centers · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt?locale=en
 
 # Ar-Ge Merkezleri İstatistikleri
 

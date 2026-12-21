@@ -37,6 +37,6 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışm
 - [Danışmanlık Hizmetleri](https://www.artek.tc/services/consultancy/llms.txt): danışmanlık ana sayfası — hizmet alanlarına genel bakış.
 - [Proje Danışmanlığı](https://www.artek.tc/services/consultancy/project/llms.txt): destek programları, proje yazımı/başvurusu, yönetim ve raporlama.
 - [Teknik Eğitim](https://www.artek.tc/services/consultancy/technical-education/llms.txt): yetkinlik haritalaması ve kurumsal teknik eğitim programları.
-- [Merkez Kurulumu](https://www.artek.tc/services/consultancy/centers/setup/llms.txt): Ar-Ge/Tasarım Merkezi kuruluş süreci, akış ve öz-değerlendirme anketleri.
-- [Ar-Ge Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/centers/statistics/rd-centers/llms.txt): Türkiye Ar-Ge merkezlerinin bölgesel/sektörel dağılım verileri.
-- [Tasarım Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/centers/statistics/design-centers/llms.txt): Türkiye tasarım merkezlerinin bölgesel/sektörel dağılım verileri.
+- [Merkez Kurulumu](https://www.artek.tc/services/consultancy/center-setup/llms.txt): Ar-Ge/Tasarım Merkezi kuruluş süreci, akış ve öz-değerlendirme anketleri.
+- [Ar-Ge Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt): Türkiye Ar-Ge merkezlerinin bölgesel/sektörel dağılım verileri.
+- [Tasarım Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/statistics/design-centers/llms.txt): Türkiye tasarım merkezlerinin bölgesel/sektörel dağılım verileri.

@@ -37,6 +37,6 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — from specialized s
 - [Consultancy Services](https://www.artek.tc/services/consultancy/llms.txt?locale=en): consultancy home — overview of service areas.
 - [Project Consultancy](https://www.artek.tc/services/consultancy/project/llms.txt?locale=en): funding programs, proposal writing/application, management and reporting.
 - [Technical Training](https://www.artek.tc/services/consultancy/technical-education/llms.txt?locale=en): competency mapping and corporate technical training programs.
-- [Center Establishment](https://www.artek.tc/services/consultancy/centers/setup/llms.txt?locale=en): R&D/Design Center establishment process, flow, and self-assessment surveys.
-- [R&D Center Statistics](https://www.artek.tc/services/consultancy/centers/statistics/rd-centers/llms.txt?locale=en): regional/sectoral distribution data of R&D centers in Türkiye.
-- [Design Center Statistics](https://www.artek.tc/services/consultancy/centers/statistics/design-centers/llms.txt?locale=en): regional/sectoral distribution data of design centers in Türkiye.
+- [Center Establishment](https://www.artek.tc/services/consultancy/center-setup/llms.txt?locale=en): R&D/Design Center establishment process, flow, and self-assessment surveys.
+- [R&D Center Statistics](https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt?locale=en): regional/sectoral distribution data of R&D centers in Türkiye.
+- [Design Center Statistics](https://www.artek.tc/services/consultancy/statistics/design-centers/llms.txt?locale=en): regional/sectoral distribution data of design centers in Türkiye.

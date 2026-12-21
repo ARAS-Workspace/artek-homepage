@@ -3,7 +3,7 @@
 /**
  * The data of the statistics pages of the R&D and design centres.
  *
- * Each kind of centre has one file in src/pages/services/consultancy/centers/
+ * Each kind of centre has one file in src/pages/services/consultancy/
  * statistics/_shared/data: the date the figures are of, the headline figures
  * the Ministry publishes in its PDF, and the list of the centres. The pages
  * count the provinces and the sectors from the list. sectors.json beside them
@@ -25,7 +25,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = path.join(ROOT, 'src/pages/services/consultancy/centers/statistics/_shared/data');
+const DATA = path.join(ROOT, 'src/pages/services/consultancy/statistics/_shared/data');
 const MAP = path.join(ROOT, 'public/data/geoData.topojson');
 const KINDS = { rd: 'rd-centers.json', design: 'design-centers.json' };
 

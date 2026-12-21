@@ -11,10 +11,10 @@ import metaTr from './meta/tr.json';
 
 import { useLocale, type Locale } from '@shared/i18n';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
-import { createBreadcrumbSchema } from '../../../_data/schemas';
+import { createBreadcrumbSchema } from '../../_data/schemas';
 
 // The page's own address: the structured data names it.
-const PATH = '/services/consultancy/centers/statistics/design-centers';
+const PATH = '/services/consultancy/statistics/rd-centers';
 
 const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 
@@ -26,7 +26,7 @@ const CONTENT_MAP = {
   en: lazy(() => import('./index.en.mdx')),
 } as const satisfies Record<Locale, unknown>;
 
-const CentersStatisticsDesignCenters: React.FC = () => {
+const CentersStatisticsRDCenters: React.FC = () => {
   const { locale } = useLocale();
 
   // Get content for current locale
@@ -38,13 +38,13 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema([
       {
-        name: { tr: 'Tasarım Merkezleri', en: 'Design Centers' },
-        path: '/services/consultancy/centers/statistics/design-centers',
+        name: { tr: 'Ar-Ge Merkezleri', en: 'R&D Centers' },
+        path: '/services/consultancy/statistics/rd-centers',
       },
     ]);
     const webPageSchema: Schema = (context) => ({
       '@type': 'WebPage',
-      name: locale === 'tr' ? 'Tasarım Merkezleri İstatistikleri' : 'Design Centers Statistics',
+      name: locale === 'tr' ? 'Ar-Ge Merkezleri İstatistikleri' : 'R&D Centers Statistics',
       description: seo.description,
       url: context.url(PATH),
       isPartOf: webSiteRef(context),
@@ -57,12 +57,12 @@ const CentersStatisticsDesignCenters: React.FC = () => {
       '@type': 'Dataset',
       name:
         locale === 'tr'
-          ? 'Türkiye Tasarım Merkezleri İstatistikleri'
-          : 'Turkey Design Centers Statistics',
+          ? 'Türkiye Ar-Ge Merkezleri İstatistikleri'
+          : 'Turkey R&D Centers Statistics',
       description:
         locale === 'tr'
-          ? 'T.C. Sanayi ve Teknoloji Bakanlığı resmi verilerine dayanan Tasarım merkezleri istatistikleri. Personel, proje, patent, sektörel ve bölgesel dağılım analizleri.'
-          : 'Design centers statistics based on official data from the Republic of Turkey Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
+          ? 'T.C. Sanayi ve Teknoloji Bakanlığı resmi verilerine dayanan Ar-Ge merkezleri istatistikleri. Personel, proje, patent, sektörel ve bölgesel dağılım analizleri.'
+          : 'R&D centers statistics based on official data from the Republic of Turkey Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
       creator: {
         '@type': 'Organization',
         name:
@@ -98,4 +98,4 @@ const CentersStatisticsDesignCenters: React.FC = () => {
   );
 };
 
-export default CentersStatisticsDesignCenters;
+export default CentersStatisticsRDCenters;

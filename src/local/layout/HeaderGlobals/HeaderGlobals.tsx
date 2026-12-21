@@ -166,7 +166,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
     if (href === '/') {
       return pathname === '/';
     }
-    // Prefix match for other routes (e.g., /services matches /services/centers/setup)
+    // Prefix match for other routes (e.g., /services/consultancy matches /services/consultancy/project)
     return pathname === href || pathname.startsWith(href + '/');
   };
 

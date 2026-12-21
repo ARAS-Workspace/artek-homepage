@@ -24,10 +24,10 @@ import surveyRdEn from './data/survey-rd/en/questions.json';
 import {
   createBreadcrumbSchema,
   createProfessionalServiceSchema,
-} from '../../_data/schemas';
+} from '../_data/schemas';
 
 // The page's own address: the structured data names it.
-const PATH = '/services/consultancy/centers/setup';
+const PATH = '/services/consultancy/center-setup';
 
 const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 // The body in each language, loaded when the page is drawn in it. One entry
@@ -68,7 +68,7 @@ const CentersSetup: React.FC = () => {
     const breadcrumbListSchema = createBreadcrumbSchema([
       {
         name: { tr: 'Merkez Kurulum Danışmanlığı', en: 'Center Setup Consultancy' },
-        path: '/services/consultancy/centers/setup',
+        path: '/services/consultancy/center-setup',
       },
     ]);
     const webPageSchema: Schema = (context) => ({

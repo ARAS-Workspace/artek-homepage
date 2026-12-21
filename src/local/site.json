@@ -3,6 +3,17 @@
   "defaultLocale": "tr",
   "timeZone": "Europe/Istanbul",
   "unlistedRoutes": ["/under-construction"],
+  "redirects": {
+    "permanent": {
+      "/services/consultancy/centers/setup": "/services/consultancy/center-setup",
+      "/services/consultancy/centers/statistics/rd-centers": "/services/consultancy/statistics/rd-centers",
+      "/services/consultancy/centers/statistics/design-centers": "/services/consultancy/statistics/design-centers"
+    },
+    "temporary": {
+      "/services": "/services/consultancy",
+      "/services/consultancy/statistics": "/services/consultancy/statistics/rd-centers"
+    }
+  },
   "themes": {
     "light": "white",
     "dark": "g90"
