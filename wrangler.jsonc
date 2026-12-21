@@ -6,13 +6,23 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "artek-mail-worker",
 	"main": "src/index.ts",
-	"compatibility_date": "2025-11-05",
+	"compatibility_date": "2026-12-07",
+	/**
+	 * Node.js compatibility, as the worker has been deployed so far. resend
+	 * reads Buffer and process.env only when they exist, so it runs either way.
+	 */
 	"compatibility_flags": ["nodejs_compat"],
 	"workers_dev": false,
 	"preview_urls": false,
 	"observability": {
 		"enabled": true
 	},
+	/**
+	 * The worker's hostname is attached in the Cloudflare dashboard, not here.
+	 * With no `routes` entry a deploy leaves that binding alone. The site
+	 * reaches the worker through VITE_MAIL_WORKER_ENDPOINT, so this config never
+	 * needs its own hostname.
+	 */
 	/**
 	 * Rules for importing HTML files as text
 	 */
@@ -34,5 +44,3 @@
 	 * See .dev.vars.example for required variables
 	 */
 }
-
-

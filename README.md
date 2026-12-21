@@ -4,13 +4,13 @@
 
 *Resend* ile entegre olan sistem, *Cloudflare Turnstile* bot koruması sayesinde güvenli form gönderimi sağlar. Kullanıcılardan gelen mesajları profesyonel HTML e-posta şablonları ile hem ARTEK ekibine hem de kullanıcıya (otomatik yanıt) gönderir. İki dilli (TR/EN) destek sunar.
 
-> 🔒 **Güvenlik:** Turnstile bot koruması ile spam ve bot saldırılarına karşı koruma sağlar.
+> 🔒 **Güvenlik:** Turnstile bot koruması, köken listesi (CORS), alan ve gövde sınırları ile spam ve bot saldırılarına karşı koruma sağlar.
 
 > 🌍 **Çok Dilli:** Türkçe ve İngilizce dil desteği ile hem validation mesajları hem de e-posta şablonları otomatik olarak kullanıcının diline göre ayarlanır.
 
 > 📧 **İki Yönlü E-posta:** Hem ARTEK ekibine bildirim gönderir (reply-to özelliği ile) hem de kullanıcıya otomatik yanıt e-postası gönderir.
 
-**ARTEK Mail Worker**, `ARTEK Homepage` projesinin bir parçasıdır.
+**ARTEK Mail Worker**, `ARTEK Homepage` projesinin bir parçasıdır. Kodu `artek-homepage` deposunun `workers/mail-worker` dalında durur.
 
 
 ## Mimari
@@ -20,9 +20,11 @@ flowchart TD
     Start([User: Contact Form]) --> Submit[Form Submit]
     Submit --> Worker[Mail Worker]
 
-    Worker --> Validate{Validation}
+    Worker --> Request{Method, Content-Type<br/>Body Size}
+    Request -->|Rejected| Error4xx[ 400 / 405 / 413]
+    Request -->|Accepted| Validate{Validation}
     Validate -->|Invalid| Error400[ 400 Bad Request]
-    Validate -->|Valid| Turnstile{Turnstile<br/>Verification}
+    Validate -->|Valid| Turnstile{Turnstile<br/>Verification + Hostname}
 
     Turnstile -->|Failed| Error403[ 403 Forbidden]
     Turnstile -->|Passed| LoadTemplate[Load HTML Templates<br/>TR/EN]
@@ -38,6 +40,7 @@ flowchart TD
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
 
     Success200 --> End([Response to User])
+    Error4xx --> End
     Error400 --> End
     Error403 --> End
     Error500 --> End
@@ -52,6 +55,8 @@ flowchart TD
 ```
 POST /send
 ```
+
+Worker isteğin yoluna bakmaz, tek uç noktası vardır. `OPTIONS` isteğine köken listesine göre CORS başlıklarıyla yanıt verir.
 
 ### İstek Gövdesi
 
@@ -69,16 +74,18 @@ POST /send
 ```
 
 #### Zorunlu Alanlar
-- `name` (string, min: 2 karakter)
-- `email` (string, geçerli e-posta formatı)
-- `subject` (string, min: 3 karakter)
-- `message` (string, min: 10 karakter)
+- `name` (string, 2-100 karakter)
+- `email` (string, geçerli e-posta formatı, en fazla 254 karakter)
+- `subject` (string, 3-200 karakter, satır sonları boşluğa çevrilir)
+- `message` (string, 10-5000 karakter)
 - `turnstileToken` (string)
-- `locale` (string: "tr" | "en")
 
 #### İsteğe Bağlı Alanlar
-- `phone` (string)
-- `company` (string)
+- `phone` (string, en fazla 40 karakter)
+- `company` (string, en fazla 200 karakter)
+- `locale` (string: "tr" | "en", başka bir değer ya da yokluğu "tr" sayılır)
+
+Uzunluklar değerin baştaki ve sondaki boşlukları atılmış hâliyle sayılır. Gövde en fazla 32 KiB okunur.
 
 ### Başarılı Yanıt
 
@@ -119,10 +126,17 @@ POST /send
 
 ### Hata Kodları
 
-- **400** - Geçersiz istek / Validation hatası
-- **403** - Turnstile güvenlik doğrulaması başarısız
-- **405** - Method not allowed (sadece POST desteklenir)
+- **400** - Geçersiz istek / Validation hatası / `Content-Type` `application/json` değil / geçersiz JSON
+- **403** - Turnstile güvenlik doğrulaması başarısız ya da doğrulama listede olmayan bir alan adından geliyor
+- **405** - Method not allowed (yalnız POST ve OPTIONS desteklenir)
+- **413** - İstek gövdesi 32 KiB'tan büyük
 - **500** - E-posta gönderme hatası / Sunucu hatası
+
+Gövde okunduktan sonraki hata mesajları formun diline göre gelir. Öncekiler (400, 405, 413) İngilizcedir, site formu bunları göndermez.
+
+### CORS
+
+Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https://artek.tc`, `https://artek.pages.dev`, `https://preview.artek.pages.dev`. `ENVIRONMENT=development` iken yerel geliştirme kökenleri de eklenir. Her yanıt, hata yanıtları dahil, `Vary: Origin` taşır.
 
 ---
 
@@ -194,6 +208,10 @@ export const CONFIG = {
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
   },
+  cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // köken listesi
+  turnstile: { expectedHostnames, timeoutMs },          // doğrulamanın alan adları
+  validation: { maxRequestBodySize, name, email, ... }, // sınırlar
+  localization: { supportedLocales, defaultLocale },
 } as const;
 ```
 
@@ -202,25 +220,62 @@ export const CONFIG = {
 Development ortamında güvenli test için:
 
 1. **Auto-Reply Yönlendirme:** Gerçek kullanıcılara e-posta gönderilmez, Resend test adresine yönlendirilir
-2. **Verbose Logging:** Detaylı hata logları ve stack trace
-3. **Test E-postaları:** `delivered@resend.dev` domain'i ile test
+2. **Yerel Kökenler:** `cors.devOrigins` köken listesine eklenir
+3. **Hostname Denetimi:** Turnstile'ın test anahtarları gerçek bir alan adı bildirmediği için atlanır
+4. **Test E-postaları:** `delivered@resend.dev` domain'i ile test
 
 ```typescript
-const autoReplyRecipient =
-  env.ENVIRONMENT === 'development'
-    ? CONFIG.email.devAutoReplyEmail  // Test address
-    : data.email;                      // Real user email
+const autoReplyRecipient = isDevelopment
+  ? CONFIG.email.devAutoReplyEmail  // Test address
+  : data.email;                      // Real user email
 ```
+
+Günlükler her iki ortamda da yapılandırılmış JSON'dur. Ziyaretçinin yazdığı metin, adresi ve IP'si günlüğe yazılmaz.
+
+---
+
+## Geliştirme
+
+```bash
+npm install
+cp .dev.vars.example .dev.vars
+npm run dev        # wrangler dev, http://localhost:8788
+npm run typecheck  # tsc --noEmit
+```
+
+---
+
+## Deploy
+
+Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
+
+```bash
+.github/scripts/deploy.sh
+```
+
+Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar ve `wrangler deploy` ile yayınlar.
+
+- **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
+- **Çalışma anı sırları:** Cloudflare'de durur, `wrangler secret put` ile ayarlanır, CI'a girmez
+- **Alan adı:** Worker'ın alan adı Cloudflare panelinde bağlıdır, `wrangler.jsonc` rota taşımaz ve deploy bu bağa dokunmaz
 
 ---
 
 ## Proje Yapısı
 
 ```
-workers/mail-worker/
+workers/mail-worker (dal kökü)
+├── .github/
+│   ├── scripts/
+│   │   └── deploy.sh
+│   └── workflows/
+│       └── deploy-mail-worker.yml
 ├── src/
 │   ├── index.ts
 │   ├── config.ts
+│   ├── cors.ts
+│   ├── mail.ts
+│   ├── turnstile.ts
 │   ├── types.ts
 │   ├── templates.ts
 │   ├── translations.ts
@@ -232,13 +287,20 @@ workers/mail-worker/
 │   │   └── en/
 │   │       ├── contact-notification.html
 │   │       └── auto-reply.html
-│   └── utils/
-│       └── logging.ts
+│   ├── utils/
+│   │   ├── body.ts
+│   │   ├── logging.ts
+│   │   └── response.ts
+│   └── validation/
+│       └── request.ts
 ├── .dev.vars.example
+├── .env.example
 ├── wrangler.jsonc
 ├── tsconfig.json
 ├── package.json
-└── README.md
+├── LICENSE
+├── README.md
+└── README_EN.md
 ```
 
 ---

@@ -4,6 +4,13 @@
 # SETUP:
 #   cp .dev.vars.example .dev.vars
 #
+# ENVIRONMENT=development lets the local origins in (src/config.ts,
+# cors.devOrigins), skips the Turnstile hostname check (the dummy secret
+# below reports a placeholder hostname) and sends the auto-reply to a Resend
+# test address instead of the visitor.
+#
+# The Turnstile dummy secret always passes. Use
+# 2x0000000000000000000000000000000AA to test the failing path.
 ENVIRONMENT=development
 RESEND_API_KEY=re_123456789_YourTestApiKeyHere
 TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA

@@ -1,50 +1,30 @@
-// noinspection DuplicatedCode
+// SPDX-License-Identifier: AGPL-3.0-or-later
+/*
+ * Copyright (C) 2025-2026 Rıza Emre ARAS <r.emrearas@proton.me>
+ *
+ * This file is part of artek.tc.
+ *
+ * artek.tc is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or (at your
+ * option) any later version. See <https://www.gnu.org/licenses/>.
+ */
 
 /**
- * Logging utilities with environment-aware verbosity
- * Prevents sensitive data leakage in production logs
+ * Structured console logging — picked up by Workers observability.
+ * Never log what a visitor wrote, their address or their IP here: an event
+ * name and the reason are enough to follow a failure.
  */
-import type { Env } from '../types';
 
-/**
- * Log error with environment-aware detail level
- *
- * Development: Full error object with stack trace
- * Production: Only error message (no sensitive data)
- *
- * @param message - Log message prefix
- * @param error - Error object to log
- * @param env - Environment bindings
- */
-export function logError(message: string, error: any, env: Env): void {
-	if (env.ENVIRONMENT === 'development') {
-		// Verbose logging in development
-		console.error(`[DEV] ${message}`, {
-			error: error,
-			stack: error?.stack,
-			details: error,
-		});
-	} else {
-		// Minimal logging in production (no stack trace, no sensitive data)
-		console.error(`[PROD] ${message}`, {
-			message: error?.message || 'Unknown error',
-		});
-	}
+export function logInfo(event: string, data: Record<string, unknown> = {}): void {
+	console.log(JSON.stringify({ level: 'info', event, ...data }));
 }
 
-/**
- * Log info with environment-aware detail level
- *
- * Development: Full logging
- * Production: No info logs (reduce noise)
- *
- * @param message - Log message
- * @param data - Optional data to log
- * @param env - Environment bindings
- */
-export function logInfo(message: string, data?: any, env?: Env): void {
-	if (!env || env.ENVIRONMENT === 'development') {
-		console.log(`[INFO] ${message}`, data || '');
-	}
-	// Production: No info logs (reduce log volume)
+export function logWarn(event: string, data: Record<string, unknown> = {}): void {
+	console.warn(JSON.stringify({ level: 'warn', event, ...data }));
+}
+
+export function logError(event: string, error: unknown, data: Record<string, unknown> = {}): void {
+	const message = error instanceof Error ? error.message : String(error);
+	console.error(JSON.stringify({ level: 'error', event, message, ...data }));
 }

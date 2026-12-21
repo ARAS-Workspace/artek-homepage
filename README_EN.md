@@ -4,14 +4,13 @@
 
 Integrated with *Resend*, the system ensures secure form submissions through *Cloudflare Turnstile* bot protection. It sends user messages via professional HTML email templates to both the ARTEK team and the user (auto-reply). Supports bilingual (TR/EN) functionality.
 
-> 🔒 **Security:** Provides protection against spam and bot attacks with Turnstile bot protection.
+> 🔒 **Security:** Provides protection against spam and bot attacks with Turnstile bot protection, an origin allowlist (CORS), and field and body limits.
 
 > 🌍 **Multilingual:** Both validation messages and email templates are automatically adjusted according to the user's language with Turkish and English language support.
 
 > 📧 **Two-Way Email:** Sends notifications to the ARTEK team (with reply-to feature) and sends an auto-reply email to the user.
 
-**ARTEK Mail Worker** is part of the `ARTEK Homepage` project.
-
+**ARTEK Mail Worker** is part of the `ARTEK Homepage` project. Its code lives on the `workers/mail-worker` branch of the `artek-homepage` repository.
 
 
 ## Architecture
@@ -21,9 +20,11 @@ flowchart TD
     Start([User: Contact Form]) --> Submit[Form Submit]
     Submit --> Worker[Mail Worker]
 
-    Worker --> Validate{Validation}
+    Worker --> Request{Method, Content-Type<br/>Body Size}
+    Request -->|Rejected| Error4xx[ 400 / 405 / 413]
+    Request -->|Accepted| Validate{Validation}
     Validate -->|Invalid| Error400[ 400 Bad Request]
-    Validate -->|Valid| Turnstile{Turnstile<br/>Verification}
+    Validate -->|Valid| Turnstile{Turnstile<br/>Verification + Hostname}
 
     Turnstile -->|Failed| Error403[ 403 Forbidden]
     Turnstile -->|Passed| LoadTemplate[Load HTML Templates<br/>TR/EN]
@@ -39,6 +40,7 @@ flowchart TD
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
 
     Success200 --> End([Response to User])
+    Error4xx --> End
     Error400 --> End
     Error403 --> End
     Error500 --> End
@@ -53,6 +55,8 @@ flowchart TD
 ```
 POST /send
 ```
+
+The worker does not look at the request path: it has a single endpoint. It answers `OPTIONS` with CORS headers according to the origin allowlist.
 
 ### Request Body
 
@@ -70,16 +74,18 @@ POST /send
 ```
 
 #### Required Fields
-- `name` (string, min: 2 characters)
-- `email` (string, valid email format)
-- `subject` (string, min: 3 characters)
-- `message` (string, min: 10 characters)
+- `name` (string, 2-100 characters)
+- `email` (string, valid email format, at most 254 characters)
+- `subject` (string, 3-200 characters, line breaks become spaces)
+- `message` (string, 10-5000 characters)
 - `turnstileToken` (string)
-- `locale` (string: "tr" | "en")
 
 #### Optional Fields
-- `phone` (string)
-- `company` (string)
+- `phone` (string, at most 40 characters)
+- `company` (string, at most 200 characters)
+- `locale` (string: "tr" | "en", any other value or none counts as "tr")
+
+Lengths are counted on the value with leading and trailing whitespace removed. At most 32 KiB of the body is read.
 
 ### Success Response
 
@@ -120,10 +126,17 @@ POST /send
 
 ### Error Codes
 
-- **400** - Invalid request / Validation error
-- **403** - Turnstile security verification failed
-- **405** - Method not allowed (only POST is supported)
+- **400** - Invalid request / Validation error / `Content-Type` is not `application/json` / invalid JSON
+- **403** - Turnstile security verification failed, or the verification comes from a hostname not on the list
+- **405** - Method not allowed (only POST and OPTIONS are supported)
+- **413** - Request body larger than 32 KiB
 - **500** - Email sending error / Server error
+
+Error messages after the body is read follow the form's language. The earlier ones (400, 405, 413) are in English; the site's form never sends them.
+
+### CORS
+
+Responses are opened only to the listed origins: `https://www.artek.tc`, `https://artek.tc`, `https://artek.pages.dev`, `https://preview.artek.pages.dev`. With `ENVIRONMENT=development` the local development origins are added. Every response, error responses included, carries `Vary: Origin`.
 
 ---
 
@@ -195,6 +208,10 @@ export const CONFIG = {
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
   },
+  cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // origin allowlist
+  turnstile: { expectedHostnames, timeoutMs },          // hostnames of the check
+  validation: { maxRequestBodySize, name, email, ... }, // limits
+  localization: { supportedLocales, defaultLocale },
 } as const;
 ```
 
@@ -203,25 +220,62 @@ export const CONFIG = {
 For safe testing in development environment:
 
 1. **Auto-Reply Redirect:** No emails are sent to real users, redirected to Resend test address
-2. **Verbose Logging:** Detailed error logs and stack trace
-3. **Test Emails:** Testing with `delivered@resend.dev` domain
+2. **Local Origins:** `cors.devOrigins` are added to the origin allowlist
+3. **Hostname Check:** Skipped, since Turnstile's test keys report no real hostname
+4. **Test Emails:** Testing with `delivered@resend.dev` domain
 
 ```typescript
-const autoReplyRecipient =
-  env.ENVIRONMENT === 'development'
-    ? CONFIG.email.devAutoReplyEmail  // Test address
-    : data.email;                      // Real user email
+const autoReplyRecipient = isDevelopment
+  ? CONFIG.email.devAutoReplyEmail  // Test address
+  : data.email;                      // Real user email
 ```
+
+Logs are structured JSON in both environments. What the visitor wrote, their address and their IP are never logged.
+
+---
+
+## Development
+
+```bash
+npm install
+cp .dev.vars.example .dev.vars
+npm run dev        # wrangler dev, http://localhost:8788
+npm run typecheck  # tsc --noEmit
+```
+
+---
+
+## Deploy
+
+A deploy is only asked for by hand, and only from this branch:
+
+```bash
+.github/scripts/deploy.sh
+```
+
+The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck and publishes with `wrangler deploy`.
+
+- **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, removed when the job ends)
+- **Runtime secrets:** live in Cloudflare, set with `wrangler secret put`, never in CI
+- **Hostname:** the worker's hostname is attached in the Cloudflare dashboard; `wrangler.jsonc` carries no routes and a deploy leaves that binding alone
 
 ---
 
 ## Project Structure
 
 ```
-workers/mail-worker/
+workers/mail-worker (branch root)
+├── .github/
+│   ├── scripts/
+│   │   └── deploy.sh
+│   └── workflows/
+│       └── deploy-mail-worker.yml
 ├── src/
 │   ├── index.ts
 │   ├── config.ts
+│   ├── cors.ts
+│   ├── mail.ts
+│   ├── turnstile.ts
 │   ├── types.ts
 │   ├── templates.ts
 │   ├── translations.ts
@@ -233,13 +287,20 @@ workers/mail-worker/
 │   │   └── en/
 │   │       ├── contact-notification.html
 │   │       └── auto-reply.html
-│   └── utils/
-│       └── logging.ts
+│   ├── utils/
+│   │   ├── body.ts
+│   │   ├── logging.ts
+│   │   └── response.ts
+│   └── validation/
+│       └── request.ts
 ├── .dev.vars.example
+├── .env.example
 ├── wrangler.jsonc
 ├── tsconfig.json
 ├── package.json
-└── README.md
+├── LICENSE
+├── README.md
+└── README_EN.md
 ```
 
 ---

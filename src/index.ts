@@ -1,259 +1,115 @@
-/**
- *  █████╗ ██████╗  █████╗ ███████╗
- * ██╔══██╗██╔══██╗██╔══██╗██╔════╝
- * ███████║██████╔╝███████║███████╗
- * ██╔══██║██╔══██╗██╔══██║╚════██║
- * ██║  ██║██║  ██║██║  ██║███████║
- * ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// noinspection JSUnusedGlobalSymbols
+
+/*
+ * Copyright (C) 2025-2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * ARTEK Mail Worker
- * Copyright (C) 2025 Rıza Emre ARAS <r.emrearas@proton.me>
+ * This file is part of artek.tc.
  *
+ * artek.tc is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or (at your
+ * option) any later version. See <https://www.gnu.org/licenses/>.
  */
 
-import { Resend } from 'resend';
-import type { ContactFormData, TurnstileResponse, Env } from './types';
-import { generateContactEmail, generateAutoReplyEmail } from './templates';
-import { getTranslations, type Locale } from './translations';
+/**
+ * ARTEK Mail Worker — the contact form of artek.tc
+ *
+ * Pipeline (order is load-bearing):
+ *   CORS/preflight → method (405) → Content-Type (400) → declared-length fast
+ *   path + size-bounded body read (413) → JSON (400) → validation (400) →
+ *   Turnstile (403) → recipients (500) → notification (500) → auto-reply
+ *   (logged, never fails the form) → 200.
+ *
+ * Every answer is JSON in the shape the site's ContactForm reads and carries
+ * the CORS headers. Messages after the body is read follow the form's locale.
+ * The ones before it are protocol errors a browser running the form never
+ * sees, and stay in English.
+ */
+
 import { CONFIG } from './config';
-import { logError, logInfo } from './utils/logging';
+import { preflightResponse } from './cors';
+import { parseRecipientEmails, sendContactEmails } from './mail';
+import { getTranslations } from './translations';
+import { verifyTurnstileToken } from './turnstile';
+import { readJsonBody } from './utils/body';
+import { logError } from './utils/logging';
+import { jsonResponse } from './utils/response';
+import { validateContactRequest } from './validation/request';
+import type { Env } from './types';
 
 export default {
-	async fetch(request, env, _ctx): Promise<Response> {
-		const corsHeaders = {
-			'Access-Control-Allow-Origin': '*',
-			'Access-Control-Allow-Methods': 'POST, OPTIONS',
-			'Access-Control-Allow-Headers': 'Content-Type',
-		};
-
-		if (request.method === 'OPTIONS') {
-			return new Response(null, {
-				status: 204,
-				headers: corsHeaders,
-			});
-		}
-
-		if (request.method !== 'POST') {
-			return jsonResponse({ error: 'Method not allowed' }, 405, corsHeaders);
-		}
-
-		// Validate Content-Type
-		const contentType = request.headers.get('Content-Type');
-		if (!contentType || !contentType.includes('application/json')) {
-			return jsonResponse({ error: 'Content-Type must be application/json' }, 400, corsHeaders);
-		}
-
+	async fetch(request, env): Promise<Response> {
 		try {
-			const data: ContactFormData = await request.json();
-
-			// Get translations for the user's locale
-			const locale = (data.locale as Locale) || 'tr';
-			const t = getTranslations(locale);
-
-			// Validate required fields
-			const validation = validateFormData(data, t);
-			if (!validation.valid) {
-				return jsonResponse({ error: validation.error }, 400, corsHeaders);
+			if (request.method === 'OPTIONS') {
+				return preflightResponse(request, env);
+			}
+			if (request.method !== 'POST') {
+				return jsonResponse(request, env, { error: 'Method not allowed' }, 405, { Allow: 'POST, OPTIONS' });
 			}
 
-			// Get client IP for Turnstile verification
-			const clientIP = request.headers.get('CF-Connecting-IP') || 'unknown';
-
-			// Verify Turnstile token
-			const turnstileValid = await verifyTurnstile(data.turnstileToken, clientIP, env.TURNSTILE_SECRET_KEY);
-
-			if (!turnstileValid) {
-				return jsonResponse(
-					{
-						error: t.errors.securityVerificationFailed,
-					},
-					403,
-					corsHeaders,
-				);
+			const contentType = request.headers.get('Content-Type') ?? '';
+			if (!contentType.includes('application/json')) {
+				return jsonResponse(request, env, { error: 'Content-Type must be application/json' }, 400);
 			}
 
-			// Parse recipient emails from comma-separated string
-			const recipientEmails = parseRecipientEmails(env.RECIPIENT_EMAILS);
-
-			// Validate recipient emails configuration
-			if (!recipientEmails || recipientEmails.length === 0) {
-				console.error('RECIPIENT_EMAILS is not configured or empty');
-				return jsonResponse(
-					{
-						error: t.errors.internalServerError,
-					},
-					500,
-					corsHeaders,
-				);
+			if (declaresOversizedBody(request)) {
+				return jsonResponse(request, env, { error: 'Request body too large' }, 413);
+			}
+			const body = await readJsonBody(request, CONFIG.validation.maxRequestBodySize);
+			if (!body.ok) {
+				return body.reason === 'too-large'
+					? jsonResponse(request, env, { error: 'Request body too large' }, 413)
+					: jsonResponse(request, env, { error: 'Invalid JSON in request body' }, 400);
 			}
 
-			// Initialize Resend
-			const resend = new Resend(env.RESEND_API_KEY);
-
-			// Send notification email to recipients
-			const { error: sendError } = await resend.emails.send({
-				from: `${CONFIG.email.fromNameContactForm} <${CONFIG.email.fromAddress}>`,
-				to: recipientEmails,
-				replyTo: data.email,
-				subject: `${CONFIG.email.subjectPrefix} ${data.subject}`,
-				html: generateContactEmail(data),
-			});
-
-			if (sendError) {
-				logError('Resend error', sendError, env);
-				return jsonResponse(
-					{
-						error: t.errors.emailSendFailed,
-					},
-					500,
-					corsHeaders,
-				);
-			}
-
-			// Send auto-reply to user
-			// In development, use Resend test email to avoid sending to real users
-			const autoReplyRecipient = env.ENVIRONMENT === 'development' ? CONFIG.email.devAutoReplyEmail : data.email;
-
-			if (env.ENVIRONMENT === 'development') {
-				logInfo(
-					'Auto-reply redirect',
-					{
-						realRecipient: data.email,
-						testRecipient: autoReplyRecipient,
-					},
-					env,
-				);
-			}
-
-			await resend.emails
-				.send({
-					from: `${CONFIG.email.fromNameAutoReply} <${CONFIG.email.fromAddress}>`,
-					to: autoReplyRecipient,
-					subject: t.email.autoReplySubject,
-					html: generateAutoReplyEmail(data),
-				})
-				.catch((err) => {
-					logError('Auto-reply error', err, env);
-					// Don't fail if auto-reply fails
-				});
-
-			// Success response
-			return jsonResponse(
-				{
-					success: true,
-					message: t.success.messageSent,
-				},
-				200,
-				corsHeaders,
-			);
+			// Awaited, not just returned: `return promise` leaves the try block
+			// before the promise settles, so a rejection would bypass the catch
+			// below and the CORS headers its answer carries.
+			return await handleContact(request, env, body.value);
 		} catch (error) {
-			logError('Contact form error', error, env);
-
-			// Handle JSON parse errors
-			if (error instanceof SyntaxError) {
-				return jsonResponse(
-					{
-						error: 'Invalid JSON in request body',
-					},
-					400,
-					corsHeaders,
-				);
-			}
-
-			// Generic error
-			return jsonResponse(
-				{
-					error: 'Internal server error',
-				},
-				500,
-				corsHeaders,
-			);
+			logError('unhandled_error', error);
+			return jsonResponse(request, env, { error: 'Internal server error' }, 500);
 		}
 	},
 } satisfies ExportedHandler<Env>;
 
 /**
- * Verify Cloudflare Turnstile token
+ * Whether the client declared a body larger than the cap.
+ *
+ * A fast path only. `Content-Length` is a client-supplied hint and is simply
+ * absent on a chunked upload, so nothing is trusted to it — the cap that
+ * actually holds is applied while the body is read, in `readJsonBody`. What
+ * this buys is refusing an oversized request without reading it.
  */
-async function verifyTurnstile(token: string, ip: string, secret: string): Promise<boolean> {
-	try {
-		const response = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
-			method: 'POST',
-			headers: {
-				'Content-Type': 'application/json',
-			},
-			body: JSON.stringify({
-				secret,
-				response: token,
-				remoteip: ip,
-			}),
-		});
-
-		const data: TurnstileResponse = await response.json();
-		return data.success;
-	} catch (error) {
-		// console.error('Turnstile verification error:', error);
-		return false;
-	}
+function declaresOversizedBody(request: Request): boolean {
+	const declared = Number.parseInt(request.headers.get('Content-Length') ?? '', 10);
+	return Number.isFinite(declared) && declared > CONFIG.validation.maxRequestBodySize;
 }
 
-/**
- * Validate form data
- */
-function validateFormData(data: ContactFormData, t: ReturnType<typeof getTranslations>): { valid: boolean; error?: string } {
-	if (!data.name || data.name.trim().length < 2) {
-		return { valid: false, error: t.validation.nameMinLength };
+async function handleContact(request: Request, env: Env, rawBody: unknown): Promise<Response> {
+	const result = validateContactRequest(rawBody);
+	if (!result.valid) {
+		return jsonResponse(request, env, { error: result.error }, 400);
 	}
 
-	if (!data.email || !isValidEmail(data.email)) {
-		return { valid: false, error: t.validation.invalidEmail };
+	const data = result.request;
+	const t = getTranslations(data.locale);
+
+	const clientIp = request.headers.get('CF-Connecting-IP') ?? 'unknown';
+	if (!(await verifyTurnstileToken(env, data.turnstileToken, clientIp))) {
+		return jsonResponse(request, env, { error: t.errors.securityVerificationFailed }, 403);
 	}
 
-	if (!data.subject || data.subject.trim().length < 3) {
-		return { valid: false, error: t.validation.subjectMinLength };
+	const recipients = parseRecipientEmails(env.RECIPIENT_EMAILS);
+	if (recipients.length === 0) {
+		logError('recipients_not_configured', 'RECIPIENT_EMAILS is not configured or empty');
+		return jsonResponse(request, env, { error: t.errors.internalServerError }, 500);
 	}
 
-	if (!data.message || data.message.trim().length < 10) {
-		return { valid: false, error: t.validation.messageMinLength };
+	if (!(await sendContactEmails(env, recipients, data))) {
+		return jsonResponse(request, env, { error: t.errors.emailSendFailed }, 500);
 	}
 
-	if (!data.turnstileToken) {
-		return { valid: false, error: t.validation.captchaMissing };
-	}
-
-	return { valid: true };
-}
-
-/**
- * Validate email format
- */
-function isValidEmail(email: string): boolean {
-	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-	return emailRegex.test(email);
-}
-
-/**
- * Parse recipient emails from comma-separated string
- */
-function parseRecipientEmails(emailsString: string): string[] {
-	if (!emailsString || emailsString.trim().length === 0) {
-		return [];
-	}
-	return emailsString
-		.split(',')
-		.map((email) => email.trim())
-		.filter((email) => email.length > 0);
-}
-
-/**
- * JSON response helper
- */
-function jsonResponse(data: any, status: number = 200, headers: Record<string, string> = {}): Response {
-	return new Response(JSON.stringify(data), {
-		status,
-		headers: {
-			'Content-Type': 'application/json',
-			...headers,
-		},
-	});
+	return jsonResponse(request, env, { success: true, message: t.success.messageSent }, 200);
 }
