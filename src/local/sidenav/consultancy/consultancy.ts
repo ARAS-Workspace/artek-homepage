@@ -56,6 +56,7 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
     children: [
       { label: 'guideOverview', href: '/services/consultancy/support-guide' },
       { label: 'guideRdCenters', href: '/services/consultancy/support-guide/rd-centers' },
+      { label: 'guideDesignCenters', href: '/services/consultancy/support-guide/design-centers' },
     ],
   },
   {

@@ -1,0 +1,121 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/design-centers · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/design-centers/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / Design Centers. As of 2026-12-21.
+
+# Design Centers
+
+In a design center application, the company explains how it separates its design projects from production and other daily
+work. The assessment under Law No. 5746 examines together the project portfolio of the design unit, the working time of
+the team and the management capacity of the unit. [1] [2]
+
+- **Minimum personnel:** 10 FTE. The time given to design projects is taken into account. [1] [2] [5]
+- **Design deduction:** 100%. All expenditures that meet the conditions can be deducted from earnings. [1] [2]
+- **Withholding incentive:** 80–95%. The rate depends on the education level of the personnel. [1]
+- **End of the implementation period:** Dec 31, 2028. Implementation period of Law No. 5746. [1] [6]
+
+---
+
+## Design team and scope of the projects
+
+A design center must have at least **10 full-time equivalent (FTE) design personnel**. The time that employees give to
+design projects is taken into account. If the people on the team also have other duties, the division of their time must
+be visible in the work records. [1] [2] [5]
+
+> **Example calculation**
+>
+> Suppose that eight people carry out eligible design activities full time, and four people for half of their working time.
+> The team then provides 8 + 4 × 0.5 = **10 FTE**. The physical premises, the project portfolio and the management capacity
+> are also assessed. [2] [5]
+
+> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.
+
+---
+
+## Preparing the application file
+
+1. **Unit and premises.** The company explains the place of the design unit in the organization, and how the team works on
+   a single campus or in a single physical space. [2]
+2. **Project portfolio.** The company shows the design work carried out within the country, the personnel assigned and
+   the technical capacity to manage the projects. [2]
+3. **Work records.** The company links the time records, and the method used to follow the activities of the design team,
+   to the application. [2]
+
+---
+
+## Design expenditures and deductions
+
+All expenditures made exclusively for design activities covered by the Law, and meeting the conditions in the legislation,
+can be deducted from earnings. Where a design project and daily production activities are carried out in the same company,
+it matters which activity an expense belongs to. [1] [2]
+
+If at least one of the indicators in Decision No. 6652 increases by at least 20% over the previous year, 50% of the annual
+increase in eligible expenditures can also be deducted. For example, if the eligible expenses of a center that meets the
+conditions rise from TL 2 million to TL 2.6 million, an additional deduction of **TL 300,000** is calculated on the
+increase of TL 600,000. [1] [3] [5]
+
+A VAT exemption can be applied to deliveries of new machinery and equipment to be used solely in the design activities
+covered. [4]
+
+### Wages and social security premiums
+
+For the income tax withholding incentive, income tax is first calculated on the part of the wage up to 40 times the gross
+minimum wage. The tax that corresponds to the minimum wage exemption is subtracted. The rates below are applied to the
+remaining tax. Public-sector personnel are not covered. For support staff, a full-time equivalent limit also
+applies. [1] [2]
+
+| Education level of the personnel                                           | Withholding incentive | Source |
+| -------------------------------------------------------------------------- | --------------------- | ------ |
+| Doctorate, or at least a master's degree in one of the designated programs | 95%                   | [1]    |
+| Master's degree, or a bachelor's degree in one of the designated programs  | 90%                   | [1]    |
+| Other eligible personnel                                                   | 80%                   | [1]    |
+
+Half of the employer's share of the social security premium can be met for the insured employees who are covered. The
+limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
+implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
+
+---
+
+## Obligations after the certificate
+
+The Ministry uses the annual report to monitor the activities of a center that has received its certificate after the
+review and the assessment by the commission. The center reports its work in the previous calendar year by the end of May.
+It is important that the project, personnel and expenditure records show the same activity period. [2]
+
+> **Related statistics**
+>
+> In the November 2026 bulletin on design centers, page 2 gives the numbers of personnel, projects and patents, and pages 3
+> and 4 give the distributions by sector and province. [7]
+
+[Center Setup Consultancy](/services/consultancy/center-setup)
+
+[Design Center Statistics](/services/consultancy/statistics/design-centers)
+
+---
+
+## Related topics
+
+- [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the FTE calculation for personnel, and research expenditures
+- Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
+- Technology Centers (TEKMER): Admission to incubation, project monitoring and the support given to the operator of the center
+
+---
+
+## Official sources
+
+- [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15 and 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
+- [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
+- [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
+- [6] SGK · [Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [7] Ministry of Industry and Technology · [Design centers, November 30, 2026. General indicators, sectors and provinces](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf?1781209675984=)

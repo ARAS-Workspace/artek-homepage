@@ -28,7 +28,7 @@ gösterir. [1] [2] [3]
 ### Merkezler ve teknoparklar
 
 - [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
-- Tasarım Merkezleri: Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+- [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
 - Teknoloji Geliştirme Bölgeleri: Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
 - Teknoloji Merkezleri (TEKMER): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
 

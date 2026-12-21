@@ -58,7 +58,7 @@ The codes follow the NACE Rev. 2 classification, as in Decision No. 2017/10609. 
 > of theirs. This work amounts to 12 + 6 × 0.5 = **15 FTE**. The example shows only the calculation of time. If 30 FTE is
 > required for the sector, this team does not meet the personnel condition. [1] [5]
 
-> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of its people and the time they give. It can be used on the live page.
+> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.
 
 | Subject of review | What is required at the center                                                                           | Source |
 | ----------------- | -------------------------------------------------------------------------------------------------------- | ------ |
@@ -82,7 +82,7 @@ the project is regulated separately. [1] [2] [4]
 
 For the income tax withholding incentive, income tax is first calculated on the part of the wage up to 40 times the gross
 minimum wage. The tax that corresponds to the minimum wage exemption is subtracted. The rates below are applied to the
-remaining tax. Public-sector personnel are outside the scope. For support staff, a full-time equivalent limit also applies. [1] [2]
+remaining tax. Public-sector personnel are not covered. For support staff, a full-time equivalent limit also applies. [1] [2]
 
 | Education level of the personnel                                           | Withholding incentive | Source |
 | -------------------------------------------------------------------------- | --------------------- | ------ |
@@ -90,7 +90,7 @@ remaining tax. Public-sector personnel are outside the scope. For support staff,
 | Master's degree, or a bachelor's degree in one of the designated programs  | 90%                   | [1]    |
 | Other eligible personnel                                                   | 80%                   | [1]    |
 
-Half of the employer's share of the social security premium can be covered for insured employees within the scope. The
+Half of the employer's share of the social security premium can be met for the insured employees who are covered. The
 limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
 implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
 
@@ -123,7 +123,7 @@ to prepare. [2]
 
 ## Related topics
 
-- Design Centers: Setting up the design unit, the working time of the design team and the expenses
+- [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
 - Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
 - TÜBİTAK Support: R&D projects of companies, university collaborations and scientific research
 
@@ -131,10 +131,10 @@ to prepare. [2]
 
 ## Official sources
 
-- [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
 - [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15 and 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
 - [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
 - [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
-- [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions No. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
+- [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions Nos. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
 - [6] SGK · [Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
 - [7] Ministry of Industry and Technology · [R&D centers, November 30, 2026. General indicators, sectors and provinces](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf?1778371200050=)

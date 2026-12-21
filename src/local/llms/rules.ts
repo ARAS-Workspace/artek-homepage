@@ -376,7 +376,7 @@ const SectorCodes: RuleFn = ({ of }, _node, context) => {
 const FteCalculator: RuleFn = (_props, _node, context) =>
   inLanguage({
     tr: '> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.',
-    en: '> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of its people and the time they give. It can be used on the live page.',
+    en: '> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.',
   }, context);
 
 export const rules: Record<string, RuleFn> = {

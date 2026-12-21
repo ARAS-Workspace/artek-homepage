@@ -17,6 +17,7 @@
     "design-centers": {
       "group": "centers",
       "goals": ["establish"],
+      "asOf": "2026-12-21",
       "name": { "tr": "Tasarım Merkezleri", "en": "Design Centers" },
       "covers": { "tr": "Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler", "en": "Setting up the design unit, the working time of the design team and the expenses" }
     },

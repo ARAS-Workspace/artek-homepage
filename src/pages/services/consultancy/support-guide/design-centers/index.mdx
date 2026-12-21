@@ -1,0 +1,120 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { FteCalculator } from "../_shared/components/FteCalculator";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+
+<TopicTrail />
+
+# Tasarım Merkezleri
+
+Tasarım merkezi başvurusunda işletme, tasarım projelerini üretim ve diğer günlük işlerden nasıl ayırdığını açıklar. 5746
+sayılı Kanun kapsamındaki değerlendirmede tasarım biriminin proje portföyü, ekibin çalışma süresi ve birimin yönetim
+kapasitesi birlikte incelenir. <Cite of="law-5746 regulation-5746" />
+
+<KeyFacts>
+    <KeyFact label="Personel alt sınırı" value="10 TZE" note="Tasarım projelerine ayrılan süre hesaba katılır" of="law-5746 regulation-5746 centers-guide-2023" />
+    <KeyFact label="Tasarım indirimi" value="%100" note="Koşulları sağlayan harcamaların tamamı kazançtan indirilebilir" of="law-5746 regulation-5746" />
+    <KeyFact label="Stopaj teşviki" value="%80–95" note="Oran personelin eğitim durumuna göre değişir" of="law-5746" />
+    <KeyFact label="Uygulama süresinin sonu" value="31.12.2028" note="5746 sayılı Kanun’un uygulama süresi" of="law-5746 sgk-incentives" />
+</KeyFacts>
+
+---
+
+## Tasarım ekibi ve proje kapsamı
+
+Tasarım merkezinde en az **10 tam zaman eşdeğer (TZE) tasarım personeli** aranır. Çalışanların tasarım projelerine
+ayırdıkları süreler hesaba katılır. Ekipteki kişilerin başka görevleri de varsa bu ayrım çalışma kayıtlarında
+görünmelidir. <Cite of="law-5746 regulation-5746 centers-guide-2023" />
+
+<Note kind="example" title="Örnek hesap">
+
+Sekiz kişinin tam zamanlı, dört kişinin çalışma süresinin yarısı kadar uygun tasarım faaliyeti yürüttüğü varsayımında
+ekip 8 + 4 × 0,5 = **10 TZE** sağlar. Fiziksel yerleşim, proje portföyü ve yönetim kapasitesi ayrıca
+değerlendirilir. <Cite of="regulation-5746 centers-guide-2023" />
+
+</Note>
+
+<FteCalculator of="design" />
+
+---
+
+## Başvuru dosyasının hazırlanması
+
+1. **Birim ve yerleşim.** İşletme, tasarım biriminin organizasyondaki yerini ve ekibin tek bir yerleşke veya fiziksel
+   mekânda nasıl çalıştığını açıklar. <Cite of="regulation-5746" />
+2. **Proje portföyü.** Yurt içinde yürütülen tasarım çalışmalarını, görevli personeli ve projeleri yönetecek teknik
+   kapasiteyi gösterir. <Cite of="regulation-5746" />
+3. **Çalışma kayıtları.** Tasarım ekibinin faaliyetlerini izlemek için kullanılan yöntemi ve süre kayıtlarını başvuruyla
+   ilişkilendirir. <Cite of="regulation-5746" />
+
+---
+
+## Tasarım harcamaları ve indirimler
+
+Münhasıran kapsamdaki tasarım faaliyeti için yapılan ve mevzuattaki koşulları sağlayan harcamaların tamamı kazançtan
+indirilebilir. Tasarım projesiyle günlük üretim faaliyetlerinin aynı işletmede yürütüldüğü durumlarda giderin hangi
+faaliyete ait olduğu önem taşır. <Cite of="law-5746 regulation-5746" />
+
+6652 sayılı Karar’daki göstergelerden en az birinde bir önceki yıla göre en az %20 artış gerçekleşirse uygun
+harcamalardaki yıllık artışın %50’si ayrıca indirilebilir. Örneğin koşulları sağlayan bir merkezin uygun giderleri 2
+milyon TL’den 2,6 milyon TL’ye çıkarsa 600.000 TL’lik artış üzerinden **300.000 TL** ilave indirim hesaplanır. <Cite of="law-5746 decision-6652 centers-guide-2023" />
+
+Yalnızca kapsamdaki tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimleri için KDV istisnası
+uygulanabilir. <Cite of="law-3065" />
+
+### Ücretler ve sigorta primleri
+
+Gelir vergisi stopaj teşvikinde önce brüt asgari ücretin 40 katına kadar olan ücret üzerinden gelir vergisi hesaplanır.
+Asgari ücret istisnasına karşılık gelen vergi düşülür. Aşağıdaki oranlar kalan vergiye uygulanır. Kamu personeli kapsam
+dışındadır. Destek personelinde ayrıca tam zaman eşdeğer sınırı aranır. <Cite of="law-5746 regulation-5746" />
+
+| Personelin eğitim durumu | Stopaj teşviki | Kaynak |
+| --- | --- | --- |
+| Doktora veya desteklenecek programlardan en az yüksek lisans | %95 | <Cite of="law-5746" /> |
+| Yüksek lisans veya desteklenecek programlardan lisans | %90 | <Cite of="law-5746" /> |
+| Diğer uygun personel | %80 | <Cite of="law-5746" /> |
+
+Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir. Ücretlere ilişkin kâğıtlarda damga vergisi
+istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
+kadardır. <Cite of="law-5746 sgk-incentives" />
+
+---
+
+## Belge sonrası yükümlülükler
+
+Bakanlık, inceleme ve komisyon değerlendirmesinden sonra belge alan merkezin faaliyetlerini yıllık rapor üzerinden izler.
+Merkez, önceki takvim yılındaki çalışmalarını en geç mayıs ayında bildirir. Proje, personel ve harcama kayıtlarının aynı
+faaliyet dönemini göstermesi önemlidir. <Cite of="regulation-5746" />
+
+<Note kind="info" title="İlgili istatistikler">
+
+Tasarım merkezlerine ait Kasım 2026 bülteninin 2. sayfası personel, proje ve patent sayılarını, 3. ve 4. sayfaları sektör
+ve il dağılımlarını verir. <Cite of="design-centers-bulletin" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/center-setup" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Merkez Kurulum Danışmanlığı</Button>
+    </Link>
+    <Link to="/services/consultancy/statistics/design-centers" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="secondary">Tasarım Merkezi İstatistikleri</Button>
+    </Link>
+</div>
+
+---
+
+## İlgili konular
+
+<RelatedTopics of="rd-centers technology-development-zones tekmer" />
+
+---
+
+## Resmî kaynaklar
+
+<Sources />
