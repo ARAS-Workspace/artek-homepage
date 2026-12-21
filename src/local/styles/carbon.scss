@@ -1,6 +1,9 @@
 // The site's Carbon sheet: the foundation of the shared modules first, then
 // the component styles the shared modules this site renders ask for. The
-// site's own components take the styles they need in their own sheets.
+// site's own components take the styles they need in their own sheets, except
+// for a style that components of several pages change: it stands here once. A
+// copy in a page's sheet loads after the sheets of the pages visited before
+// and undoes what their components set on it.
 @use '../../shared/styles/carbon-config';
 
 @use '@carbon/react/scss/components/button'; // Button — error pages / Mermaid controls
@@ -11,6 +14,7 @@
 @use '@carbon/react/scss/components/notification'; // InlineNotification — Mermaid errors
 @use '@carbon/react/scss/components/skeleton-styles'; // SkeletonPlaceholder — CodeHighlight
 @use '@carbon/react/scss/components/tabs'; // Tabs — ContentTabs in MDX
+@use '@carbon/react/scss/components/tile'; // Tile — service, team and statistic cards
 @use '@carbon/react/scss/components/tooltip'; // IconButton tooltips — Mermaid controls
 @use '@carbon/react/scss/components/ui-shell'; // Header / SideNav / Content
 
