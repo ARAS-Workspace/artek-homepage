@@ -12,6 +12,12 @@
   }
 }
 
+// The 20 px icons of the headings. On the baseline of a 16 px heading they stand
+// above its text; at the bottom of its line box they are level with it.
+.mdx-content h3 > svg {
+  vertical-align: text-bottom;
+}
+
 .chrome-dino-container {
   display: none;
 
