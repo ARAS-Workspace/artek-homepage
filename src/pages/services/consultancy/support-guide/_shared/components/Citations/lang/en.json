@@ -1,0 +1,4 @@
+{
+  "source": "Source {number}: {publisher}, {title}",
+  "list": "The {count} sources this page is based on, in Turkish unless noted"
+}

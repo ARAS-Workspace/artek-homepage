@@ -1,0 +1,120 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { FteCalculator } from "../_shared/components/FteCalculator";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { SectorCodes } from "./components/SectorCodes";
+
+<TopicTrail />
+
+# Ar-Ge Merkezleri
+
+Ar-Ge merkezi, işletmenin araştırma ve geliştirme projelerini yürüten ayrı bir birimdir. Merkez belgesinin koşullarını
+5746 sayılı Kanun ve uygulama yönetmeliği düzenler. Bakanlık, birimin proje portföyünü, teknik ve idari kapasitesini ve
+personelin Ar-Ge çalışmalarına ayırdığı süreyi birlikte değerlendirir. <Cite of="law-5746 regulation-5746" />
+
+<KeyFacts>
+    <KeyFact label="Genel personel alt sınırı" value="15 TZE" note="Kararda sayılan sektörlerde 30 TZE" of="law-5746 centers-guide-2023" />
+    <KeyFact label="Ar-Ge indirimi" value="%100" note="Koşulları sağlayan harcamaların tamamı kazançtan indirilebilir" of="law-5746 regulation-5746" />
+    <KeyFact label="Stopaj teşviki" value="%80–95" note="Oran personelin eğitim durumuna göre değişir" of="law-5746" />
+    <KeyFact label="Uygulama süresinin sonu" value="31.12.2028" note="5746 sayılı Kanun’un uygulama süresi" of="law-5746 sgk-incentives" />
+</KeyFacts>
+
+---
+
+## Kuruluş ve personel koşulları
+
+Genel alt sınır **15 tam zaman eşdeğer (TZE) Ar-Ge personelidir**. İlgili kararda sayılan sektörlerde bu sayı 30’dur.
+Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu sektör listesiyle karşılaştırılır. <Cite of="law-5746 centers-guide-2023" />
+
+<SectorCodes of="centers-guide-2023" />
+
+<Note kind="example" title="Örnek hesap">
+
+Aynı dönemde 12 çalışanın zamanının tamamını, 6 çalışanın da yarısını uygun Ar-Ge faaliyetlerine ayırdığı varsayılsın.
+Bu çalışmanın karşılığı 12 + 6 × 0,5 = **15 TZE** olur. Örnek yalnızca süre hesabını gösterir. Sektör için 30 TZE
+aranıyorsa bu ekip personel koşulunu karşılamaz. <Cite of="law-5746 centers-guide-2023" />
+
+</Note>
+
+<FteCalculator of="rd" />
+
+| İnceleme konusu | Merkezde aranan düzen | Kaynak |
+| --- | --- | --- |
+| Organizasyon | İşletme içinde ayrı birim ve projeleri yönetebilecek teknik ve idari kapasite | <Cite of="regulation-5746" /> |
+| Yerleşim | Tek yerleşke veya fiziksel mekân ve yurt içinde yürütülen faaliyetler | <Cite of="regulation-5746" /> |
+| Kayıtlar | Proje portföyü ve personelin merkezdeki çalışmalarını izlemeye yarayan kayıtlar | <Cite of="regulation-5746" /> |
+
+---
+
+## Harcamalar ve teşvikler
+
+Kanundaki koşulları sağlayan Ar-Ge ve yenilik harcamalarının tamamı kazançtan indirilebilir. İlave indirim için 6652
+sayılı Karar’da yer alan göstergelerden en az birinde önceki yıla göre en az %20 artış aranır. Bu koşul sağlanırsa uygun
+harcamalardaki yıllık artışın %50’si ayrıca indirilebilir. <Cite of="law-5746 regulation-5746 decision-6652" />
+
+Yalnız ilgili faaliyetlerde kullanılacak yeni makine ve teçhizat teslimleri KDV istisnası kapsamında
+değerlendirilebilir. Projeyle ilgili araştırmada kullanılacak ithal eşya için gümrük vergisi ve fon istisnası ayrıca
+düzenlenir. <Cite of="law-5746 regulation-5746 law-3065" />
+
+### Ücretler ve sigorta primleri
+
+Gelir vergisi stopaj teşvikinde önce brüt asgari ücretin 40 katına kadar olan ücret üzerinden gelir vergisi hesaplanır.
+Asgari ücret istisnasına karşılık gelen vergi düşülür. Aşağıdaki oranlar kalan vergiye uygulanır. Kamu personeli kapsam
+dışındadır. Destek personelinde ayrıca tam zaman eşdeğer sınırı aranır. <Cite of="law-5746 regulation-5746" />
+
+| Personelin eğitim durumu | Stopaj teşviki | Kaynak |
+| --- | --- | --- |
+| Doktora veya desteklenecek programlardan en az yüksek lisans | %95 | <Cite of="law-5746" /> |
+| Yüksek lisans veya desteklenecek programlardan lisans | %90 | <Cite of="law-5746" /> |
+| Diğer uygun personel | %80 | <Cite of="law-5746" /> |
+
+Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir. Ücretlere ilişkin kâğıtlarda damga vergisi
+istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
+kadardır. <Cite of="law-5746 sgk-incentives" />
+
+### Desteklenecek programlardan mezun personel
+
+İlgili programlardan en az lisans mezunu olan ve işletmede ilk kez istihdam edilen Ar-Ge personelinin ücretinin aylık
+brüt asgari ücrete kadar olan kısmı iki yıl karşılanabilir. Yönetmeliğin 15. maddesindeki %10 sınırı hesaplanırken
+payda, ilgili ayın **toplam merkez personeli** sayısıdır. Mezuniyet alanı ve işe giriş tarihi de incelenir. <Cite of="regulation-5746 centers-guide-2023" />
+
+---
+
+## Başvuru ve yıllık izleme
+
+Bakanlığa yapılan başvuruyu inceleme ve komisyon değerlendirmesi izler. Belge alan merkez, bir takvim yılına ait
+faaliyet raporunu izleyen yılın en geç mayıs ayında Bakanlığa sunar. Proje kayıtlarıyla personelin çalışma sürelerini
+dönem boyunca eşleştirmek yıllık raporun hazırlanmasını kolaylaştırır. <Cite of="regulation-5746" />
+
+<Note kind="info" title="İlgili istatistikler">
+
+Bakanlığın Kasım 2026 bülteninde personel, projeler ve patentler 2. sayfada, sektör ve il dağılımları 3–4.
+sayfalardadır. Patent toplamıyla alt kalemlerin toplamı arasında bir adet fark vardır. <Cite of="rd-centers-bulletin" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/center-setup" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Merkez Kurulum Danışmanlığı</Button>
+    </Link>
+    <Link to="/services/consultancy/statistics/rd-centers" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="secondary">Ar-Ge Merkezi İstatistikleri</Button>
+    </Link>
+</div>
+
+---
+
+## İlgili konular
+
+<RelatedTopics of="design-centers technology-development-zones tubitak" />
+
+---
+
+## Resmî kaynaklar
+
+<Sources />

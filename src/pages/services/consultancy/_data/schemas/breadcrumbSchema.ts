@@ -19,6 +19,12 @@ export const STATISTICS_STEP: BreadcrumbItem = {
   path: '/services/consultancy/statistics',
 };
 
+/** The step of the support guide: its overview, above the pages of its topics. */
+export const GUIDE_STEP: BreadcrumbItem = {
+  name: { tr: 'Destek Rehberi', en: 'Support Guide' },
+  path: '/services/consultancy/support-guide',
+};
+
 export const createBreadcrumbSchema =
   (additionalItems: BreadcrumbItem[] = []): Schema =>
   (context) => {

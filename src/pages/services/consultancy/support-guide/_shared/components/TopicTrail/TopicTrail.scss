@@ -1,0 +1,35 @@
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.topic-trail {
+  @include type.type-style('body-compact-01');
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-02 spacing.$spacing-05;
+  margin-bottom: spacing.$spacing-05;
+  color: theme.$text-secondary;
+
+  &__steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: spacing.$spacing-03;
+
+    a {
+      color: theme.$link-primary;
+      text-decoration: none;
+
+      &:hover {
+        color: theme.$link-primary-hover;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  // The day stands at the end of the line, and under the steps where they
+  // take the line whole.
+  &__date {
+    margin-inline-start: auto;
+    color: theme.$text-helper;
+  }
+}

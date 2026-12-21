@@ -1,0 +1,19 @@
+{
+  "title": "Calculate your own team",
+  "people": "Number of personnel",
+  "share": {
+    "rd": "Time given to R&D (%)",
+    "design": "Time given to design (%)"
+  },
+  "shareLimit": "Enter a share between 0 and 100.",
+  "add": "Add a group",
+  "remove": "Remove the group",
+  "increase": "Increase",
+  "decrease": "Decrease",
+  "listed": "The activity code of the company is on the list above ({least} FTE)",
+  "result": "The team amounts to",
+  "value": "{value} FTE",
+  "reached": "The calculated time reaches the minimum of {least} FTE.",
+  "short": "{missing} FTE short of the minimum of {least} FTE.",
+  "caution": "The tool shows only the calculation of time. An application for a center must also meet the other conditions."
+}

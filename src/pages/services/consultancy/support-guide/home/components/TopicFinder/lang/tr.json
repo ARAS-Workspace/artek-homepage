@@ -1,0 +1,12 @@
+{
+  "legend": "Ne yapmak istiyorsunuz?",
+  "goals": {
+    "all": { "name": "Bütün konular", "hint": "Rehberin tamamı" },
+    "develop": { "name": "Ürün geliştirmek", "hint": "Araştırma, prototip, proje ortaklığı" },
+    "establish": { "name": "Birim ya da şirket kurmak", "hint": "Merkez, teknopark, kuluçka, yeni işletme" },
+    "invest": { "name": "Üretim ve yatırım", "hint": "Seri üretim, tesis, dijitalleşme" },
+    "export": { "name": "Yurt dışına satmak", "hint": "Fuar, e-ihracat, marka, tanıtım" }
+  },
+  "all": "{count} konunun tamamı",
+  "some": "{goal}: {count} konu"
+}

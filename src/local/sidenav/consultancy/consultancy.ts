@@ -37,7 +37,8 @@ const lang = { en, tr } satisfies Record<Locale, unknown>;
 /**
  * The menu at the side of the consultancy pages, in the order it is drawn. A
  * label is named by its key in the texts. A page joins the menu with a line
- * here and its label in both languages.
+ * here and its label in both languages. A group without defaultExpanded is open
+ * on its own pages and folded on the others.
  */
 const MENU: MenuEntry<keyof typeof tr>[] = [
   { label: 'intro', href: '/services/consultancy' },
@@ -48,6 +49,13 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
       { label: 'setup', href: '/services/consultancy/center-setup' },
       { label: 'project', href: '/services/consultancy/project' },
       { label: 'education', href: '/services/consultancy/technical-education' },
+    ],
+  },
+  {
+    label: 'guide',
+    children: [
+      { label: 'guideOverview', href: '/services/consultancy/support-guide' },
+      { label: 'guideRdCenters', href: '/services/consultancy/support-guide/rd-centers' },
     ],
   },
   {

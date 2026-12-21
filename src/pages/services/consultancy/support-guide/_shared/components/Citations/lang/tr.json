@@ -1,0 +1,4 @@
+{
+  "source": "Kaynak {number}: {publisher}, {title}",
+  "list": "Sayfanın dayandığı {count} kaynak"
+}

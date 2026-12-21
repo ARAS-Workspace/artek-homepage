@@ -64,6 +64,10 @@ const TechnicalEducation = lazy(
   () => import('@pages/services/consultancy/technical-education')
 );
 const CentersSetup = lazy(() => import('@pages/services/consultancy/center-setup'));
+const SupportGuideHome = lazy(() => import('@pages/services/consultancy/support-guide/home'));
+const SupportGuideRDCenters = lazy(
+  () => import('@pages/services/consultancy/support-guide/rd-centers')
+);
 const CentersStatisticsHome = lazy(() => import('@pages/services/consultancy/statistics/home'));
 const CentersStatisticsRDCenters = lazy(
   () => import('@pages/services/consultancy/statistics/rd-centers')
@@ -135,6 +139,14 @@ export const routes: RouteObject[] = [
       {
         path: 'center-setup',
         element: <CentersSetup />,
+      },
+      {
+        path: 'support-guide',
+        element: <SupportGuideHome />,
+      },
+      {
+        path: 'support-guide/rd-centers',
+        element: <SupportGuideRDCenters />,
       },
       {
         path: 'statistics',

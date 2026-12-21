@@ -1,0 +1,53 @@
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.key-facts {
+  margin: spacing.$spacing-06 0 spacing.$spacing-07;
+  container-type: inline-size;
+
+  // The four facts stand in one line where they fit, then two by two, then one
+  // under the other.
+  &__list {
+    display: grid;
+    gap: spacing.$spacing-05;
+    margin: 0;
+
+    @container (min-width: 28rem) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @container (min-width: 56rem) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  // The label, the value and the note of the facts in a line stand on the same
+  // three rows, so a label of two lines moves every value with it.
+  &__fact {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    padding: spacing.$spacing-05;
+    border-top: 3px solid theme.$border-interactive;
+    background: theme.$layer;
+  }
+
+  &__label {
+    @include type.type-style('heading-compact-01');
+    color: theme.$text-primary;
+  }
+
+  &__value {
+    @include type.type-style('productive-heading-05');
+    margin: spacing.$spacing-05 0 spacing.$spacing-03;
+    color: theme.$text-primary;
+  }
+
+  &__note {
+    @include type.type-style('body-compact-01');
+    margin: 0;
+    color: theme.$text-secondary;
+  }
+}

@@ -1,0 +1,140 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/rd-centers · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/rd-centers/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / R&D Centers. As of 2026-12-21.
+
+# R\&D Centers
+
+An R\&D center is a separate unit that carries out the research and development projects of a company. Law No. 5746 and
+its implementing regulation set the conditions of the center certificate. The Ministry considers together the project
+portfolio of the unit, its technical and administrative capacity, and the time its personnel give to R\&D work. [1] [2]
+
+- **General minimum personnel:** 15 FTE. 30 FTE in the sectors listed in the decision. [1] [5]
+- **R&D deduction:** 100%. All expenditures that meet the conditions can be deducted from earnings. [1] [2]
+- **Withholding incentive:** 80–95%. The rate depends on the education level of the personnel. [1]
+- **End of the implementation period:** Dec 31, 2028. Implementation period of Law No. 5746. [1] [6]
+
+---
+
+## Establishment and personnel conditions
+
+The general minimum is **15 full-time equivalent (FTE) R\&D personnel**. In the sectors listed in the relevant decision
+this number is 30. To determine which minimum applies, the activity code of the company is compared with the list of
+sectors. [1] [5]
+
+### Sectors that require 30 FTE
+
+**29 · Motor vehicles**
+
+- 29.10: Manufacture of motor vehicles
+  - 29.10.01: Manufacture of vans and pickup trucks, trucks, road tractors for semi-trailers, tankers and similar road vehicles
+  - 29.10.02: Manufacture of automobiles and similar vehicles
+  - 29.10.03: Manufacture of engines for motor vehicles (including the factory rebuilding of engines)
+  - 29.10.04: Manufacture of minibuses, midibuses, buses, trolleybuses, bus rapid transit (metrobus) vehicles and similar passenger transport vehicles
+  - 29.10.07: Manufacture of special-purpose motor vehicles (amphibious vehicles, garbage trucks, road cleaning vehicles, armored transport vehicles, concrete mixer trucks, crane trucks, fire engines, ambulances, motor caravans, etc.)
+
+**30 · Other transport equipment**
+
+- 30.30: Manufacture of air and spacecraft and related machinery
+- 30.40: Manufacture of military fighting vehicles
+- 30.99: Manufacture of other transport equipment n.e.c. (not elsewhere classified)
+
+**15 FTE:** The minimum required in all sectors whose activity code is not on this list.
+
+The codes follow the NACE Rev. 2 classification, as in Decision No. 2017/10609. [5]
+
+> **Example calculation**
+>
+> Suppose that in the same period 12 employees give all of their time to eligible R&D activities, and 6 employees give half
+> of theirs. This work amounts to 12 + 6 × 0.5 = **15 FTE**. The example shows only the calculation of time. If 30 FTE is
+> required for the sector, this team does not meet the personnel condition. [1] [5]
+
+> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of its people and the time they give. It can be used on the live page.
+
+| Subject of review | What is required at the center                                                                           | Source |
+| ----------------- | -------------------------------------------------------------------------------------------------------- | ------ |
+| Organization      | A separate unit within the company, and the technical and administrative capacity to manage the projects | [2]    |
+| Premises          | A single campus or physical space, and activities carried out within the country                         | [2]    |
+| Records           | The project portfolio, and records that serve to follow the work of the personnel at the center          | [2]    |
+
+---
+
+## Expenditures and incentives
+
+All R\&D and innovation expenditures that meet the conditions of the Law can be deducted from earnings. The additional
+deduction requires an increase of at least 20% over the previous year in at least one of the indicators listed in Decision
+No. 6652. If this condition is met, 50% of the annual increase in eligible expenditures can also be deducted. [1] [2] [3]
+
+Deliveries of new machinery and equipment to be used solely in the relevant activities can be considered within the scope
+of the VAT exemption. The exemption from customs duty and fund levies for imported goods to be used in research related to
+the project is regulated separately. [1] [2] [4]
+
+### Wages and social security premiums
+
+For the income tax withholding incentive, income tax is first calculated on the part of the wage up to 40 times the gross
+minimum wage. The tax that corresponds to the minimum wage exemption is subtracted. The rates below are applied to the
+remaining tax. Public-sector personnel are outside the scope. For support staff, a full-time equivalent limit also applies. [1] [2]
+
+| Education level of the personnel                                           | Withholding incentive | Source |
+| -------------------------------------------------------------------------- | --------------------- | ------ |
+| Doctorate, or at least a master's degree in one of the designated programs | 95%                   | [1]    |
+| Master's degree, or a bachelor's degree in one of the designated programs  | 90%                   | [1]    |
+| Other eligible personnel                                                   | 80%                   | [1]    |
+
+Half of the employer's share of the social security premium can be covered for insured employees within the scope. The
+limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
+implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
+
+### Graduates of the designated programs
+
+For R\&D personnel who hold at least a bachelor's degree from the relevant programs and are employed in the company for the
+first time, the part of the wage up to the monthly gross minimum wage can be covered for two years. When the 10% limit in
+Article 15 of the Regulation is calculated, the denominator is the number of **total center personnel** in the relevant
+month. The field of graduation and the date of employment are also examined. [2] [5]
+
+---
+
+## Application and annual monitoring
+
+The application to the Ministry is followed by a review and an assessment by the commission. A center that receives the
+certificate submits its activity report for a calendar year to the Ministry by the end of May of the following year.
+Matching the project records with the working time of the personnel throughout the period makes the annual report easier
+to prepare. [2]
+
+> **Related statistics**
+>
+> In the November 2026 bulletin of the Ministry, personnel, projects and patents are on page 2, and the distributions by
+> sector and province are on pages 3–4. There is a difference of one between the patent total and the sum of its items. [7]
+
+[Center Setup Consultancy](/services/consultancy/center-setup)
+
+[R&D Center Statistics](/services/consultancy/statistics/rd-centers)
+
+---
+
+## Related topics
+
+- Design Centers: Setting up the design unit, the working time of the design team and the expenses
+- Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
+- TÜBİTAK Support: R&D projects of companies, university collaborations and scientific research
+
+---
+
+## Official sources
+
+- [1] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [2] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15 and 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [3] Official Gazette · [January 10, 2023, No. 32069, Presidential Decision No. 6652. Criteria for the additional deduction, and duration](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
+- [4] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
+- [5] Yatırıma Destek · [Incentives for R&D and Design Centers, August 28, 2023. Personnel table, summary of Decisions No. 2017/10609 and 6652, designated programs](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
+- [6] SGK · [Social security premium incentives, support table with codes 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [7] Ministry of Industry and Technology · [R&D centers, November 30, 2026. General indicators, sectors and provinces](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf?1778371200050=)

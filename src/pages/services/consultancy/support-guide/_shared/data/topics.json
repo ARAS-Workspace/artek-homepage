@@ -1,0 +1,96 @@
+{
+  "overview": { "asOf": "2026-12-21" },
+  "groups": {
+    "centers": { "tr": "Merkezler ve teknoparklar", "en": "Centers and technoparks" },
+    "research": { "tr": "Ar-Ge ve yenilik", "en": "R&D and innovation" },
+    "business": { "tr": "İşletme ve yatırım", "en": "Business and investment" },
+    "export": { "tr": "İhracat ve kalkınma", "en": "Export and development" }
+  },
+  "topics": {
+    "rd-centers": {
+      "group": "centers",
+      "goals": ["establish"],
+      "asOf": "2026-12-21",
+      "name": { "tr": "Ar-Ge Merkezleri", "en": "R&D Centers" },
+      "covers": { "tr": "İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları", "en": "Setting up an R&D unit within the company, the FTE calculation for personnel, and research expenditures" }
+    },
+    "design-centers": {
+      "group": "centers",
+      "goals": ["establish"],
+      "name": { "tr": "Tasarım Merkezleri", "en": "Design Centers" },
+      "covers": { "tr": "Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler", "en": "Setting up the design unit, the working time of the design team and the expenses" }
+    },
+    "technology-development-zones": {
+      "group": "centers",
+      "goals": ["establish"],
+      "name": { "tr": "Teknoloji Geliştirme Bölgeleri", "en": "Technology Development Zones" },
+      "covers": { "tr": "Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri", "en": "Software income, personnel wages and product deliveries in a technopark" }
+    },
+    "tekmer": {
+      "group": "centers",
+      "goals": ["develop", "establish"],
+      "name": { "tr": "Teknoloji Merkezleri (TEKMER)", "en": "Technology Centers (TEKMER)" },
+      "covers": { "tr": "Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler", "en": "Admission to incubation, project monitoring and the support given to the operator of the center" }
+    },
+    "tubitak": {
+      "group": "research",
+      "goals": ["develop"],
+      "name": { "tr": "TÜBİTAK Destekleri", "en": "TÜBİTAK Support" },
+      "covers": { "tr": "Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar", "en": "R&D projects of companies, university collaborations and scientific research" }
+    },
+    "tuseb": {
+      "group": "research",
+      "goals": ["develop"],
+      "name": { "tr": "TÜSEB Destekleri", "en": "TÜSEB Support" },
+      "covers": { "tr": "Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş", "en": "Health research, prototypes and the transition to the clinical stage" }
+    },
+    "udham": {
+      "group": "research",
+      "goals": ["develop"],
+      "name": { "tr": "UDHAM Destekleri", "en": "UDHAM Support" },
+      "covers": { "tr": "Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi", "en": "Transport and communications technologies, co-financing and project monitoring" }
+    },
+    "international-programs": {
+      "group": "research",
+      "goals": ["develop"],
+      "name": { "tr": "Uluslararası Programlar", "en": "International Programs" },
+      "covers": { "tr": "Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları", "en": "Partnership and national application conditions for Horizon Europe, Eurostars and Eureka" }
+    },
+    "kosgeb": {
+      "group": "business",
+      "goals": ["establish", "invest", "export"],
+      "name": { "tr": "KOSGEB Destekleri", "en": "KOSGEB Support" },
+      "covers": { "tr": "İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı", "en": "Starting a business, serial production, capacity increase and business finance" }
+    },
+    "investment-incentives": {
+      "group": "business",
+      "goals": ["invest"],
+      "name": { "tr": "Yatırım Teşvik Sistemi", "en": "Investment Incentive System" },
+      "covers": { "tr": "Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi", "en": "Investment location, minimum fixed investment, incentive certificate and the Technology Initiative" }
+    },
+    "digital-transformation": {
+      "group": "business",
+      "goals": ["invest"],
+      "name": { "tr": "Dijital Dönüşüm Destekleri", "en": "Digital Transformation Support" },
+      "covers": { "tr": "Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi", "en": "Digitalization in production, the digital maturity report, the investment plan and loan interest" }
+    },
+    "export": {
+      "group": "export",
+      "goals": ["export"],
+      "name": { "tr": "İhracat Destekleri", "en": "Export Support" },
+      "covers": { "tr": "Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri", "en": "Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export" }
+    },
+    "development-agencies": {
+      "group": "export",
+      "goals": ["invest"],
+      "name": { "tr": "Kalkınma Ajansları", "en": "Development Agencies" },
+      "covers": { "tr": "İle göre bölge kodu, mali destek, teknik destek ve eş finansman", "en": "Region code by province, financial support, technical support and co-financing" }
+    },
+    "ipard": {
+      "group": "export",
+      "goals": ["invest"],
+      "name": { "tr": "IPARD Destekleri", "en": "IPARD Support" },
+      "covers": { "tr": "Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar", "en": "Calls for applications in agricultural production, food processing and rural investment" }
+    }
+  }
+}

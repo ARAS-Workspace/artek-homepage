@@ -1,0 +1,103 @@
+// The rules stand under the page's own (.mdx-content), so its rules for
+// h3, p, ul and li do not outweigh the list's.
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.mdx-content .sector-codes {
+  margin: spacing.$spacing-06 0;
+  padding: spacing.$spacing-06;
+  background: theme.$layer;
+
+  .sector-codes__title {
+    @include type.type-style('heading-02');
+    margin: 0 0 spacing.$spacing-06;
+    color: theme.$text-primary;
+  }
+
+  .sector-codes__divisions {
+    display: grid;
+    // The two divisions side by side where both fit.
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: spacing.$spacing-06 spacing.$spacing-07;
+  }
+
+  .sector-codes__division {
+    @include type.type-style('heading-compact-01');
+    margin: 0;
+    padding-bottom: spacing.$spacing-03;
+    border-bottom: 1px solid theme.$border-strong;
+    color: theme.$text-secondary;
+  }
+
+  .sector-codes__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin: 0;
+    }
+  }
+
+  .sector-codes__row {
+    display: grid;
+    // The codes of a list stand in one column, whatever their length.
+    grid-template-columns: 4.5rem 1fr;
+    align-items: baseline;
+    gap: spacing.$spacing-04;
+    padding: spacing.$spacing-04 0;
+    border-bottom: 1px solid theme.$border-subtle;
+  }
+
+  .sector-codes__code {
+    @include type.type-style('code-02');
+    color: theme.$link-primary;
+    font-weight: 600;
+  }
+
+  .sector-codes__name {
+    @include type.type-style('body-compact-01');
+    color: theme.$text-primary;
+  }
+
+  .sector-codes__list--under {
+    padding-inline-start: spacing.$spacing-05;
+
+    .sector-codes__code {
+      @include type.type-style('code-01');
+      color: theme.$text-secondary;
+      font-weight: 400;
+    }
+
+    .sector-codes__name {
+      color: theme.$text-secondary;
+    }
+  }
+
+  // What holds for every other sector, under the shorter of the two lists.
+  .sector-codes__rest {
+    margin-top: spacing.$spacing-06;
+    padding: spacing.$spacing-05;
+    border-inline-start: 3px solid theme.$border-interactive;
+    background: theme.$background;
+  }
+
+  .sector-codes__value {
+    @include type.type-style('productive-heading-05');
+    margin: 0 0 spacing.$spacing-03;
+    color: theme.$text-primary;
+  }
+
+  .sector-codes__text {
+    @include type.type-style('body-compact-01');
+    margin: 0;
+    color: theme.$text-secondary;
+  }
+
+  .sector-codes__note {
+    @include type.type-style('body-compact-01');
+    margin: spacing.$spacing-06 0 0;
+    color: theme.$text-secondary;
+  }
+}

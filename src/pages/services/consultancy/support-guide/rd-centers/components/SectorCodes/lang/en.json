@@ -1,0 +1,23 @@
+{
+  "title": "Sectors that require 30 FTE",
+  "divisions": {
+    "motorVehicles": "29 · Motor vehicles",
+    "otherTransport": "30 · Other transport equipment"
+  },
+  "codes": {
+    "29.10": "Manufacture of motor vehicles",
+    "29.10.01": "Manufacture of vans and pickup trucks, trucks, road tractors for semi-trailers, tankers and similar road vehicles",
+    "29.10.02": "Manufacture of automobiles and similar vehicles",
+    "29.10.03": "Manufacture of engines for motor vehicles (including the factory rebuilding of engines)",
+    "29.10.04": "Manufacture of minibuses, midibuses, buses, trolleybuses, bus rapid transit (metrobus) vehicles and similar passenger transport vehicles",
+    "29.10.07": "Manufacture of special-purpose motor vehicles (amphibious vehicles, garbage trucks, road cleaning vehicles, armored transport vehicles, concrete mixer trucks, crane trucks, fire engines, ambulances, motor caravans, etc.)",
+    "30.30": "Manufacture of air and spacecraft and related machinery",
+    "30.40": "Manufacture of military fighting vehicles",
+    "30.99": "Manufacture of other transport equipment n.e.c. (not elsewhere classified)"
+  },
+  "rest": {
+    "value": "15 FTE",
+    "text": "The minimum required in all sectors whose activity code is not on this list"
+  },
+  "note": "The codes follow the NACE Rev. 2 classification, as in Decision No. 2017/10609."
+}

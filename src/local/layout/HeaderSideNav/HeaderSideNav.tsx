@@ -173,9 +173,12 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                 {sideNavContent.items.map((item) =>
                   item.children ? (
                     <SideNavMenu
-                      key={item.label}
+                      // Carbon reads defaultExpanded once. The key of a group
+                      // that follows the page tells its two states apart, so a
+                      // link within the site opens and folds it too.
+                      key={item.defaultExpanded ? item.label : `${item.label}:${hasActiveChild(item)}`}
                       title={item.label}
-                      defaultExpanded={item.defaultExpanded}
+                      defaultExpanded={item.defaultExpanded ?? hasActiveChild(item)}
                       isActive={hasActiveChild(item)}
                       tabIndex={0}
                     >

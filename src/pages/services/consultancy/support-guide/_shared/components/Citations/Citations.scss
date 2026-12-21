@@ -1,0 +1,75 @@
+// Two classes on each text of the list, so the rules of the page
+// (.mdx-content h3, ol, li) do not outweigh the list's own.
+@use '@carbon/styles/scss/components/accordion';
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.cite {
+  white-space: nowrap;
+
+  a {
+    @include type.type-style('label-01');
+    // The number stands above the line and does not push the lines apart.
+    line-height: 1;
+    vertical-align: 0.25em;
+    color: theme.$link-primary;
+    text-decoration: none;
+
+    &:hover {
+      color: theme.$link-primary-hover;
+      text-decoration: underline;
+    }
+  }
+
+  a + a {
+    margin-inline-start: spacing.$spacing-01;
+  }
+
+  // In a cell of its own the number is the text, so it stands on the line.
+  td > & a {
+    vertical-align: baseline;
+  }
+}
+
+.mdx-content .sources {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  .sources__item {
+    margin: 0;
+    padding: 0;
+  }
+
+  .cds--accordion__content {
+    padding-inline-end: spacing.$spacing-05;
+  }
+
+  .sources__group + .sources__group {
+    margin-top: spacing.$spacing-06;
+  }
+
+  .sources__title {
+    @include type.type-style('heading-compact-01');
+    margin: 0 0 spacing.$spacing-04;
+    color: theme.$text-primary;
+  }
+
+  .sources__list {
+    @include type.type-style('body-01');
+    margin: 0;
+    padding-inline-start: spacing.$spacing-06;
+    color: theme.$text-secondary;
+    list-style: decimal;
+  }
+
+  .sources__list li {
+    margin-bottom: spacing.$spacing-03;
+    overflow-wrap: anywhere;
+  }
+
+  a {
+    color: theme.$link-primary;
+  }
+}

@@ -1,0 +1,77 @@
+// Two classes on each text, so the rules of the page (.mdx-content h3, p, ul)
+// do not outweigh the finder's own. The style of the tile stands in the site's
+// sheet (src/local/styles/carbon.scss).
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.topic-finder {
+  &__goals {
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+    legend {
+      @include type.type-style('heading-compact-01');
+      margin-bottom: spacing.$spacing-05;
+      color: theme.$text-primary;
+    }
+
+    // Carbon puts the tiles in a box of its own.
+    > div {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+      gap: spacing.$spacing-03;
+    }
+  }
+
+  &__goal {
+    block-size: 100%;
+
+    .cds--tile-content {
+      display: flex;
+      flex-direction: column;
+      gap: spacing.$spacing-02;
+    }
+  }
+
+  &__icon {
+    margin-bottom: spacing.$spacing-03;
+    fill: theme.$icon-primary;
+  }
+
+  &__name {
+    @include type.type-style('heading-compact-01');
+    color: theme.$text-primary;
+  }
+
+  &__hint {
+    @include type.type-style('label-01');
+    color: theme.$text-secondary;
+  }
+
+  & &__count {
+    @include type.type-style('body-compact-01');
+    margin: spacing.$spacing-06 0 0;
+    color: theme.$text-secondary;
+  }
+
+  & &__group {
+    @include type.type-style('heading-02');
+    margin: spacing.$spacing-07 0 spacing.$spacing-05;
+    color: theme.$text-primary;
+  }
+
+  & &__topics {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+    gap: spacing.$spacing-05;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    > li {
+      margin: 0;
+    }
+  }
+}

@@ -1,0 +1,79 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/llms.txt?locale=tr
+
+As of 2026-12-21.
+
+# Support Guide
+
+When a company develops a new product, takes it into serial production and puts it on sale abroad, different application
+processes come into play. The guide starts from the stage of the work for which financing is sought.
+
+For example, the **TÜBİTAK Support** section guides a company that develops a prototype together with a university, the
+**Investment Incentive System** section guides it when it invests in a production line, and the **Export Support**
+section when it exhibits the product at a fair abroad. [1] [2] [3]
+
+---
+
+## Topics by goal
+
+### Centers and technoparks
+
+- [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the FTE calculation for personnel, and research expenditures
+- Design Centers: Setting up the design unit, the working time of the design team and the expenses
+- Technology Development Zones: Software income, personnel wages and product deliveries in a technopark
+- Technology Centers (TEKMER): Admission to incubation, project monitoring and the support given to the operator of the center
+
+### R&D and innovation
+
+- TÜBİTAK Support: R&D projects of companies, university collaborations and scientific research
+- TÜSEB Support: Health research, prototypes and the transition to the clinical stage
+- UDHAM Support: Transport and communications technologies, co-financing and project monitoring
+- International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+
+### Business and investment
+
+- KOSGEB Support: Starting a business, serial production, capacity increase and business finance
+- Investment Incentive System: Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- Digital Transformation Support: Digitalization in production, the digital maturity report, the investment plan and loan interest
+
+### Export and development
+
+- Export Support: Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export
+- Development Agencies: Region code by province, financial support, technical support and co-financing
+- IPARD Support: Calls for applications in agricultural production, food processing and rural investment
+
+---
+
+## When comparing amounts
+
+| Term                      | What it means in the budget                                                                                                                                                                          | Example source |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| Minimum investment amount | The lowest amount the investment has to reach. The support to be paid is calculated separately.                                                                                                      | [2] [4]        |
+| Project budget            | Shows the planned cost of the project. When the contribution of the funding institution is calculated, the eligible expenses, the support rate and the contribution ceiling are considered together. | [1] [5]        |
+| Interest support          | Reduces the interest burden of a bank loan. The company repays the principal.                                                                                                                        | [6]            |
+| Call budget               | The funds set aside for all the projects in the call. A separate limit may be set for a single beneficiary.                                                                                          | [7]            |
+
+The call examples are valid for the period stated on them. When preparing an application, check the
+announcement of the relevant year, the notices of amendment and the application calendar together. The reference numbers
+in the text lead to the official publications.
+
+---
+
+## Official sources
+
+- [1] TÜBİTAK · [1505 University-Industry Collaboration, joint application and application calendar](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
+- [2] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 4–8 and 34, and the transitional provisions](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [3] Ministry of Trade · [Decision No. 5973 on Export Support, Art. 4, 6–7, 11–12, 17 and 30](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
+- [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [5] TÜBİTAK · [1505 Implementation Principles, March 2026, Art. 5–6. Duration, customer and TÜBİTAK contributions](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
+- [6] KOSGEB · [SME Digital Transformation, conditions, financial institutions, loan term and interest support points](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [7] TKDK · [11th call, June 2, 2026, copy from the West Mediterranean Exporters' Association. M3 sectors, support rate, call budget and limit per beneficiary](https://www.baib.gov.tr/files/downloads/PageFiles/a89722b5-b764-f111-a96a-000c29511bae/Files/ek-1%20ipard%20iii%20on%20birinci%20ba%C5%9Fvuru%20%C3%A7a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf)

@@ -1,0 +1,137 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/rd-centers · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/rd-centers/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Ar-Ge Merkezleri. 2026-12-21 tarihi itibarıyladır.
+
+# Ar-Ge Merkezleri
+
+Ar-Ge merkezi, işletmenin araştırma ve geliştirme projelerini yürüten ayrı bir birimdir. Merkez belgesinin koşullarını
+5746 sayılı Kanun ve uygulama yönetmeliği düzenler. Bakanlık, birimin proje portföyünü, teknik ve idari kapasitesini ve
+personelin Ar-Ge çalışmalarına ayırdığı süreyi birlikte değerlendirir. [1] [2]
+
+- **Genel personel alt sınırı:** 15 TZE. Kararda sayılan sektörlerde 30 TZE. [1] [5]
+- **Ar-Ge indirimi:** %100. Koşulları sağlayan harcamaların tamamı kazançtan indirilebilir. [1] [2]
+- **Stopaj teşviki:** %80–95. Oran personelin eğitim durumuna göre değişir. [1]
+- **Uygulama süresinin sonu:** 31.12.2028. 5746 sayılı Kanun’un uygulama süresi. [1] [6]
+
+---
+
+## Kuruluş ve personel koşulları
+
+Genel alt sınır **15 tam zaman eşdeğer (TZE) Ar-Ge personelidir**. İlgili kararda sayılan sektörlerde bu sayı 30’dur.
+Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu sektör listesiyle karşılaştırılır. [1] [5]
+
+### 30 TZE aranan sektörler
+
+**29 · Motorlu kara taşıtları**
+
+- 29.10: Motorlu kara taşıtlarının imalatı
+  - 29.10.01: Kamyonet, kamyon, yarı römorklar için çekiciler, tankerler vb. karayolu taşıtlarının imalatı
+  - 29.10.02: Otomobil ve benzeri araçların imalatı
+  - 29.10.03: Motorlu kara taşıtlarının motorlarının imalatı (motorların fabrikada yeniden yapımı dâhil)
+  - 29.10.04: Minibüs, midibüs, otobüs, troleybüs, metrobüs vb. yolcu nakil araçlarının imalatı
+  - 29.10.07: Özel amaçlı motorlu kara taşıtlarının imalatı (amfibi araçlar, çöp kamyonu, yol temizleme araçları, zırhlı nakil araçları, mikserli kamyon, vinçli kamyon, itfaiye aracı, ambulans, motorlu karavan vb.)
+
+**30 · Diğer ulaşım araçları**
+
+- 30.30: Hava taşıtları ve uzay araçları ile bunlarla ilgili makinelerin imalatı
+- 30.40: Askeri savaş araçlarının imalatı
+- 30.99: Başka yerde sınıflandırılmamış diğer ulaşım ekipmanlarının imalatı
+
+**15 TZE:** Faaliyet kodu bu listede olmayan bütün sektörlerde aranan alt sınır.
+
+Kodlar, 2017/10609 sayılı Karar’daki gibi NACE Rev.2 sınıflandırmasına göredir. [5]
+
+> **Örnek hesap**
+>
+> Aynı dönemde 12 çalışanın zamanının tamamını, 6 çalışanın da yarısını uygun Ar-Ge faaliyetlerine ayırdığı varsayılsın.
+> Bu çalışmanın karşılığı 12 + 6 × 0,5 = **15 TZE** olur. Örnek yalnızca süre hesabını gösterir. Sektör için 30 TZE
+> aranıyorsa bu ekip personel koşulunu karşılamaz. [1] [5]
+
+> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.
+
+| İnceleme konusu | Merkezde aranan düzen                                                           | Kaynak |
+| --------------- | ------------------------------------------------------------------------------- | ------ |
+| Organizasyon    | İşletme içinde ayrı birim ve projeleri yönetebilecek teknik ve idari kapasite   | [2]    |
+| Yerleşim        | Tek yerleşke veya fiziksel mekân ve yurt içinde yürütülen faaliyetler           | [2]    |
+| Kayıtlar        | Proje portföyü ve personelin merkezdeki çalışmalarını izlemeye yarayan kayıtlar | [2]    |
+
+---
+
+## Harcamalar ve teşvikler
+
+Kanundaki koşulları sağlayan Ar-Ge ve yenilik harcamalarının tamamı kazançtan indirilebilir. İlave indirim için 6652
+sayılı Karar’da yer alan göstergelerden en az birinde önceki yıla göre en az %20 artış aranır. Bu koşul sağlanırsa uygun
+harcamalardaki yıllık artışın %50’si ayrıca indirilebilir. [1] [2] [3]
+
+Yalnız ilgili faaliyetlerde kullanılacak yeni makine ve teçhizat teslimleri KDV istisnası kapsamında
+değerlendirilebilir. Projeyle ilgili araştırmada kullanılacak ithal eşya için gümrük vergisi ve fon istisnası ayrıca
+düzenlenir. [1] [2] [4]
+
+### Ücretler ve sigorta primleri
+
+Gelir vergisi stopaj teşvikinde önce brüt asgari ücretin 40 katına kadar olan ücret üzerinden gelir vergisi hesaplanır.
+Asgari ücret istisnasına karşılık gelen vergi düşülür. Aşağıdaki oranlar kalan vergiye uygulanır. Kamu personeli kapsam
+dışındadır. Destek personelinde ayrıca tam zaman eşdeğer sınırı aranır. [1] [2]
+
+| Personelin eğitim durumu                                     | Stopaj teşviki | Kaynak |
+| ------------------------------------------------------------ | -------------- | ------ |
+| Doktora veya desteklenecek programlardan en az yüksek lisans | %95            | [1]    |
+| Yüksek lisans veya desteklenecek programlardan lisans        | %90            | [1]    |
+| Diğer uygun personel                                         | %80            | [1]    |
+
+Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir. Ücretlere ilişkin kâğıtlarda damga vergisi
+istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
+kadardır. [1] [6]
+
+### Desteklenecek programlardan mezun personel
+
+İlgili programlardan en az lisans mezunu olan ve işletmede ilk kez istihdam edilen Ar-Ge personelinin ücretinin aylık
+brüt asgari ücrete kadar olan kısmı iki yıl karşılanabilir. Yönetmeliğin 15. maddesindeki %10 sınırı hesaplanırken
+payda, ilgili ayın **toplam merkez personeli** sayısıdır. Mezuniyet alanı ve işe giriş tarihi de incelenir. [2] [5]
+
+---
+
+## Başvuru ve yıllık izleme
+
+Bakanlığa yapılan başvuruyu inceleme ve komisyon değerlendirmesi izler. Belge alan merkez, bir takvim yılına ait
+faaliyet raporunu izleyen yılın en geç mayıs ayında Bakanlığa sunar. Proje kayıtlarıyla personelin çalışma sürelerini
+dönem boyunca eşleştirmek yıllık raporun hazırlanmasını kolaylaştırır. [2]
+
+> **İlgili istatistikler**
+>
+> Bakanlığın Kasım 2026 bülteninde personel, projeler ve patentler 2. sayfada, sektör ve il dağılımları 3–4.
+> sayfalardadır. Patent toplamıyla alt kalemlerin toplamı arasında bir adet fark vardır. [7]
+
+[Merkez Kurulum Danışmanlığı](/services/consultancy/center-setup)
+
+[Ar-Ge Merkezi İstatistikleri](/services/consultancy/statistics/rd-centers)
+
+---
+
+## İlgili konular
+
+- Tasarım Merkezleri: Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+- Teknoloji Geliştirme Bölgeleri: Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- TÜBİTAK Destekleri: Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+
+---
+
+## Resmî kaynaklar
+
+- [1] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [2] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15 ve 19–21](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22741.pdf)
+- [3] Resmî Gazete · [10.01.2023, sayı 32069, 6652 sayılı Cumhurbaşkanı Kararı. İlave indirim ölçütleri ve süre](https://www.resmigazete.gov.tr/eskiler/2023/01/20230110-2.pdf)
+- [4] Mevzuat Bilgi Sistemi · [3065 sayılı Katma Değer Vergisi Kanunu, m. 13/m ve geçici m. 20/1. Makine ve yazılım](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
+- [5] Yatırıma Destek · [Ar-Ge ve Tasarım Merkezlerine Yönelik Teşvikler, 28.08.2023. Personel tablosu, 2017/10609 ve 6652 sayılı kararların özeti, desteklenecek programlar](https://yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_arge_ve_tasarim_merkezleri_destegi.pdf)
+- [6] SGK · [Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [7] Sanayi ve Teknoloji Bakanlığı · [Ar-Ge merkezleri, 30 Kasım 2026. Genel göstergeler, sektörler ve iller](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf?1778371200050=)

@@ -1,0 +1,123 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { FteCalculator } from "../_shared/components/FteCalculator";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { SectorCodes } from "./components/SectorCodes";
+
+<TopicTrail />
+
+# R&D Centers
+
+An R&D center is a separate unit that carries out the research and development projects of a company. Law No. 5746 and
+its implementing regulation set the conditions of the center certificate. The Ministry considers together the project
+portfolio of the unit, its technical and administrative capacity, and the time its personnel give to R&D work. <Cite of="law-5746 regulation-5746" />
+
+<KeyFacts>
+    <KeyFact label="General minimum personnel" value="15 FTE" note="30 FTE in the sectors listed in the decision" of="law-5746 centers-guide-2023" />
+    <KeyFact label="R&D deduction" value="100%" note="All expenditures that meet the conditions can be deducted from earnings" of="law-5746 regulation-5746" />
+    <KeyFact label="Withholding incentive" value="80–95%" note="The rate depends on the education level of the personnel" of="law-5746" />
+    <KeyFact label="End of the implementation period" value="Dec 31, 2028" note="Implementation period of Law No. 5746" of="law-5746 sgk-incentives" />
+</KeyFacts>
+
+---
+
+## Establishment and personnel conditions
+
+The general minimum is **15 full-time equivalent (FTE) R&D personnel**. In the sectors listed in the relevant decision
+this number is 30. To determine which minimum applies, the activity code of the company is compared with the list of
+sectors. <Cite of="law-5746 centers-guide-2023" />
+
+<SectorCodes of="centers-guide-2023" />
+
+<Note kind="example" title="Example calculation">
+
+Suppose that in the same period 12 employees give all of their time to eligible R&D activities, and 6 employees give half
+of theirs. This work amounts to 12 + 6 × 0.5 = **15 FTE**. The example shows only the calculation of time. If 30 FTE is
+required for the sector, this team does not meet the personnel condition. <Cite of="law-5746 centers-guide-2023" />
+
+</Note>
+
+<FteCalculator of="rd" />
+
+| Subject of review | What is required at the center | Source |
+| --- | --- | --- |
+| Organization | A separate unit within the company, and the technical and administrative capacity to manage the projects | <Cite of="regulation-5746" /> |
+| Premises | A single campus or physical space, and activities carried out within the country | <Cite of="regulation-5746" /> |
+| Records | The project portfolio, and records that serve to follow the work of the personnel at the center | <Cite of="regulation-5746" /> |
+
+---
+
+## Expenditures and incentives
+
+All R&D and innovation expenditures that meet the conditions of the Law can be deducted from earnings. The additional
+deduction requires an increase of at least 20% over the previous year in at least one of the indicators listed in Decision
+No. 6652. If this condition is met, 50% of the annual increase in eligible expenditures can also be deducted. <Cite of="law-5746 regulation-5746 decision-6652" />
+
+Deliveries of new machinery and equipment to be used solely in the relevant activities can be considered within the scope
+of the VAT exemption. The exemption from customs duty and fund levies for imported goods to be used in research related to
+the project is regulated separately. <Cite of="law-5746 regulation-5746 law-3065" />
+
+### Wages and social security premiums
+
+For the income tax withholding incentive, income tax is first calculated on the part of the wage up to 40 times the gross
+minimum wage. The tax that corresponds to the minimum wage exemption is subtracted. The rates below are applied to the
+remaining tax. Public-sector personnel are outside the scope. For support staff, a full-time equivalent limit also applies. <Cite of="law-5746 regulation-5746" />
+
+| Education level of the personnel | Withholding incentive | Source |
+| --- | --- | --- |
+| Doctorate, or at least a master's degree in one of the designated programs | 95% | <Cite of="law-5746" /> |
+| Master's degree, or a bachelor's degree in one of the designated programs | 90% | <Cite of="law-5746" /> |
+| Other eligible personnel | 80% | <Cite of="law-5746" /> |
+
+Half of the employer's share of the social security premium can be covered for insured employees within the scope. The
+limit of 40 times the gross minimum wage also applies to the stamp duty exemption for documents relating to wages. The
+implementation period of Law No. 5746 runs until December 31, 2028. <Cite of="law-5746 sgk-incentives" />
+
+### Graduates of the designated programs
+
+For R&D personnel who hold at least a bachelor's degree from the relevant programs and are employed in the company for the
+first time, the part of the wage up to the monthly gross minimum wage can be covered for two years. When the 10% limit in
+Article 15 of the Regulation is calculated, the denominator is the number of **total center personnel** in the relevant
+month. The field of graduation and the date of employment are also examined. <Cite of="regulation-5746 centers-guide-2023" />
+
+---
+
+## Application and annual monitoring
+
+The application to the Ministry is followed by a review and an assessment by the commission. A center that receives the
+certificate submits its activity report for a calendar year to the Ministry by the end of May of the following year.
+Matching the project records with the working time of the personnel throughout the period makes the annual report easier
+to prepare. <Cite of="regulation-5746" />
+
+<Note kind="info" title="Related statistics">
+
+In the November 2026 bulletin of the Ministry, personnel, projects and patents are on page 2, and the distributions by
+sector and province are on pages 3–4. There is a difference of one between the patent total and the sum of its items. <Cite of="rd-centers-bulletin" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/center-setup" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Center Setup Consultancy</Button>
+    </Link>
+    <Link to="/services/consultancy/statistics/rd-centers" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="secondary">R&D Center Statistics</Button>
+    </Link>
+</div>
+
+---
+
+## Related topics
+
+<RelatedTopics of="design-centers technology-development-zones tubitak" />
+
+---
+
+## Official sources
+
+<Sources />

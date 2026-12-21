@@ -1,0 +1,23 @@
+{
+  "title": "30 TZE aranan sektörler",
+  "divisions": {
+    "motorVehicles": "29 · Motorlu kara taşıtları",
+    "otherTransport": "30 · Diğer ulaşım araçları"
+  },
+  "codes": {
+    "29.10": "Motorlu kara taşıtlarının imalatı",
+    "29.10.01": "Kamyonet, kamyon, yarı römorklar için çekiciler, tankerler vb. karayolu taşıtlarının imalatı",
+    "29.10.02": "Otomobil ve benzeri araçların imalatı",
+    "29.10.03": "Motorlu kara taşıtlarının motorlarının imalatı (motorların fabrikada yeniden yapımı dâhil)",
+    "29.10.04": "Minibüs, midibüs, otobüs, troleybüs, metrobüs vb. yolcu nakil araçlarının imalatı",
+    "29.10.07": "Özel amaçlı motorlu kara taşıtlarının imalatı (amfibi araçlar, çöp kamyonu, yol temizleme araçları, zırhlı nakil araçları, mikserli kamyon, vinçli kamyon, itfaiye aracı, ambulans, motorlu karavan vb.)",
+    "30.30": "Hava taşıtları ve uzay araçları ile bunlarla ilgili makinelerin imalatı",
+    "30.40": "Askeri savaş araçlarının imalatı",
+    "30.99": "Başka yerde sınıflandırılmamış diğer ulaşım ekipmanlarının imalatı"
+  },
+  "rest": {
+    "value": "15 TZE",
+    "text": "Faaliyet kodu bu listede olmayan bütün sektörlerde aranan alt sınır"
+  },
+  "note": "Kodlar, 2017/10609 sayılı Karar’daki gibi NACE Rev.2 sınıflandırmasına göredir."
+}

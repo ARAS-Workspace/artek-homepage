@@ -1,0 +1,73 @@
+// Two classes on each text, so the rule of the page (.mdx-content p) does not
+// outweigh the card's own. The style of the tile stands in the site's sheet
+// (src/local/styles/carbon.scss).
+@use '@carbon/react/scss/spacing' as spacing;
+@use '@carbon/react/scss/theme' as theme;
+@use '@carbon/react/scss/type/index' as type;
+
+.topic-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  padding: spacing.$spacing-05;
+
+  &--open:hover {
+    background: theme.$layer-hover;
+  }
+
+  &__icon {
+    margin-bottom: spacing.$spacing-05;
+    fill: theme.$icon-primary;
+  }
+
+  & &__name {
+    @include type.type-style('heading-compact-02');
+    margin: 0 0 spacing.$spacing-03;
+    color: theme.$text-primary;
+
+    a {
+      color: theme.$link-primary;
+      text-decoration: none;
+    }
+
+    // The link covers the card, so the card is one target.
+    a::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    a:focus-visible {
+      outline: none;
+    }
+
+    a:focus-visible::after {
+      outline: 2px solid theme.$focus;
+      outline-offset: -2px;
+    }
+  }
+
+  & &__covers {
+    @include type.type-style('body-compact-01');
+    margin: 0 0 spacing.$spacing-05;
+    color: theme.$text-secondary;
+  }
+
+  // The last line of the cards of a row stands level, whatever the texts take.
+  &__arrow,
+  & &__soon {
+    margin-top: auto;
+  }
+
+  &__arrow {
+    align-self: flex-end;
+    fill: theme.$link-primary;
+  }
+
+  & &__soon {
+    @include type.type-style('label-01');
+    margin-bottom: 0;
+    color: theme.$text-helper;
+  }
+}

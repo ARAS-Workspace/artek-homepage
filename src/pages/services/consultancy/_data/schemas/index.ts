@@ -2,6 +2,7 @@ export {
   createBreadcrumbSchema,
   CONSULTANCY_BREADCRUMB_BASE,
   STATISTICS_STEP,
+  GUIDE_STEP,
   type BreadcrumbItem,
 } from './breadcrumbSchema';
 

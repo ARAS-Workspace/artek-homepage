@@ -1,0 +1,14 @@
+@use '@carbon/react/scss/spacing' as spacing;
+
+.mdx-content .related-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: spacing.$spacing-05;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+  }
+}

@@ -18,7 +18,7 @@
  * generator itself.
  */
 
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
 import type { RuleContext, RuleFn } from '../../../tools/agentic-data-builder/lib/types.js';
@@ -255,6 +255,130 @@ const LeadingCounts: RuleFn = ({ of }, _node, context) => {
     .join('\n\n');
 };
 
+/**
+ * The support guide draws its topics and its sources from the data beside its
+ * pages (support-guide/_shared/data). A page is named by its folder there. A
+ * source or a topic the data does not hold stops the run.
+ */
+interface GuideText { tr: string; en: string }
+interface GuideTopics {
+  overview: { asOf: string };
+  groups: Record<string, GuideText>;
+  topics: Record<string, { group: string; asOf?: string; name: GuideText; covers: GuideText }>;
+}
+interface GuideSources {
+  groups: Record<string, GuideText>;
+  sources: Record<string, { group: string; publisher: GuideText; title: GuideText; url: string }>;
+  pages: Record<string, string[]>;
+}
+
+const GUIDE = '/services/consultancy/support-guide';
+
+function guideOf(context: RuleContext) {
+  if (!context.sourceDir) throw new Error('support guide: the rule is given no page folder');
+  const page = path.basename(context.sourceDir);
+  const file = (name: string) => path.resolve(context.sourceDir ?? '', '../_shared/data', name);
+  const { overview, groups, topics } = read<GuideTopics>(file('topics.json'));
+  const given = read<GuideSources>(file('sources.json'));
+  const text = (texts: GuideText) => inLanguage(texts, context);
+  const listed = given.pages[page] ?? [];
+  /** The numbers of the sources an attribute names. */
+  const numbers = (of: unknown) =>
+    String(of)
+      .split(' ')
+      .map((id) => {
+        if (!listed.includes(id)) throw new Error(`support guide: ${page} cites ${id}, which sources.json does not list for it`);
+        return `[${listed.indexOf(id) + 1}]`;
+      })
+      .join(' ');
+  /** A topic as a list item: a link once it has a page. */
+  const item = (id: string) => {
+    const topic = topics[id];
+    if (!topic) throw new Error(`support guide: topics.json holds no topic ${id}`);
+    if (topic.asOf && !existsSync(path.resolve(context.sourceDir ?? '', '..', id))) throw new Error(`support guide: topics.json gives ${id} a date, and it has no page`);
+    const name = topic.asOf ? `[${text(topic.name)}](${GUIDE}/${id})` : text(topic.name);
+    return `- ${name}: ${text(topic.covers)}`;
+  };
+  const asOf = page === 'home' ? overview.asOf : topics[page]?.asOf;
+  return { page, asOf, groups, topics, given, listed, text, numbers, item };
+}
+
+/** The way back to the overview and the day the page is of. */
+const TopicTrail: RuleFn = (_props, _node, context) => {
+  const { page, asOf, topics, text } = guideOf(context);
+  const day = inLanguage({ tr: `${asOf} tarihi itibarıyladır.`, en: `As of ${asOf}.` }, context);
+  if (page === 'home') return day;
+  return `[${inLanguage({ tr: 'Destek Rehberi', en: 'Support Guide' }, context)}](${GUIDE}) / ${text(topics[page].name)}. ${day}`;
+};
+
+/** The topics in their groups, all of them: the text has no goal to pick. */
+const TopicFinder: RuleFn = (_props, _node, context) => {
+  const { groups, topics, text, item } = guideOf(context);
+  return Object.entries(groups)
+    .map(([group, name]) => [`### ${text(name)}`, Object.keys(topics).filter((id) => topics[id].group === group).map(item).join('\n')].join('\n\n'))
+    .join('\n\n');
+};
+
+const RelatedTopics: RuleFn = ({ of }, _node, context) => String(of).split(' ').map(guideOf(context).item).join('\n');
+
+const Cite: RuleFn = ({ of }, _node, context) => guideOf(context).numbers(of);
+
+/** Every source of the page under its number. One that nothing on the page cites stops the run. */
+const Sources: RuleFn = (_props, _node, context) => {
+  const { page, given, listed, text } = guideOf(context);
+  const cited = new Set([...readFileSync(context.sourcePath ?? '', 'utf8').matchAll(/<(?:Cite|KeyFact|SectorCodes)\b[^>]*\sof="([^"]+)"/g)].flatMap(([, of]) => of.split(' ')));
+  const idle = listed.filter((id) => !cited.has(id));
+  if (idle.length > 0) throw new Error(`support guide: sources.json lists ${idle.join(', ')} for ${page}, which cites it nowhere`);
+  return listed
+    .map((id, index) => `- [${index + 1}] ${text(given.sources[id].publisher)} · [${text(given.sources[id].title)}](${given.sources[id].url})`)
+    .join('\n');
+};
+
+/** The nodes inside a component of the guide as Markdown. A kind of node it does not know stops the run. */
+const inside = (nodes: object[], context: RuleContext): string =>
+  nodes
+    .map((given) => {
+      const node = given as { type: string; value?: string; url?: string; name?: string; children?: object[]; attributes?: { name: string; value: string }[] };
+      const text = () => inside(node.children ?? [], context);
+      if (node.type === 'text') return node.value;
+      if (node.type === 'paragraph') return `${text()}\n\n`;
+      if (node.type === 'strong') return `**${text()}**`;
+      if (node.type === 'emphasis') return `_${text()}_`;
+      if (node.type === 'link') return `[${text()}](${node.url})`;
+      if (node.name === 'Cite') return guideOf(context).numbers(node.attributes?.find(({ name }) => name === 'of')?.value);
+      throw new Error(`support guide: no rule for ${node.name ?? node.type} inside a component`);
+    })
+    .join('');
+
+/** The values at the head of a topic, one list item each. */
+const KeyFacts: RuleFn = (_props, node, context) =>
+  (node.children as { name?: string; attributes: { name: string; value: string }[] }[])
+    .filter(({ name }) => name === 'KeyFact')
+    .map(({ attributes }) => {
+      const { label, value, note, of } = Object.fromEntries(attributes.map((attribute) => [attribute.name, attribute.value]));
+      return `- **${label}:** ${value}. ${note}. ${guideOf(context).numbers(of)}`;
+    })
+    .join('\n');
+
+/** A passage set apart, as a quote under its title. */
+const Note: RuleFn = ({ title }, node, context) =>
+  [`**${title}**`, ...inside(node.children, context).trim().split('\n\n')].map((part) => `> ${part.replace(/\n/g, '\n> ')}`).join('\n>\n');
+
+/** The sectors with the higher minimum of an R&D centre: each code with its name, under its division. */
+const SectorCodes: RuleFn = ({ of }, _node, context) => {
+  const file = path.join(context.sourceDir ?? '', 'components/SectorCodes/lang', `${context.locale === 'en' ? 'en' : 'tr'}.json`);
+  const t = read<{ title: string; divisions: { motorVehicles: string; otherTransport: string }; codes: Record<string, string>; rest: { value: string; text: string }; note: string }>(file);
+  const under = (division: string) => Object.entries(t.codes).filter(([code]) => code.startsWith(division)).map(([code, name]) => `${code.length > 5 ? '  ' : ''}- ${code}: ${name}`);
+  return [`### ${t.title}`, [`**${t.divisions.motorVehicles}**`, '', ...under('29')].join('\n'), [`**${t.divisions.otherTransport}**`, '', ...under('30')].join('\n'), `**${t.rest.value}:** ${t.rest.text}.`, `${t.note} ${guideOf(context).numbers(of)}`].join('\n\n');
+};
+
+/** The calculator is filled in on the page: a line says what it works out. */
+const FteCalculator: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.',
+    en: '> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of its people and the time they give. It can be used on the live page.',
+  }, context);
+
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
   TeamMember,
@@ -270,4 +394,13 @@ export const rules: Record<string, RuleFn> = {
   SectoralDistributionTab2,
   RegionalDistributionTab1,
   RegionalDistributionTab2,
+  TopicTrail,
+  TopicFinder,
+  RelatedTopics,
+  Cite,
+  Sources,
+  KeyFacts,
+  Note,
+  SectorCodes,
+  FteCalculator,
 };

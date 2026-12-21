@@ -1,0 +1,12 @@
+{
+  "legend": "What do you want to do?",
+  "goals": {
+    "all": { "name": "All topics", "hint": "The whole guide" },
+    "develop": { "name": "Develop a product", "hint": "Research, prototype, project partnerships" },
+    "establish": { "name": "Set up a unit or a company", "hint": "Center, technopark, incubation, new business" },
+    "invest": { "name": "Produce and invest", "hint": "Serial production, plant, digitalization" },
+    "export": { "name": "Sell abroad", "hint": "Fairs, e-export, brand, promotion" }
+  },
+  "all": "All {count} topics",
+  "some": "{goal}: {count} topics"
+}
