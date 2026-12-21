@@ -102,8 +102,9 @@ export const LocationMap: React.FC<LocationMapProps> = ({
   const { theme } = useTheme();
   const isDarkMode = !isLightTheme(theme);
   const style = isDarkMode ? MAP_STYLES.dark : MAP_STYLES.light;
-  // The style of the map could not be loaded (a blocked or unreachable host):
-  // the box shows what the marker's card shows, without the map.
+  // The map could not be drawn (no WebGL2) or its style could not be loaded (a
+  // blocked or unreachable host): the box shows what the marker's card shows,
+  // without the map.
   const [loadFailed, setLoadFailed] = useState(false);
 
   const container = useRef<HTMLDivElement>(null);
@@ -156,16 +157,23 @@ export const LocationMap: React.FC<LocationMapProps> = ({
     const frame = requestAnimationFrame(() => {
       if (!container.current) return;
       let loaded = false;
-      created = new MapLibreMap({
-        container: container.current,
-        style: firstStyle.current,
-        center: [lng, lat],
-        zoom,
-        cooperativeGestures: true,
-        dragRotate: false,
-        pitchWithRotate: false,
-        touchPitch: false,
-      });
+      try {
+        created = new MapLibreMap({
+          container: container.current,
+          style: firstStyle.current,
+          center: [lng, lat],
+          zoom,
+          cooperativeGestures: true,
+          dragRotate: false,
+          pitchWithRotate: false,
+          touchPitch: false,
+        });
+      } catch {
+        // A browser without WebGL2 cannot draw the map: the box shows the
+        // card instead.
+        setLoadFailed(true);
+        return;
+      }
       created.touchZoomRotate.disableRotation();
       created.addControl(new NavigationControl({ showCompass: false }), 'top-right');
       created.on('load', () => {
