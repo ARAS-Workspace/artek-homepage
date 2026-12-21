@@ -104,9 +104,8 @@ jobs:
           fi
 
       - name: Cleanup
-        # The runner is self-hosted, so its disk outlives the job: the deploy
-        # credentials must not stay behind between runs.
+        # The runner is self-hosted, so its disk outlives the job. The deploy
+        # credentials go, and so does the checkout: a submodule left here
+        # would be merged with the commit the next deploy names.
         if: always()
-        run: |
-          rm -f .env.cf
-          rm -rf dist .wrangler tools/scripts/node_modules
+        run: find "$GITHUB_WORKSPACE" -mindepth 1 -delete
