@@ -51,6 +51,14 @@
   margin-bottom: 0 !important;
 }
 
+// An answer is a paragraph inside the page's MDX, and the page's paragraph rule
+// (.mdx-content p) reaches it. The colour and the space below are the ones the
+// answers are drawn with on the site.
+.simple-faq-accordion-item .cds--accordion__content p {
+  color: var(--cds-text-primary);
+  margin-bottom: spacing.$spacing-06;
+}
+
 // Pagination styles
 .simple-faq-pagination {
   display: flex;

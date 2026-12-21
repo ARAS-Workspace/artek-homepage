@@ -112,8 +112,19 @@
   display: flex;
   flex-direction: column;
   gap: spacing.$spacing-03;
+}
 
-  h3, h4 {
+// The card owns the type of its two headings. On a page drawn from MDX the
+// page's heading rules (.mdx-content h3, .mdx-content h4) reach them, and the
+// card's class in the selector outweighs those rules.
+.team-member .team-member-info {
+  h3 {
+    @include type.type-style('heading-04');
+    margin: 0;
+  }
+
+  h4 {
+    @include type.type-style('heading-03');
     margin: 0;
   }
 }

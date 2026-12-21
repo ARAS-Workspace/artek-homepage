@@ -61,10 +61,13 @@
   gap: spacing.$spacing-05;
   margin-top: calc(-1 * #{spacing.$spacing-07});  // Tile padding'ini telafi et
 
-  &__title {
+  // Two classes, so the page's heading rule (.mdx-content h4) does not
+  // outweigh the title. The margins are the ones the title is drawn with on
+  // the site: the group's negative top margin above takes back the first.
+  & &__title {
     @include type.type-style('productive-heading-02');
     color: theme.$text-primary;
-    margin: 0 0 spacing.$spacing-04 0;  // Alt margin ekle
+    margin: spacing.$spacing-07 0 spacing.$spacing-03 0;
     padding-bottom: spacing.$spacing-03;
     border-bottom: 1px solid theme.$border-subtle-01;
     display: flex;
