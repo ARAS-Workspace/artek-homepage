@@ -40,13 +40,8 @@ type HeaderKey = keyof typeof tr.header.nav;
 
 const HEADER: MenuEntry<HeaderKey>[] = [
   { label: 'home', href: '/' },
-  {
-    label: 'services',
-    children: [
-      { label: 'consultancy', href: '/services/consultancy' },
-      { label: 'software', href: '/under-construction' },
-    ],
-  },
+  { label: 'consultancy', href: '/services/consultancy' },
+  { label: 'software', href: '/under-construction' },
   { label: 'company', href: '/company' },
   { label: 'contact', href: '/contact' },
 ];

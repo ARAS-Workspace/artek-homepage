@@ -41,9 +41,15 @@ const lang = { en, tr } satisfies Record<Locale, unknown>;
  */
 const MENU: MenuEntry<keyof typeof tr>[] = [
   { label: 'intro', href: '/services/consultancy' },
-  { label: 'setup', href: '/services/consultancy/center-setup' },
-  { label: 'project', href: '/services/consultancy/project' },
-  { label: 'education', href: '/services/consultancy/technical-education' },
+  {
+    label: 'services',
+    defaultExpanded: true,
+    children: [
+      { label: 'setup', href: '/services/consultancy/center-setup' },
+      { label: 'project', href: '/services/consultancy/project' },
+      { label: 'education', href: '/services/consultancy/technical-education' },
+    ],
+  },
   {
     label: 'statistics',
     defaultExpanded: true,
