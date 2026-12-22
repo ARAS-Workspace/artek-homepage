@@ -1,11 +1,11 @@
 [
   {
-    "question": "Why is 15 used when the Law says 50?",
+    "question": "How many people does an R&D center need?",
     "provision": "rd-least",
-    "answer": "The number in the Law’s definition is “at least fifty”. Article 4 of the same Law gives the authority to reduce this number to as low as fifteen. Decision No. 2017/10609 sets the general minimum at 15, and at 30 in the sectors it lists. The numbers 15 and 30 in the guide come from this Decision."
+    "answer": "The number in the Law’s definition is “at least fifty”. It is not counted in people but calculated as full-time equivalents. Decision No. 2017/10609 sets the general minimum at 15, and at 30 in the sectors it lists."
   },
   {
-    "question": "On what authority are the numbers 15 and 30 based?",
+    "question": "Why are 15 and 30 used when the Law says 50?",
     "provision": "centers-least-power",
     "answer": "The words “to as low as fifteen” are the basis of the general minimum, and the words “to differentiate it by sector” are the basis of the minimum that varies by sector. The codes of the sectors that require 30 FTE are on this page, in the list above the calculator."
   },

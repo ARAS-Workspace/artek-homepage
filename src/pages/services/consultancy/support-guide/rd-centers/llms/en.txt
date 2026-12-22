@@ -14,11 +14,13 @@
 
 # R\&D Centers
 
-An R\&D center is a separate unit that carries out the research and development projects of a company. Law No. 5746 and
-its implementing regulation set the conditions of the center certificate. The Ministry considers together the project
-portfolio of the unit, its technical and administrative capacity, and the time its personnel give to R\&D work. [1] [2]
+An R\&D center is a separate unit that carries out the research and development projects of a capital company whose legal
+seat or place of business is in Türkiye. The workplaces in Türkiye of corporations with limited tax liability are also
+covered. The Evaluation and Audit Commission considers together the project portfolio of the unit, its technical and
+administrative capacity, and the time its personnel give to R\&D work. The Ministry of Industry and Technology issues the
+center certificate under the conditions of Law No. 5746 and its implementing regulation. [1] [2]
 
-- **General minimum personnel:** 15 FTE. 30 FTE in the sectors listed in the decision. [1] [5]
+- **General minimum personnel:** 15 FTE. 30 FTE in the sectors listed in Decision No. 2017/10609. [1] [5]
 - **R&D deduction:** 100%. All expenditures that meet the conditions can be deducted from earnings. [1] [2]
 - **Withholding incentive:** 80–95%. The rate depends on the education level of the personnel. [1]
 - **End of the implementation period:** Dec 31, 2028. Implementation period of Law No. 5746. [1] [6]
@@ -27,7 +29,7 @@ portfolio of the unit, its technical and administrative capacity, and the time i
 
 ## Establishment and personnel conditions
 
-The general minimum is **15 full-time equivalent (FTE) R\&D personnel**. In the sectors listed in the relevant decision
+The general minimum is **15 full-time equivalent (FTE) R\&D personnel**. In the sectors listed in Decision No. 2017/10609
 this number is 30. To determine which minimum applies, the activity code of the company is compared with the list of
 sectors. [1] [5]
 
@@ -50,7 +52,7 @@ sectors. [1] [5]
 
 **15 FTE:** The minimum required in all sectors whose activity code is not on this list.
 
-The codes follow the NACE Rev. 2 classification, as in Decision No. 2017/10609. [5]
+The codes follow NACE Rev. 2, the classification of economic activities, as in Decision No. 2017/10609. [5]
 
 ### How is FTE calculated?
 
@@ -68,15 +70,18 @@ throughout the period counts as 0.5 FTE in this division. [2]
 >
 > Suppose that in the same period 12 employees give all of their time to eligible R&D activities, and 6 employees give half
 > of theirs. This work amounts to 12 + 6 × 0.5 = **15 FTE**. The example shows only the calculation of time. If 30 FTE is
-> required for the sector, this team does not meet the personnel condition. [1] [5]
+> required for the sector, this team does not meet the personnel condition. [2] [5]
 
 > [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.
+
+### Other conditions required in the application
 
 | Subject of review | What is required at the center                                                                           | Source |
 | ----------------- | -------------------------------------------------------------------------------------------------------- | ------ |
 | Organization      | A separate unit within the company, and the technical and administrative capacity to manage the projects | [2]    |
 | Premises          | A single campus or physical space, and activities carried out within the country                         | [2]    |
-| Records           | The project portfolio, and records that serve to follow the work of the personnel at the center          | [2]    |
+| Projects          | Programs and projects with a defined subject, duration, budget and personnel needs                       | [2]    |
+| Physical control  | Mechanisms that physically check that the personnel work at the center                                   | [2]    |
 
 ---
 
@@ -87,8 +92,8 @@ deduction requires an increase of at least 20% over the previous year in at leas
 No. 6652. If this condition is met, 50% of the annual increase in eligible expenditures can also be deducted. [1] [2] [3]
 
 Deliveries of new machinery and equipment to be used solely in the relevant activities can be considered within the scope
-of the VAT exemption. The exemption from customs duty and fund levies for imported goods to be used in research related to
-the project is regulated separately. [1] [2] [4]
+of the value added tax (VAT) exemption. The exemption from customs duty and fund levies for imported goods to be used in
+research related to the project is regulated separately. [1] [2] [4]
 
 ### Wages and social security premiums
 
@@ -116,23 +121,25 @@ implementation period of Law No. 5746 runs until December 31, 2028. [1] [6]
 
 The limit is calculated on the full-time equivalent of the R\&D personnel in the center. For example, in a center with 15
 FTE of R\&D personnel, the share of 10% is 1.5. The words “are brought up to a whole number” mean that a fraction is
-rounded up to a whole number, so the limit is **2 FTE**. [2]
+rounded up to a whole number, so the limit is **2 FTE**. The same limit and the same rounding apply to the support for
+the employer's share of the social security premium. [1] [2]
 
 ### Graduates of the designated programs
 
-For R\&D personnel who hold at least a bachelor's degree from the relevant programs and are employed in the company for the
-first time, the part of the wage up to the monthly gross minimum wage can be covered for two years. When the 10% limit in
-Article 15 of the Regulation is calculated, the denominator is the number of **total center personnel** in the relevant
-month. The field of graduation and the date of employment are also examined. [2] [5]
+The designated programs are the bachelor's programs in mathematics, physics, chemistry and biology of higher education
+institutions, and other programs that the Ministry sets on the opinion of the Council of Higher Education. For R\&D
+personnel who hold at least a bachelor's degree from these programs and are employed in the company for the first time,
+the part of the wage up to the monthly gross minimum wage can be covered for two years. Graduates of mathematics,
+physics, chemistry and biology must have been hired on or after March 1, 2016, and graduates of the other programs on or
+after February 3, 2021. When the 10% limit in Article 15 of the Regulation is calculated, the denominator is the number
+of **total center personnel** in the relevant month. [1] [2] [5]
 
 ---
 
 ## Application and annual monitoring
 
 The application to the Ministry is followed by a review and an assessment by the commission. A center that receives the
-certificate submits its activity report for a calendar year to the Ministry by the end of May of the following year.
-Matching the project records with the working time of the personnel throughout the period makes the annual report easier
-to prepare. [2]
+certificate submits its activity report for a calendar year to the Ministry by the end of May of the following year. [2]
 
 > **Related statistics**
 >
@@ -147,7 +154,7 @@ to prepare. [2]
 
 ## Frequently asked questions
 
-### Why is 15 used when the Law says 50?
+### How many people does an R&D center need?
 
 > **Law No. 5746, Article 2/1-c** [1]
 >
@@ -155,9 +162,9 @@ to prepare. [2]
 >
 > Our translation: “… units that exclusively carry out research and development activities within the country, employ at least fifty full-time equivalent R&D personnel, and have sufficient R&D experience and capability …”
 
-The number in the Law’s definition is “at least fifty”. Article 4 of the same Law gives the authority to reduce this number to as low as fifteen. Decision No. 2017/10609 sets the general minimum at 15, and at 30 in the sectors it lists. The numbers 15 and 30 in the guide come from this Decision.
+The number in the Law’s definition is “at least fifty”. It is not counted in people but calculated as full-time equivalents. Decision No. 2017/10609 sets the general minimum at 15, and at 30 in the sectors it lists.
 
-### On what authority are the numbers 15 and 30 based?
+### Why are 15 and 30 used when the Law says 50?
 
 > **Law No. 5746, Article 4/6** [1]
 >

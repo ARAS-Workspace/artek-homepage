@@ -19,7 +19,7 @@ süreçlerini gündeme getirir. Rehberde başlangıç noktası, finansman aranan
 
 Örneğin üniversiteyle birlikte prototip geliştiren bir işletme için **TÜBİTAK Destekleri**, üretim hattına yatırım
 yaparken **Yatırım Teşvik Sistemi**, ürünü yurt dışında bir fuarda sergilerken **İhracat Destekleri** bölümü yol
-gösterir. [1] [2] [3]
+gösterir. [1] [2] [3] [5]
 
 ---
 
@@ -55,12 +55,12 @@ gösterir. [1] [2] [3]
 
 ## Tutarları karşılaştırırken
 
-| İfade                 | Bütçedeki karşılığı                                                                                                                        | Örnek kaynak |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| Asgari yatırım tutarı | Yatırımın ulaşması gereken en düşük tutardır. Ödenecek destek ayrıca hesaplanır.                                                           | [2] [4]      |
-| Proje bütçesi         | Projenin planlanan maliyetini gösterir. Kurum katkısı hesaplanırken uygun giderler, destek oranı ve katkı tavanı birlikte değerlendirilir. | [1] [5]      |
-| Faiz desteği          | Banka kredisinin faiz yükünü azaltır. Anaparayı işletme geri öder.                                                                         | [6]          |
-| Çağrı bütçesi         | Çağrıdaki tüm projelere ayrılan kaynaktır. Tek yararlanıcı için ayrıca sınır konabilir.                                                    | [7]          |
+| İfade                       | Bütçedeki karşılığı                                                                                                                                       | Örnek kaynak |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Asgari sabit yatırım tutarı | Yatırımın destek unsurlarından yararlanabilmesi için sabit yatırım tutarının ulaşması gereken en düşük tutardır. Yararlanılacak destek ayrıca hesaplanır. | [2] [4]      |
+| Proje bütçesi               | Projenin planlanan maliyetini gösterir. Destek veren kurumun katkısı hesaplanırken uygun giderler, destek oranı ve katkı tavanı birlikte değerlendirilir. | [1] [5]      |
+| Faiz desteği                | Banka kredisinin faiz yükünü azaltır. Anaparayı işletme geri öder.                                                                                        | [6]          |
+| Çağrı bütçesi               | Çağrıdaki tüm projelere ayrılan kaynaktır. Tek yararlanıcı için ayrıca sınır konabilir.                                                                   | [7]          |
 
 Çağrı örnekleri, üzerlerinde yazan dönem için geçerlidir. Başvuru hazırlığında ilgili yılın ilanı, değişiklik
 duyuruları ve başvuru takvimi birlikte kontrol edilir. Metindeki numaralar resmî yayına gider.

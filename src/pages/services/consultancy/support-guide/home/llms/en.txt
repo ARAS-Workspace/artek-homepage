@@ -19,7 +19,7 @@ processes come into play. The guide starts from the stage of the work for which 
 
 For example, the **TÜBİTAK Support** section guides a company that develops a prototype together with a university, the
 **Investment Incentive System** section guides it when it invests in a production line, and the **Export Support**
-section when it exhibits the product at a fair abroad. [1] [2] [3]
+section when it exhibits the product at a fair abroad. [1] [2] [3] [5]
 
 ---
 
@@ -55,12 +55,12 @@ section when it exhibits the product at a fair abroad. [1] [2] [3]
 
 ## When comparing amounts
 
-| Term                      | What it means in the budget                                                                                                                                                                          | Example source |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| Minimum investment amount | The lowest amount the investment has to reach. The support to be paid is calculated separately.                                                                                                      | [2] [4]        |
-| Project budget            | Shows the planned cost of the project. When the contribution of the funding institution is calculated, the eligible expenses, the support rate and the contribution ceiling are considered together. | [1] [5]        |
-| Interest support          | Reduces the interest burden of a bank loan. The company repays the principal.                                                                                                                        | [6]            |
-| Call budget               | The funds set aside for all the projects in the call. A separate limit may be set for a single beneficiary.                                                                                          | [7]            |
+| Term                            | What it means in the budget                                                                                                                                                                          | Example source |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| Minimum fixed investment amount | The lowest amount the fixed investment has to reach for the investment to benefit from the support elements. The support it receives is calculated separately.                                       | [2] [4]        |
+| Project budget                  | Shows the planned cost of the project. When the contribution of the funding institution is calculated, the eligible expenses, the support rate and the contribution ceiling are considered together. | [1] [5]        |
+| Interest support                | Reduces the interest burden of a bank loan. The company repays the principal.                                                                                                                        | [6]            |
+| Call budget                     | The funds set aside for all the projects in the call. A separate limit may be set for a single beneficiary.                                                                                          | [7]            |
 
 The call examples are valid for the period stated on them. When preparing an application, check the
 announcement of the relevant year, the notices of amendment and the application calendar together. The reference numbers

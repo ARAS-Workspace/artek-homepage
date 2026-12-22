@@ -2,12 +2,12 @@
   {
     "question": "Tasarım merkezi için kaç kişi gerekir?",
     "provision": "design-least",
-    "answer": "Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer."
+    "answer": "Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Uygulama ve Denetim Yönetmeliği’ne göre yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer."
   },
   {
-    "question": "Bu sayı değiştirilebilir mi?",
+    "question": "Tasarım merkezinde aranan personel sayısı değiştirilebilir mi?",
     "provision": "centers-least-power",
-    "answer": "Cümlenin ikinci bölümü, tasarım merkezindeki “on tam zaman eşdeğer” sayısını “yarısına kadar indirmeye” yetki verir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur."
+    "answer": "Kanun’a göre “on tam zaman eşdeğer tasarım personeli sayısını” değiştirmeye Cumhurbaşkanı yetkilidir. Sayı “yarısına kadar” indirilebilir, “kanuni seviyesine kadar” artırılabilir ya da belirlenen sınırlar içinde sektörlere göre farklılaştırılabilir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur."
   },
   {
     "question": "Personel sayısı alt sınırın altına düşerse ne olur?",

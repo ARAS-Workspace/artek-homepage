@@ -2,12 +2,12 @@
   {
     "question": "How many people does a design center need?",
     "provision": "design-least",
-    "answer": "The number in the Law’s definition is “at least ten”. It is not counted in people but calculated as full-time equivalents. Part-time employees enter this calculation in proportion to their working time."
+    "answer": "The number in the Law’s definition is “at least ten”. It is not counted in people but calculated as full-time equivalents. Under the Implementation and Audit Regulation, part-time employees enter this calculation in proportion to their working time."
   },
   {
-    "question": "Can this number be changed?",
+    "question": "Can the number of personnel required for a design center be changed?",
     "provision": "centers-least-power",
-    "answer": "The second part of the sentence gives the authority to reduce the number for a design center, “ten full-time equivalent” design personnel, “to as low as half”. In the document of Yatırıma Destek dated August 28, 2023, the number required is 10."
+    "answer": "Under the Law, the President is authorized to change the “number of ten full-time equivalent design personnel”. The number can be reduced “to as low as half”, increased “up to its statutory level”, or differentiated by sector within the limits set. In the document of Yatırıma Destek dated August 28, 2023, the number required is 10."
   },
   {
     "question": "What happens if the number of personnel falls below the minimum?",

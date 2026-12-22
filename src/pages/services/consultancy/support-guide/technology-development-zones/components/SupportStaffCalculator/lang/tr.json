@@ -7,5 +7,5 @@
   "value": "En çok {value} kişi",
   "small": "Toplam çalışan {least}’ten az olduğu için oran %{rate}.",
   "general": "Toplam çalışan {least} veya daha fazla olduğu için oran %{rate}.",
-  "caution": "Küsuratlı sonuç bir üst tam sayıya tamamlanır. Araç yalnızca sayı sınırını gösterir, destek personelinin öteki uygunluk koşulları da aranır."
+  "caution": "Küsuratlı sonuç bir üst tam sayıya tamamlanır. Araç yalnızca sayı sınırını gösterir. Destek personelinin öteki uygunluk koşulları da aranır."
 }

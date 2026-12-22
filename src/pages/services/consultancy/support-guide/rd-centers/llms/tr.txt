@@ -14,11 +14,13 @@
 
 # Ar-Ge Merkezleri
 
-Ar-Ge merkezi, işletmenin araştırma ve geliştirme projelerini yürüten ayrı bir birimdir. Merkez belgesinin koşullarını
-5746 sayılı Kanun ve uygulama yönetmeliği düzenler. Bakanlık, birimin proje portföyünü, teknik ve idari kapasitesini ve
-personelin Ar-Ge çalışmalarına ayırdığı süreyi birlikte değerlendirir. [1] [2]
+Ar-Ge merkezi, kanuni veya iş merkezi Türkiye’de bulunan bir sermaye şirketinin araştırma ve geliştirme projelerini
+yürüten ayrı bir birimidir. Dar mükellef kurumların Türkiye’deki işyerleri de bu kapsamdadır. Değerlendirme ve Denetim
+Komisyonu, birimin proje portföyünü, teknik ve idari kapasitesini ve personelin Ar-Ge çalışmalarına ayırdığı süreyi
+birlikte değerlendirir. Merkez belgesini, 5746 sayılı Kanun ve uygulama yönetmeliğindeki koşullara göre Sanayi ve
+Teknoloji Bakanlığı verir. [1] [2]
 
-- **Genel personel alt sınırı:** 15 TZE. Kararda sayılan sektörlerde 30 TZE. [1] [5]
+- **Genel personel alt sınırı:** 15 TZE. 2017/10609 sayılı Karar’da sayılan sektörlerde 30 TZE. [1] [5]
 - **Ar-Ge indirimi:** %100. Koşulları sağlayan harcamaların tamamı kazançtan indirilebilir. [1] [2]
 - **Stopaj teşviki:** %80–95. Oran personelin eğitim durumuna göre değişir. [1]
 - **Uygulama süresinin sonu:** 31.12.2028. 5746 sayılı Kanun’un uygulama süresi. [1] [6]
@@ -27,8 +29,8 @@ personelin Ar-Ge çalışmalarına ayırdığı süreyi birlikte değerlendirir.
 
 ## Kuruluş ve personel koşulları
 
-Genel alt sınır **15 tam zaman eşdeğer (TZE) Ar-Ge personelidir**. İlgili kararda sayılan sektörlerde bu sayı 30’dur.
-Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu sektör listesiyle karşılaştırılır. [1] [5]
+Genel alt sınır **15 tam zaman eşdeğer (TZE) Ar-Ge personelidir**. 2017/10609 sayılı Karar’da sayılan sektörlerde bu
+sayı 30’dur. Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu sektör listesiyle karşılaştırılır. [1] [5]
 
 ### 30 TZE aranan sektörler
 
@@ -49,7 +51,7 @@ Hangi sınırın geçerli olduğunu belirlemek için işletmenin faaliyet kodu s
 
 **15 TZE:** Faaliyet kodu bu listede olmayan bütün sektörlerde aranan alt sınır.
 
-Kodlar, 2017/10609 sayılı Karar’daki gibi NACE Rev.2 sınıflandırmasına göredir. [5]
+Kodlar, 2017/10609 sayılı Karar’daki gibi ekonomik faaliyetlerin NACE Rev.2 sınıflandırmasına göredir. [5]
 
 ### TZE nasıl hesaplanır?
 
@@ -65,27 +67,30 @@ bu bölmede 0,5 TZE eder. [2]
 >
 > Aynı dönemde 12 çalışanın zamanının tamamını, 6 çalışanın da yarısını uygun Ar-Ge faaliyetlerine ayırdığı varsayılsın.
 > Bu çalışmanın karşılığı 12 + 6 × 0,5 = **15 TZE** olur. Örnek yalnızca süre hesabını gösterir. Sektör için 30 TZE
-> aranıyorsa bu ekip personel koşulunu karşılamaz. [1] [5]
+> aranıyorsa bu ekip personel koşulunu karşılamaz. [2] [5]
 
 > [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.
 
-| İnceleme konusu | Merkezde aranan düzen                                                           | Kaynak |
-| --------------- | ------------------------------------------------------------------------------- | ------ |
-| Organizasyon    | İşletme içinde ayrı birim ve projeleri yönetebilecek teknik ve idari kapasite   | [2]    |
-| Yerleşim        | Tek yerleşke veya fiziksel mekân ve yurt içinde yürütülen faaliyetler           | [2]    |
-| Kayıtlar        | Proje portföyü ve personelin merkezdeki çalışmalarını izlemeye yarayan kayıtlar | [2]    |
+### Başvuruda aranan diğer şartlar
+
+| İnceleme konusu | Merkezde aranan düzen                                                         | Kaynak |
+| --------------- | ----------------------------------------------------------------------------- | ------ |
+| Organizasyon    | İşletme içinde ayrı birim ve projeleri yönetebilecek teknik ve idari kapasite | [2]    |
+| Yerleşim        | Tek yerleşke veya fiziksel mekân ve yurt içinde yürütülen faaliyetler         | [2]    |
+| Projeler        | Konusu, süresi, bütçesi ve personel ihtiyacı tanımlanmış program ve projeler  | [2]    |
+| Fiziki kontrol  | Personelin merkezde çalıştığının fiziki kontrolünü yapacak mekanizmalar       | [2]    |
 
 ---
 
 ## Harcamalar ve teşvikler
 
-Kanundaki koşulları sağlayan Ar-Ge ve yenilik harcamalarının tamamı kazançtan indirilebilir. İlave indirim için 6652
+Kanun’daki koşulları sağlayan Ar-Ge ve yenilik harcamalarının tamamı kazançtan indirilebilir. İlave indirim için 6652
 sayılı Karar’da yer alan göstergelerden en az birinde önceki yıla göre en az %20 artış aranır. Bu koşul sağlanırsa uygun
 harcamalardaki yıllık artışın %50’si ayrıca indirilebilir. [1] [2] [3]
 
-Yalnız ilgili faaliyetlerde kullanılacak yeni makine ve teçhizat teslimleri KDV istisnası kapsamında
-değerlendirilebilir. Projeyle ilgili araştırmada kullanılacak ithal eşya için gümrük vergisi ve fon istisnası ayrıca
-düzenlenir. [1] [2] [4]
+Yalnız ilgili faaliyetlerde kullanılacak yeni makine ve teçhizat teslimleri katma değer vergisi (KDV) istisnası
+kapsamında değerlendirilebilir. Projeyle ilgili araştırmada kullanılacak ithal eşya için gümrük vergisi ve fon istisnası
+ayrıca düzenlenir. [1] [2] [4]
 
 ### Ücretler ve sigorta primleri
 
@@ -111,21 +116,23 @@ kadardır. [1] [6]
 
 Sınır, merkezdeki Ar-Ge personelinin tam zaman eşdeğeri üzerinden hesaplanır. Örneğin 15 TZE Ar-Ge personeli olan bir
 merkezde %10’luk pay 1,5 eder. “Tama iblağ edilir” ifadesi küsuratın tam sayıya tamamlandığını anlatır, bu yüzden sınır
-**2 TZE** olur. [2]
+**2 TZE** olur. Aynı sınır ve aynı yuvarlama sigorta primi işveren hissesi desteğinde de uygulanır. [1] [2]
 
 ### Desteklenecek programlardan mezun personel
 
-İlgili programlardan en az lisans mezunu olan ve işletmede ilk kez istihdam edilen Ar-Ge personelinin ücretinin aylık
-brüt asgari ücrete kadar olan kısmı iki yıl karşılanabilir. Yönetmeliğin 15. maddesindeki %10 sınırı hesaplanırken
-payda, ilgili ayın **toplam merkez personeli** sayısıdır. Mezuniyet alanı ve işe giriş tarihi de incelenir. [2] [5]
+Desteklenecek programlar, yükseköğretim kurumlarının matematik, fizik, kimya ve biyoloji lisans programları ile
+Yükseköğretim Kurulu’nun görüşü üzerine Bakanlıkça belirlenen diğer programlardır. Bu programlardan en az lisans mezunu
+olan ve işletmede ilk kez istihdam edilen Ar-Ge personelinin ücretinin aylık brüt asgari ücrete kadar olan kısmı iki yıl
+karşılanabilir. Matematik, fizik, kimya ve biyoloji mezunlarının 1 Mart 2016 veya sonrasında, diğer programların
+mezunlarının 3 Şubat 2021 veya sonrasında işe alınmış olması aranır. Yönetmeliğin 15. maddesindeki %10 sınırı
+hesaplanırken payda, ilgili ayın **toplam merkez personeli** sayısıdır. [1] [2] [5]
 
 ---
 
 ## Başvuru ve yıllık izleme
 
 Bakanlığa yapılan başvuruyu inceleme ve komisyon değerlendirmesi izler. Belge alan merkez, bir takvim yılına ait
-faaliyet raporunu izleyen yılın en geç mayıs ayında Bakanlığa sunar. Proje kayıtlarıyla personelin çalışma sürelerini
-dönem boyunca eşleştirmek yıllık raporun hazırlanmasını kolaylaştırır. [2]
+faaliyet raporunu izleyen yılın en geç mayıs ayında Bakanlığa sunar. [2]
 
 > **İlgili istatistikler**
 >
@@ -140,15 +147,15 @@ dönem boyunca eşleştirmek yıllık raporun hazırlanmasını kolaylaştırır
 
 ## Sıkça sorulan sorular
 
-### Kanunda 50 yazarken neden 15 deniyor?
+### Ar-Ge merkezi için kaç kişi gerekir?
 
 > **5746 sayılı Kanun, madde 2/1-c** [1]
 >
 > “… münhasıran yurtiçinde araştırma ve geliştirme faaliyetlerinde bulunan ve en az elli tam zaman eşdeğer Ar-Ge personeli istihdam eden, yeterli Ar-Ge birikimi ve yeteneği olan birimleri …”
 
-Kanun’un tanımındaki sayı “en az elli”dir. Aynı Kanun’un 4. maddesi bu sayının on beşe kadar indirilmesine yetki verir. 2017/10609 sayılı Karar genel alt sınırı 15, saydığı sektörlerde 30 olarak belirler. Rehberdeki 15 ve 30 sayıları bu Karar’dan gelir.
+Kanun’un tanımındaki sayı “en az elli”dir. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. 2017/10609 sayılı Karar genel alt sınırı 15, saydığı sektörlerde 30 olarak belirler.
 
-### 15 ve 30 sayıları hangi yetkiye dayanıyor?
+### Kanun’da 50 yazarken neden 15 ve 30 deniyor?
 
 > **5746 sayılı Kanun, madde 4/6** [1]
 >

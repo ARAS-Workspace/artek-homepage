@@ -14,9 +14,10 @@
 
 # Tasarım Merkezleri
 
-Tasarım merkezi başvurusunda işletme, tasarım projelerini üretim ve diğer günlük işlerden nasıl ayırdığını açıklar. 5746
-sayılı Kanun kapsamındaki değerlendirmede tasarım biriminin proje portföyü, ekibin çalışma süresi ve birimin yönetim
-kapasitesi birlikte incelenir. [1] [2]
+Tasarım merkezi, bir sermaye şirketinde ayrı bir birim olarak örgütlenir ve yalnızca yurt içinde tasarım faaliyeti
+yürütür. Tasarım merkezi başvurusunda işletme, tasarım projelerini üretim ve diğer günlük işlerden nasıl ayırdığını
+açıklar. 5746 sayılı Kanun kapsamındaki değerlendirmede tasarım biriminin proje portföyü, ekibin çalışma süresi ve
+birimin yönetim kapasitesi birlikte incelenir. [1] [2]
 
 - **Personel alt sınırı:** 10 TZE. Tasarım projelerine ayrılan süre hesaba katılır. [1] [2] [5]
 - **Tasarım indirimi:** %100. Koşulları sağlayan harcamaların tamamı kazançtan indirilebilir. [1] [2]
@@ -53,27 +54,38 @@ bu bölmede 0,5 TZE eder. [2]
 
 ## Başvuru dosyasının hazırlanması
 
-1. **Birim ve yerleşim.** İşletme, tasarım biriminin organizasyondaki yerini ve ekibin tek bir yerleşke veya fiziksel
-   mekânda nasıl çalıştığını açıklar. [2]
-2. **Proje portföyü.** Yurt içinde yürütülen tasarım çalışmalarını, görevli personeli ve projeleri yönetecek teknik
-   kapasiteyi gösterir. [2]
-3. **Çalışma kayıtları.** Tasarım ekibinin faaliyetlerini izlemek için kullanılan yöntemi ve süre kayıtlarını başvuruyla
-   ilişkilendirir. [2]
+1. **Birim ve yerleşim.** İşletme, tasarım merkezinin organizasyon yapısı içinde ayrı bir birim olarak örgütlendiğini ve
+   tek bir yerleşke veya fiziksel mekânda yer aldığını gösterir. [2]
+2. **Proje portföyü.** Yurt içinde yürütülen tasarım program ve projelerini, görevli personeli ve tasarım yönetimi
+   kapasitesini gösterir. Program ve projelerin konusu, süresi, bütçesi ve personel ihtiyacının tanımlanmış olması
+   aranır. [2]
+3. **Çalışma kayıtları.** Personelin merkezde çalıştığının fiziki kontrolünü yapacak mekanizmaları ve süre kayıtlarını
+   gösterir. [2]
 
 ---
 
 ## Tasarım harcamaları ve indirimler
 
 Münhasıran kapsamdaki tasarım faaliyeti için yapılan ve mevzuattaki koşulları sağlayan harcamaların tamamı kazançtan
-indirilebilir. Tasarım projesiyle günlük üretim faaliyetlerinin aynı işletmede yürütüldüğü durumlarda giderin hangi
-faaliyete ait olduğu önem taşır. [1] [2]
+indirilebilir. Tasarım harcamalarının, işletmenin diğer faaliyetlerine ilişkin harcamalarından ayrılarak
+muhasebeleştirilmesi zorunludur. [1] [2]
+
+Sözleşme çerçevesinde siparişe dayalı yürütülen tasarım faaliyetlerinde harcamaların yalnızca %50’sini merkez
+indirebilir. Kalan %50’yi siparişi veren gelir veya kurumlar vergisi mükellefi indirebilir. Sipariş verenin bu
+vergilerde mükellefiyeti yoksa harcamanın tamamını merkez indirebilir. [1] [2]
 
 6652 sayılı Karar’daki göstergelerden en az birinde bir önceki yıla göre en az %20 artış gerçekleşirse uygun
 harcamalardaki yıllık artışın %50’si ayrıca indirilebilir. Örneğin koşulları sağlayan bir merkezin uygun giderleri 2
 milyon TL’den 2,6 milyon TL’ye çıkarsa 600.000 TL’lik artış üzerinden **300.000 TL** ilave indirim hesaplanır. [1] [3] [5]
 
-Yalnızca kapsamdaki tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimleri için KDV istisnası
-uygulanabilir. [4]
+Yıllık beyannamede yararlanılan indirim 1.000.000 TL veya üzerindeyse kurumlar vergisi mükellefi bu tutarın %2’sini
+pasifte geçici bir hesaba aktarır. Aktarılması gereken tutarın yıllık bir üst sınırı vardır. Bu tutarın, hesabın
+oluştuğu yılın sonuna kadar girişim sermayesi yatırım fonu paylarına, girişim sermayesi yatırım ortaklıklarına ya da
+kuluçka merkezlerindeki girişimcilere yatırılması şarttır. Yatırılmazsa beyannamede indirilen tutarın %20’si o yılın
+indirimine konu edilemez. [1]
+
+Yalnızca kapsamdaki tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimleri için katma değer vergisi
+(KDV) istisnası uygulanabilir. [4]
 
 ### Ücretler ve sigorta primleri
 
@@ -87,8 +99,10 @@ dışındadır. Destek personelinde ayrıca tam zaman eşdeğer sınırı aranı
 | Yüksek lisans veya desteklenecek programlardan lisans        | %90            | [1]    |
 | Diğer uygun personel                                         | %80            | [1]    |
 
-Kapsama giren sigortalılarda işveren prim hissesinin yarısı karşılanabilir. Ücretlere ilişkin kâğıtlarda damga vergisi
-istisnası için de brüt asgari ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
+Kapsama giren sigortalılarda sigorta primi işveren hissesinin yarısı Hazine ve Maliye Bakanlığı bütçesinden karşılanır.
+Sosyal Güvenlik Kurumu (SGK) desteği hesaplarken önce 2 puanlık (imalat sektöründe 5 puanlık) prim indirimini uygular.
+Destek, kalan işveren payının yarısıdır. Ücretlere ilişkin kâğıtlarda damga vergisi istisnası için de brüt asgari
+ücretin 40 katı sınırı geçerlidir. 5746 sayılı Kanun’un uygulama süresi 31 Aralık 2028’e
 kadardır. [1] [6]
 
 ### Destek personeli sınırı
@@ -105,9 +119,10 @@ merkezde %10’luk pay 1,2 eder. “Tama iblağ edilir” ifadesi küsuratın ta
 
 ## Belge sonrası yükümlülükler
 
-Bakanlık, inceleme ve komisyon değerlendirmesinden sonra belge alan merkezin faaliyetlerini yıllık rapor üzerinden izler.
-Merkez, önceki takvim yılındaki çalışmalarını en geç mayıs ayında bildirir. Proje, personel ve harcama kayıtlarının aynı
-faaliyet dönemini göstermesi önemlidir. [2]
+Bakanlık, inceleme ve komisyon değerlendirmesinden sonra belge alan merkezin faaliyetlerini yıllık faaliyet raporu ve
+izleyicilerin yerinde incelemesiyle izler. Merkez, önceki takvim yılındaki çalışmalarını en geç mayıs ayında bildirir.
+Bir yılın izleme işlemleri, takip eden yılın haziran ayı ile yıl sonu arasında tamamlanır. Merkez, Değerlendirme ve
+Denetim Komisyonu tarafından en geç üç yılda bir denetlenir. [2]
 
 > **İlgili istatistikler**
 >
@@ -128,15 +143,15 @@ faaliyet dönemini göstermesi önemlidir. [2]
 >
 > “… münhasıran yurtiçinde tasarım faaliyetlerinde bulunan ve en az on tam zaman eşdeğer tasarım personeli istihdam eden, yeterli tasarım birikimi ve yeteneği olan birimleri …”
 
-Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer.
+Kanun’un tanımındaki sayı “en az on”dur. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. Uygulama ve Denetim Yönetmeliği’ne göre yarı zamanlı çalışanlar bu hesaba çalışma süreleri oranında girer.
 
-### Bu sayı değiştirilebilir mi?
+### Tasarım merkezinde aranan personel sayısı değiştirilebilir mi?
 
 > **5746 sayılı Kanun, madde 4/6** [1]
 >
 > “… elli tam zaman eşdeğer Ar-Ge personeli sayısını on beşe kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya, (k) bendinde belirtilen on tam zaman eşdeğer tasarım personeli sayısını yarısına kadar indirmeye, kanuni seviyesine kadar artırmaya veya belirlenen sınırlar dâhilinde sektörler itibarıyla farklılaştırmaya Cumhurbaşkanı yetkilidir.”
 
-Cümlenin ikinci bölümü, tasarım merkezindeki “on tam zaman eşdeğer” sayısını “yarısına kadar indirmeye” yetki verir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur.
+Kanun’a göre “on tam zaman eşdeğer tasarım personeli sayısını” değiştirmeye Cumhurbaşkanı yetkilidir. Sayı “yarısına kadar” indirilebilir, “kanuni seviyesine kadar” artırılabilir ya da belirlenen sınırlar içinde sektörlere göre farklılaştırılabilir. Yatırıma Destek’in 28 Ağustos 2023 tarihli belgesinde aranan sayı 10’dur.
 
 ### Personel sayısı alt sınırın altına düşerse ne olur?
 

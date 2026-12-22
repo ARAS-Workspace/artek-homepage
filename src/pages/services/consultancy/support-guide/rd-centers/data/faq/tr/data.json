@@ -1,11 +1,11 @@
 [
   {
-    "question": "Kanunda 50 yazarken neden 15 deniyor?",
+    "question": "Ar-Ge merkezi için kaç kişi gerekir?",
     "provision": "rd-least",
-    "answer": "Kanun’un tanımındaki sayı “en az elli”dir. Aynı Kanun’un 4. maddesi bu sayının on beşe kadar indirilmesine yetki verir. 2017/10609 sayılı Karar genel alt sınırı 15, saydığı sektörlerde 30 olarak belirler. Rehberdeki 15 ve 30 sayıları bu Karar’dan gelir."
+    "answer": "Kanun’un tanımındaki sayı “en az elli”dir. Bu sayı kişi olarak değil, tam zaman eşdeğeri olarak hesaplanır. 2017/10609 sayılı Karar genel alt sınırı 15, saydığı sektörlerde 30 olarak belirler."
   },
   {
-    "question": "15 ve 30 sayıları hangi yetkiye dayanıyor?",
+    "question": "Kanun’da 50 yazarken neden 15 ve 30 deniyor?",
     "provision": "centers-least-power",
     "answer": "“On beşe kadar indirmeye” ifadesi genel alt sınırın, “sektörler itibarıyla farklılaştırmaya” ifadesi sektöre göre değişen sınırın dayanağıdır. 30 TZE aranan sektörlerin kodları bu sayfada, hesap aracının üstündeki listededir."
   },

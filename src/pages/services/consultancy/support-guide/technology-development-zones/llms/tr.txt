@@ -29,21 +29,21 @@ koşullar aranır. [1] [2] [3]
 
 Örneğin bir işletme teknoparkta yazılım geliştirirken başka bir biriminde donanım satabilir. Kazanç istisnası
 değerlendirilirken bölgedeki uygun yazılım faaliyetinden doğan kazanç ayrı incelenir. Yazılımın müşteriye tesliminde
-ayrıca KDV Kanunu’ndaki ürün kapsamına bakılır. [1] [3]
+ayrıca Katma Değer Vergisi (KDV) Kanunu’ndaki ürün kapsamına bakılır. [1] [3]
 
 ---
 
 ## Vergi ve prim uygulamaları
 
-| Konu                      | Koşul                                                                                                                                                                                                                                | Dayanak |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| Gelir ve kurumlar vergisi | Münhasıran bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar 31 Aralık 2028’e kadar istisna kapsamındadır. Şirketin diğer gelirleri kendiliğinden kapsama girmez.                                                 | [1]     |
-| Ücretlerde gelir vergisi  | Uygun Ar-Ge, tasarım ve destek personelinin görevle ilgili ücretinin brüt asgari ücretin 40 katını aşmayan kısmı esas alınır. Asgari ücret istisnasına düşen vergi çıkarıldıktan sonra kalan tutar beyanname üzerinde terkin edilir. | [1]     |
-| Ücretlerde damga vergisi  | Ücret kâğıtlarında aynı 40 kat sınırı uygulanır. Ücretle ilgili bu hükümler 31 Aralık 2028’e kadardır.                                                                                                                               | [1]     |
-| SGK                       | Kapsama giren personel için işveren prim hissesinin yarısı 31 Aralık 2028’e kadar karşılanır.                                                                                                                                        | [2] [4] |
-| Yazılımda KDV             | Kazanç istisnası süresince münhasıran bölgede üretilen sistem ve veri yönetimi, iş, sektörel, internet, oyun, mobil ve askerî komuta kontrol uygulama yazılımlarına ilişkin kanunda sayılan teslim ve hizmetler kapsamdadır.         | [3]     |
-| Makine ve teçhizatta KDV  | Yalnız Ar-Ge, yenilik veya tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimi için ayrı bir istisna vardır.                                                                                                        | [3]     |
-| İthalat                   | Projeyle ilgili araştırmalarda kullanılacak eşya gümrük vergisi ve fonlardan, ilgili kâğıt ve işlemler damga vergisi ve harçtan istisnadır.                                                                                          | [1]     |
+| Konu                         | Koşul                                                                                                                                                                                                                                                                                                                                            | Dayanak |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| Gelir ve kurumlar vergisi    | Münhasıran bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden doğan kazançlar 31 Aralık 2028’e kadar istisna kapsamındadır. Şirketin diğer gelirleri kendiliğinden kapsama girmez.                                                                                                                                                             | [1]     |
+| Ücretlerde gelir vergisi     | Uygun Ar-Ge, tasarım ve destek personelinin görevle ilgili ücretinin brüt asgari ücretin 40 katını aşmayan kısmı esas alınır. Asgari ücret istisnasına düşen vergi çıkarıldıktan sonra kalan tutar beyanname üzerinde terkin edilir.                                                                                                             | [1]     |
+| Ücretlerde damga vergisi     | Ücret kâğıtlarında aynı 40 kat sınırı uygulanır. Ücretle ilgili bu hükümler 31 Aralık 2028’e kadardır.                                                                                                                                                                                                                                           | [1]     |
+| Sosyal Güvenlik Kurumu (SGK) | Kapsama giren personel için işveren prim hissesinin yarısı 31 Aralık 2028’e kadar karşılanır. SGK önce işveren hissesine 2 puanlık (imalat sektöründe 5 puanlık) prim indirimini uygular. Ardından kalan işveren payının yarısını hesaplar.                                                                                                      | [2] [4] |
+| Yazılımda KDV                | Kazanç istisnası süresince münhasıran bölgede üretilen sistem yönetimi, veri yönetimi, iş uygulamaları, sektörel, internet, oyun, mobil ve askerî komuta kontrol uygulama yazılımı şeklindeki teslim ve hizmetler KDV’den istisnadır. İstisna için yönetici şirketin onayı alınarak vergi dairesine başvurulur.                                  | [3] [6] |
+| Makine ve teçhizatta KDV     | Yalnız Ar-Ge, yenilik veya tasarım faaliyetlerinde kullanılacak yeni makine ve teçhizat teslimi için ayrı bir istisna vardır.                                                                                                                                                                                                                    | [3]     |
+| İthalat                      | Projeyle ilgili araştırmalarda kullanılacak eşya gümrük vergisi ve fonlardan, ilgili kâğıt ve işlemler damga vergisi ve harçtan istisnadır. Firma talebini yönetici şirkete bildirir. İstisna, Ar-Ge Teşvikleri Genel Müdürlüğünün onaylayıp Tek Pencere Sistemi aracılığıyla Ticaret Bakanlığına gönderdiği izinde belirtilen eşyaya uygulanır. | [1] [6] |
 
 ---
 
@@ -55,11 +55,11 @@ işletmenin toplam çalışan sayısı, sınırı hesaplarken Ar-Ge ve tasarım 
 
 ### Sınır kanunda ve yönetmelikte nasıl yazılı?
 
-> **4691 sayılı Kanun, geçici madde 2** [1]
+> **4691 sayılı Kanun, geçici madde 2/3** [1]
 >
 > “Toplam personel sayısı on beşe kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.”
 
-> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35/1-c** [6]
 >
 > “Toplam personel sayısı on beşe (hariç) kadar olan Bölge firmaları için bu oran yüzde yirmi olarak uygulanır.”
 
@@ -67,14 +67,14 @@ Kanun’daki “on beşe kadar” ifadesi, toplam personeli tam 15 olan firmanı
 cümleye “(hariç)” sözcüğünü ekleyerek 15’i sınırın dışında bırakır. Buna göre %20 oranı **toplam 14 kişiye kadar**
 geçerlidir. Toplam personeli 15 olan firmada oran %10’dur. [1] [6]
 
-> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35/1-c** [6]
 >
 > “Destek personeli sayısı hesabında küsuratlı sayılar bir üst tamsayıya iblağ edilir.”
 
 “İblağ edilir” ifadesi, küsuratın bir üst tam sayıya tamamlandığını anlatır. Örneğin toplam 40 çalışanı olan bir firmada
 11 kişi Ar-Ge ve tasarım personeliyse 11 × %10 = 1,1 sonucu **2 kişi** olarak uygulanır. [6]
 
-> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35** [6]
+> **Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35/1-c** [6]
 >
 > “Destek personeli sayısının toplam Ar-Ge ve tasarım personeli sayısının yüzde onunu aşması hâlinde, brüt ücreti en az olan destek personelinin ücretinden başlamak üzere teşvik uygulanır.”
 
@@ -94,9 +94,14 @@ Sınırdan fazla destek personeli çalıştıran firmada teşvikin kimlere uygul
 
 ## Proje ve mali kayıtlar
 
-Uygulamada önce gelirin hangi projeden doğduğu, sonra ücretin hangi görevle ilgili olduğu belirlenir. Yazılım teslimleri,
-yeni makine alımları ve ithalat işlemleri kendi belgeleriyle incelenir. Böylece aynı projeye ait farklı işlemlerde hangi
-istisnanın değerlendirileceği görülebilir. [1] [2] [3] [4]
+Kazanç istisnası için firma bağlı olduğu vergi dairesine başvurur. Başvuruya yönetici şirketten alınan, firmanın bölgede
+yer aldığını ve faaliyet alanlarını gösteren belgeler eklenir. Stopaj teşviki için firma her ay bir listeyi yönetici
+şirkete onaylatır. Liste bölgede çalışan bütün Ar-Ge, tasarım ve destek personelini, projelerdeki görev tanımlarını,
+nitelik ve çalışma sürelerini gösterir. Firma listeyi inceleme ve denetimlerde göstermek üzere saklar. [6]
+
+Bölge firması yazılım, Ar-Ge veya tasarım faaliyetleri için 4691 sayılı Kanun’daki vergi teşviklerinin hepsinden
+yararlanabilir. Bu durumda aynı yazılım, Ar-Ge veya tasarım projesi için 5520 sayılı Kurumlar Vergisi Kanunu, 193 sayılı
+Gelir Vergisi Kanunu ve 5746 sayılı Kanun’daki vergi teşviklerinden ayrıca yararlanamaz. [6]
 
 > **İlgili istatistikler**
 >
