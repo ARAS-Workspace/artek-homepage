@@ -219,7 +219,7 @@
     "tubitak-innovation-support-directive": {
       "group": "legislation",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
-      "title": { "tr": "Yenilik Destek Programı Uygulama Esasları Yönergesi, 06.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 19–20, 23, 39, 62, 82–83 ve geçici m. 9. Oran, bütçe, giderler, değerlendirme ve ön ödeme", "en": "Innovation Support Program Implementation Principles Directive, text consolidated with the President's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment" },
+      "title": { "tr": "Yenilik Destek Programı Uygulama Esasları Yönergesi, 06.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 19–20, 23, 39, 62, 82–83 ve geçici m. 9. Oran, bütçe, giderler, değerlendirme ve ön ödeme", "en": "Innovation Support Program Implementation Principles Directive, text consolidated with the Presidency's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment" },
       "url": "https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf"
     },
     "tubitak-eureka-coordination-rules": {
@@ -495,7 +495,7 @@
     "ec-horizon-europe": {
       "group": "programs",
       "publisher": { "tr": "Avrupa Komisyonu", "en": "European Commission" },
-      "title": { "tr": "Horizon Europe program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi", "en": "Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034" },
+      "title": { "tr": "Ufuk Avrupa program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi", "en": "Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034" },
       "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en"
     },
     "incentive-presentation-v11": {
@@ -729,7 +729,7 @@
     "tuseb-c6-call-2026": {
       "group": "calls",
       "publisher": { "tr": "TÜSEB", "en": "TÜSEB" },
-      "title": { "tr": "2026-C6 C Grubu Proje Destek Programı çağrı metni, s. 2–4 ve 7. Enstitü alanları, özellikli ürün projeleri, bütçe, süre ve THS", "en": "Call text of the 2026-C6 Group C Project Support Program, pp. 2–4 and 7. Institute areas, special product projects, budget, duration and TRL" },
+      "title": { "tr": "2026-C6 C Grubu Proje Destek Programı çağrı metni, s. 2–4, 7, 9–11 ve 13. Enstitü alanları, özellikli ürün projeleri, bütçe, süre, THS, zorunlu ekler ve özel kuruluş koşulları", "en": "Call text of the 2026-C6 Group C Project Support Program, pp. 2–4, 7, 9–11 and 13. Institute areas, special product projects, budget, duration, TRL, mandatory annexes and conditions for private organizations" },
       "url": "https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c6.pdf"
     },
     "tuseb-b1-call-2026": {
@@ -759,7 +759,7 @@
     "tuseb-c5-call-2026": {
       "group": "calls",
       "publisher": { "tr": "TÜSEB", "en": "TÜSEB" },
-      "title": { "tr": "2026-C5 C Grubu Proje Destek Programı çağrı metni, s. 2, 3 ve 7. Enstitü alanları, bütçe, süre ve THS", "en": "Call text of the 2026-C5 Group C Project Support Program, pp. 2, 3 and 7. Institute areas, budget, duration and TRL" },
+      "title": { "tr": "2026-C5 C Grubu Proje Destek Programı çağrı metni, s. 2, 3, 7 ve 9–13. Enstitü alanları, bütçe, süre, THS, zorunlu ekler ve özel kuruluş koşulları", "en": "Call text of the 2026-C5 Group C Project Support Program, pp. 2, 3, 7 and 9–13. Institute areas, budget, duration, TRL, mandatory annexes and conditions for private organizations" },
       "url": "https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c5.pdf"
     },
     "tuseb-a3-01-call-2026": {
@@ -783,13 +783,13 @@
     "udham-rs-call-2025-01": {
       "group": "calls",
       "publisher": { "tr": "UDHAM", "en": "UDHAM" },
-      "title": { "tr": "UDHAM-RS-2025-01 Raylı Sistem Teknolojileri çağrı metni, Temmuz 2025, PDF s. 4–7. Bütçe, başvuru şartları, gider sınırları, burs, süre ve oran", "en": "UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration and rate" },
+      "title": { "tr": "UDHAM-RS-2025-01 Raylı Sistem Teknolojileri çağrı metni, Temmuz 2025, PDF s. 4–7. Bütçe, başvuru şartları, gider sınırları, burs, süre, oran ve üst sınır", "en": "UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration, rate and upper limit" },
       "url": "https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf"
     },
     "udham-eh-call-2024-01": {
       "group": "calls",
       "publisher": { "tr": "UDHAM", "en": "UDHAM" },
-      "title": { "tr": "UDHAM-EH-2024-01 Herkes İçin Engelsiz Ulaşım çağrı metni, Eylül 2024, PDF s. 4–6. Bütçe, başvuru şartları, burs, süre, oran ve üst sınır", "en": "UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and ceiling" },
+      "title": { "tr": "UDHAM-EH-2024-01 Herkes İçin Engelsiz Ulaşım çağrı metni, Eylül 2024, PDF s. 4–6. Bütçe, başvuru şartları, burs, süre, oran ve üst sınır", "en": "UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and upper limit" },
       "url": "https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf"
     },
     "udham-closed-calls": {
@@ -1053,7 +1053,7 @@
     "tuseb-tbys-call-list": {
       "group": "figures",
       "publisher": { "tr": "TÜSEB", "en": "TÜSEB" },
-      "title": { "tr": "TBYS aktif ve geçmiş çağrı listesi, 22.12.2026 itibarıyla. 2026 çağrılarının kodları, tarihleri ve üst limitleri", "en": "TBYS list of active and past calls, as of December 22, 2026. Codes, dates and upper limits of the 2026 calls" },
+      "title": { "tr": "TBYS aktif ve geçmiş çağrı listesi, 22.12.2026 itibarıyla. Aktif çağrılar ile 2026 çağrılarının kodları, tarihleri ve üst limitleri", "en": "TBYS list of active and past calls, as of December 22, 2026. Codes, dates and upper limits of the active calls and of the 2026 calls" },
       "url": "https://tbys.tuseb.gov.tr/#/aktifcagrilistesidispanel"
     },
     "tuseb-news-ab-results-2026": {

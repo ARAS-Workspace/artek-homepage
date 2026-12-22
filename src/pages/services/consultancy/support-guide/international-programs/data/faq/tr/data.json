@@ -12,7 +12,7 @@
   {
     "question": "Yabancı proje ortağından alınan hizmet desteklenir mi?",
     "provision": "intl-partner-services",
-    "answer": "Eurostars ve Eureka Network projelerinde uluslararası ortaklardan alınan danışmanlık ve hizmet giderleri “desteklenmez”. 1509 uygulama esasları da ulusal ve uluslararası proje ortaklarından alınan bu giderleri kapsam dışında tutar. Yurt içi üniversite veya araştırma kurumlarından alınan hizmetler bu kuralın dışındadır. Yurt dışından alınan danışmanlık ve hizmetlerin projenin kabul edilen harcamaları içindeki payı %20 ile sınırlıdır ve 1709 ile 1719 çağrılarında bu oran ancak çağrı duyurusunda belirtilmişse “GYK önerisi ve Başkan onayı ile” proje bazında %50’ye kadar artırılabilir."
+    "answer": "Eurostars ve Eureka Network projelerinde uluslararası ortaklardan alınan danışmanlık ve hizmet giderleri, yurt içi üniversite veya araştırma kurumları hariç, “desteklenmez”. 1509 uygulama esasları da ulusal ve uluslararası proje ortaklarından alınan bu giderleri aynı istisnayla kapsam dışında tutar. Yurt dışından alınan danışmanlık ve hizmetlerin projenin kabul edilen harcamaları içindeki payı %20 ile sınırlıdır. 1709 ile 1719 çağrılarında bu oran ancak çağrı duyurusunda belirtilmişse “GYK önerisi ve Başkan onayı ile” proje bazında %50’ye kadar artırılabilir."
   },
   {
     "question": "Ön ödeme teminatı ne kadar süre geçerli olmalı?",

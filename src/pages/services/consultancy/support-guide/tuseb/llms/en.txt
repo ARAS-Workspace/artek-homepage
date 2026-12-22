@@ -20,9 +20,9 @@ the applicant. In groups B, C and D, the start and target technology readiness l
 of the four groups, companies can be the executing organization only in C and D. The amounts and call conditions on this
 page are those of the 2026 calls, whose application periods have ended. [1] [2] [3] [4] [7] [17] [22] [23]
 
-- **Group B upper limits:** 2–5 million TL. For 2026, in the B calls, where a private organization cannot be the executing organization. [2] [17] [22]
-- **C and D upper limits:** 20–200 million TL. For 2026, in the C4–C6 and D calls, where a private organization can also be the executing organization. [3] [4] [22]
-- **Project duration:** 2 years. The maximum in 2026, including the extension, in the first-period B calls and in the C4–C6 and D calls. [3] [4] [16] [17] [21]
+- **Group B upper limits:** 2–5 million TL. For 2026, in the B calls, where a private organization cannot be the executing organization. [2] [17] [22] [28]
+- **C and D upper limits:** 20–200 million TL. For 2026, in the C4–C6 and D calls, where a private organization can also be the executing organization. [3] [4] [22] [24]
+- **Project duration:** 2 years. The maximum in 2026, including the extension, in the first-period B calls and in the C4–C6 and D calls. [3] [4] [16] [17] [18] [19] [20] [21]
 - **Machinery and equipment share:** 40%. The share of the cost of the machinery and equipment requested by a private organization in group C that TÜSEB covers. [24]
 
 ---
@@ -98,7 +98,7 @@ the institution share. The PTİ is a bonus that can be paid to project team memb
 of public institutions and organizations, and to those working full-time at foundation higher education institutions.
 The institution share is an allocation added to the budget in return for the use of the facilities of the institution.
 A project whose budget reaches the upper limit is not given an additional budget, and a project whose proposed duration
-reaches the upper limit is not given an extension. [3] [4] [17] [24]
+reaches the upper limit is not given an extension. [3] [4] [16] [17] [18] [19] [20] [21] [24]
 
 | Group             | Start and target                                                        | Upper limit for 2026 | Maximum duration including extension | Basis    |
 | ----------------- | ----------------------------------------------------------------------- | -------------------- | ------------------------------------ | -------- |
@@ -123,7 +123,7 @@ will be included in the first-period calls of 2027. [23] [27]
 > of C projects is at most 5,000,000 TL, excluding the PTİ and the institution share. Both texts state that this amount
 > can be set “each year by the Board of Management”. The 2026 table of upper limits and the calls, however, apply 2–5
 > million TL in the first-period B1–B4 calls and 20–60 million TL in the C4–C6 calls. These amounts include the PTİ and
-> the institution share. [3] [17] [22] [24] [28]
+> the institution share. [3] [16] [17] [18] [19] [20] [21] [22] [24] [28]
 
 ### TRL exceptions
 
@@ -146,11 +146,12 @@ level. [3] [4] [16] [21]
 ## Executing organization and application process
 
 In groups A and B, the executing organization is a university, a public institution or organization, or a research
-institute or center. In the C and D calls, private organizations can also be the executing organization. These calls
-list domestic manufacturers, industrial clusters and companies, local representatives of global companies, small and
-medium-sized enterprises (SMEs), and companies in technology development zones, technoparks and incubation centers. The
-difference can be seen in two provisions of the implementation procedures and principles to which the calls are
-tied. [3] [4] [7] [17] [24] [28]
+institute or center. In the A4-U and A4-UM calls, however, the executing organizations are the Ministry of Health and
+its affiliated organizations, and university hospitals. In the C and D calls, private organizations can also be the
+executing organization. These calls list domestic manufacturers, industrial clusters and companies, local
+representatives of global companies, small and medium-sized enterprises (SMEs), and companies in technology development
+zones, technoparks and incubation centers. The difference can be seen in two provisions of the implementation procedures
+and principles to which the calls are tied. [3] [4] [7] [10] [11] [16] [17] [21] [24] [28]
 
 > **Implementation Procedures and Principles of the TÜSEB R&D Projects Support Program, Article 6/1** [28]
 >
@@ -170,7 +171,7 @@ the executing and managing organizations. The second-period B call also closes t
 organization to “companies (including firms operating within a technopark)”. The “research institutes/centers” of the
 R\&D principles, on the other hand, are not in the paragraph of the Priority R\&D principles. The 2026 C calls list
 research institutes and centers among those that can apply as well. According to the B calls, the researchers on the
-team are also permanent staff, with at least a bachelor's degree, of the organizations that can apply. [3] [17] [24] [27] [28]
+team are also permanent staff, with at least a bachelor's degree, of the organizations that can apply. [3] [16] [17] [21] [24] [27] [28]
 
 ### Applying as a private organization
 
@@ -182,7 +183,7 @@ team are also permanent staff, with at least a bachelor's degree, of the organiz
 
 The provision sets two conditions. The private organization must be “registered in the trade registry” and must be “a
 capital company established in Türkiye”. Foundations, associations, trade unions and their economic enterprises,
-cooperatives, chambers, unions, personal companies and ordinary partnerships cannot apply. In a C project to be carried
+cooperatives, chambers, unions, partnership companies and ordinary partnerships cannot apply. In a C project to be carried
 out in a private organization, the project leader must have worked in the organization for at least 3 months as of the
 date of the proposal. According to the Priority R\&D principles, the project leader must devote at least 40% of their
 time to the project. [3] [24]
@@ -191,12 +192,13 @@ Managers and partners of companies that qualify as SMEs can take part in the pro
 not qualify as SMEs, the top-level managers with signing authority cannot take part in the project. The C and D calls
 also ask the private organization for the trade registry gazette, a copy of the chamber registration record, the
 signature circular and the certificate of authority. In these calls, the Üreten Sağlık criteria form and a short- and
-medium-term business plan are among the mandatory annexes of every full application. [3] [4] [24]
+medium-term business plan are among the mandatory annexes of every full application. [3] [4] [16] [21] [24]
 
 ### Payments to a private organization
 
 In the C and D calls, expenses such as personnel expenses, machinery and equipment, consumables, travel and service
-purchases are covered by the grant. Personnel expenses are not on the expense list of the B calls. [3] [4] [17]
+purchases are covered by the grant. Personnel expenses are not on the support scope list of the B calls. In B, too, the
+upper limit includes the PTİ. [3] [4] [16] [17] [18] [19] [20] [21] [27]
 
 > **Regulation on the Execution of Expenditures for Projects Supported by TÜSEB, Article 14/2** [29]
 >
@@ -208,7 +210,7 @@ The PTİ, which is included in the upper limit, is not paid to project personnel
 These persons “are paid a wage based on the amounts set in the project contract”. The 2026 C and D calls also state that
 PTİ will be paid neither to private organizations nor to project personnel working in a private organization. According
 to the Priority R\&D principles, the employer's cost of the auxiliary personnel that the private organization will employ
-in the project is determined on the basis of comparable payroll information for the 6 months before the application. [3] [4] [24] [29]
+in the project is determined on the basis of comparable payroll information for the 6 months before the application. [3] [4] [16] [21] [24] [29]
 
 > **Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 13/1** [24]
 >
@@ -230,10 +232,11 @@ which it will be used for R\&D. In this case, the support rate “cannot exceed 
    questions form is added to these. The pre-application is limited to 750 words in total, and no signed document is
    required at this stage. [4] [17]
 2. **Full application.** A project whose pre-application is found suitable moves on to the full application. A full
-   application cannot be made without a pre-application. The first page of the D text provides for the pre-application to be evaluated within 15 working days, while its fifth page speaks of two weeks. In the procedural review, the people on
-   the team and the executing institution must have completed their profiles on the Üreten Sağlık ecosystem platform. If
-   the application form for the e-signature is not submitted by April 17, 2026 in B1 and by November 14, 2026 in D, the
-   application is excluded from evaluation. [4] [17]
+   application cannot be made without a pre-application. The first page of the D text provides for the pre-application
+   to be evaluated within 15 working days, while its fifth page speaks of two weeks. In the procedural review, the
+   people on the team and the executing institution must have completed their profiles on the Üreten Sağlık ecosystem
+   platform. If the application form for the e-signature is not submitted by April 17, 2026 in B1 and by November 14,
+   2026 in D, the application is excluded from evaluation. [4] [17]
 3. **Scientific evaluation.** The project is scored on four criteria, and each criterion accounts for 25% of the total
    score. The criteria are the innovative aspect of the project together with its technological or localization value,
    its potential for concrete and widespread impact, the suitability of the method and the work packages to the
@@ -241,7 +244,8 @@ which it will be used for R\&D. In this case, the support rate “cannot exceed 
    industrial partner, have no effect on the total score. [4] [17]
 4. **Budget and contract.** After the support decision, the budget table is reviewed again and is finalized with the
    approval of the TÜSEB Presidency. The contract is then signed. The project duration starts when the grant is
-   deposited in the special account of the project. The D text provides for the grant to be deposited within about 4 months of the support decision. [4] [17]
+   deposited in the special account of the project. The D text provides for the grant to be deposited within about 4
+   months of the support decision. [4] [17]
 
 > **Application status**
 >
@@ -342,14 +346,14 @@ The Priority R&D principles allow the duration to be extended “by at most half
 - [13] TÜSEB · [2026-A1 project contest, poster 2. Students who can apply, and restrictions](https://files.tuseb.gov.tr/proje-destek/images/haberler/yarisma-sosyalmedya-res-2.jpg)
 - [14] TÜSEB · [2026-A1 project contest, poster 3. Team structure and advisors](https://files.tuseb.gov.tr/proje-destek/images/haberler/yarisma-sosyalmedya-res-3.jpg)
 - [15] TÜSEB · [2026-A1 project contest, poster 5. Application through TBYS](https://files.tuseb.gov.tr/proje-destek/images/haberler/yarisma-sosyalmedya-res-5.jpg)
-- [16] TÜSEB · [Call text of the 2026-C6 Group C Project Support Program, pp. 2–4 and 7. Institute areas, special product projects, budget, duration and TRL](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c6.pdf)
+- [16] TÜSEB · [Call text of the 2026-C6 Group C Project Support Program, pp. 2–4, 7, 9–11 and 13. Institute areas, special product projects, budget, duration, TRL, mandatory annexes and conditions for private organizations](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c6.pdf)
 - [17] TÜSEB · [Call text of the 2026-B1 Group B Project Support Program, pp. 3–7 and 9–11. Topics marked with an asterisk, budget, duration, pre-application, evaluation, TRL, and conditions for the team and the project leader](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-b1.pdf)
 - [18] TÜSEB · [Call text of the 2026-B2 Group B Project Support Program, first period, pp. 2, 3 and 6. Topics marked with an asterisk, budget, duration and TRL](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-b2.pdf)
 - [19] TÜSEB · [Call text of the 2026-B3 Group B Project Support Program, pp. 3 and 6. Budget, duration and TRL](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-b3.pdf)
 - [20] TÜSEB · [Call text of the 2026-B4 Group B Project Support Program, pp. 3 and 6. Budget, duration and TRL](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-b4.pdf)
-- [21] TÜSEB · [Call text of the 2026-C5 Group C Project Support Program, pp. 2, 3 and 7. Institute areas, budget, duration and TRL](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c5.pdf)
+- [21] TÜSEB · [Call text of the 2026-C5 Group C Project Support Program, pp. 2, 3, 7 and 9–13. Institute areas, budget, duration, TRL, mandatory annexes and conditions for private organizations](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-c5.pdf)
 - [22] TÜSEB · [Project Support Upper Limits for 2026, p. 1. The A1 contest and the A, B, C and D programs](https://files.tuseb.gov.tr/proje-destek/files/diger/2026-ust-limitler-websitesi-icin-2.pdf)
-- [23] TÜSEB · [TBYS list of active and past calls, as of December 22, 2026. Codes, dates and upper limits of the 2026 calls](https://tbys.tuseb.gov.tr/#/aktifcagrilistesidispanel)
+- [23] TÜSEB · [TBYS list of active and past calls, as of December 22, 2026. Codes, dates and upper limits of the active calls and of the 2026 calls](https://tbys.tuseb.gov.tr/#/aktifcagrilistesidispanel)
 - [24] TÜSEB · [Implementation Procedures and Principles of the Priority R&D Projects Support Program, Board of Management Decision No. 2021/12 of December 24, 2021, Art. 4, 6, 9, 13–14 and 18–20. Budget, executing organization, conditions for private organizations, machinery share, extension, institution share and refund](https://files.tuseb.gov.tr/tuseb/files/mevzuat/2024-11-13-06-54-12.pdf)
 - [25] TÜSEB · [Call text of the 2026-A3-01 A3 Project Support Program for Residents in Medicine and Dentistry, pp. 3, 4, 8 and 9. Budget, duration, applicant and executing organization](https://files.tuseb.gov.tr/tuseb/files/tbys/2026-A3-01.pdf)
 - [26] TÜSEB · [Technology Readiness Level (TRL) tables, file dated January 23, 2026, pp. 1, 3, 6, 8 and 9. Drug or biological product and vaccine, diagnostic device, medical device (TRL 7 and 8) and software development](https://files.tuseb.gov.tr/tuseb/files/tbys/ths-cetvelleri.pdf)

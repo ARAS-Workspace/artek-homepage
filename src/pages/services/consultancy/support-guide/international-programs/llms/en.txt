@@ -17,10 +17,11 @@
 International programs support the R\&D and innovation projects that organizations in Türkiye carry out with partners
 abroad. In such a project, the conditions of the international partnership are examined first, and then the budget limit
 and the support rate of the participant in Türkiye. In Eurostars, for example, the international call determines the
-eligibility of the consortium, and TÜBİTAK's national call determines the budget of the Turkish side. [3] [6] [7] [9]
+eligibility of the consortium, and the national call of the Scientific and Technological Research Council of Türkiye
+(TÜBİTAK) determines the budget of the Turkish side. [3] [6] [7] [9]
 
 - **Closing of Eurostars-3 Call 12:** March 4, 2027. International applications are accepted until 14:00 Brussels time. [17]
-- **Budget upper limit for Turkish partners in Eurostars:** 600,000 euros. In the 2026/2 national call, at most 850,000 euros for a joint application by Turkish organizations. [3]
+- **Budget upper limit for Turkish partners in the 2026/2 Eurostars call:** 600,000 euros. At most 850,000 euros for a joint application by Turkish organizations. [3]
 - **Upper limit of the 1509 support rate:** 60–75%. 60% in large-scale organizations, 75% in SMEs. [2]
 - **Horizon Europe funding rate:** 100%. The highest rate in a research and innovation action, 70% in an innovation action. [1] [5]
 
@@ -77,8 +78,9 @@ of the national pre-application and application dates by e-mail. [9] [18]
 The words “at most” show that 60% and 75% are upper limits, not fixed rates applied to every project. The rate to be
 applied to a project is stated in the project's scope of support. If the size of the organization is used for the rate,
 the size on the date of application is taken as the basis. This wording of the article was introduced by the
-President's Approval of March 5, 2026. Under Provisional Article 8, this change does not apply to applications made
-before July 1, 2026. [2]
+Presidency's Approval of March 5, 2026. Under Provisional Article 8, this change does not apply to applications made
+before July 1, 2026. Under paragraph 3 of the article, where the rules of the international joint support program to
+which TÜBİTAK has committed require a different rate or limit, those rules apply instead of the rate in paragraph 1. [2]
 
 The program page tiers the rates by the number of the company's supported projects. The count includes the projects for
 which the organization has received support from 1509 and whose contracts were signed from January 1, 2020 onward. In
@@ -105,7 +107,7 @@ these projects, it makes no difference whether the organization is the lead orga
 > The texts also differ on the scope of the program. The program page limits 1509 to projects submitted to Eureka
 > instruments such as Eureka Clusters and Eureka Network. Article 1 of the implementation principles, however, words the
 > purpose of the program more broadly and lists Eureka, Eurostars, the programs that open joint project calls under the
-> European Union Framework Programs, and similar international programs. [9] [2]
+> European Union Framework Programs, and similar international programs. [2] [9]
 
 ### Feasibility report and domestic goods
 
@@ -129,10 +131,10 @@ TL. [2] [10]
 
 ### Transfer payment
 
-After the project contract is signed, a transfer payment can be requested against a guarantee. The transfer payment
-cannot exceed 30% of the project budget included in the scope of support in the first period, or of the increased
-remaining project budget in later periods. According to the TEYDEB limit table, as of December 22, 2026, a periodic
-transfer payment cannot exceed 60,000,000 TL, and a transfer payment against a promissory note cannot exceed
+After the project contract is signed, a transfer payment (advance payment) can be requested against a guarantee. The
+transfer payment cannot exceed 30% of the project budget included in the scope of support in the first period, or of the
+increased remaining project budget in later periods. According to the TEYDEB limit table, as of December 22, 2026, a
+periodic transfer payment cannot exceed 60,000,000 TL, and a transfer payment against a promissory note cannot exceed
 1,400,000 TL per project. In projects with partners, these rules are applied separately for each partner. [2] [13]
 
 ---
@@ -185,14 +187,14 @@ Applications are required to meet seven eligibility criteria. The criteria are t
 
 - **Consortium.** The consortium is led by an innovative SME from a Eurostars country. At least two organizations that
   are independent of each other and at least two Eurostars countries are required. At least one of the organizations is
-  from an EU member state or from a country associated with Horizon Europe. [6]
+  from an EU member state or from a country associated with Horizon Europe. [6] [17]
 - **Budget.** The budget of the SMEs in Eurostars countries, excluding subcontracting, is at least 50% of the total
-  project cost. No single participant or country takes on more than 70% of the budget. [6]
+  project cost. No single participant or country takes on more than 70% of the budget. [6] [17]
 - **Duration and purpose.** The project duration is at most 36 months. The project focuses only on civilian
-  applications. [6]
+  applications. [6] [17]
 
 Türkiye is among both the Eurostars countries and the countries associated with Horizon Europe. An organization taking
-part from Türkiye therefore also meets the condition of an EU member state or associated country. [5] [6]
+part from Türkiye therefore also meets the condition of an EU member state or associated country. [5] [6] [17]
 
 ### Application in Türkiye · 2026/2
 
@@ -202,13 +204,13 @@ evaluation apply to the second stage with the “International Acceptance
 Document”. [3]
 
 The Turkish team itself reaches an agreement with at least one foreign partner with which it will carry out the project.
-Universities, public research centers and institutes, training and research hospitals, and research infrastructures
-under Law No. 6550 cannot apply on their own. These institutions apply with at least one capital company, and the
-capital company is the lead organization. [3] [7]
+Higher education institutions, public research centers and institutes, training and research hospitals, and research
+infrastructures under Law No. 6550 cannot apply on their own. These institutions apply with at least one capital
+company, and the capital company is the lead organization. [3] [7]
 
 The announcement of each call sets the upper limit of the project budget. The rules below are those of the 2026/2
 national call, which is linked to Call 11. In this call, the second-stage applications of the projects that have
-received international acceptance are accepted from January 8 to May 10, 2027. [3] [15]
+received international acceptance are accepted from January 8 to May 10, 2027. [3] [6] [15]
 
 | Subject                                   | 2026/2 rule                                                                                                                                                                                                                                     | Source  |
 | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
@@ -337,7 +339,7 @@ Under 1509, the organization chooses the start date as “the first day” of th
 >
 > Our translation: “In projects with international partners, the costs of consultancy and services procured from the international project partners (except domestic universities or research institutions) are not supported.”
 
-In Eurostars and Eureka Network projects, consultancy and service costs procured from international partners “are not supported”. Under the 1509 implementation principles, these costs are also not covered when they are procured from national and international project partners. Services procured from domestic universities or research institutions are outside this rule. The share of consultancy and services procured from abroad in the accepted expenditures of the project is limited to 20%, and in 1709 and 1719 calls this rate can be raised per project to up to 50% “on the proposal of the GYK and with the approval of the President” only if the call announcement provides for it.
+In Eurostars and Eureka Network projects, consultancy and service costs procured from international partners, except domestic universities or research institutions, “are not supported”. Under the 1509 implementation principles, these costs are also not covered when they are procured from national and international project partners, with the same exception. The share of consultancy and services procured from abroad in the accepted expenditures of the project is limited to 20%. In 1709 and 1719 calls, this rate can be raised per project to up to 50% “on the proposal of the GYK and with the approval of the President” only if the call announcement provides for it.
 
 ### How long must the guarantee for an advance payment be valid?
 
@@ -385,7 +387,7 @@ A coordinator candidate who benefits from the training support “cannot benefit
 - [12] TÜBİTAK · [1719 Eureka Network Calls, program page. Partnership requirement, and the call announcement for budget and duration](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
 - [13] TÜBİTAK TEYDEB · [Upper limits of the support programs and calls (Excel), version taken on December 22, 2026. The 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Directive and EUREKA travel-coordination sheets](https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx)
 - [14] European Commission · [Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
-- [15] TÜBİTAK · [Innovation Support Program Implementation Principles Directive, text consolidated with the President's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment](https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf)
+- [15] TÜBİTAK · [Innovation Support Program Implementation Principles Directive, text consolidated with the Presidency's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment](https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf)
 - [16] TÜBİTAK · [Implementation Principles of the Travel and Coordination Support for Forming Project Consortia under the EUREKA Program, September 27, 2024, Art. 5/A–5/C, 6/A, 7/A and 8. Coordination support](https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf)
 - [17] Eureka · [Eurostars-3 Call 12 page, Eureka project platform. December 17, 2026–March 4, 2027, eligibility criteria](https://myeurekaproject.org/competition/31/overview)
 - [18] TÜBİTAK · [Announcement of the Eureka Network Türkiye–Spain 2026 call, October 26, 2026. Scope of 1509, applicants and calendar](https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi)

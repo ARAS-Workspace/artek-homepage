@@ -18,8 +18,8 @@ The Transport, Maritime Affairs and Communications Research Center (UDHAM) is th
 research and development programs of the Ministry of Transport and Infrastructure. Through calls, it supports R\&D projects
 of organizations aimed at domestic design and production in transport and communications technologies. The conditions of
 the support are set by the Regulation on Supporting Research and Development Projects and by the Procedures and Principles
-for Project Application and Evaluation based on it. The topics to be supported, the budget of the call, the ceiling per
-project and the conditions specific to the call are announced in the call texts. [1] [2] [3] [4] [5]
+for Project Application and Evaluation based on it. The topics to be supported, the budget of the call, the upper limit
+per project and the conditions specific to the call are announced in the call texts. [1] [2] [3] [4] [5]
 
 - **Maximum support rate:** 75%. Up to 100% in projects carried out with public institutions and organizations, and with universities. [1]
 - **Maximum support period:** 36 months. Without an additional budget, the Ministry can grant additional time of up to one third of the project's support period. [1]
@@ -43,8 +43,9 @@ and organizations must have been active for at least one year on the date of app
 
 The words “of the number of personnel taking part in the project” show that the number is calculated on the basis of the
 personnel taking part in the project, not of all the employees of the organization. For example, if 9 people take part
-in the project, the number of personnel that the organization has employed for at least one year must be at least 3. In
-joint applications, the partner organizations can meet this condition together. [1]
+in the project, the number of personnel that the organization has employed for at least one year must be at least 3.
+Partners who are natural persons and take part in the project are counted in this number “as employees of the
+organization”. In joint applications, the partner organizations can meet this condition together. [1]
 
 UDHAM's last two project calls whose application period has closed are the Rail System Technologies (UDHAM-RS-2025-01)
 and Barrier-Free Transport for All (UDHAM-EH-2024-01) calls. In addition, both calls made it mandatory to obtain
@@ -72,19 +73,19 @@ The support rate is at most 75%. In projects carried out with public institution
 universities, the rate can be applied up to 100%. The support period is at most 36 months. If necessary, the Ministry can
 grant additional time of up to one third of the project's support period, without an additional budget. [1]
 
-The last two calls announced the total support budget, the ceiling per project and the duration in their own texts. In
-these calls the rate was stated as 75% at most, and co-financing as 25% at least. The application period of both calls
-has closed. [2] [3] [6]
+The last two calls announced the total support budget, the upper limit per project and the duration in their own texts.
+In these calls the rate was stated as 75% at most, and co-financing as 25% at least. The application period of both
+calls has closed. [2] [3] [6]
 
-| Call                                            | Application closing date | Total support budget | Ceiling per project | Maximum duration | Source  |
-| ----------------------------------------------- | ------------------------ | -------------------- | ------------------- | ---------------- | ------- |
-| UDHAM-RS-2025-01 Rail System Technologies       | October 31, 2025         | 500 million TL       | 40 million TL       | 36 months        | [2] [6] |
-| UDHAM-EH-2024-01 Barrier-Free Transport for All | October 31, 2024         | 100 million TL       | 15 million TL       | 24 months        | [3] [6] |
+| Call                                            | Application closing date | Total support budget | Upper limit per project | Maximum duration | Source  |
+| ----------------------------------------------- | ------------------------ | -------------------- | ----------------------- | ---------------- | ------- |
+| UDHAM-RS-2025-01 Rail System Technologies       | October 31, 2025         | 500 million TL       | 40 million TL           | 36 months        | [2] [6] |
+| UDHAM-EH-2024-01 Barrier-Free Transport for All | October 31, 2024         | 100 million TL       | 15 million TL           | 24 months        | [3] [6] |
 
 > **Current calls**
 >
-> On the date of this page, the Ministry's R&D application system states that “applications for R&D projects have not been
-> opened yet”. UDHAM's announcements contain no project call published after RS-2025-01. [8] [9]
+> As of December 22, 2026, the Ministry's R&D application system states that “applications for R&D projects have not been
+> opened yet”. On the same date, UDHAM's announcements contain no project call published after RS-2025-01. [8] [9]
 
 ### How is the support amount calculated?
 
@@ -96,16 +97,16 @@ has closed. [2] [3] [6]
 
 The “expenditure amount on which the support is based” in the definition is the total of the expenses accepted in the
 project recommended for support. The rate is also set by the evaluation. The support amount is the product of these two
-values and cannot exceed the call's ceiling per project. [1] [2] [3]
+values and cannot exceed the call's upper limit per project. [1] [2] [3]
 
 > **Example calculation**
 >
 > Suppose that in the call RS-2025-01 the whole of 60 million TL of expenses is accepted as the basis of the support, and
-> that the rate is set at 75%. The result of 60 million TL × 75% = 45 million TL exceeds the call's ceiling of 40 million TL
-> per project. The support is **40 million TL**, and the remaining 20 million TL is the organization's share. This share is
-> one third of the expenses and meets the co-financing of at least 25% that the call requires. [1] [2]
+> that the rate is set at 75%. The result of 60 million TL × 75% = 45 million TL exceeds the call's upper limit of
+> 40 million TL per project. The support is **40 million TL**, and the remaining 20 million TL is the organization's
+> share. This share is one third of the expenses and meets the co-financing of at least 25% that the call requires. [1] [2]
 
-> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call's ceiling per project, and calculates UDHAM's support amount and the organization's share. It can be used on the live page.
+> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call's upper limit per project, and calculates UDHAM's support amount and the organization's share. It can be used on the live page.
 
 ### Limits by type of expense
 
@@ -119,10 +120,8 @@ and Principles add items such as service purchases, travel and accommodation to 
 >
 > Our translation: “The item “expenses for the purchase of consultancy and training services” in the project budget cannot be more than 10% of the project budget.”
 
-The limit is stated as a percentage “of the project budget”. On the same base, the Procedures and Principles limit the
-expenses for tools, machinery, equipment, software and hardware to 50%, and set a limit of 20% on service purchases
-without stating its base. The call RS-2025-01, however, stated all three limits as a percentage “of the project support
-amount”. [1] [2] [5]
+The limit is stated as a percentage “of the project budget”. Under the Regulation, in a project with a budget of
+60 million TL this item can be at most 6 million TL. [1]
 
 | Type of expense                                    | Procedures and Principles         | Call RS-2025-01                           | Source      |
 | -------------------------------------------------- | --------------------------------- | ----------------------------------------- | ----------- |
@@ -142,11 +141,11 @@ amount”. [1] [2] [5]
 
 ### Personnel wages
 
-The Procedures and Principles set a ceiling on the wages of project personnel as multiples of the gross minimum wage in
-force in the relevant period. According to UDHAM's explanation, wages are written as gross amounts in the application
-budget. [5] [7]
+The Procedures and Principles set an upper limit on the wages of project personnel as multiples of the gross minimum
+wage in force in the relevant period. According to UDHAM's explanation, wages are written as gross amounts in the
+application budget. [5] [7]
 
-| Personnel                                                                                           | Wage ceiling                    | Source |
+| Personnel                                                                                           | Upper limit on wages            | Source |
 | --------------------------------------------------------------------------------------------------- | ------------------------------- | ------ |
 | Holding a doctorate in one of the areas of expertise of the project subject                         | 10 times the gross minimum wage | [5]    |
 | Holding a master's degree in one of the areas of expertise of the project subject                   | 8 times the gross minimum wage  | [5]    |
@@ -186,9 +185,9 @@ with missing documents is rejected without being evaluated. [5]
 Applications with complete documents go to the pre-evaluation. At this stage, it is examined whether the project has been
 supported by another institution, and whether it conforms to the definition of R\&D, to the call announced and to the
 Ministry's strategy and policies. For a project found “Eligible” on all the criteria, three principal experts and one
-substitute expert are appointed. During the evaluation, the Ministry can carry out an on-site inspection at the
-organization, and it rejects the project of an organization whose R\&D facilities and capability are not found
-sufficient. [5]
+substitute expert are appointed. This number can be increased in view of the size and scope of the project. During the
+evaluation, the Ministry can carry out an on-site inspection at the organization, and it rejects the project of an
+organization whose R\&D facilities and capability are not found sufficient. [5]
 
 The experts give each project a score out of 60. Project owners whose average is at least 35 are invited to the Ministry
 for a presentation. The Administration Evaluation gives a score out of 40, also taking into account the expert scores and
@@ -266,7 +265,7 @@ The application is made to the Ministry's Incoming Documents Unit “by 16:00”
 >
 > Our translation: “In projects carried out with public institutions/organizations and universities, this rate can be applied up to 100%.”
 
-The general maximum rate is 75%. In projects carried out with public institutions and organizations, and with universities, the rate “can be applied up to 100%”. This provision was added in 2023 and sets an upper limit, without making a rate of 100% mandatory. The last two calls, however, stated the rate as 75% at most, without distinguishing between applicants.
+The general maximum rate is 75%. In projects carried out with public institutions and organizations, and with universities, the rate “can be applied up to 100%”. This provision was added in 2023 and sets an upper limit, without making a rate of 100% mandatory. The calls RS-2025-01 and EH-2024-01, however, stated the rate as 75% at most, without distinguishing between applicants.
 
 ### Is an advance paid?
 
@@ -296,7 +295,7 @@ For a project supported by the Ministry, “support cannot be received from anot
 >
 > Our translation: “The support for projects in which an adverse situation is found due to the faults or negligence of the project owner and which are understood to be impossible to carry out, and for projects in which it is established that the obligation to comply with the ethical rules set out in Article 31 has been breached, is cancelled with the approval of the Ministry. The project owner whose support is cancelled is not given any other support or incentive by our Ministry for five years. The project owner is asked to return the support given earlier within a period of one month.”
 
-The support is cancelled if it is understood that a project cannot be carried out because of the “faults or negligence” of the project owner, or if the ethical rules are breached. In this case, the project owner is asked to return the support already given “within a period of one month”, and is not given any other support or incentive by the Ministry for five years. If the Ministry establishes that the project will not achieve its purpose and stops the support, repayment of the payments made up to that date is not requested.
+The support is cancelled if it is understood that a project cannot be carried out because of the “faults or negligence” of the project owner, or if the ethical rules are breached. In this case, the project owner is asked to return the support already given “within a period of one month”. The project owner is not given any other support or incentive by the Ministry for five years. If the Ministry establishes that the project will not achieve its purpose and stops the support, repayment of the payments made up to that date is not requested.
 
 ---
 
@@ -311,8 +310,8 @@ The support is cancelled if it is understood that a project cannot be carried ou
 ## Official sources
 
 - [1] Legislation Information System · [Regulation on Supporting Research and Development Projects, Official Gazette of February 27, 2015, with the amendment of November 22, 2023, Art. 1, 3, 6, 10–15, 17, 19, 23–24, 28 and 30. Application conditions, rate, duration, monitoring, payments and cancellation](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=20560&MevzuatTertip=5&MevzuatTur=7)
-- [2] UDHAM · [UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration and rate](https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf)
-- [3] UDHAM · [UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and ceiling](https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf)
+- [2] UDHAM · [UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration, rate and upper limit](https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf)
+- [3] UDHAM · [UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and upper limit](https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf)
 - [4] UDHAM · [Corporate, Duties, page read on December 22, 2026. Preparation and implementation of research and development programs](https://udham.uab.gov.tr/kurumsal/gorevler/)
 - [5] UDHAM · [Procedures and Principles for Project Application and Evaluation, text published with the call RS-2025-01, Art. 3, 5–10, 12–13, 15–16 and 19. Sector, application, scoring, expenses, cancellation and intellectual property rights](https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf)
 - [6] UDHAM · [R&D Support, Closed Calls, page read on December 22, 2026. Application dates and method of application of EH-2024-01 and RS-2025-01](https://udham.uab.gov.tr/ar-ge-destekleri/kapali-cagrilar/)

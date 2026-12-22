@@ -7,7 +7,7 @@
   {
     "question": "Kamu kurumu veya üniversiteyle yürütülen projede oran değişir mi?",
     "provision": "udham-public-rate",
-    "answer": "Genel üst oran %75’tir. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde oran “%100’e kadar uygulanabilir”. Bu hüküm 2023’te eklenmiştir ve bir üst sınır koyar, %100 oranını zorunlu kılmaz. Son iki çağrı ise oranı başvuru sahibini ayırmadan en fazla %75 olarak yazmıştır."
+    "answer": "Genel üst oran %75’tir. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde oran “%100’e kadar uygulanabilir”. Bu hüküm 2023’te eklenmiştir ve bir üst sınır koyar, %100 oranını zorunlu kılmaz. RS-2025-01 ve EH-2024-01 çağrıları ise oranı başvuru sahibini ayırmadan en fazla %75 olarak yazmıştır."
   },
   {
     "question": "Avans ödenir mi?",
@@ -22,6 +22,6 @@
   {
     "question": "Destek geri istenebilir mi?",
     "provision": "udham-cancellation",
-    "answer": "Destek, proje sahibinin “kusur veya ihmalleri” nedeniyle yürütülemeyeceği anlaşılan projede veya etik kurallara aykırı davranıldığında iptal edilir. Bu durumda verilmiş destekler “bir aylık süre zarfında” geri istenir ve proje sahibine beş yıl boyunca Bakanlıkça başka destek ve teşvik verilmez. Bakanlık projenin amacına ulaşmayacağını tespit edip desteği keserse o tarihe kadar yapılan ödemelerin iadesi istenmez."
+    "answer": "Destek, proje sahibinin “kusur veya ihmalleri” nedeniyle yürütülemeyeceği anlaşılan projede veya etik kurallara aykırı davranıldığında iptal edilir. Bu durumda proje sahibinden verilmiş destekleri “bir aylık süre zarfında” iade etmesi istenir. Proje sahibine beş yıl boyunca Bakanlıkça başka destek ve teşvik verilmez. Bakanlık projenin amacına ulaşmayacağını tespit edip desteği keserse o tarihe kadar yapılan ödemelerin iadesi istenmez."
   }
 ]

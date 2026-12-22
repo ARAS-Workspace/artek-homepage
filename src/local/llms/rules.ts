@@ -421,7 +421,7 @@ const TubitakShareCalculator: RuleFn = (_props, _node, context) =>
 const UdhamSupportCalculator: RuleFn = (_props, _node, context) =>
   inLanguage({
     tr: '> [UdhamSupportCalculator] Desteklemeye esas harcama tutarını, destek oranını ve çağrının proje başına üst sınırını alıp UDHAM’ın destek tutarını ve kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.',
-    en: '> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call\'s ceiling per project, and calculates UDHAM\'s support amount and the organization\'s share. It can be used on the live page.',
+    en: '> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call\'s upper limit per project, and calculates UDHAM\'s support amount and the organization\'s share. It can be used on the live page.',
   }, context);
 
 const MarketplaceAdCalculator: RuleFn = (_props, _node, context) =>
