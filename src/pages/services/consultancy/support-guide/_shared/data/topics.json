@@ -94,6 +94,7 @@
     "development-agencies": {
       "group": "export",
       "goals": ["invest"],
+      "asOf": "2026-12-22",
       "name": { "tr": "Kalkınma Ajansları", "en": "Development Agencies" },
       "covers": { "tr": "İle göre bölge kodu, mali destek, teknik destek ve eş finansman", "en": "Region code by province, financial support, technical support and co-financing" }
     },

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Çağrıya başvurular ne zaman alınır?",
+    "provision": "agency-call-period",
+    "answer": "Başvurular çağrının ilanından “on iş günü sonra” alınmaya başlar. İlan tarihi ile son başvuru tarihi arasındaki süre en az 45, en fazla 90 gündür, aşamalı çağrılarda ise ön başvuru süresi ilandan başlayarak 30 ile 45 gündür. Örneğin 1 Mart’ta ilan edilen bir çağrının son başvuru tarihi 15 Nisan ile 30 Mayıs arasındadır. Kesin tarih ve saat çağrı ilanında yazılıdır."
+  },
+  {
+    "question": "Bir şirket aynı ajanstan kaç projeye destek alabilir?",
+    "provision": "agency-application-limits",
+    "answer": "Bir başvuru sahibi aynı takvim yılında bir ajansa tek başına “en fazla altı projesi” için başvurabilir. (b) bendindeki şirketler “diğer başvuru sahipleri” arasındadır ve yalnız bir projelerine mali destek sağlanabilir. Destek alan (b) bendindeki şirket proje süresince ve projenin tamamlandığı tarihi izleyen bir yıl içinde aynı ajansa başvuramaz. Bu sınırları aşan sözleşmeler feshedilir ve destek, faiz gibi yan alacaklarıyla, yani “ferileriyle birlikte” geri alınır."
+  },
+  {
+    "question": "Şirketten teminat istenir mi?",
+    "provision": "agency-guarantee",
+    "answer": "Kâr amacı güden diğer gerçek ve tüzel kişilerden her proje için teminat alınır, ancak finansman desteği ve faizsiz kredi desteğinde bu zorunluluk uygulanmaz. Teminat, sözleşmedeki destek tutarının “yüzde onundan az” olamaz ve 1.000.000 TL’lik destekte en az 100.000 TL’dir. Tedavüldeki Türk parası, banka veya katılım bankası teminat mektubu, ajansın protokol imzaladığı hâllerde Kredi Garanti Fonu teminatı ve genel sekreterin teklifiyle yönetim kurulunun onayladığı diğer teminatlar kabul edilir. Teminat, ön ödemenin ve aynı oranda eş finansmanın usulüne uygun harcandığı kabul edilince serbest bırakılır."
+  },
+  {
+    "question": "Destek nasıl ödenir?",
+    "provision": "agency-advance-payment",
+    "answer": "Teminat şartı yerine getirildiyse sözleşmenin imzalanmasının ardından destek tutarının “yüzde kırkı” ön ödeme olarak aktarılır. Genel sekreter bu oranı yararlanıcının ve projenin risk ve ihtiyaç durumuna göre %20 ile %60 arasında yeniden belirleyebilir. Sonraki ödemeler hakediş esasına göre, ara raporlar ve harcama belgeleri onaylandıktan sonra yapılır. Ajans nihai raporu en geç 30 gün içinde değerlendirerek nihai ödemeyi onaylar."
+  },
+  {
+    "question": "Proje hazırlığı için alınan danışmanlık bütçeye yazılabilir mi?",
+    "provision": "agency-external-help",
+    "answer": "Başvuru sahibi projesini hazırlarken dışarıdan danışmanlık alabilir, ancak bu harcamalar kural olarak “proje uygun maliyetlerinden sayılamaz”. İstisna yalnız başvuru rehberinde açıkça belirtilen çağrılarda geçerlidir ve faturalı danışmanlık ve kırtasiye giderlerini kapsar. Bu giderler bütçede “talep edilen destek miktarının % 2’sini” geçemez. Örneğin 1.000.000 TL destek talep edilen bir projede sınır 20.000 TL’dir."
+  }
+]

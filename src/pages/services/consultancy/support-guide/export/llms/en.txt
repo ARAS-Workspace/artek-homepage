@@ -300,7 +300,7 @@ The Decision counts receiving support for the same expenditure item under other 
 
 - [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 - [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
-- Development Agencies: Region code by province, financial support, technical support and co-financing
+- [Development Agencies](/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
 
 ---
 

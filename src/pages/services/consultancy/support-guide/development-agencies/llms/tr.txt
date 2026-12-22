@@ -1,0 +1,288 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/development-agencies · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/development-agencies/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Kalkınma Ajansları. 2026-12-22 tarihi itibarıyladır.
+
+# Kalkınma Ajansları
+
+Kalkınma ajansları kamu kurumlarına, sivil toplum kuruluşlarına ve şirketler dâhil diğer gerçek ve tüzel kişilere mali
+ve teknik destek sağlar. Türkiye’de İstatistiki Bölge Birimleri Sınıflandırması (İBBS) kapsamında 26 Düzey 2
+bölgesinde 26 kalkınma ajansı faaliyet gösterir. Kalkınma ajansı desteklerinde başlangıç noktası projenin uygulanacağı
+ildir. İlin bağlı olduğu bölge belirlendikten sonra o bölge için yayımlanmış programlar incelenir. [1] [2] [3] [4] [5] [6]
+
+- **Kalkınma ajansı:** 26. Her biri bir Düzey 2 bölgesinde faaliyet gösterir. [3] [5] [8]
+- **Doğrudan finansmanda üst sınır:** %75. Küçük ölçekli altyapı projeleri dışında, rehberde belirtilen öncelik alanlarında %90’a kadar çıkarılabilir. [1]
+- **Kâr amacı güden diğer kişilerde üst sınır:** %50. 7/A maddesinin (b) bendindeki yararlanıcılarda oran artırılamaz. [1]
+- **Proje süresinin üst sınırı:** 2 yıl. Sözleşme süresi en fazla 1 ay, mücbir sebep gibi hâllerde en fazla 6 ay uzatılabilir. [1]
+
+---
+
+## Bölgeden programa ulaşma
+
+1. **İl ve bölge kodu.** Aşağıdaki tablodan projenin uygulanacağı il bulunur. Tablo her ilin Düzey 2 kodunu ve o
+   bölgede faaliyet gösteren ajansı verir. Örneğin Bursa, Eskişehir ve Bilecik TR41 bölgesindedir ve bu bölgenin ajansı
+   Bursa Eskişehir Bilecik Kalkınma Ajansı’dır. [6] [7] [8]
+2. **İlan ve takvim.** Kalkınma Ajansları internet sitesindeki Güncel Destekler listesi her programın ajansını, adını ve
+   teklif teslimi için başlangıç ve bitiş tarihlerini gösterir. Liste ajansa ve tarih aralığına göre süzülebilir.
+   Listede süresi geçmiş kayıtlar da yer alır. Her proje teklif çağrısı ayrıca en az bir mahalli gazetede, ajansın ve
+   Sanayi ve Teknoloji Bakanlığı’nın internet sitesinde ilan edilir. [1] [4]
+3. **Başvuru rehberi.** Yararlanıcı statüsü, programın öncelikleri, uygun giderler, eş finansman, proje süresi ve
+   istenen belgeler ilgili rehberden kontrol edilir. Rehber ajansın internet sitesinde yayımlanır ve destek limitlerini
+   de belirler. Başvuru sahipleri rehberdeki bütün hususları kabul etmiş sayılır. Örneğin Serhat Kalkınma Ajansı’nın
+   (SERKA) 2026 teknik destek rehberi, başvuru sahibinin TRA2 bölgesinde kayıtlı olmasını veya merkezinin ya da yasal
+   şubesinin bu bölgede bulunmasını arar. [1] [2]
+
+### Çağrı ve başvuru
+
+Doğrudan finansman desteği esas olarak proje teklif çağrısıyla verilir. Ajans çağrı yapmadan fizibilite desteği ve
+güdümlü proje desteği de sağlayabilir. Başvurular, çağrıda belirtilen son kabul tarih ve saatine kadar Kalkınma
+Ajansları Yönetim Sistemi (KAYS) üzerinden elektronik ortamda yapılır. Her başvuru, sistemde üretilen taahhütnamenin
+imzalanmasıyla tamamlanır. Taahhütname son başvuru tarihinden itibaren en geç 5 iş günü içinde e-imzayla imzalanır veya
+ajansa teslim edilir. Zamanında yapılmayan başvurular için “mazeret kabul edilmez”. [1] [2]
+
+Her başvuruyu birbirinden habersiz iki bağımsız değerlendirici 100 puan üzerinden puanlar. Başarı puanını ajans
+belirler ve bu puan 65’ten az olamaz. Başarılı olduğu hâlde bütçe yetmediği için desteklenemeyen projeler yedek listeye
+alınır. Desteklenecek projeler ilan edildikten sonra başvuru sahibi ek bilgi ve belgeleri 15 iş günü içinde yükler.
+Sözleşme elektronik ortamda bildirilir ve tebliğden sonra en geç 10 iş günü içinde e-imzayla imzalanır. E-imza
+kullanılamıyorsa ajansa başvurulur. Bu sürede ajansa başvurmayan başvuru sahibi “destekten feragat etmiş sayılır”. [1]
+
+---
+
+## Mali destek ve teknik destek
+
+| İhtiyaç                                                               | Destek türü           | Kapsam ve sınır                                                                                                                                                                              | Kaynak  |
+| --------------------------------------------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Projenin uygun maliyetlerinin bir bölümünü karşılamak                 | Doğrudan finansman    | Yönetmeliğin 25. maddesinde genel üst sınır %75’tir. 7/A maddesinin (b) bendindeki kâr amacı güden diğer gerçek ve tüzel kişilerde oran en çok %50’dir ve artırılamaz.                       | [1]     |
+| Bir kredinin finansman giderlerini karşılamak                         | Finansman desteği     | Rehberde belirtilen nitelikteki projeler için aracı kuruluşlardan alınan kredilerin finansman giderlerini ajans karşılar.                                                                    | [1]     |
+| Faizsiz kredi kullanmak                                               | Faizsiz kredi desteği | Kredi aracı kurumlar vasıtasıyla sağlanır. Sözleşme tarihinden itibaren en az 6 ay geri ödemesiz dönem tanınır. Geri ödeme sözleşme tarihinden itibaren en fazla 3 yıl içinde tamamlanır.    | [1]     |
+| Çalışanların veya kurumun belirli bir konuda kapasitesini geliştirmek | Teknik destek         | Eğitim, danışmanlık, program ve proje hazırlanmasına katkı gibi hizmetler ajansın personeliyle veya hizmet alımıyla sağlanır. SERKA’nın 2026 rehberinde yararlanıcıdan nakdi katkı istenmez. | [1] [2] |
+
+Doğrudan finansmanda geçerli üst sınır yararlanıcının statüsüne bağlıdır. Yönetmelik başvuru sahiplerini iki gruba
+ayırır. Kamu kurumları, kamu kurumu niteliğindeki meslek kuruluşları, kooperatifler, sivil toplum kuruluşları, organize
+sanayi bölgeleri ve teknoloji geliştirme bölgesi yönetici şirketleri gibi kuruluşlar 7/A maddesinin (a) bendindedir.
+Diğer şirketler “Kâr amacı güden diğer gerçek ve tüzel kişiler” olarak (b) bendine girer. Fizibilite desteğinden yalnız
+(a) bendindekiler yararlanabilir. Güdümlü projelerde de kâr amacı güden bir kuruluş, ancak (a) bendinde sayılan bir
+şirketse veya hâkim ortağı kamu kurum ve kuruluşları olan bir şirketse yararlanıcı olabilir. [1]
+
+### Doğrudan finansmanda oran
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 25/1** [1]
+>
+> “Doğrudan finansman desteği miktarı, başvuru rehberinde belirtilecek üst limitleri geçmemek kaydıyla ve eş finansman ilkesi çerçevesinde, proje uygun maliyetlerinin en fazla yüzde yetmiş beşidir.”
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 25/1** [1]
+>
+> “… bu Yönetmeliğin 7/A maddesinin birinci fıkrasının (b) bendinde sayılan yararlanıcılar için en fazla yüzde ellidir ve artırılamaz.”
+
+Fıkranın ilk cümlesi genel kuralı verir. Destek, rehberdeki üst limitleri geçmemek kaydıyla proje uygun maliyetlerinin
+“en fazla yüzde yetmiş beşi” olabilir. İkinci cümle “Ancak bu oran” sözleriyle başlar. 7/A maddesinin (b) bendindeki kâr
+amacı güden diğer gerçek ve tüzel kişilerde oran en fazla %50’dir. Cümlenin sonundaki “artırılamaz” sözü, bu sınırın
+rehberle de yükseltilemeyeceğini gösterir. Fıkranın üçüncü cümlesine göre %75 oranı, küçük ölçekli altyapı projeleri
+dışında, rehberde açıkça belirtilen öncelik alanları için “yüzde doksanına kadar” çıkarılabilir. Projeler için azami
+tutarlar ve eş finansman oranları rehberde belirtilir. Çağrı rehberi bu sınırların altında bir oran veya tutar
+belirleyebilir. [1]
+
+Ajans, başka bir kamu kurum veya kuruluşundan finansal destek alan projelere ve proje kapsamındaki faaliyetlere eş
+zamanlı olarak mali destek sağlayamaz. [1]
+
+### Teknik destek
+
+Teknik destek, eğitim verme, program ve proje hazırlanmasına katkı sağlama, geçici uzman personel görevlendirme,
+danışmanlık sağlama, lobi faaliyetleri ve uluslararası ilişkiler kurma gibi kurumsal nitelikli ve kapasite geliştirici
+hizmetlerdir. Ajans bu hizmetleri kendi personeliyle veya hizmet alımı yoluyla sağlar. Teknik destek, ajansın kendi
+proje teklif çağrılarıyla ilişkilendirilemez. Kimlerin başvurabileceğini, desteğin kapsamını, başvuru koşullarını ve
+değerlendirme kriterlerini ajans belirler ve internet sitesinde duyurur. Yönetmelik teknik destek için bir katkı oranı
+belirlemez. [1]
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 33/2** [1]
+>
+> “Teknik destek başvuruları sürekli olarak alınır. Ancak başvurular ikişer aylık dönemler halinde değerlendirilir.”
+
+“Sürekli olarak” ifadesi başvurunun tek bir son tarihe bağlı olmadığını gösterir. Değerlendirme ise “ikişer aylık
+dönemler halinde” yapılır ve bir dönemde gelen başvurular birlikte ele alınır. Başvurular her dönemin bitimini izleyen
+15 iş günü içinde değerlendirilir ve sözleşme ilandan itibaren 10 iş günü içinde imzalanır. Destek, ajans kendisi
+sağlıyorsa destek sözleşmesinden, hizmet alımıyla sağlanıyorsa yükleniciyle yapılan sözleşmeden itibaren 6 ay içinde
+uygulanır. Genel sekreter bu süreyi en fazla 1 ay uzatabilir. Ajans aynı proje veya faaliyet için “mali destek veya
+teknik destekten sadece birini” sağlayabilir. Güdümlü projelerde bu kural uygulanmaz. [1]
+
+SERKA’nın 2026 Yılı Teknik Destek Programı rehberine göre yararlanıcıya “herhangi bir doğrudan mali destek verilmez”
+ve yararlanıcıdan nakdi katkı istenmez. Çalışma materyalleri ile eğitim ve çalıştay gibi çalışmaların organizasyon
+giderlerini yararlanıcı veya ortağı karşılar ve bu ayni katkıları talep formunda belirtir. Hizmet alımıyla sağlanan bir
+desteğin ajansa toplam maliyeti danışmanlıkta 440.000 TL’yi, eğitim ve diğer faaliyetlerde 220.000 TL’yi geçemez. Bu
+tutarlara KDV dâhildir. [2]
+
+Programın 2026 bütçesi 7.000.000 TL’dir. Kâr amacı güden başvuru sahiplerinden yalnız tüzel kişiler kabul edilir. Bir
+başvuru sahibi bir dönemde en fazla 2 başvuru yapabilir ve bunlardan en fazla 1’i için destek alabilir. Bir takvim
+yılında ise en fazla 4 başvuru yapabilir ve en fazla 2’si için destek alabilir. Ocak–Şubat dönemi için elektronik
+başvurunun son günü 27 Şubat 2026’ydı. Yıllık bütçenin tamamı önceki dönemlerde kullanıldığı için 5. ve 6. dönemler
+uygulanmamış ve program 2 Eylül 2026’da kapatılmıştır. [2] [9]
+
+---
+
+## Eş finansman örneği
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 4/1-h** [1]
+>
+> “… Eş finansman: Ajans tarafından desteklenen proje veya faaliyetlerde harcanmak üzere, yararlanıcı tarafından sağlanması taahhüt edilen nakdi katkıyı …”
+
+“Nakdi katkı” ifadesi yararlanıcının payının para olarak sağlanacağını gösterir. Ön ödemeden sonraki ödemelerde ajans,
+usulüne uygun yapılmış harcamalara “eş finansmanı oranında” katılır. Ajansın ödeme yapabilmesi için ön ödemenin ve aynı
+oranda yararlanıcı payının usulüne uygun harcandığını gösteren belgelerin ajansa teslim edilip kabul edilmesi gerekir. [1]
+
+> **Örnek hesap**
+>
+> Yönetmeliğin 7/A maddesinin (b) bendine giren bir işletmenin uygun proje maliyetinin 2.000.000 TL olduğu varsayılsın.
+> %50 sınırıyla doğrudan finansman en çok **1.000.000 TL** olur ve kalan 1.000.000 TL işletmenin nakdi katkısıdır. Rehber
+> proje başına azami destek tutarını 800.000 TL olarak belirlerse işletmenin payı 1.200.000 TL’ye çıkar. 1.000.000 TL’lik
+> destekte teminat en az 100.000 TL, genel kurala göre ön ödeme 400.000 TL olur. [1]
+
+Proje uygulamasıyla doğrudan ilgili olmayan banka transfer ücretleri, noter masrafları ve vergiler gibi giderler uygun
+maliyet sayılmaz ve proje bütçesinden karşılanamaz. Sözleşmeye, teminatlara ve ödemelere ilişkin vergi, resim ve
+harçları da yararlanıcı karşılar. Mali destek “hiçbir koşulda” sözleşmedeki tutarı geçemez. Gerçekleşen bütçe sözleşme
+bütçesini aşarsa aşan tutarı yararlanıcı karşılar. [1]
+
+---
+
+## Proje süresi ve yükümlülükler
+
+Ajans, uygulama süresi en fazla 2 yıl olan projelere mali destek sağlar. Sözleşme süresi, uygulamadaki aksaklıkları
+gidermek için yararlanıcının başvurusu üzerine genel sekreter kararıyla bir defaya mahsus en fazla 1 ay uzatılabilir.
+Yargı süreci, beklenmeyen hâl veya mücbir sebep projenin yürütülmesini büyük ölçüde zorlaştırır ya da geçici olarak
+imkânsız kılarsa süre, yönetim kurulu kararıyla bir defaya mahsus en fazla 6 ay uzatılabilir. Yararlanıcı projedeki
+ilerlemeyi ara raporlarla bildirir ve nihai raporu uygulama süresinin bitiminden itibaren en geç 30 gün içinde sunar.
+Mali destek, proje döneminde sözleşme değişikliğiyle ve yönetim kurulu onayıyla en fazla %15 artırılabilir. Bu durumda
+yararlanıcının eş finansmanı da en az aynı oranda artırılır. Mücbir sebep veya uygulamayı zorlaştıran beklenmeyen
+hâllerde artış Bakanlık onayıyla %50’ye kadar çıkabilir ve bu durumda eş finansman artırılmaz. [1]
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 43/1** [1]
+>
+> “Yararlanıcının, sözleşme kapsamında sağlanmış tesis, makine, ekipman, teçhizat ve diğer malzemelerin, genel sekreterin gerekçeli ve yazılı izni olmaksızın proje süresince ve projenin sona ermesinden itibaren üç yıl süreyle üzerinde üçüncü kişi lehine ayni ya da şahsi hak tesis edemeyeceği ve projede belirtilen iş yeri dışında kullanamayacağı, aksi halde destek miktarının iki katı tutarında ajansa tazminat ödeyeceği hususu sözleşmede yer alır.”
+
+Destekle alınan alet, teçhizat, yazılım ve sistemlerin mülkiyeti ve fikri mülkiyet hakları yararlanıcıya aittir.
+Fıkranın ikinci cümlesi ise sözleşmeyle sağlanan tesis, makine, ekipman ve diğer malzemelerin kullanımını sınırlar. Sınır
+proje süresince ve “projenin sona ermesinden itibaren üç yıl” boyunca geçerlidir. Bu sürede yararlanıcı, genel
+sekreterin gerekçeli ve yazılı izni olmadan bunlar üzerinde üçüncü kişi lehine hak kuramaz ve bunları projede belirtilen
+iş yeri dışında kullanamaz. Aksi hâlde ajansa ödenecek tazminat “destek miktarının iki katı” tutarındadır.
+Örneğin 1.000.000 TL destek alınan bir projede bu tutar 2.000.000 TL olur. Finansman desteğinde bu sınırlamalar
+yararlanıcının kredi borcu sona erdiğinde kalkar. [1]
+
+Yararlanıcı proje belgelerini uygulama sona erdikten sonra en az 5 yıl saklar. Ajans, nihai ödemesi bir önceki yıl
+yapılan projelerin her yıl en az %10’unu denetler. Yükümlülüklerine uymadığı için sözleşmesi feshedilen yararlanıcı ve
+yanlış bilgi veren başvuru sahibi, destek almak için 5 yıl süreyle ajanslara başvuramaz. Desteği amacı dışında
+kullananlar da 5 yıl süreyle hiçbir ajanstan destek alamaz. [1]
+
+---
+
+## İllere göre bölge kodları
+
+İstatistiki Bölge Birimleri Sınıflandırması 28 Ağustos 2002 tarihli ve 2002/4720 sayılı Bakanlar Kurulu Kararı ile
+tanımlanmıştır. Sınıflandırmada her il bir Düzey 3 birimidir. Komşu iller gruplandırılarak 26 Düzey 2 bölgesi, Düzey 2
+bölgeleri gruplandırılarak 12 Düzey 1 bölgesi oluşturulmuştur. Bir Düzey 2 bölgesi bir veya birden çok ili kapsar.
+Düzey 2 bölgeleri bölgesel politikalarda temel kalkınma planlaması birimidir. Tabloda 26 kod ile 81 il eşleştirilmiş ve
+her bölgede faaliyet gösteren ajans eklenmiştir. [6] [7] [8]
+
+| Düzey 1                 | Düzey 2 | İller                                           | Kalkınma ajansı                         | Kaynak      |
+| ----------------------- | ------- | ----------------------------------------------- | --------------------------------------- | ----------- |
+| TR1 · İstanbul          | TR10    | İstanbul                                        | İstanbul Kalkınma Ajansı                | [6] [7] [8] |
+| TR2 · Batı Marmara      | TR21    | Tekirdağ, Edirne, Kırklareli                    | Trakya Kalkınma Ajansı                  | [6] [7] [8] |
+| TR2 · Batı Marmara      | TR22    | Balıkesir, Çanakkale                            | Güney Marmara Kalkınma Ajansı           | [6] [7] [8] |
+| TR3 · Ege               | TR31    | İzmir                                           | İzmir Kalkınma Ajansı                   | [6] [7] [8] |
+| TR3 · Ege               | TR32    | Aydın, Denizli, Muğla                           | Güney Ege Kalkınma Ajansı               | [6] [7] [8] |
+| TR3 · Ege               | TR33    | Manisa, Afyonkarahisar, Kütahya, Uşak           | Zafer Kalkınma Ajansı                   | [6] [7] [8] |
+| TR4 · Doğu Marmara      | TR41    | Bursa, Eskişehir, Bilecik                       | Bursa Eskişehir Bilecik Kalkınma Ajansı | [6] [7] [8] |
+| TR4 · Doğu Marmara      | TR42    | Kocaeli, Sakarya, Düzce, Bolu, Yalova           | Doğu Marmara Kalkınma Ajansı            | [6] [7] [8] |
+| TR5 · Batı Anadolu      | TR51    | Ankara                                          | Ankara Kalkınma Ajansı                  | [6] [7] [8] |
+| TR5 · Batı Anadolu      | TR52    | Konya, Karaman                                  | Mevlana Kalkınma Ajansı                 | [6] [7] [8] |
+| TR6 · Akdeniz           | TR61    | Antalya, Isparta, Burdur                        | Batı Akdeniz Kalkınma Ajansı            | [6] [7] [8] |
+| TR6 · Akdeniz           | TR62    | Adana, Mersin                                   | Çukurova Kalkınma Ajansı                | [6] [7] [8] |
+| TR6 · Akdeniz           | TR63    | Hatay, Kahramanmaraş, Osmaniye                  | Doğu Akdeniz Kalkınma Ajansı            | [6] [7] [8] |
+| TR7 · Orta Anadolu      | TR71    | Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir   | Ahiler Kalkınma Ajansı                  | [6] [7] [8] |
+| TR7 · Orta Anadolu      | TR72    | Kayseri, Sivas, Yozgat                          | Orta Anadolu Kalkınma Ajansı            | [6] [7] [8] |
+| TR8 · Batı Karadeniz    | TR81    | Zonguldak, Karabük, Bartın                      | Batı Karadeniz Kalkınma Ajansı          | [6] [7] [8] |
+| TR8 · Batı Karadeniz    | TR82    | Kastamonu, Çankırı, Sinop                       | Kuzey Anadolu Kalkınma Ajansı           | [6] [7] [8] |
+| TR8 · Batı Karadeniz    | TR83    | Samsun, Tokat, Çorum, Amasya                    | Orta Karadeniz Kalkınma Ajansı          | [6] [7] [8] |
+| TR9 · Doğu Karadeniz    | TR90    | Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane | Doğu Karadeniz Kalkınma Ajansı          | [6] [7] [8] |
+| TRA · Kuzeydoğu Anadolu | TRA1    | Erzurum, Erzincan, Bayburt                      | Kuzeydoğu Anadolu Kalkınma Ajansı       | [6] [7] [8] |
+| TRA · Kuzeydoğu Anadolu | TRA2    | Ağrı, Kars, Iğdır, Ardahan                      | Serhat Kalkınma Ajansı                  | [6] [7] [8] |
+| TRB · Ortadoğu Anadolu  | TRB1    | Malatya, Elazığ, Bingöl, Tunceli                | Fırat Kalkınma Ajansı                   | [6] [7] [8] |
+| TRB · Ortadoğu Anadolu  | TRB2    | Van, Muş, Bitlis, Hakkâri                       | Doğu Anadolu Kalkınma Ajansı            | [6] [7] [8] |
+| TRC · Güneydoğu Anadolu | TRC1    | Gaziantep, Adıyaman, Kilis                      | İpekyolu Kalkınma Ajansı                | [6] [7] [8] |
+| TRC · Güneydoğu Anadolu | TRC2    | Şanlıurfa, Diyarbakır                           | Karacadağ Kalkınma Ajansı               | [6] [7] [8] |
+| TRC · Güneydoğu Anadolu | TRC3    | Mardin, Batman, Şırnak, Siirt                   | Dicle Kalkınma Ajansı                   | [6] [7] [8] |
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### Çağrıya başvurular ne zaman alınır?
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 14/2** [1]
+>
+> “Başvuruların kabulü, ilgili proje teklif çağrısının ilanından on iş günü sonra başlar. Proje teklif çağrısının ilan tarihi ile proje başvurularının son kabul tarihi arasındaki süre kırk beş günden az ve doksan günden fazla olamaz.”
+
+Başvurular çağrının ilanından “on iş günü sonra” alınmaya başlar. İlan tarihi ile son başvuru tarihi arasındaki süre en az 45, en fazla 90 gündür, aşamalı çağrılarda ise ön başvuru süresi ilandan başlayarak 30 ile 45 gündür. Örneğin 1 Mart’ta ilan edilen bir çağrının son başvuru tarihi 15 Nisan ile 30 Mayıs arasındadır. Kesin tarih ve saat çağrı ilanında yazılıdır.
+
+### Bir şirket aynı ajanstan kaç projeye destek alabilir?
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 10/1** [1]
+>
+> “Proje teklif çağrıları kapsamında bir başvuru sahibi, aynı takvim yılı içerisinde ilgili ajansa tek başına en fazla altı projesi için destek başvurusunda bulunabilir. Ajans, bu Yönetmeliğin 7/A maddesinin birinci fıkrasının (a) bendinde sayılan başvuru sahiplerinin en fazla iki projesine, diğer başvuru sahiplerinin ise bir projesine mali destek sağlayabilir. 7/A maddesinin birinci fıkrasının (b) bendinde sayılan başvuru sahipleri, yararlanıcı olmaları halinde, proje uygulama döneminde ve projenin tamamlandığı tarihi izleyen bir yıllık süre içerisinde aynı ajansa başvuramaz. Bu sınırları aşan destek uygulamalarına ilişkin sözleşmeler feshedilir ve sağlanan destek ferileriyle birlikte geri alınır.”
+
+Bir başvuru sahibi aynı takvim yılında bir ajansa tek başına “en fazla altı projesi” için başvurabilir. (b) bendindeki şirketler “diğer başvuru sahipleri” arasındadır ve yalnız bir projelerine mali destek sağlanabilir. Destek alan (b) bendindeki şirket proje süresince ve projenin tamamlandığı tarihi izleyen bir yıl içinde aynı ajansa başvuramaz. Bu sınırları aşan sözleşmeler feshedilir ve destek, faiz gibi yan alacaklarıyla, yani “ferileriyle birlikte” geri alınır.
+
+### Şirketten teminat istenir mi?
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 10/3** [1]
+>
+> “7/A maddesinin birinci fıkrasının (b) bendinde sayılan yararlanıcılardan, her bir proje için sözleşmede öngörülen destek tutarının yüzde onundan az olmamak kaydıyla teminat alınır.”
+
+Kâr amacı güden diğer gerçek ve tüzel kişilerden her proje için teminat alınır, ancak finansman desteği ve faizsiz kredi desteğinde bu zorunluluk uygulanmaz. Teminat, sözleşmedeki destek tutarının “yüzde onundan az” olamaz ve 1.000.000 TL’lik destekte en az 100.000 TL’dir. Tedavüldeki Türk parası, banka veya katılım bankası teminat mektubu, ajansın protokol imzaladığı hâllerde Kredi Garanti Fonu teminatı ve genel sekreterin teklifiyle yönetim kurulunun onayladığı diğer teminatlar kabul edilir. Teminat, ön ödemenin ve aynı oranda eş finansmanın usulüne uygun harcandığı kabul edilince serbest bırakılır.
+
+### Destek nasıl ödenir?
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 26/4** [1]
+>
+> “Teminat şartının yerine getirilmiş olması kaydıyla, sözleşmenin imzalanmasını müteakip destek tutarının yüzde kırkı, ajans tarafından ön ödeme olarak yararlanıcının sözleşmede belirtilen banka hesabına aktarılır. Ancak genel sekreter, yararlanıcının ve projenin risk ve ihtiyaç durumunu değerlendirmek suretiyle, ön ödeme oranını yüzde yirmiden aşağı ve yüzde altmıştan yukarı olmamak kaydıyla yeniden belirleyebilir.”
+
+Teminat şartı yerine getirildiyse sözleşmenin imzalanmasının ardından destek tutarının “yüzde kırkı” ön ödeme olarak aktarılır. Genel sekreter bu oranı yararlanıcının ve projenin risk ve ihtiyaç durumuna göre %20 ile %60 arasında yeniden belirleyebilir. Sonraki ödemeler hakediş esasına göre, ara raporlar ve harcama belgeleri onaylandıktan sonra yapılır. Ajans nihai raporu en geç 30 gün içinde değerlendirerek nihai ödemeyi onaylar.
+
+### Proje hazırlığı için alınan danışmanlık bütçeye yazılabilir mi?
+
+> **Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 16/7** [1]
+>
+> “Başvuru sahipleri kendi kaynak ve imkanlarıyla, tamamen kendi tercihleri doğrultusunda, proje hazırlığı aşamasında, bu konularla ilgili yeterli uzmanlığı olan firma veya kişilerden dış destek temin edebilir. Ancak başvuru sahiplerinin söz konusu destekle ilgili olarak yaptıkları harcamalar, proje uygun maliyetlerinden sayılamaz ve proje bütçesinde gösterilemez. Bununla birlikte, başvuru rehberinde açıkça belirtilmek kaydıyla, özellikle proje hazırlama kapasitesi düşük olan hedef kitlelere yönelik proje teklif çağrılarında, proje hazırlanması ve sunulmasını teşvik etmek amacıyla, yararlanıcılar tarafından bu kapsamda temin edilen desteklerden danışmanlık ve kırtasiye giderlerine ilişkin olanlar, faturalandırılmaları şartıyla proje uygun maliyetlerinden sayılabilir ve talep edilen destek miktarının % 2’sini geçmemek üzere proje bütçesinde gösterilebilir.”
+
+Başvuru sahibi projesini hazırlarken dışarıdan danışmanlık alabilir, ancak bu harcamalar kural olarak “proje uygun maliyetlerinden sayılamaz”. İstisna yalnız başvuru rehberinde açıkça belirtilen çağrılarda geçerlidir ve faturalı danışmanlık ve kırtasiye giderlerini kapsar. Bu giderler bütçede “talep edilen destek miktarının % 2’sini” geçemez. Örneğin 1.000.000 TL destek talep edilen bir projede sınır 20.000 TL’dir.
+
+---
+
+## İlgili konular
+
+- IPARD Destekleri: Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar
+- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+
+---
+
+## Resmî kaynaklar
+
+- [1] Mevzuat Bilgi Sistemi · [Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, Resmî Gazete 08.11.2008, 15.03.2023 değişikliğiyle, m. 2, 4, 7, 7/A, 9–17, 21, 24–33, 36, 38–41, 43 ve 44. Destek türleri, başvuru sahipleri, oranlar, başvuru, ödeme ve yükümlülükler](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=12584&MevzuatTertip=5&MevzuatTur=7)
+- [2] Serhat Kalkınma Ajansı · [2026 Yılı Teknik Destek Programı Başvuru Rehberi, TRA2/26/TD, 09.02.2026, böl. 2.3–2.5, 3.1.1, 3.1.3, 3.2.1 ve 3.2.3. Bütçe, destek tutarı, eş finansman, başvuru sahipleri, faaliyet yeri, başvuru ve takvim](https://www.serka.gov.tr/assets/upload/dosyalar/2026-yili-teknik-destek-programi-basvuru-rehberi.pdf)
+- [3] Doğu Akdeniz Kalkınma Ajansı · [Bölge Planı sayfası. 26 Düzey 2 bölgesinde faaliyet gösteren kalkınma ajansları](https://www.dogaka.gov.tr/tr/planlama/bolge-plani)
+- [4] Kalkınma Ajansları · [Güncel Destekler, 22.12.2026 tarihli liste. Ajans, program adı ve teklif teslimi tarihleri](https://ka.gov.tr/destekler)
+- [5] Doğu Akdeniz Kalkınma Ajansı · [2026 Yılı Ara Faaliyet Raporu, s. 8. Ülke genelindeki ajans sayısı](https://www.dogaka.gov.tr/assets/upload/dosyalar/dogaka-2026-ara-faaliyet-raporu-1.pdf)
+- [6] Serhat Kalkınma Ajansı · [Kalkınma Planlamasında İstatistiki Bölge Birimleri Sınıflandırması sayfası. 26 Düzey 2 ve 12 Düzey 1 bölgesi, kodlar ve iller](https://www.serka.gov.tr/kurumsal/kalkinma-ajanslari-hakkinda/kalkinma-planlamasinda-istatistiki-bolge-birimleri-siniflandirmasi/)
+- [7] Resmî Gazete · [22.09.2002, sayı 24884, 2002/4720 sayılı Bakanlar Kurulu Kararı. İstatistiki Bölge Birimleri Sınıflandırması, m. 2–3 ve I sayılı cetvel](https://www.resmigazete.gov.tr/eskiler/2002/09/20020922.htm)
+- [8] Kalkınma Ajansları · [Kalkınma Ajansları sayfası, 22.12.2026. 26 ajans ve ajans seçildiğinde haritada gösterilen ofis illeri](https://ka.gov.tr/kalkinma-ajanslari)
+- [9] Serhat Kalkınma Ajansı · [2026 Yılı Teknik Destek Programı Kapanış İlanı, 02.09.2026. 5. ve 6. dönemlerin uygulanmaması](https://www.serka.gov.tr/duyuru/duyurular-2026-yili-teknik-destek-programi-kapanis-ilani/2969)

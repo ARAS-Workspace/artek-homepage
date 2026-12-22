@@ -567,5 +567,68 @@
     "where": { "tr": "5973 sayılı Karar, madde 32/6", "en": "Decision No. 5973, Article 32/6" },
     "quote": "Aynı harcama kalemi için, yararlanıcıların bu Karar dışında başka bir mevzuat/program kapsamında destek aldığının tespiti halinde, bu durum yanıltıcı bilgi ve belge sunulması olarak değerlendirilir ve üçüncü, dördüncü ve beşinci fıkralar çerçevesinde işlem tesis edilir.",
     "translation": "If it is established that beneficiaries have received support for the same expenditure item under other legislation or another program outside this Decision, this is considered the submission of misleading information and documents, and action is taken under the third, fourth and fifth paragraphs."
+  },
+  "agency-direct-finance-rate": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 25/1", "en": "Regulation on Project and Activity Support by Development Agencies, Article 25/1" },
+    "quote": "Doğrudan finansman desteği miktarı, başvuru rehberinde belirtilecek üst limitleri geçmemek kaydıyla ve eş finansman ilkesi çerçevesinde, proje uygun maliyetlerinin en fazla yüzde yetmiş beşidir.",
+    "translation": "The amount of direct financing support, provided that it does not exceed the upper limits to be specified in the application guide and within the framework of the co-financing principle, is at most seventy-five percent of the eligible costs of the project."
+  },
+  "agency-company-rate": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 25/1", "en": "Regulation on Project and Activity Support by Development Agencies, Article 25/1" },
+    "before": true,
+    "quote": "bu Yönetmeliğin 7/A maddesinin birinci fıkrasının (b) bendinde sayılan yararlanıcılar için en fazla yüzde ellidir ve artırılamaz.",
+    "translation": "is at most fifty percent for the beneficiaries listed in subparagraph (b) of the first paragraph of Article 7/A of this Regulation and cannot be increased."
+  },
+  "agency-technical-support-periods": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 33/2", "en": "Regulation on Project and Activity Support by Development Agencies, Article 33/2" },
+    "quote": "Teknik destek başvuruları sürekli olarak alınır. Ancak başvurular ikişer aylık dönemler halinde değerlendirilir.",
+    "translation": "Technical support applications are accepted continuously. However, the applications are evaluated in two-month periods."
+  },
+  "agency-cofinancing": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 4/1-h", "en": "Regulation on Project and Activity Support by Development Agencies, Article 4/1-h" },
+    "before": true,
+    "after": true,
+    "quote": "Eş finansman: Ajans tarafından desteklenen proje veya faaliyetlerde harcanmak üzere, yararlanıcı tarafından sağlanması taahhüt edilen nakdi katkıyı",
+    "translation": "Co-financing: the cash contribution that the beneficiary undertakes to provide, to be spent on projects or activities supported by the Agency"
+  },
+  "agency-asset-lock": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 43/1", "en": "Regulation on Project and Activity Support by Development Agencies, Article 43/1" },
+    "quote": "Yararlanıcının, sözleşme kapsamında sağlanmış tesis, makine, ekipman, teçhizat ve diğer malzemelerin, genel sekreterin gerekçeli ve yazılı izni olmaksızın proje süresince ve projenin sona ermesinden itibaren üç yıl süreyle üzerinde üçüncü kişi lehine ayni ya da şahsi hak tesis edemeyeceği ve projede belirtilen iş yeri dışında kullanamayacağı, aksi halde destek miktarının iki katı tutarında ajansa tazminat ödeyeceği hususu sözleşmede yer alır.",
+    "translation": "The contract includes the provision that, without the reasoned and written permission of the secretary general, for the duration of the project and for three years from the end of the project, the beneficiary cannot establish a real or personal right in favor of a third party over the facilities, machinery, equipment, apparatus and other materials provided under the contract, or use them outside the workplace specified in the project, and that otherwise it pays the agency compensation amounting to twice the amount of the support."
+  },
+  "agency-call-period": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 14/2", "en": "Regulation on Project and Activity Support by Development Agencies, Article 14/2" },
+    "quote": "Başvuruların kabulü, ilgili proje teklif çağrısının ilanından on iş günü sonra başlar. Proje teklif çağrısının ilan tarihi ile proje başvurularının son kabul tarihi arasındaki süre kırk beş günden az ve doksan günden fazla olamaz.",
+    "translation": "The acceptance of applications starts ten working days after the announcement of the relevant call for project proposals. The period between the announcement date of the call for project proposals and the final acceptance date of project applications cannot be less than forty-five days or more than ninety days."
+  },
+  "agency-application-limits": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 10/1", "en": "Regulation on Project and Activity Support by Development Agencies, Article 10/1" },
+    "quote": "Proje teklif çağrıları kapsamında bir başvuru sahibi, aynı takvim yılı içerisinde ilgili ajansa tek başına en fazla altı projesi için destek başvurusunda bulunabilir. Ajans, bu Yönetmeliğin 7/A maddesinin birinci fıkrasının (a) bendinde sayılan başvuru sahiplerinin en fazla iki projesine, diğer başvuru sahiplerinin ise bir projesine mali destek sağlayabilir. 7/A maddesinin birinci fıkrasının (b) bendinde sayılan başvuru sahipleri, yararlanıcı olmaları halinde, proje uygulama döneminde ve projenin tamamlandığı tarihi izleyen bir yıllık süre içerisinde aynı ajansa başvuramaz. Bu sınırları aşan destek uygulamalarına ilişkin sözleşmeler feshedilir ve sağlanan destek ferileriyle birlikte geri alınır.",
+    "translation": "Under calls for project proposals, an applicant can apply on its own to the relevant agency for support for at most six of its projects within the same calendar year. The agency can provide financial support to at most two projects of the applicants listed in subparagraph (a) of the first paragraph of Article 7/A of this Regulation, and to one project of the other applicants. If they are beneficiaries, the applicants listed in subparagraph (b) of the first paragraph of Article 7/A cannot apply to the same agency during the project implementation period or within the period of one year following the date on which the project is completed. Contracts relating to support implementations that exceed these limits are terminated, and the support provided is recovered together with its accessory claims."
+  },
+  "agency-guarantee": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 10/3", "en": "Regulation on Project and Activity Support by Development Agencies, Article 10/3" },
+    "quote": "7/A maddesinin birinci fıkrasının (b) bendinde sayılan yararlanıcılardan, her bir proje için sözleşmede öngörülen destek tutarının yüzde onundan az olmamak kaydıyla teminat alınır.",
+    "translation": "From the beneficiaries listed in subparagraph (b) of the first paragraph of Article 7/A, a guarantee is taken for each project, provided that it is not less than ten percent of the support amount stipulated in the contract."
+  },
+  "agency-advance-payment": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 26/4", "en": "Regulation on Project and Activity Support by Development Agencies, Article 26/4" },
+    "quote": "Teminat şartının yerine getirilmiş olması kaydıyla, sözleşmenin imzalanmasını müteakip destek tutarının yüzde kırkı, ajans tarafından ön ödeme olarak yararlanıcının sözleşmede belirtilen banka hesabına aktarılır. Ancak genel sekreter, yararlanıcının ve projenin risk ve ihtiyaç durumunu değerlendirmek suretiyle, ön ödeme oranını yüzde yirmiden aşağı ve yüzde altmıştan yukarı olmamak kaydıyla yeniden belirleyebilir.",
+    "translation": "Provided that the guarantee condition has been met, forty percent of the support amount is transferred by the agency as an advance payment, following the signing of the contract, to the beneficiary's bank account specified in the contract. However, the secretary general can redetermine the advance payment rate by assessing the risk and needs of the beneficiary and of the project, provided that it is not below twenty percent and not above sixty percent."
+  },
+  "agency-external-help": {
+    "source": "regulation-agency-support",
+    "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 16/7", "en": "Regulation on Project and Activity Support by Development Agencies, Article 16/7" },
+    "quote": "Başvuru sahipleri kendi kaynak ve imkanlarıyla, tamamen kendi tercihleri doğrultusunda, proje hazırlığı aşamasında, bu konularla ilgili yeterli uzmanlığı olan firma veya kişilerden dış destek temin edebilir. Ancak başvuru sahiplerinin söz konusu destekle ilgili olarak yaptıkları harcamalar, proje uygun maliyetlerinden sayılamaz ve proje bütçesinde gösterilemez. Bununla birlikte, başvuru rehberinde açıkça belirtilmek kaydıyla, özellikle proje hazırlama kapasitesi düşük olan hedef kitlelere yönelik proje teklif çağrılarında, proje hazırlanması ve sunulmasını teşvik etmek amacıyla, yararlanıcılar tarafından bu kapsamda temin edilen desteklerden danışmanlık ve kırtasiye giderlerine ilişkin olanlar, faturalandırılmaları şartıyla proje uygun maliyetlerinden sayılabilir ve talep edilen destek miktarının % 2’sini geçmemek üzere proje bütçesinde gösterilebilir.",
+    "translation": "Applicants can, with their own resources and means and entirely in line with their own preferences, obtain external support at the project preparation stage from firms or persons with sufficient expertise in these matters. However, the expenditures that applicants make in relation to this support cannot be counted among the eligible costs of the project and cannot be shown in the project budget. Nevertheless, provided that it is explicitly stated in the application guide, in calls for project proposals aimed in particular at target groups with a low capacity to prepare projects, and in order to encourage the preparation and submission of projects, those of the supports obtained by beneficiaries in this context that relate to consultancy and stationery expenses can be counted among the eligible costs of the project, on condition that they are invoiced, and can be shown in the project budget provided that they do not exceed 2% of the amount of support requested."
   }
 }

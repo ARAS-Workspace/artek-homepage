@@ -1,0 +1,27 @@
+[
+  {
+    "question": "When are applications to a call accepted?",
+    "provision": "agency-call-period",
+    "answer": "Applications start to be accepted “ten working days after” the announcement of the call. The period between the announcement date and the application deadline is at least 45 and at most 90 days, while in phased calls the period for pre-applications is 30 to 45 days, starting from the announcement. For example, for a call announced on March 1, the application deadline is between April 15 and May 30. The exact date and time are written in the call announcement."
+  },
+  {
+    "question": "For how many projects can a company receive support from the same agency?",
+    "provision": "agency-application-limits",
+    "answer": "In the same calendar year, an applicant can apply on its own to an agency for “at most six of its projects”. Companies in subparagraph (b) are among the “other applicants”, and financial support can be provided to only one of their projects. A company in subparagraph (b) that has received support cannot apply to the same agency during the project or within one year following the date on which the project is completed. Contracts that exceed these limits are terminated, and the support is recovered with related charges such as interest, that is, “together with its accessory claims”."
+  },
+  {
+    "question": "Is a guarantee required from the company?",
+    "provision": "agency-guarantee",
+    "answer": "A guarantee is taken for each project from other for-profit natural and legal persons, but this requirement does not apply in financing support and interest-free loan support. The guarantee cannot be “less than ten percent” of the support amount in the contract, and for support of 1,000,000 TL it is at least 100,000 TL. Turkish currency in circulation, letters of guarantee from banks or participation banks, guarantees of the Credit Guarantee Fund where the agency has signed a protocol, and other guarantees approved by the executive board on the proposal of the secretary general are accepted. The guarantee is released once it is accepted that the advance payment, and the co-financing at the same rate, have been duly spent."
+  },
+  {
+    "question": "How is the support paid?",
+    "provision": "agency-advance-payment",
+    "answer": "If the guarantee condition has been met, “forty percent” of the support amount is transferred as an advance payment after the contract is signed. The secretary general can redetermine this rate between 20% and 60%, according to the risk and needs of the beneficiary and of the project. Later payments are made on a progress-payment basis, after the interim reports and the expenditure documents have been approved. The agency evaluates the final report within 30 days at the latest and approves the final payment."
+  },
+  {
+    "question": "Can consultancy obtained for preparing the project be included in the budget?",
+    "provision": "agency-external-help",
+    "answer": "An applicant can obtain consultancy from outside while preparing its project, but as a rule these expenditures “cannot be counted among the eligible costs of the project”. The exception applies only to calls in which the application guide states it explicitly, and it covers invoiced consultancy and stationery expenses. In the budget, these expenses cannot exceed “2% of the amount of support requested”. For example, in a project for which 1,000,000 TL of support is requested, the limit is 20,000 TL."
+  }
+]
