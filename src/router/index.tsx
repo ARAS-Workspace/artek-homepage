@@ -88,6 +88,7 @@ const SupportGuideInvestmentIncentives = lazy(
 const SupportGuideDigitalTransformation = lazy(
   () => import('@pages/services/consultancy/support-guide/digital-transformation')
 );
+const SupportGuideExport = lazy(() => import('@pages/services/consultancy/support-guide/export'));
 const CentersStatisticsHome = lazy(() => import('@pages/services/consultancy/statistics/home'));
 const CentersStatisticsRDCenters = lazy(
   () => import('@pages/services/consultancy/statistics/rd-centers')
@@ -207,6 +208,10 @@ export const routes: RouteObject[] = [
       {
         path: 'support-guide/digital-transformation',
         element: <SupportGuideDigitalTransformation />,
+      },
+      {
+        path: 'support-guide/export',
+        element: <SupportGuideExport />,
       },
       {
         path: 'statistics',

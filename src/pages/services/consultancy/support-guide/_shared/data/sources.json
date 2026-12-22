@@ -258,6 +258,36 @@
       "title": { "tr": "12.07.2025, sayı 32954, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, m. 1, 5 ve 6. Yeni ad, teşvik sistemi ve asgari sabit yatırım tutarı", "en": "July 12, 2025, No. 32954, Communiqué Amending the Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 1, 5 and 6. New name, incentive system and minimum fixed investment amount" },
       "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm"
     },
+    "decision-5986": {
+      "group": "legislation",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "5986 sayılı E-İhracat Destekleri Hakkında Karar, 17.01.2026 değişikliği işlenmiş metin, m. 1–2, 4, 6, 9–10, 16 ve 20", "en": "Decision No. 5986 on E-Export Support, text incorporating the amendment of January 17, 2026, Art. 1–2, 4, 6, 9–10, 16 and 20" },
+      "url": "https://ticaret.gov.tr/data/632b13e013b8767974670b91/E-ihracat%20Karar.pdf"
+    },
+    "decision-10962": {
+      "group": "legislation",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "27.02.2026, 10962 sayılı Hizmet İhracatının Tanımlanması, Sınıflandırılması ve Hizmet Sektörlerinin Desteklenmesi Hakkında Karar, m. 1, 17, 33, 43–45, 47 ve 50", "en": "February 27, 2026, Decision No. 10962 on the Definition and Classification of Service Exports and the Support of Service Sectors, Art. 1, 17, 33, 43–45, 47 and 50" },
+      "url": "https://ticaret.gov.tr/data/69a9d756269de18b843851b7/%C3%87er%C3%A7eve%20Karar.pdf"
+    },
+    "trade-turquality-circular": {
+      "group": "legislation",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "Marka ve TURQUALITY® Desteğine İlişkin Genelge, 30.10.2026, m. 13–14, 22 ve geçici m. 1", "en": "Circular on the Brand and TURQUALITY® Support, October 30, 2026, Art. 13–14 and 22, and Provisional Art. 1" },
+      "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/Marka%20ve%20TURQUALITY%C2%AE%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge.pdf"
+    },
+    "trade-service-sectors-circular": {
+      "group": "legislation",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "Hizmet Sektörlerinin Desteklenmesine İlişkin Genelge, 05.03.2026, m. 1, 5, 8, 51, 76, 98 ve 102–103", "en": "Circular on the Support of Service Sectors, March 5, 2026, Art. 1, 5, 8, 51, 76, 98 and 102–103" },
+      "url": "https://ticaret.gov.tr/data/69abe397269de14590bea074/0.%20Hizmet%20Sekt%C3%B6rlerinin%20Desteklenmesine%20%C4%B0li%C5%9Fkin%20Genelge.pdf"
+    },
+    "trade-e-export-circular": {
+      "group": "legislation",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "E-İhracat Desteklerine İlişkin Genelge, 16.11.2026 değişiklikleriyle, m. 5, 13, 20/A, 27, 29 ve geçici m. 3", "en": "Circular on E-Export Support, with the amendments of November 16, 2026, Art. 5, 13, 20/A, 27 and 29, and Provisional Art. 3" },
+      "url": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -455,6 +485,18 @@
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
       "title": { "tr": "Teşvik Sistemi Bilgi Notu 6, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar", "en": "Incentive System Information Note 6, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation" },
       "url": "https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf"
+    },
+    "trade-5973-upper-limits": {
+      "group": "programs",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "5973 sayılı Karar destek üst limitleri, 08.05.2026. Yıllık güncelleme yöntemi ve ekler", "en": "Upper support limits of Decision No. 5973, May 8, 2026. Method of the yearly update, and annexes" },
+      "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri"
+    },
+    "trade-dys": {
+      "group": "programs",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "Destek Yönetim Sistemi (DYS). Yararlanıcı tanımlama, kullanıcı yetkilendirme ve başvuru merkezleri", "en": "Support Management System (DYS). Registration of beneficiaries, authorization of users and application centers" },
+      "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys"
     },
     "ipard-call-11": {
       "group": "calls",
@@ -786,6 +828,12 @@
       "title": { "tr": "Teknoloji Hamlesi Programı Çağrı Planı sayfası, Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı takvimi. 22.12.2026 tarihinde okunan sürüm", "en": "Technology Initiative Program Call Plan page, calendar of the Electronics, Machinery and Artificial Intelligence Technologies Call. Version read on December 22, 2026" },
       "url": "https://www.hamle.gov.tr/Home/CagriPlani"
     },
+    "trade-e-export-guide-2026": {
+      "group": "calls",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "E-İhracat Destekleri Rehberi, Mayıs 2026, böl. 2.3. Dijital pazaryeri tanıtım desteği ve örnek hesap", "en": "E-Export Support Guide, May 2026, Sec. 2.3. Digital marketplace promotion support and example calculation" },
+      "url": "https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf"
+    },
     "rd-centers-bulletin": {
       "group": "figures",
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
@@ -929,6 +977,30 @@
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
       "title": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Destek Hesaplama Tablosu, Yönerge Ek-15, Rev. 01, 11.05.2026. Örnek: 20.000.000 TL kredi, 36 ay vade ve 20 destek puanı", "en": "SME Digital Transformation Support Program Support Calculation Table, Annex 15 to the Directive, Rev. 01, May 11, 2026. Example: 20,000,000 TL loan, 36-month loan term and 20 interest support points" },
       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Destek_Hesaplama_Tablosu.xlsx"
+    },
+    "trade-fair-limits-2026": {
+      "group": "figures",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "2026 yılı fuar destek üst limitleri, 5973 sayılı Karar m. 7. Yurt dışı katılımcı ve organizatör sütunları", "en": "Upper limits of fair support for 2026, Decision No. 5973, Art. 7. Columns for participants in fairs abroad and for organizers" },
+      "url": "https://ticaret.gov.tr/data/5c500e9e13b87628e000a0d0/2026%20Destek%20%C3%9Cst%20Limitleri.pdf"
+    },
+    "trade-e-export-limits-2026": {
+      "group": "figures",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "2026 yılına ilişkin e-ihracat destekleri üst limitleri. Şirketler, perakende e-ticaret siteleri ve E-İhracat Konsorsiyumları sütunları ve yıllık toplam", "en": "Upper limits of e-export support for 2026. Columns for companies, retail e-commerce sites and E-Export Consortia, and the yearly total" },
+      "url": "https://ticaret.gov.tr/data/632b145a13b8767974670b9a/2026%20Y%C4%B1l%C4%B1na%20%C4%B0li%C5%9Fkin%20E-%C4%B0hracat%20Destekleri%20%C3%9Cst%20Limitleri.xlsx"
+    },
+    "trade-urge-green-limits-2026": {
+      "group": "figures",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "Uluslararası Rekabetçiliğin Geliştirilmesi ve Yeşil Dönüşüm Destekleri üst limitleri, 2022–2026. 5973 sayılı Karar m. 4 ve 6", "en": "Upper limits of the International Competitiveness Development and Green Transformation Support, 2022–2026. Decision No. 5973, Art. 4 and 6" },
+      "url": "https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/2026%20Destek%20%C3%9Cst%20Limitleri_Ur-GE%20ve%20Ye%C5%9Fil%20D%C3%B6n%C3%BC%C5%9F%C3%BCm%20Destekleri.pdf"
+    },
+    "trade-branding-design-limits-2026": {
+      "group": "figures",
+      "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
+      "title": { "tr": "Markalaşma ve Tasarım Destekleri üst limitleri, 2022–2026. 5973 sayılı Karar m. 11, 12 ve 17", "en": "Upper limits of the Branding and Design Support, 2022–2026. Decision No. 5973, Art. 11, 12 and 17" },
+      "url": "https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/Markala%C5%9Fma%20Dairesi%20-%202026%20Destek%20Limitleri.pdf"
     }
   },
   "pages": {
@@ -1140,6 +1212,21 @@
       "kosgeb-digital-directive",
       "kosgeb-digital-calculation-table",
       "kosgeb-yonde-directive"
+    ],
+    "export": [
+      "decision-5973",
+      "decision-5986",
+      "decision-10962",
+      "trade-turquality-circular",
+      "trade-service-sectors-circular",
+      "trade-5973-upper-limits",
+      "trade-dys",
+      "trade-fair-limits-2026",
+      "trade-e-export-circular",
+      "trade-e-export-limits-2026",
+      "trade-e-export-guide-2026",
+      "trade-urge-green-limits-2026",
+      "trade-branding-design-limits-2026"
     ]
   }
 }

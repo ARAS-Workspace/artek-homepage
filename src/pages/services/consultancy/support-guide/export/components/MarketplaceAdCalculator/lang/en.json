@@ -1,0 +1,12 @@
+{
+  "title": "Calculate your marketplace advertising support",
+  "sales": "Sales generated through the advertising (TL)",
+  "spend": "Digital marketplace promotion expense (TL)",
+  "target": "The advertising is aimed at one of the e-export target countries (rate {rate}%)",
+  "result": "Calculated support",
+  "value": "{value} TL",
+  "counted": "Base amount for support {counted} TL, rate {rate}%.",
+  "excess": "The {excess} TL part of the expense is not counted because it exceeds {share}% of the sales.",
+  "limit": "The result is limited to {limit} TL, the yearly upper limit for companies for 2026.",
+  "caution": "The tool applies the 20% limit to a single amount and assumes that all the products are Turkish products. The official calculation is made with monthly expenses and takes only the covered advertising expenses made from the first day of the month following the pre-approval date. The yearly upper limit in the tool is the 2026 amount for companies."
+}

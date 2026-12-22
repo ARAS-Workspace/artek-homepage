@@ -1,0 +1,244 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { Questions } from "../_shared/components/Questions";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { MarketplaceAdCalculator } from "./components/MarketplaceAdCalculator";
+
+<TopicTrail />
+
+# İhracat Destekleri
+
+Ticaret Bakanlığının yürüttüğü ihracat destekleri, şirketlerin yurt dışına yönelik marka, fuar, tanıtım ve pazaryeri
+giderlerinin bir bölümünü Destekleme ve Fiyat İstikrar Fonu’ndan (DFİF) karşılar. Hangi kuralın uygulanacağını ihraç
+edilen ürünün türü ve giderin amacı belirler. Bir fiziksel ürünün fuarda sergilenmesi 5973, bir yazılımın yurt dışında
+tanıtılması 10962, bir pazaryerindeki siparişin karşılanması 5986 sayılı Karar kapsamındadır. Faaliyetin ülkesi, gider
+tarihi ve ödemeyi yapan şirket de değerlendirmeyi etkiler. <Cite of="decision-5973 decision-5986 decision-10962" />
+
+<KeyFacts>
+    <KeyFact label="Temel destek oranı" value="%50" note="Hedef ülkelere yönelik bazı giderlerde 20 puana kadar artırılabilir" of="decision-5973 decision-5986 decision-10962" />
+    <KeyFact label="Prestijli fuar üst sınırı" value="3.698.274 TL" note="2026’da katılımcıya bir fuar için ödenebilecek en çok destek" of="decision-5973 trade-fair-limits-2026" />
+    <KeyFact label="Pazaryeri reklamında sınır" value="%20" note="Gider, reklam üzerinden dönen satışların %20’sine kadar hesaba girer" of="decision-5986 trade-e-export-circular" />
+    <KeyFact label="Yazılım tanıtımında yıllık sınır" value="50.000.000 TL" note="Hizmet Sektörleri Atılım Programı’nda 2026 tutarı, ürün başına sınır 15.000.000 TL" of="decision-10962" />
+</KeyFacts>
+
+---
+
+## Mal ihracatı · 5973 sayılı Karar
+
+5973 sayılı Karar, şirketlerin ürünlerini yurt dışında tanıtma, pazarlama ve markalaştırma giderlerinin bir bölümünü
+karşılar. Aşağıdaki tabloda oran ve süreler Karar’dan, üst sınırlar Bakanlığın 2026 tablolarından alınmıştır. Oranlar
+Bakanlığın belirlediği hedef ülkelere yönelik giderlerde 20 puana kadar, bu ülkelerdeki hedef sektörlerde 5 puan daha
+artırılabilir. Ödenecek destek hiçbir durumda giderin %75’ini aşamaz. <Cite of="decision-5973 trade-fair-limits-2026 trade-urge-green-limits-2026 trade-branding-design-limits-2026" />
+
+| Gider | Temel koşul ve hesap | Dayanak |
+| --- | --- | --- |
+| Yurt dışı marka tescili | Yurt içinde tescil belgesi olan markanın yurt dışında tescili ve korunması için yapılan giderlerin %50’si karşılanır. 2026 için yıllık üst sınır 3.698.274 TL’dir. Destek en çok 4 yıl sürer. | <Cite of="decision-5973 trade-urge-green-limits-2026" /> |
+| Yurt dışı pazar araştırması | Pazar araştırması faaliyetinin ulaşım ve konaklama giderlerinin %50’si karşılanır. 2026 için faaliyet başına üst sınır 490.559 TL, kişi başı günlük konaklama sınırı 12.264 TL’dir. Bir takvim yılında en çok 5, toplamda en çok 20 faaliyet desteklenir. | <Cite of="decision-5973 trade-urge-green-limits-2026" /> |
+| Yurt dışı fuar | Katılım desteği stant alanının metrekaresi ve Bakanlığın ilan ettiği desteğe esas tutar üzerinden hesaplanır. Fuarın sınıfı fuar başına üst sınırı değiştirir. 2026 tutarları aşağıdaki tablodadır. | <Cite of="decision-5973 trade-fair-limits-2026" /> |
+| Birim kirası | Türkiye’de üretilen ürünlerin pazarlandığı mağaza, depo veya ofis gibi yurt dışı birimlerin kira giderlerinin ve paylaşımlı ofis üyelik giderlerinin %50’si karşılanır. 2026 için birim başına yıllık üst sınır 9.862.972 TL’dir. Destek her ülke için en çok 4 yıl sürer ve en çok 25 birimi kapsar. | <Cite of="decision-5973 trade-branding-design-limits-2026" /> |
+| Yurt dışı tanıtım | Yurt dışı birimi olan şirketin Türkiye’de üretilen ürünlerle ilgili tanıtım ve pazarlama giderlerinin %50’si karşılanır. 2026 için birimin bulunduğu her ülkede yıllık üst sınır 12.329.397 TL’dir. Birimi olmayan şirkette sınır 19.728.672 TL’dir. Destek en çok 4 yıl sürer. | <Cite of="decision-5973 trade-branding-design-limits-2026" /> |
+
+<Note kind="warning" title="Karar metnindeki tutarlar">
+
+5973 sayılı Karar’ın bu sayfada geçen 4, 6, 7, 11 ve 12. maddelerindeki 750.000 TL veya 4.000.000 TL gibi tutarlar 2022
+yılının üst sınırlarıdır. Üst limitler Karar’ın 30. maddesine göre her takvim yılı başında, tüketici fiyat endeksi
+(TÜFE) ile yurt içi üretici fiyat endeksindeki (Yİ-ÜFE) yıllık değişimin ortalaması oranında güncellenir. Bakanlık
+güncel tutarları destek üst limitleri sayfasında yayımlar. Örneğin yurt dışı marka tescilinde 750.000 TL, 2026 için
+3.698.274 TL’dir. <Cite of="decision-5973 trade-5973-upper-limits trade-urge-green-limits-2026 trade-branding-design-limits-2026" />
+
+</Note>
+
+### Yurt dışı birimi olmayan şirkette tanıtım
+
+<Provision of="export-promotion-without-unit" />
+
+Yurt dışı birimi olmayan şirkette üç koşul birlikte aranır. Markanın yurt içi tescil belgesi bulunmalıdır. Tanıtım
+yapılacak ülkede ise tescil belgesi ya da “marka tescil başvurusu” yeterlidir. Gider “Türkiye’de üretilen ürünlerle
+ilgili” olmalıdır. Karar’da yazan 4.000.000 TL, 2026 için 19.728.672 TL olarak uygulanır. <Cite of="decision-5973 trade-branding-design-limits-2026" />
+
+### 2026 yurt dışı fuar üst sınırları
+
+| Fuarın türü | Katılımcı için üst sınır | Kaynak |
+| --- | --- | --- |
+| Genel nitelikli fuar | 738.563 TL | <Cite of="trade-fair-limits-2026" /> |
+| Sektörel nitelikli fuar | 1.231.848 TL | <Cite of="trade-fair-limits-2026" /> |
+| Prestijli fuar | 3.698.274 TL | <Cite of="trade-fair-limits-2026" /> |
+
+Tablodaki tutar, katılımcıya bir fuar için ödenebilecek desteğin üst sınırıdır. Ödenecek tutar stant alanının
+metrekaresi ve desteğe esas tutar üzerinden hesaplanır. Desteğe esas tutar, yer kirası, nakliye, ulaşım ve stant
+giderleri karşılığında metrekare başına ödenen ve Bakanlığın ilan ettiği bedeldir. Bu bedel metrekare başına yaklaşık
+toplam maliyetin %50’sini, hedef ülkelerde %70’ini, hedef ülkelerdeki fuarlara katılan hedef sektör şirketlerinde
+%75’ini geçemez. <Cite of="decision-5973 trade-fair-limits-2026" />
+
+Bir takvim yılında başlayan en çok 5 fuar desteklenir. Genelgede nitelikleri belirlenen katılımcılarda bu sayı 10,
+desteğe esas tutar ise ülke ve sektör ayrımı olmadan maliyetin %75’idir. Prestijli fuarlar, Bakanlığın belirlediği ve
+sektöründe uluslararası düzeyde önde gelen fuarlardır. Bir takvim yılında en çok 2 prestijli fuar desteklenir. Üst
+sınırın hesabında fuarın gerçekleştiği takvim yılı esas alınır. Organizatörlerin tanıtım faaliyetleri için aynı tabloda
+ayrı üst sınırlar vardır. <Cite of="decision-5973 trade-fair-limits-2026" />
+
+---
+
+## Marka ve TURQUALITY®
+
+Marka destek programına alınan şirketin Karar’da sayılan giderleri 4 yıl süresince %50 oranında desteklenir. Bu
+giderler arasında yurt dışı marka tescili, pazar araştırması, tanıtım, fuar, birim kirası, istihdam ve danışmanlık da
+vardır. TURQUALITY® programında da sayılan giderlerde oran %50’dir. Bu programda hedef pazarlara yönelik faaliyetler
+her hedef pazar için 5 yıl, kurumsal altyapı ve istihdam giderleri ilk 5 yıllık dönem için desteklenir. <Cite of="decision-5973" />
+
+Programdaki şirket destek süresi boyunca yukarıdaki tablodaki marka tescili, pazar araştırması, fuar, birim kirası ve
+tanıtım desteklerinden ayrıca yararlanamaz. Bu giderler programın kendi kapsamında desteklenir. 2026 için bir şirkete
+bir takvim yılında yapılacak ödeme, bütün markaları Marka programındaysa en çok 246.634.310 TL, en az bir markası
+TURQUALITY® programındaysa en çok 493.271.347 TL’dir. 1 Ocak 2027’den itibaren harcamalar için yapılacak destek
+başvurularında bir şirkete bir takvim yılında verilecek toplam destek, aynı yıldaki toplam ihracatının yarısını
+aşamaz. <Cite of="decision-5973 trade-turquality-circular trade-branding-design-limits-2026" />
+
+### Başvuru şartları
+
+<Provision of="export-brand-threshold" />
+
+Eşik “destek kapsamına alınma başvurusu tarihi itibarıyla” ölçülür. Başvuru tarihinden geriye doğru şirketin “son 3
+yıllık ortalama ihracatının” en az 5.000.000 ABD doları olması ve “son üç takvim yılında ihracat yapmış olması”
+aranır. İhraç kayıtlı satışlar ve organik bağı bulunan şirketlerin ihracatı hesaba girer. Örneğin son üç yılda 4, 5 ve
+7 milyon ABD doları ihracat yapan şirketin ortalaması yaklaşık 5,3 milyon ABD dolarıdır ve eşiği aşar. <Cite of="trade-turquality-circular" />
+
+Markanın yurt içinde ve Madrid Protokolü’ne taraf en az bir ülkede en az 1 yıl önce tescil edilmiş olması da aranır.
+Yurt içi tescil başvurusu yurt dışı başvurudan önce ya da aynı gün yapılmış olmalıdır. Yurt içi ve yurt dışı tesciller
+aynı şirketin adına olmalıdır. Bu şirket başvuran şirket, onunla organik bağı olan bir yurt içi şirket, aynı holding
+veya şirketler topluluğundaki başka bir yurt içi şirket ya da başvuran şirketin bağlı olduğu holding şirketi
+olabilir. <Cite of="trade-turquality-circular" />
+
+Son 1 yılda en az 15.000.000 ABD doları ihracat yapmış şirkette son üç takvim yılında ihracat şartı, ortalama ihracat
+eşiği ve tescillerin bir yıllık süresi aranmaz, tesciller yine gerekir. Son üç takvim yılında ihracat şartı ve ortalama
+ihracat eşiği, 87. fasılda üretim yapan ve bağlantılı, otonom, paylaşımlı ve elektrikli akıllı cihazlar üreten
+şirketlerde de aranmaz. Bu koşullar 5973 sayılı Karar kapsamındaki ürün markaları içindir. <Cite of="decision-5973 trade-turquality-circular" />
+
+---
+
+## Hizmet ihracatı ve bilişim
+
+Hizmet sektörlerinin desteklerini 27 Şubat 2026’da Resmî Gazete’de yayımlanan 10962 sayılı Karar düzenler. Karar
+1 Ocak 2026’dan itibaren geçerlidir ve üst limitleri her takvim yılı başında en çok Vergi Usul Kanunu’na göre ilan
+edilen yeniden değerleme oranında güncellenir. Uygulama usulleri Hizmet Sektörlerinin Desteklenmesine İlişkin
+Genelge’dedir. Bilişim sektöründe ticari yazılım, gömülü yazılım, dijital oyun, mobil uygulama, yapay zekâ veya siber
+güvenlik gibi hizmetler sunan şirketler desteklenir. <Cite of="decision-10962 trade-service-sectors-circular" />
+
+### Dijital ürün tanıtım desteği
+
+<Provision of="export-software-promotion" />
+
+Karar bu desteği Hizmet Sektörleri Atılım Programı’nın sektörel destek unsurları arasında sayar.
+2026 için “yıllık en fazla 50.000.000 TL” sınırı şirketin bütün ürünleri için geçerlidir. Aynı maddeye göre bir yılda
+en çok 10 yazılım, mobil uygulama veya dijital oyun desteklenir ve 2026 için ürün başına yıllık destek 15.000.000 TL’yi
+aşamaz. Örneğin tek bir yazılımın tanıtımına bir yılda 40.000.000 TL harcayan şirkette giderin %50’si 20.000.000 TL
+eder, ancak destek en çok 15.000.000 TL olur. Her şirket bu destekten en çok 5 yıl yararlanır. <Cite of="decision-10962" />
+
+Hedef Ülkeler Listesi’ndeki ülkelere yönelik tanıtımda oran 20 puan artırılarak uygulanır. Tanıtım yabancı dilin yanı
+sıra Türkçe de yayımlanırsa yapım giderlerinde destek ödemenin %50’si üzerinden hesaplanır. Yalnız Türkçe yapılan
+tanıtımların, yurt içine yönelik tanıtımların ve arama motoru optimizasyonunun giderleri desteklenmez. Hizmet
+Sektörleri Atılım Programı’nda ilk destek ödemesinin yapıldığı yılı izleyen ikinci takvim yılından itibaren bir yılda
+ödenecek toplam destek, önceki yılın hizmet ihracatı ile yurt dışı kaynaklı gelirleri toplamının 1/3’ünü aşamaz. <Cite of="decision-10962 trade-service-sectors-circular" />
+
+Markalaşma Programı’na alınan şirket, bu programda desteklendiği süre boyunca işbirliği kuruluşlarına verilen
+destekler dışında Atılım Programı’ndan yararlanamaz. Markalaşma Programı’nın dijital ürün tanıtım desteğinde oran da
+%50’dir ve yılda en çok 20 ürün desteklenir. 2026 için ürün başına yıllık sınır Marka destek programında
+20.000.000 TL, E-TURQUALITY® destek programında 25.000.000 TL’dir. 2026 için bu destekte yıllık toplam sınır,
+şirketin bütün markaları Marka destek programındaysa 75.000.000 TL, en az bir markası E-TURQUALITY® destek
+programındaysa 100.000.000 TL’dir. Hedef ülke artışı, Türkçe tanıtım ve kapsam dışı giderler için yukarıdaki kurallar
+bu destekte de uygulanır. <Cite of="decision-10962 trade-service-sectors-circular" />
+
+---
+
+## E-ihracat · 5986 sayılı Karar
+
+E-ihracat, uzaktan iletişim araçlarıyla başka bir ülkeye yapılan ve gümrük beyannamesi veya basitleştirilmiş gümrük
+beyannamesinde e-ticaret olarak beyan edilen mesafeli mal satışıdır. Desteklerden yararlanmak için ihracatçı birliğine
+üye olmak ve Bakanlığın Destek Yönetim Sistemi’ne (DYS) kayıt olmak gerekir. Ürünün üretiminin tamamı veya bir bölümü
+Türkiye’de yapılmış olmalı ya da ürün Marka ve TURQUALITY® programındaki bir markaya ait olmalıdır. Üründe ve satıldığı
+platformda Küresel Ticari Ürün Numarası (KTÜN) ve Türkiye’ye ait üretim yeri bilgisi aranır. Marka ve TURQUALITY®
+programındaki markaların ürünlerinde ise KTÜN bilgisi aranır. Ön onay başvurusunda markanın yurt içi tescil belgesi ve
+yurt dışı tescil başvurusu da sunulur. <Cite of="decision-5986 trade-e-export-circular" />
+
+| Gider | Süre ve sınır | Kaynak |
+| --- | --- | --- |
+| Dijital pazaryeri tanıtımı | Yurt dışı pazaryerinde dijital reklam üzerinden dönen satışların %20’sini aşmayan giderin %50’si karşılanır. Süre her pazaryeri için 3 yıldır. 2026 için şirketlerde yıllık üst sınır 36.993.646 TL’dir. | <Cite of="decision-5986 trade-e-export-limits-2026" /> |
+| Sipariş karşılama | İlgili ülkedeki toplam e-ticaret satışlarının %10’unu aşmayan sipariş karşılama giderinin %50’si karşılanır. Süre her ülke için en çok 3 yıldır. 2026 için şirketlerde yıllık üst sınır 36.993.646 TL’dir. | <Cite of="decision-5986 trade-e-export-limits-2026" /> |
+| Pazaryeri komisyonu | Hedef ülkelerdeki yurt dışı pazaryerlerine ödenen komisyon giderlerinin %50’si 3 yıl süresince karşılanır. 2026 için şirketlerde yıllık üst sınır 3.698.274 TL’dir. | <Cite of="decision-5986 trade-e-export-limits-2026" /> |
+
+Karar, oranların Bakanlığın e-ihracat için belirlediği hedef ülkelerde 20 puana kadar artırılabileceğini söyler. Genelge
+bu artışı pazaryeri tanıtımı ve sipariş karşılama desteklerinde 20 puan olarak uygular. Bu iki destekte hedef
+ülkelerdeki oran %70’tir. Komisyon desteğine ilave puan uygulanmaz. <Cite of="decision-5986 trade-e-export-circular" />
+
+Tablodaki üst sınırlar şirketler içindir. Karar şirketlerin sınırını kademelerine göre belirler ve tablodaki tutarlar
+bu sınırların en yükseğidir. Perakende e-ticaret siteleri ve E-İhracat Konsorsiyumları için daha yüksek sınırlar
+vardır. 2026 için bir şirketin Karar’daki yararlanıcı desteklerinin tamamından bir yılda alabileceği destek
+en çok 73.990.019 TL’dir. 1 Ocak 2027’den itibaren gerçekleştirilen faaliyetlerde yıllık toplam destek,
+yararlanıcının toplam e-ihracat değerinin yarısını da geçemez. <Cite of="decision-5986 trade-e-export-circular trade-e-export-limits-2026" />
+
+### Pazaryeri tanıtımında %20 sınırı
+
+<Provision of="export-marketplace-promotion" />
+
+“%20’sini aşmayan” ifadesi giderin hesaba girecek kısmını sınırlar. Reklam gideri, reklam üzerinden dönen satışların
+%20’sinin altında kalırsa giderin tamamı, üstüne çıkarsa satışların %20’si desteğe esas tutar olur. Genelge bu sınırı
+satışların reklam maliyeti oranı (SRMO) için en çok %20 olarak yazar. Hak ediş aylık harcamalar üzerinden hesaplanır ve
+belgeler çeyrek dönemler hâlinde sunulur. <Cite of="decision-5986 trade-e-export-circular trade-e-export-guide-2026" />
+
+<Note kind="example" title="Örnek hesap">
+
+Bir yurt dışı pazaryerinde reklam üzerinden dönen satışlar 1.000.000 TL, bu satışlar için yapılan reklam gideri
+250.000 TL olsun. Satışların %20’si 200.000 TL olduğu için giderin 50.000 TL’lik kısmı hesaba girmez. %50 oranıyla
+destek **100.000 TL** olur. Ülke hedef ülkeler listesindeyse oran %70, destek 140.000 TL’dir. Örnek yıllık üst
+sınırları hesaba katmaz. <Cite of="decision-5986 trade-e-export-circular trade-e-export-guide-2026" />
+
+</Note>
+
+<MarketplaceAdCalculator />
+
+---
+
+## Başvuru ve ödeme belgeleri
+
+DYS’ye yalnız tanımlanma işlemleri yapılmış yararlanıcılar girebilir. Tanımlanma başvurusunda Sistem Kullanım
+Taahhütnamesi (EK A) ve Yararlanıcı Bilgi Formu (EK B) sunulur. İşlemleri yürütecek kişiler Kullanıcı Yetkilendirme
+Formu (EK C) ile yetkilendirilir. Bu başvurular şahsen veya kayıtlı elektronik posta (KEP) ile Başvuru Merkezleri
+listesindeki (EK E) ihracatçı birlikleri genel sekreterliklerine yapılır. <Cite of="trade-dys" />
+
+### Başvuru süresi
+
+<Provision of="export-payment-deadline" />
+
+Süre giderin türüne göre değişir. Marka ve TURQUALITY® programında başvuru belgeleri “ödeme belgesi tarihinden
+itibaren en geç 6 ay içerisinde” sunulur. Programdaki şirketlerin Genelge’nin 5. maddesindeki fuar desteğinde süre
+fuarın sona erdiği tarihten itibaren 3 aydır. Pazaryeri tanıtım desteğinde ve dijital ürün tanıtım desteğinde de
+başvuru ödeme belgesi tarihinden itibaren en geç 6 ay içinde yapılır. Eksik belgeler bildirimden itibaren 3 ay içinde
+tamamlanır. <Cite of="trade-turquality-circular trade-service-sectors-circular trade-e-export-circular" />
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Proje Danışmanlığı</Button>
+    </Link>
+</div>
+
+---
+
+## Sıkça sorulan sorular
+
+<Questions />
+
+---
+
+## İlgili konular
+
+<RelatedTopics of="kosgeb investment-incentives development-agencies" />
+
+---
+
+## Resmî kaynaklar
+
+<Sources />

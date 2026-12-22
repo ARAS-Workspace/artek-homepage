@@ -87,6 +87,7 @@
     "export": {
       "group": "export",
       "goals": ["export"],
+      "asOf": "2026-12-22",
       "name": { "tr": "İhracat Destekleri", "en": "Export Support" },
       "covers": { "tr": "Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri", "en": "Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export" }
     },

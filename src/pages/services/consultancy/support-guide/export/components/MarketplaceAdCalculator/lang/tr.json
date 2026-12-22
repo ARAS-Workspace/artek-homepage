@@ -1,0 +1,12 @@
+{
+  "title": "Pazaryeri reklam desteğinizi hesaplayın",
+  "sales": "Reklam üzerinden dönen satışlar (TL)",
+  "spend": "Dijital pazaryeri tanıtım gideri (TL)",
+  "target": "Reklam e-ihracat hedef ülkelerinden birine yönelik (oran %{rate})",
+  "result": "Hesaplanan destek",
+  "value": "{value} TL",
+  "counted": "Desteğe esas tutar {counted} TL, oran %{rate}.",
+  "excess": "Giderin {excess} TL’lik kısmı satışların %{share}’sini aştığı için hesaba girmez.",
+  "limit": "Sonuç, 2026 için şirketlerin yıllık üst sınırı olan {limit} TL ile sınırlandı.",
+  "caution": "Araç %20 sınırını tek bir tutar üzerinden uygular ve bütün ürünlerin Türk ürünü olduğunu varsayar. Resmî hesap aylık harcamalarla yapılır ve yalnız ön onay tarihini izleyen ayın ilk gününden itibaren yapılan, kapsama giren reklam giderlerini alır. Araçtaki yıllık üst sınır şirketlerin 2026 tutarıdır."
+}

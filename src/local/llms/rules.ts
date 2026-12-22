@@ -424,6 +424,12 @@ const UdhamSupportCalculator: RuleFn = (_props, _node, context) =>
     en: '> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call\'s ceiling per project, and calculates UDHAM\'s support amount and the organization\'s share. It can be used on the live page.',
   }, context);
 
+const MarketplaceAdCalculator: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [MarketplaceAdCalculator] Reklam üzerinden dönen satışları ve dijital pazaryeri tanıtım giderini alıp %20 sınırı ve destek oranıyla dijital pazaryeri tanıtım desteğini hesaplayan araç. Canlı sayfada kullanılabilir.',
+    en: '> [MarketplaceAdCalculator] A tool that takes the sales generated through the advertising and the digital marketplace promotion expense and calculates the digital marketplace promotion support with the 20% limit and the support rate. It can be used on the live page.',
+  }, context);
+
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
   TeamMember,
@@ -453,4 +459,5 @@ export const rules: Record<string, RuleFn> = {
   SupportStaffCalculator,
   TubitakShareCalculator,
   UdhamSupportCalculator,
+  MarketplaceAdCalculator,
 };

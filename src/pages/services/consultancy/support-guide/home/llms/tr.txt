@@ -47,7 +47,7 @@ gösterir. [1] [2] [3]
 
 ### İhracat ve kalkınma
 
-- İhracat Destekleri: Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
+- [İhracat Destekleri](/services/consultancy/support-guide/export): Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
 - Kalkınma Ajansları: İle göre bölge kodu, mali destek, teknik destek ve eş finansman
 - IPARD Destekleri: Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar
 

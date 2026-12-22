@@ -511,5 +511,61 @@
     "after": true,
     "quote": "Destek programı kapsamında desteklenerek satın alınan makine, teçhizat, yazılım ve donanımın mülkiyeti, işletme tüzel kişiliğine ait olup, son kredi vadesinin bitiş tarihinden 1 (bir) yıl sonrasına kadar; a) Söz konusu taşınırlar satılamaz, başka şahıs, kurum/kuruluşlara hiçbir şekilde kiralanamaz veya devredilemez, rehin gösterilemez. Ancak; söz konusu taşınırlar üzerine, KGF tarafından düzenlenmiş kefalet mektubu ile satın alınması halinde KGF tarafından kefalet karşılığı olarak, rehin, bloke, hapis hakkı tesis edilebilir.",
     "translation": "The ownership of the machinery, equipment, software and hardware purchased with support under the support program belongs to the legal entity of the company, and until 1 (one) year after the end date of the last loan term: a) The movable assets in question cannot be sold, cannot in any way be rented or transferred to other persons, institutions/organizations, and cannot be pledged. However, in the event of their purchase with a letter of surety issued by the Credit Guarantee Fund, a pledge, a block and a right of retention can be established on the movable assets in question by the Credit Guarantee Fund in return for the surety."
+  },
+  "export-promotion-without-unit": {
+    "source": "decision-5973",
+    "where": { "tr": "5973 sayılı Karar, madde 12/3", "en": "Decision No. 5973, Article 12/3" },
+    "quote": "Yurt dışı birimi bulunmayan ancak yurt içi marka tescil belgesi olan ve tanıtım yapacağı ülkede marka tescil belgesine sahip ya da marka tescil başvurusu yapmış şirketlerce Türkiye’de üretilen ürünlerle ilgili olarak yurt dışında gerçekleştirilen tanıtım ve pazarlama giderleri %50 oranında ve yıllık en fazla 4.000.000 TL’ye kadar desteklenir.",
+    "translation": "Promotion and marketing expenses incurred abroad in relation to products made in Türkiye by companies that have no unit abroad but hold a domestic trademark registration certificate and, in the country where they will carry out the promotion, hold a trademark registration certificate or have made an application for trademark registration are supported at the rate of 50% and up to a maximum of 4,000,000 TL a year."
+  },
+  "export-brand-threshold": {
+    "source": "trade-turquality-circular",
+    "where": { "tr": "Marka ve TURQUALITY® Desteğine İlişkin Genelge, madde 14/1-a", "en": "Circular on the Brand and TURQUALITY® Support, Article 14/1-a" },
+    "after": true,
+    "quote": "Marka/TURQUALITY® destek programı kapsamına alınmak için başvuruda bulunan şirketin; a) İhraç kayıtlı satışları ile organik bağı bulunan şirketleri dahil olmak üzere son üç takvim yılında ihracat yapmış olması şartıyla, destek kapsamına alınma başvurusu tarihi itibarıyla son 3 yıllık ortalama ihracatının en az 5.000.000 ABD Doları tutarında olması",
+    "translation": "For a company that applies to be admitted to the Brand/TURQUALITY® support program: a) that its average exports of the last 3 years, as of the date of the application for admission to the support, amount to at least 5,000,000 US Dollars, provided that it has exported in the last three calendar years, including its export-registered sales and the companies with which it has an organic link"
+  },
+  "export-software-promotion": {
+    "source": "decision-10962",
+    "where": { "tr": "10962 sayılı Karar, madde 17/1", "en": "Decision No. 10962, Article 17/1" },
+    "quote": "Bilişim sektöründe faaliyet gösteren yararlanıcının yazılımı, mobil uygulaması veya dijital oyunu için yurt dışına yönelik reklam, tanıtım ve pazarlama faaliyetlerine ilişkin giderleri %50 oranında ve yıllık en fazla 50.000.000 TL tutarında desteklenir.",
+    "translation": "The expenses of a beneficiary operating in the information technology sector for advertising, promotion and marketing activities aimed at foreign markets for its software, mobile application or digital game are supported at the rate of 50% and in an amount of at most 50,000,000 TL a year."
+  },
+  "export-marketplace-promotion": {
+    "source": "decision-5986",
+    "where": { "tr": "5986 sayılı Karar, madde 4/1", "en": "Decision No. 5986, Article 4/1" },
+    "quote": "Şirketlerin, E-İhracat Konsorsiyumlarının ve perakende e-ticaret sitelerinin; yurt dışı pazaryerleri üzerinden gerçekleştirdiği dijital reklam üzerinden dönen toplam satışlarının %20’sini aşmayan dijital pazaryeri tanıtım giderleri %50 oranında her pazaryeri için 3 (üç) yıl süresince desteklenir.",
+    "translation": "For companies, E-Export Consortia and retail e-commerce sites, the digital marketplace promotion expenses that do not exceed 20% of their total sales generated through the digital advertising they carry out on foreign marketplaces are supported at the rate of 50% for 3 (three) years for each marketplace."
+  },
+  "export-payment-deadline": {
+    "source": "trade-turquality-circular",
+    "where": { "tr": "Marka ve TURQUALITY® Desteğine İlişkin Genelge, madde 22/1", "en": "Circular on the Brand and TURQUALITY® Support, Article 22/1" },
+    "quote": "Gerçekleştirilen faaliyete ilişkin harcamanın desteklenmesini teminen ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde; bu Genelgenin 5 inci maddesi kapsamında yapılan başvurularda ise desteğe konu faaliyetin sona erdiği tarihten itibaren en geç 3 ay içerisinde; Ek-7’de belirtilen başvuru belgelerinin sistem üzerinden ilgili incelemeci kuruluşa ibraz edilmesi gerekir.",
+    "translation": "For the expenditure relating to the activity carried out to be supported, the application documents specified in Annex 7 are required to be submitted through the system to the relevant reviewing organization within 6 months at the latest from the date of the payment document, and, in applications made under Article 5 of this Circular, within 3 months at the latest from the date on which the activity subject to support ends."
+  },
+  "export-marketplace-start": {
+    "source": "trade-e-export-circular",
+    "where": { "tr": "E-İhracat Desteklerine İlişkin Genelge, madde 13/8", "en": "Circular on E-Export Support, Article 13/8" },
+    "quote": "Destek için uygulanacak azami süre ve yıllık destek üst limitine ilişkin süre, ön onay tarihini takip eden ayın ilk günü ile başlar ve bu tarihten sonra gerçekleştirilen faaliyetlere ilişkin harcamalar destek kapsamında değerlendirilir.",
+    "translation": "The maximum duration to be applied for the support and the period relating to the yearly upper limit of support start on the first day of the month following the date of pre-approval, and expenditures relating to activities carried out after this date are considered within the scope of the support."
+  },
+  "export-commission-no-uplift": {
+    "source": "decision-5986",
+    "where": { "tr": "5986 sayılı Karar, madde 16/3", "en": "Decision No. 5986, Article 16/3" },
+    "quote": "7 nci, 8 inci, 9 uncu ve 12 nci maddelerdeki destekler için hedef ülke ilave puanı uygulanmaz.",
+    "translation": "For the support in Articles 7, 8, 9 and 12, the additional target country points are not applied."
+  },
+  "export-service-brand-threshold": {
+    "source": "trade-service-sectors-circular",
+    "where": { "tr": "Hizmet Sektörlerinin Desteklenmesine İlişkin Genelge, madde 51/1-a", "en": "Circular on the Support of Service Sectors, Article 51/1-a" },
+    "after": true,
+    "quote": "Markalaşma Programı kapsamındaki destek unsurlarından faydalanabilmesi için; a) Kapsama alınma başvurusu tarihi itibarıyla yararlanıcının en az üç yıl önce kurulması, son üç takvim yılının her birinde hizmet ihracatı veya yurt dışı kaynaklı gelir elde etmesi ve bu gelirlerin son üç takvim yılı için ortalamasının yararlanıcı ve yararlanıcının “Harcama yetkilisi” başlıklı 61 inci maddeye göre organik bağı olan yurt içindeki şirket için toplamda en az 1.500.000 ABD doları olması",
+    "translation": "In order to benefit from the support items under the Branding Program: a) that, as of the date of the application for admission, the beneficiary was established at least three years earlier, had service exports or income from abroad in each of the last three calendar years, and that the average of this income for the last three calendar years, in total for the beneficiary and the domestic company with which the beneficiary has an organic link under Article 61 titled “Spending authority”, is at least 1,500,000 US dollars"
+  },
+  "export-double-funding": {
+    "source": "decision-5973",
+    "where": { "tr": "5973 sayılı Karar, madde 32/6", "en": "Decision No. 5973, Article 32/6" },
+    "quote": "Aynı harcama kalemi için, yararlanıcıların bu Karar dışında başka bir mevzuat/program kapsamında destek aldığının tespiti halinde, bu durum yanıltıcı bilgi ve belge sunulması olarak değerlendirilir ve üçüncü, dördüncü ve beşinci fıkralar çerçevesinde işlem tesis edilir.",
+    "translation": "If it is established that beneficiaries have received support for the same expenditure item under other legislation or another program outside this Decision, this is considered the submission of misleading information and documents, and action is taken under the third, fourth and fifth paragraphs."
   }
 }
