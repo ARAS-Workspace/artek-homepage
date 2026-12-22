@@ -1,0 +1,255 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { Questions } from "../_shared/components/Questions";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+
+<TopicTrail />
+
+# TÜSEB Destekleri
+
+Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB), sağlık alanındaki araştırma ve ürün geliştirme projelerine çağrılarla
+hibe desteği verir. A grubu, başvuranın öğrenim ve uzmanlık durumuna göre alt gruplara ayrılır. B, C ve D gruplarında ise
+projenin başlangıç ve hedef teknoloji hazırlık seviyesi (THS) belirleyicidir ve şirketler dört gruptan yalnızca C ve
+D’de yürütücü kuruluş olabilir. Sayfadaki tutarlar ve çağrı koşulları, başvuru süreleri sona ermiş olan 2026
+çağrılarına aittir. <Cite of="tuseb-a-calls-2026 tuseb-b-calls-2026 tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-a2-call-2026 tuseb-b1-call-2026 tuseb-upper-limits-2026 tuseb-tbys-call-list" />
+
+<KeyFacts>
+    <KeyFact label="B grubu üst sınırları" value="2–5 milyon TL" note="2026 için, özel kuruluşun yürütücü olamadığı B çağrılarında" of="tuseb-b-calls-2026 tuseb-b1-call-2026 tuseb-upper-limits-2026" />
+    <KeyFact label="C ve D üst sınırları" value="20–200 milyon TL" note="2026 için, özel kuruluşun da yürütücü olabildiği C4–C6 ve D çağrılarında" of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-upper-limits-2026" />
+    <KeyFact label="Proje süresi" value="2 yıl" note="2026’da birinci dönem B çağrılarında ve C4–C6 ile D çağrılarında ek süre dâhil en fazla" of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-c6-call-2026 tuseb-b1-call-2026 tuseb-c5-call-2026" />
+    <KeyFact label="Makine ve teçhizat payı" value="%40" note="C grubunda özel kuruluşun talep ettiği makine ve teçhizat bedelinden TÜSEB’in karşıladığı oran" of="tuseb-priority-rd-rules" />
+</KeyFacts>
+
+---
+
+## A grubu · Eğitim ve uzmanlık durumuna göre seçim
+
+A grubu çağrıları, lisans öğrencilerinden akademisyenlere kadar farklı aşamalardaki araştırmacıların kısa süreli
+projelerine yöneliktir. Tablodaki tutarlar 2026 üst sınırlarıdır. Süreler ek süreyi de kapsar. <Cite of="tuseb-a-calls-2026 tuseb-a2-call-2026 tuseb-a4-a-call-2026 tuseb-upper-limits-2026" />
+
+| Alt grup | Hedef kitle | 2026 üst sınırı | Ek süre dâhil azami süre | Kaynak |
+| --- | --- | --- | --- | --- |
+| A1 | Lisans öğrencileri, proje yarışması | 75.000 TL ödül | 6 ay | <Cite of="tuseb-a1-contest-2026 tuseb-a1-2026-poster-4 tuseb-upper-limits-2026" /> |
+| A2 | Yüksek lisans öğrencileri | 300.000 TL | 1 yıl | <Cite of="tuseb-a2-call-2026 tuseb-upper-limits-2026" /> |
+| A3 | Doktora öğrencileri, tıpta ve diş hekimliğinde uzmanlık öğrencileri | 400.000 TL | 18 ay | <Cite of="tuseb-a3-02-call-2026 tuseb-upper-limits-2026 tuseb-a3-01-call-2026" /> |
+| A4-A | Üniversitelerde ya da araştırma enstitülerinde veya merkezlerinde tam zamanlı kadrolu araştırmacılar | 500.000 TL | 12 ay | <Cite of="tuseb-a4-a-call-2026 tuseb-upper-limits-2026" /> |
+| A4-U | Zorunlu devlet hizmet yükümlülüğünü tamamlamış tıp branşı uzmanları | 400.000 TL veya 500.000 TL | 12 ay | <Cite of="tuseb-a4-u-call-2026 tuseb-upper-limits-2026" /> |
+| A4-UM | Zorunlu devlet hizmet yükümlülüğünü sürdüren tıp branşı uzmanları | 400.000 TL | 12 ay | <Cite of="tuseb-a4-um-call-2026 tuseb-upper-limits-2026" /> |
+
+A2, A3 ve A4-A çağrılarında proje yürütücüsü kuruluş, Türkiye’de yerleşik bir üniversite, kamu kurum ve kuruluşu ya da
+araştırma enstitüsü veya merkezi olabilir. A4-U ve A4-UM çağrılarında yürütücü kuruluş Sağlık Bakanlığı ve bağlı
+kuruluşları ile üniversite hastaneleridir. Bu listelerde özel kuruluş yer almaz. <Cite of="tuseb-a2-call-2026 tuseb-a3-02-call-2026 tuseb-a4-a-call-2026 tuseb-a4-u-call-2026 tuseb-a4-um-call-2026 tuseb-a3-01-call-2026" />
+
+<Note kind="warning" title="2026 A grubu belgelerindeki farklar">
+
+A4-U çağrı metni, uzmanlara yönelik projelerde bütçenin “en fazla dört yüz bin (400.000,00) TL” olabileceğini yazar.
+TÜSEB’in 2026 üst limitler tablosu ve A grubu özeti aynı program için 500.000 TL gösterir. TÜSEB Bilgi Yönetim
+Sistemi’ndeki (TBYS) 2026-A4-U kaydının üst limiti de 500.000 TL’dir. Farkı açıklayan bir düzeltme bulunamadı. <Cite of="tuseb-a-calls-2026 tuseb-a4-u-call-2026 tuseb-upper-limits-2026 tuseb-tbys-call-list" />
+
+A1 yarışmasının son başvuru günü, A grubu özetinde 15 Nisan’dır. Yarışma duyurusu ve TBYS kaydı son günü 30 Nisan 2026
+olarak verir. <Cite of="tuseb-a-calls-2026 tuseb-a1-2026-poster-1 tuseb-tbys-call-list" />
+
+</Note>
+
+### A1 yarışmasının başvuru koşulları
+
+A1, lisans öğrencilerine yönelik Üreten Sağlık Ekosistemine Güçlü Adım Proje Yarışması’dır. 2026 yarışmasının başvuru
+dönemi 15 Mart–30 Nisan 2026’dır ve başvurular elektronik ortamda alınır. Türkiye’de yerleşik yükseköğretim kurumlarında
+tıp, diş hekimliği, eczacılık, mühendislik, sağlık bilimleri ve temel bilimler alanlarında öğrenim gören lisans
+öğrencileri başvurabilir. Hazırlık sınıfı öğrencileri ve Aralık 2026’dan önce mezun olacak öğrenciler başvuru yapamaz ve
+ekipte yer alamaz. <Cite of="tuseb-a1-contest-2026 tuseb-a1-2026-poster-1 tuseb-a1-2026-poster-2" />
+
+Ekip, tıp ve mühendislik gibi ana alanlardan en az ikisini kapsayacak şekilde farklı disiplinlerden öğrencilerden oluşur.
+Ekipte farklı disiplinlerden en fazla iki danışman bulunabilir. Danışmanların en az doktora derecesine sahip olması ve
+görev yaptıkları kurumda kadrolu çalışması zorunludur. Başvuru, ekipte yürütücü olarak belirlenen ve proje
+çalışmalarının yürütüleceği kurumda bulunan lisans öğrencisi aracılığıyla TBYS üzerinden tek aşamada yapılır. <Cite of="tuseb-a-calls-2026 tuseb-a1-2026-poster-3 tuseb-a1-2026-poster-5" />
+
+Dereceye giren takımlara 75.000 TL’lik yarışma ödülü verilir. Ödül, ürün geliştirmeye yönelik proje önerisindeki makine
+ve teçhizat, sarf malzemesi, yalnızca saha çalışması için seyahat ve hizmet alımı gibi giderlerde kullanılır. Ek süreler
+dâhil proje süresi en fazla 6 aydır. <Cite of="tuseb-a1-2026-poster-4" />
+
+---
+
+## B, C ve D grupları · Ürünün gelişim aşaması
+
+B grubu, sağlık alanında ürüne ve prototipe yönelik araştırma-geliştirme ve ürün geliştirme projelerini destekler. C grubu,
+stratejik öneme sahip ürünlerin ileri düzey Ar-Ge ve ürün geliştirme çalışmalarına yöneliktir. D grubu ise yerli ve
+yenilikçi ürünlerin klinik araştırmalarını, regülasyon ve sertifikasyon süreçlerinin tamamlanmasını ve seri üretime
+geçişini hedefler. Üst limitler tablosu B çağrılarını “Temel Ar-Ge”, C çağrılarını “Öncelikli Ar-Ge”, D çağrısını
+“Stratejik Ar-Ge” olarak adlandırır. <Cite of="tuseb-b-calls-2026 tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-upper-limits-2026" />
+
+Teknoloji hazırlık seviyeleri ürün türüne göre tanımlanır. TÜSEB’in THS cetvellerinde ilaç veya biyolojik ürün ve aşı,
+tanısal cihaz, tıbbi cihaz ve yazılım geliştirme için ayrı basamaklar vardır. Örneğin tıbbi cihazda THS 7 “Klinik
+Kullanım Öncesi Değerlendirme ve Onay Süreci”, THS 8 “Regülasyon Uyumlu Üretim ve Piyasaya Giriş Öncesi Son Aşamalar”
+adını taşır. <Cite of="tuseb-trl-tables" />
+
+THS 3’te başlayan bir proje için B2 ve B4 çağrılarının başlangıç eşiği aynıdır. Proje sonunda beklenen ilerleme ise
+farklıdır. B2 en az iki seviye ilerleme, B4 ise en az üç seviye ilerleyerek THS 6’ya ulaşmayı arar. <Cite of="tuseb-b2-call-2026 tuseb-b4-call-2026" />
+
+Birinci dönem B çağrılarıyla C ve D çağrılarında üst sınıra proje teşvik ikramiyesi (PTİ) ve kurum hissesi dâhildir.
+PTİ, kamu kurum ve kuruluşlarının kadro ve pozisyonlarındaki ve vakıf yükseköğretim kurumlarında tam zamanlı çalışan
+proje ekibine ödenebilen ikramiyedir. Kurum hissesi ise kurumun imkânlarından yararlanılması karşılığında bütçeye
+eklenen ödenektir. Bütçesi üst sınıra ulaşan projeye ek bütçe, önerideki süresi üst sınıra ulaşan projeye ek süre
+verilmez. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-b1-call-2026 tuseb-priority-rd-rules" />
+
+| Grup | Başlangıç ve hedef | 2026 üst sınırı | Ek süre dâhil azami süre | Dayanak |
+| --- | --- | --- | --- | --- |
+| B1 | En az THS 2, en az bir seviye ilerleme | 2 milyon TL | 2 yıl | <Cite of="tuseb-b1-call-2026" /> |
+| B2 | En az THS 3, en az iki seviye ilerleme | 3 milyon TL | 2 yıl | <Cite of="tuseb-b-calls-2026 tuseb-b2-call-2026" /> |
+| B3 | En az THS 3, en az iki seviye ilerleme | 4 milyon TL | 2 yıl | <Cite of="tuseb-b3-call-2026" /> |
+| B4 | En az THS 3, en az üç seviye ilerleyerek THS 6’ya ulaşma | 5 milyon TL | 2 yıl | <Cite of="tuseb-b4-call-2026" /> |
+| B2, II. dönem | En az THS 3, en az bir seviye ilerleme | 3 milyon TL | 18 ay | <Cite of="tuseb-b-call-2026-2" /> |
+| C4 | Tamamlanmış en az THS 4’ten en az THS 6’ya | 20 milyon TL | 2 yıl | <Cite of="tuseb-c4-call-2026" /> |
+| C5 | Tamamlanmış en az THS 5’ten en az THS 7’ye | 40 milyon TL | 2 yıl | <Cite of="tuseb-c5-call-2026" /> |
+| C6 | Özellikli ürünlerde tamamlanmış en az THS 4’ten en az THS 7’ye | 60 milyon TL | 2 yıl | <Cite of="tuseb-c6-call-2026" /> |
+| D | Tamamlanmış en az THS 7’den en az THS 8’e | 200 milyon TL | 2 yıl | <Cite of="tuseb-d-call-2026" /> |
+
+İkinci dönemde B grubundan yalnızca 2026-B2 çağrısı açıldı. Altı genel alanla sınırlı bu çağrıda üst sınıra yalnızca PTİ
+dâhildir ve kurum hissesi verilmez. Şirketler, teknopark firmaları dâhil, yürütücü kuruluş olarak başvuramaz. Çağrı
+metnine göre bu çağrıda yer almayan alanlar 2027 birinci dönem çağrılarında yer alacaktır. <Cite of="tuseb-tbys-call-list tuseb-b-call-2026-2" />
+
+<Note kind="warning" title="Uygulama esaslarındaki tutarlar">
+
+Ar-Ge esasları B projelerinin bütçesini en fazla 1.000.000 TL olarak yazar. Öncelikli Ar-Ge esaslarında C projelerinin
+tutarı PTİ ve kurum hissesi hariç en fazla 5.000.000 TL’dir. İki metin de bu miktarın “her yıl Yönetim Kurulu
+tarafından” belirlenebileceğini yazar. 2026 üst limitler tablosu ve çağrılar ise birinci dönem B1–B4 çağrılarında 2–5
+milyon TL, C4–C6 çağrılarında 20–60 milyon TL uygular. Bu tutarlara PTİ ve kurum hissesi dâhildir. <Cite of="tuseb-c4-call-2026 tuseb-b1-call-2026 tuseb-upper-limits-2026 tuseb-priority-rd-rules tuseb-rd-rules" />
+
+</Note>
+
+### THS istisnaları
+
+Çağrı metinlerinde yıldızla işaretli bazı başlıklar THS sınıflandırmasının dışında tutulur. Bu başlıklarda ön başvuru
+formuna başlangıç için THS 1, proje sonu için THS 7 yazılır. Örneğin B1 ve B2 çağrılarında okul çağı çocuklarında
+skolyoz taramasına ilişkin başlık yıldızlıdır. D çağrısında yıldızın anlamı farklıdır. Geleneksel ve tamamlayıcı tıp
+grubundaki yıldızlı başlıklarda yalnızca klinik araştırma aşamasındaki öneriler değerlendirilir. D metni bu başlıklar
+için THS 1 ve THS 7 kuralını yazmaz. <Cite of="tuseb-b-calls-2026 tuseb-d-call-2026 tuseb-b1-call-2026 tuseb-b2-call-2026" />
+
+C6 çağrısında başlangıç ve bitiş seviyeleri, ürünün niteliğine ve projenin hedeflerine göre projeye özgü
+tanımlanabilir. C ve D çağrılarında Türkiye Sağlık Veri Araştırmaları ve Yapay Zekâ Uygulamaları Enstitüsü, Türkiye
+Kanser Enstitüsü ve Türkiye Biyoteknoloji Enstitüsü özel alanlar önerir. Bu alanlarda THS düzeyi çağrı düzeyine
+ulaşmamış başvuru sahipleri aynı başlıklarda B grubuna başvurabilir. C ve D çağrılarında mevcut seviyeyi kanıtlamak için
+THS 1 ila THS 4 basamaklarında yapılan çalışmaları içeren belgeler sunulur. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-c6-call-2026 tuseb-c5-call-2026" />
+
+---
+
+## Yürütücü kuruluş ve başvuru süreci
+
+A ve B gruplarında yürütücü kuruluş bir üniversite, kamu kurum ve kuruluşu ya da araştırma enstitüsü veya merkezidir.
+C ve D çağrılarında özel kuruluşlar da yürütücü olabilir. Bu çağrılar yerli üreticileri, sanayi kümelerini ve
+şirketlerini, küresel şirketlerin yerel temsilcilerini, küçük ve orta büyüklükteki işletmeleri (KOBİ) ve teknoloji
+geliştirme bölgesi, teknokent ve kuluçka merkezi firmalarını sayar. Fark, çağrıların bağlı olduğu uygulama usul ve
+esaslarındaki iki hükümde görülür. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-a2-call-2026 tuseb-b1-call-2026 tuseb-priority-rd-rules tuseb-rd-rules" />
+
+<Provision of="tuseb-b-applicants" />
+
+<Provision of="tuseb-c-applicants" />
+
+İki hüküm iki ifadede ayrılır. B çağrılarının bağlı olduğu Ar-Ge esasları “özel kuruluş”u saymaz. C çağrılarının bağlı
+olduğu Öncelikli Ar-Ge esasları ise özel kuruluşu yürütücü ve yönetici kuruluşlar arasında sayar. İkinci dönem B
+çağrısı da “şirketler (teknopark bünyesinde faaliyet gösteren firmalar dâhil)” için yürütücü kuruluş olarak başvuruyu
+kapatır. Ar-Ge esaslarındaki “araştırma enstitüleri/merkezleri” ise Öncelikli Ar-Ge esaslarının fıkrasında yer almaz.
+2026 C çağrıları araştırma enstitülerini ve merkezlerini de başvurabilecekler arasında sayar. B çağrılarına göre
+ekipteki araştırmacılar da başvuru yapabilecek kuruluşların en az lisans mezunu kadrolu personelidir. <Cite of="tuseb-c4-call-2026 tuseb-b1-call-2026 tuseb-priority-rd-rules tuseb-b-call-2026-2 tuseb-rd-rules" />
+
+### Özel kuruluş olarak başvuru
+
+<Provision of="tuseb-company-form" />
+
+Hüküm iki koşul arar. Özel kuruluşun “ticaret siciline kayıtlı” ve “Türkiye’de yerleşik sermaye şirketi” olması
+gerekir. Vakıflar, dernekler, sendikalar ve bunların iktisadi işletmeleri, kooperatifler, odalar, birlikler, şahıs
+şirketleri ve adi ortaklıklar başvuramaz. Özel kuruluşta yürütülecek C projesinde yürütücünün, öneri tarihi
+itibarıyla kuruluşta en az 3 ay görev almış olması gerekir. Öncelikli Ar-Ge esaslarına göre yürütücü, zamanının en az
+%40’ını projeye ayırır. <Cite of="tuseb-c4-call-2026 tuseb-priority-rd-rules" />
+
+KOBİ niteliğindeki işletmelerin yönetici ve ortakları projede görev alabilir. KOBİ niteliğinde olmayan özel
+kuruluşlarda imza yetkisi bulunan en üst düzey yöneticiler projede görev alamaz. C ve D çağrıları özel kuruluştan ek
+olarak ticaret sicil gazetesi, oda sicil kayıt sureti, imza sirküsü ve yetki belgesi ister. Bu çağrılarda Üreten Sağlık
+kriterleri formu ile kısa ve orta vadeli iş planı her kapsamlı başvurunun zorunlu ekleri arasındadır. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-priority-rd-rules" />
+
+### Özel kuruluşa yapılan ödemeler
+
+C ve D çağrılarında personel giderleri, makine ve teçhizat, sarf malzemesi, seyahat ve hizmet alımı gibi giderler hibe
+kapsamındadır. B çağrılarının gider listesinde personel giderleri yer almaz. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-b1-call-2026" />
+
+<Provision of="tuseb-company-pti" />
+
+Üst sınıra dâhil olan PTİ, özel kuruluşta çalışan proje personeline ödenmez. Bu kişilere “proje sözleşmesinde
+belirlenen tutarlar üzerinden ücret ödenir”. 2026 C ve D çağrıları da özel kuruluşlara ve özel kuruluşta çalışan proje
+personeline PTİ ödenmeyeceğini yazar. Öncelikli Ar-Ge esaslarına göre özel kuruluşun projede istihdam edeceği yardımcı
+personelin işveren maliyeti, başvurudan önceki 6 aya ait emsal bordro bilgileri esas alınarak belirlenir. <Cite of="tuseb-c4-call-2026 tuseb-d-call-2026 tuseb-priority-rd-rules regulation-tuseb-expenditure" />
+
+<Provision of="tuseb-machinery-share" />
+
+Hüküm, özel kuruluşun “PYÖK/PYK olarak yer aldığı”, yani yönetici veya yürütücü kuruluş olduğu C projelerine
+uygulanır. Örneğin şirketin talep ettiği makine ve teçhizatın bedeli 2.000.000 TL ise TÜSEB’in karşıladığı kısım
+800.000 TL olur. D grubunun bağlı olduğu Stratejik Ar-Ge esaslarında kural farklıdır. Özel kuruluşun talep ettiği
+makine ve teçhizatın proje süresince ve sonrasında üretim amacıyla da kullanılabileceği tespit edilirse, bedelin Ar-Ge
+için kullanılacak oranının karşılanmasına karar verilebilir. Bu durumda destek oranı bedelin “%40’ı aşamaz”. <Cite of="tuseb-priority-rd-rules tuseb-strategic-rd-rules" />
+
+### B1 ve D çağrılarında izlenen adımlar
+
+1. **Ön başvuru.** Projenin başlığı, amacı, yöntemi ve çıktıları, anahtar kelimeleri, iş paketleri, süresi, tahmini
+   toplam bütçesi, başlangıç ve hedef THS’si TBYS’ye girilir. D’de bunlara Üreten Sağlık ön başvuru soruları formu
+   eklenir. Ön başvuru toplam 750 sözcükle sınırlıdır ve bu aşamada imzalı belge istenmez. <Cite of="tuseb-d-call-2026 tuseb-b1-call-2026" />
+2. **Kapsamlı başvuru.** Ön başvurusu uygun bulunan proje kapsamlı başvuruya geçer. Ön başvuru yapılmadan kapsamlı
+   başvuru yapılamaz. D metninin ilk sayfası ön başvurunun 15 iş günü içinde değerlendirilmesini öngörür, beşinci
+   sayfası ise iki haftadan söz eder. Usul incelemesinde ekipteki kişilerin ve yürütücü kurumun Üreten Sağlık ekosistem
+   platformundaki profillerini tamamlamış olması aranır. E-imza için başvuru formu B1’de 17 Nisan 2026’ya, D’de 14 Kasım
+   2026’ya kadar iletilmezse başvuru değerlendirme dışı bırakılır. <Cite of="tuseb-d-call-2026 tuseb-b1-call-2026" />
+3. **Bilimsel değerlendirme.** Proje dört ölçütle puanlanır ve her ölçüt toplam puanı %25 etkiler. Ölçütler projenin
+   yenilikçi yönü ile teknolojik ya da yerlileştirme değeri, somut ve yaygın etki potansiyeli, yöntemin ve iş
+   paketlerinin amaca uygunluğu ile bütçe, süre ve fizibilitedir. Ürün çıktısı, patent ve sanayi ortağı gibi Üreten
+   Sağlık ölçütlerinin toplam puana etkisi yoktur. <Cite of="tuseb-d-call-2026 tuseb-b1-call-2026" />
+4. **Bütçe ve sözleşme.** Destek kararından sonra bütçe tablosu yeniden incelenir ve Başkanlık onayıyla kesinleşir.
+   Ardından sözleşme imzalanır. Proje süresi, hibenin proje özel hesabına yatırılmasıyla başlar. D metni hibenin destek
+   kararından itibaren yaklaşık 4 ay içinde yatırılmasını öngörür. <Cite of="tuseb-d-call-2026 tuseb-b1-call-2026" />
+
+<Note kind="info" title="Başvuru durumu">
+
+22 Aralık 2026 itibarıyla TBYS’nin aktif çağrı listesinde iki çağrı vardır. Liste ikisini de A, B, C ve D gruplarının
+dışında, kendi program adlarıyla gösterir. Robotik cerrahi sistemleri geliştirme, yerlileştirme ve teknoloji transferi
+çağrısının ilk aşaması 10 Ocak 2027 saat 17.00’de kapanır. TBYS kaydı ikinci aşamanın bitişini 22 Mart 2027 olarak
+verir. Katalizör Destek Programı kapsamındaki stratejik proje ortağı iş birliği çağrısı 28 Aralık 2026 saat 23.59’da
+kapanır. <Cite of="tuseb-tbys-call-list" />
+
+</Note>
+
+<Note kind="info" title="2026 birinci dönem sonuçları">
+
+TÜSEB’in sonuç duyurusuna göre A2, A3, A4-A ve A4-U çağrılarına 2.072 başvuru yapıldı, 1.267 öneri bilimsel
+değerlendirmeye alındı ve 454 önerinin desteklenmesine karar verildi. Birinci dönem B1–B4 çağrılarında 1.312
+başvurudan 816’sı bilimsel değerlendirmeye alındı ve 182’sinin desteklenmesine karar verildi. Duyurudaki %35,83 ve
+%22,30 destek oranları, desteklenen öneri sayısının bilimsel değerlendirmeye alınan öneri sayısına oranıdır. <Cite of="tuseb-news-ab-results-2026" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Proje Danışmanlığı</Button>
+    </Link>
+</div>
+
+---
+
+## Sıkça sorulan sorular
+
+<Questions />
+
+---
+
+## İlgili konular
+
+<RelatedTopics of="tubitak international-programs technology-development-zones" />
+
+---
+
+## Resmî kaynaklar
+
+<Sources />

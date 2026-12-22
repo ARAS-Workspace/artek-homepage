@@ -231,5 +231,65 @@
     "where": { "tr": "Yapay Zeka Kredi Yönergesi, madde 8/6", "en": "Artificial Intelligence Loan Directive, Article 8/6" },
     "quote": "Tanımlanan kredi, teminat mektubu geldikten sonra GO Dijital Cüzdan hesabına blokeli olarak aktarılır.",
     "translation": "The allocated loan is transferred to the GO Dijital Wallet account as a blocked amount after the letter of guarantee arrives."
+  },
+  "tuseb-b-applicants": {
+    "source": "tuseb-rd-rules",
+    "where": { "tr": "TÜSEB Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 6/1", "en": "Implementation Procedures and Principles of the TÜSEB R&D Projects Support Program, Article 6/1" },
+    "quote": "Türkiye’de yerleşik yükseköğretim kurumları, kamu kurum ve kuruluşları veya araştırma enstitüleri/merkezleri proje yürütücüsü kuruluş (PYK) veya proje yöneticisi kuruluş (PYÖK) olabilir.",
+    "translation": "Higher education institutions, public institutions and organizations, or research institutes/centers established in Türkiye can be the project executing organization (PYK) or the project managing organization (PYÖK)."
+  },
+  "tuseb-c-applicants": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 6/1", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 6/1" },
+    "quote": "Türkiye’de yerleşik yükseköğretim kurumları, özel kuruluş, kamu kurum ve kuruluşları proje yürütücüsü kuruluş (PYK) veya proje yöneticisi kuruluş (PYÖK) olabilir.",
+    "translation": "Higher education institutions, private organizations, and public institutions and organizations established in Türkiye can be the project executing organization (PYK) or the project managing organization (PYÖK)."
+  },
+  "tuseb-company-form": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 9/19", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 9/19" },
+    "quote": "Özel kuruluşun başvuru yapabilmesi için ticaret siciline kayıtlı olması ve Türkiye’de yerleşik sermaye şirketi olması gerekir.",
+    "translation": "In order to apply, a private organization is required to be registered in the trade registry and to be a capital company established in Türkiye."
+  },
+  "tuseb-company-pti": {
+    "source": "regulation-tuseb-expenditure",
+    "where": { "tr": "TÜSEB Tarafından Desteklenen Projelerin Harcamalarının Gerçekleştirilmesine Dair Yönetmelik, madde 14/2", "en": "Regulation on the Execution of Expenditures for Projects Supported by TÜSEB, Article 14/2" },
+    "quote": "Özel kuruluşta çalışan proje personeline proje teşvik ikramiyesi ödenmez. Bu kişilere proje sözleşmesinde belirlenen tutarlar üzerinden ücret ödenir.",
+    "translation": "No project incentive bonus is paid to project personnel working in a private organization. These persons are paid a wage based on the amounts set in the project contract."
+  },
+  "tuseb-machinery-share": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 13/1", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 13/1" },
+    "quote": "Özel kuruluşun PYÖK/PYK olarak yer aldığı projelerde, kuruluş tarafından talep edilen makine/teçhizat bedelinin %40’ı TÜSEB tarafından karşılanır.",
+    "translation": "In projects in which a private organization takes part as PYÖK/PYK, 40% of the cost of the machinery/equipment requested by the organization is covered by TÜSEB."
+  },
+  "tuseb-company-refund": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 20/5", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 20/5" },
+    "quote": "İptal edilen projede özel kuruluşun kusurlu olması halinde, proje kapsamında gerçekleştirilen harcama tutarlarının (bursiyer ve personel giderleri hariç), TÜSEB’in proje hesabına aktardığı destek tutarı dikkate alınarak, kusurlu özel kuruluştan 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesinde belirtilen oranlarda gecikme faizi uygulanarak iadesi istenir.",
+    "translation": "If the private organization is at fault in a cancelled project, the refund of the expenditure amounts made within the scope of the project (excluding scholarship holder and personnel expenses) is requested from the private organization at fault, taking into account the support amount that TÜSEB has transferred to the project account, with late payment interest applied at the rates specified in Article 51 of Law No. 6183 dated July 21, 1953 on the Procedure for the Collection of Public Receivables."
+  },
+  "tuseb-excluded-costs": {
+    "source": "regulation-tuseb-projects",
+    "where": { "tr": "TÜSEB Proje Destek Programlarına İlişkin Yönetmelik, madde 8/2", "en": "Regulation on TÜSEB Project Support Programs, Article 8/2" },
+    "quote": "Proje bütçesinin oluşturulmasında aşağıdaki kalemler masraf olarak kabul edilmez: a) Proje önerisi hazırlama giderleri. b) Projenin sonuçlarının üretim aşamasında yapılacak masraflar. c) Pazarlama ve ticari amaçlı reklam giderleri. ç) Posta hariç haberleşme amaçlı giderler. d) Isıtma ve aydınlatma giderleri. e) Altyapıya yönelik inşaat giderleri. f) İdari personel giderleri. g) Proje ile doğrudan veya dolaylı ilgisi olmayan diğer giderler.",
+    "translation": "In drawing up the project budget, the following items are not accepted as expenses: a) Expenses of preparing the project proposal. b) Expenses to be incurred at the production stage of the results of the project. c) Marketing and commercial advertising expenses. ç) Expenses for communication purposes, excluding postage. d) Heating and lighting expenses. e) Construction expenses for infrastructure. f) Administrative personnel expenses. g) Other expenses that have no direct or indirect connection with the project."
+  },
+  "tuseb-advance-guarantee": {
+    "source": "regulation-tuseb-expenditure",
+    "where": { "tr": "TÜSEB Tarafından Desteklenen Projelerin Harcamalarının Gerçekleştirilmesine Dair Yönetmelik, madde 13/4", "en": "Regulation on the Execution of Expenditures for Projects Supported by TÜSEB, Article 13/4" },
+    "quote": "Özel kuruluş/vakıf yükseköğretim kurumları tarafından ödeneğin harcama yapılmadan önce gönderilmesinin talep edilmesi durumunda, transfer işlemi öncesinde özel kuruluş/vakıf yükseköğretim kurumları tarafından, 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununda belirtilen teminat türlerinden, proje bütçesindeki en yüksek dönem ödeneği kadar teminat verilir.",
+    "translation": "If private organizations/foundation higher education institutions request that the allocation be sent before the expenditure is made, a guarantee in the amount of the highest period allocation in the project budget is given before the transfer by the private organizations/foundation higher education institutions, in one of the types of guarantee specified in Public Procurement Law No. 4734 dated January 4, 2002."
+  },
+  "tuseb-company-institution-share": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 19/3", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 19/3" },
+    "quote": "Projenin teknoloji geliştirme bölgelerinde faaliyet gösteren özel kuruluşlarda yürütülmesi ve kadrosu yükseköğretim kurumlarında olan araştırmacıların söz konusu özel kuruluşun ortağı (en az %10) ve proje yöneticisi/yürütücüsü olması halinde, bu şirketlere bu maddenin ikinci fıkrasında belirtilen oranda kurum hissesi verilir. Bu koşulu sağlamayan özel kuruluşlara kurum hissesi verilmez.",
+    "translation": "If the project is carried out in private organizations operating in technology development zones, and researchers whose permanent posts are at higher education institutions are partners (at least 10%) of the private organization in question and the project manager/project leader, these companies are given an institution share at the rate specified in the second paragraph of this article. Private organizations that do not meet this condition are not given an institution share."
+  },
+  "tuseb-extension": {
+    "source": "tuseb-priority-rd-rules",
+    "where": { "tr": "TÜSEB Öncelikli Ar-Ge Projeleri Destek Programı Uygulama Usulü ve Esasları, madde 18/1", "en": "Implementation Procedures and Principles of the TÜSEB Priority R&D Projects Support Program, Article 18/1" },
+    "quote": "Proje süresi sözleşmede belirtilen sürenin en fazla yarısı kadar uzatılabilir.",
+    "translation": "The project duration can be extended by at most half of the duration specified in the contract."
   }
 }

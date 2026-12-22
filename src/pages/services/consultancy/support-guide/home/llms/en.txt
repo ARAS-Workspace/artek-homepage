@@ -35,7 +35,7 @@ section when it exhibits the product at a fair abroad. [1] [2] [3]
 ### R&D and innovation
 
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- TÜSEB Support: Health research, prototypes and the transition to the clinical stage
+- [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
 - UDHAM Support: Transport and communications technologies, co-financing and project monitoring
 - International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Is the TÜSEB support paid back?",
+    "provision": "tuseb-company-refund",
+    "answer": "The calls define the support as a grant. According to the Priority R&D principles, the PTİ and the expenditures made are not taken back in a project that is terminated. If the project is cancelled and the private organization is found “at fault”, the expenditures “excluding scholarship holder and personnel expenses” are requested back. Late payment interest is applied to this amount at the rates in Article 51 of Law No. 6183."
+  },
+  {
+    "question": "Which expenses cannot be entered in the project budget?",
+    "provision": "tuseb-excluded-costs",
+    "answer": "The Regulation lists these items with the words “are not accepted as expenses”. The Regulation applies to the A, B and C programs, and not to strategic R&D projects, that is, to group D. The 2026 B, C and D calls also leave conference, publication and intellectual and industrial property registration costs out of the budget, and pay no expenses for travel abroad."
+  },
+  {
+    "question": "Is the support transferred to the company before expenditures are made?",
+    "provision": "tuseb-advance-guarantee",
+    "answer": "A private organization can request the allocation before making the expenditures. In this case, it gives a guarantee “in the amount of the highest period allocation in the project budget” before the transfer. If a letter of guarantee is given, the letter runs for 6 months beyond the end date of the project. An organization that gives no guarantee makes the expenditures of the period itself, and the amount is transferred to the project account after the audit report of the sworn-in certified public accountant and the progress report are accepted."
+  },
+  {
+    "question": "Is a company given an institution share?",
+    "provision": "tuseb-company-institution-share",
+    "answer": "According to the Priority R&D principles, the institution share is at most 10% of the budget excluding the PTİ and the expenses of researchers from abroad, and the Board of Management sets its upper limit each year. In group C, a private organization receives this allocation only in the case set out in the provision. The condition is that the project is carried out in a technology development zone company and that a researcher whose permanent post is at a higher education institution is a partner of “at least 10%” in the company and the project manager or project leader. The Strategic R&D principles, to which group D is tied, contain neither this condition nor the 10% rate, and the Board of Management sets the limit of the institution share each year."
+  },
+  {
+    "question": "Can the project duration be extended?",
+    "provision": "tuseb-extension",
+    "answer": "The Priority R&D principles allow the duration to be extended “by at most half of the duration specified in the contract”. The 2026 C4, C5 and C6 calls, however, limit the duration to at most 2 years including the extension. For example, an 18-month C4 project can be extended by at most 6 months, because a 9-month extension exceeds the 2-year limit. A request for an extension cannot be made after the end date in the contract."
+  }
+]

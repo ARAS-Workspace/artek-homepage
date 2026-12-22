@@ -45,6 +45,7 @@
     "tuseb": {
       "group": "research",
       "goals": ["develop"],
+      "asOf": "2026-12-22",
       "name": { "tr": "TÜSEB Destekleri", "en": "TÜSEB Support" },
       "covers": { "tr": "Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş", "en": "Health research, prototypes and the transition to the clinical stage" }
     },

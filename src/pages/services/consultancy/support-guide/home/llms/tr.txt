@@ -35,7 +35,7 @@ gösterir. [1] [2] [3]
 ### Ar-Ge ve yenilik
 
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- TÜSEB Destekleri: Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
+- [TÜSEB Destekleri](/services/consultancy/support-guide/tuseb): Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
 - UDHAM Destekleri: Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi
 - Uluslararası Programlar: Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
 
