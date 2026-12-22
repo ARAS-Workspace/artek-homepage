@@ -412,6 +412,12 @@ const SupportStaffCalculator: RuleFn = (_props, _node, context) =>
     en: '> [SupportStaffCalculator] A tool that takes the total number of employees and the number of R&D and design personnel and calculates the limit on support staff who can benefit from the incentive. It can be used on the live page.',
   }, context);
 
+const TubitakShareCalculator: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [TubitakShareCalculator] 1505 projesinde destek kapsamındaki bütçeyi ve müşteri kuruluşun ölçeğini alıp TÜBİTAK katkısını ve müşteri kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.',
+    en: '> [TubitakShareCalculator] A tool that takes the budget within the scope of support of a 1505 project and the size of the customer organization, and calculates the TÜBİTAK contribution and the share of the customer organization. It can be used on the live page.',
+  }, context);
+
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
   TeamMember,
@@ -439,4 +445,5 @@ export const rules: Record<string, RuleFn> = {
   SectorCodes,
   FteCalculator,
   SupportStaffCalculator,
+  TubitakShareCalculator,
 };

@@ -66,6 +66,36 @@
       "title": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme", "en": "Technology Center Support Program Directive, December 18, 2026, Art. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 and Provisional Art. 1–3. Supports, admission, obligations and repayment" },
       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf"
     },
+    "tubitak-1501-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1501 Uygulama Esasları, 29.12.2025 tarihli 77 YK değişiklikleri işlenmiş metin, m. 4, 6–7, 9, 15, 41 ve geçici m. 17. Tanımlar, hibe, süre, destek oranı, diğer kamu destekleri, başvuru ve ticarileşme izlemesi", "en": "1501 Implementation Principles, text incorporating the 77 YK amendments of December 29, 2025, Art. 4, 6–7, 9, 15, 41 and Provisional Art. 17. Definitions, grant, duration, support rate, other public support, application and commercialization monitoring" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-01/77_YK_1501_islenmis_hali.pdf"
+    },
+    "tubitak-1509-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1509 Uygulama Esasları, 05.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 1, 7, 10–11, 13–14, 16–18, 30, 46 ve geçici m. 8. Kapsam, destek oranı, 1 Temmuz 2026 öncesi başvurular, giderler, başvuru, takvim ve transfer ödemesi", "en": "1509 Implementation Principles, text consolidated with the Presidency's Approval of March 5, 2026, Art. 1, 7, 10–11, 13–14, 16–18, 30, 46 and Provisional Art. 8. Scope, support rate, applications before July 1, 2026, expenses, application, calendar and transfer payment" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-03/05.03.2026_tarihli_Baskanlik_Olur_u_77YK_Yetki_1509_islenmis_hali.pdf"
+    },
+    "tubitak-1511-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1511 Uygulama Esasları, 27.11.2026 tarihli metin, m. 5–7 ve geçici m. 9. Kapsam, süre ve destek oranı", "en": "1511 Implementation Principles, text of November 27, 2026, Art. 5–7 and Provisional Art. 9. Scope, duration and support rate" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf"
+    },
+    "tubitak-1515-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1515 Uygulama Esasları, 06.03.2026 tarihli 77 YK metni, m. 4–5, 9–10 ve 15. Süre, destek sınırı, personel, başvuru ve transfer ödemesi", "en": "1515 Implementation Principles, 77 YK text of March 6, 2026, Art. 4–5, 9–10 and 15. Duration, support limit, personnel, application and transfer payment" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-03/1515_Uygulama_Esaslari_77YK_islenmis_0.pdf"
+    },
+    "tubitak-1507-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1507 Uygulama Esasları, 25.09.2026 tarihli 84 YK değişiklikleri işlenmiş metin, m. 4, 6–7, 10, 14 ve geçici m. 9. Tanımlar, süre, destek oranı, belge hazırlatma ve ilk beş proje", "en": "1507 Implementation Principles, text incorporating the 84 YK amendments of September 25, 2026, Art. 4, 6–7, 10, 14 and Provisional Art. 9. Definitions, duration, support rate, having documents prepared and first five projects" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-10/1507_UE_25.09.2026_84YK_islenmis_hali_0.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -102,6 +132,78 @@
       "title": { "tr": "Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular", "en": "Technology Center Support Program, support elements and application tables, upper limit for 2026 and frequently asked questions" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi"
     },
+    "tubitak-1501": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1501 Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Kimler başvurabilir, başvuru tarihleri, çağrıya özel koşullar ve sıkça sorulan sorular", "en": "1501 Industrial R&D Projects Grant Program, program page. Who can apply, application dates, conditions specific to the call and frequently asked questions" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi"
+    },
+    "tubitak-1507": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1507 KOBİ Ar-Ge Başlangıç Destek Programı, program sayfası. Kimler başvurabilir, proje bütçesi, destek oranı, ilk beş proje ve başvuru tarihleri", "en": "1507 SME R&D Start-up Support Program, program page. Who can apply, project budget, support rate, first five projects and application dates" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi"
+    },
+    "tubitak-1001": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK ARDEB", "en": "TÜBİTAK ARDEB" },
+      "title": { "tr": "1001 Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı, program sayfası. Amaç, süre, destek üst limiti, yürütücü koşulları ve başvuru tarihleri", "en": "1001 Scientific and Technological Research Projects Funding Program, program page. Purpose, duration, support upper limit, conditions for the project leader and application dates" },
+      "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1001-bilimsel-ve-teknolojik-arastirma-projelerini-destekleme-programi"
+    },
+    "tubitak-1005": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK ARDEB", "en": "TÜBİTAK ARDEB" },
+      "title": { "tr": "1005 Ulusal Yeni Fikirler ve Ürünler Araştırma Destek Programı, program sayfası. Amaç, süre, destek üst limiti, yürütücü koşulları ve başvuru tarihleri", "en": "1005 National New Ideas and New Products Research Funding Program, program page. Purpose, duration, support upper limit, conditions for the project leader and application dates" },
+      "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1005-ulusal-yeni-fikirler-ve-urunler-arastirma-destek-programi"
+    },
+    "tubitak-1509": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Destek hakkında, kimler başvurabilir, başvuru tarihleri ve sıkça sorulan sorular", "en": "1509 International Industrial R&D Projects Grant Program, program page. About the support, who can apply, application dates and frequently asked questions" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi"
+    },
+    "tubitak-1511": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı (Teknoloji Odaklı Sanayi Hamlesi Programı), program sayfası. Hamle başvurusu, destek oranları, destek ödemesi sınırları ve bağımsız değerlendirme raporu", "en": "1511 Research, Technology Development and Innovation Projects in Priority Areas Grant Program (Technology-Focused Industry Initiative Program), program page. Initiative application, support rates, support payment limits and independent evaluation report" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi"
+    },
+    "tubitak-1515": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1515 Öncül Ar-Ge Laboratuvarları Destekleme Programı, program sayfası. Yıllık destek tutarı ve başvuru tarihleri", "en": "1515 Frontier R&D Laboratory Support Program, program page. Annual support amount and application dates" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi"
+    },
+    "teydeb-financial-report-guide": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK TEYDEB", "en": "TÜBİTAK TEYDEB" },
+      "title": { "tr": "Mali Rapor Hazırlama Kılavuzu, sürüm 01.04, 23.03.2026, böl. 44–47, 55 ve 78–79. Ön ödeme, teminat ve senet, 1505 ödemeleri, ekonomik fizibilite raporu ve yerli malı", "en": "Financial Report Preparation Guide, version 01.04, March 23, 2026, Sec. 44–47, 55 and 78–79. Advance payment, guarantee and promissory note, 1505 payments, economic feasibility report and domestic goods" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-04/Mali_Rapor_Hazirlama_Kilavuzu.pdf"
+    },
+    "tubitak-1602": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1602 Patent Destek Programı, program sayfası. Uluslararası patent destekleri, yıllık sınırlar, ulusal desteklerin kapanması ve önceki tescillere ödül", "en": "1602 Patent Support Program, program page. International patent support, annual limits, closure of national support and award for earlier registrations" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1602-tubitak-patent-destek-programi"
+    },
+    "tubitak-1711": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1711 Yapay Zekâ Ekosistem Çağrısı, program sayfası. Konsorsiyum ve çağrı takvimi", "en": "1711 Artificial Intelligence Ecosystem Call, program page. Consortium and call calendar" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1711-yapay-zeka-ekosistem-cagrisi"
+    },
+    "tubitak-1833": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1833 SAYEM Yeşil Dönüşüm Çağrısı, program sayfası. Platform yapısı ve katılımcı bütçeleri", "en": "1833 SAYEM Green Transformation Call, program page. Structure of the platform and budgets of the participants" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1833-sayem-yesil-donusum-cagrisi"
+    },
+    "tubitak-1831": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı, program sayfası. Hizmet, oran, süre ve proje bütçesi üst limiti", "en": "1831 Green Innovation Technology Mentoring Call, program page. Service, rate, duration and upper limit of the project budget" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi"
+    },
     "ipard-call-11": {
       "group": "calls",
       "publisher": { "tr": "TKDK", "en": "TKDK" },
@@ -113,6 +215,60 @@
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
       "title": { "tr": "2026-01 COP31 Hızlandırma Çağrısı, 09.08.2026. Destek üst limiti, çağrı takvimi ve çağrıya özel koşullar", "en": "2026-01 COP31 Acceleration Call, August 9, 2026. Support upper limit, call calendar and conditions specific to the call" },
       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Haber/2026/2026-01_COP31_H%C4%B1zland%C4%B1rma_%C3%87a%C4%9Fr%C4%B1s%C4%B1_09_08_2026.pdf"
+    },
+    "tubitak-1707-call-2026-3": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1707 Sipariş Ar-Ge 2026-3 çağrı duyurusu, böl. 7–8, 10–15 ve 21. Bütçe, süre, destek oranı, takvim, başvuru ve ön ödeme", "en": "1707 Order-Based R&D 2026-3 call announcement, Sec. 7–8, 10–15 and 21. Budget, duration, support rate, calendar, application and advance payment" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/Siparis_Ar-Ge_2026-3_Cagri_Dokumani-sure_uzatimi.pdf"
+    },
+    "tubitak-1711-call-2026": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1711 Yapay Zekâ Ekosistem 2026 çağrı metni, s. 3–10. Konsorsiyum, bütçe, süre, destek oranı, ön ödeme ve takvim", "en": "1711 Artificial Intelligence Ecosystem 2026 call text, pp. 3–10. Consortium, budget, duration, support rate, advance payment and calendar" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-09/1711_YZE_2026_Cagri_Metni_Guncel.pdf"
+    },
+    "tubitak-1831-call": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı, çağrı sayfası. Hizmet, oran, süre ve proje bütçesi üst limiti", "en": "1831 Green Innovation Technology Mentoring Call, call page. Service, rate, duration and upper limit of the project budget" },
+      "url": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi"
+    },
+    "tubitak-1832-call-2026-3": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1832 Sanayide Yeşil Dönüşüm 2026-3 çağrı duyurusu, v2, böl. 6–9, 12–13 ve 15–16. Kapsam, tanımlar, bütçe ve geri ödemeli destek üst sınırları, süre, oranlar, geri ödeme ve takvim", "en": "1832 Green Transformation in Industry 2026-3 call announcement, v2, Sec. 6–9, 12–13 and 15–16. Scope, definitions, upper limits of the budget and of repayable support, duration, rates, repayment and calendar" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-12/1832_2026_3_Cagri_Duyurusu_v2.pdf"
+    },
+    "tubitak-1833-call-2026-1": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1833 SAYEM Yeşil Dönüşüm 2026-1 çağrı duyurusu, böl. 3, 8, 10–11, 14–15 ve 17–18. Platform, tanımlar, bütçe üst sınırları, süre, oranlar, geri ödeme ve takvim", "en": "1833 SAYEM Green Transformation 2026-1 call announcement, Sec. 3, 8, 10–11, 14–15 and 17–18. Platform, definitions, budget upper limits, duration, rates, repayment and calendar" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-04/1833_SAYEM_Cagri_Duyurusu.pdf"
+    },
+    "tubitak-1501-call-2026-2": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1501 Sanayi Ar-Ge 2026 yılı 2. çağrı duyurusu, 13.07.2026 v2, böl. 5–8, notlar ve kısa bilgi notu. Ek puan, takvim, süre, ilk beş proje, destek oranı, hibe üst sınırı ve başvuru sahibi", "en": "1501 Industrial R&D, announcement of the 2nd call of 2026, v2 of July 13, 2026, Sec. 5–8, notes and short information note. Additional points, calendar, duration, first five projects, support rate, grant upper limit and applicant" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-07/1501_Sanayi_Ar-Ge_Destek_Programi_2026-2_Proje_Cagri_Metni_13.07.2026_v2.pdf"
+    },
+    "tubitak-1507-call-2026-2": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1507 KOBİ Ar-Ge Başlangıç 2026 yılı 2. çağrı duyurusu, 06.11.2026, böl. 6. Çağrı takvimi", "en": "1507 SME R&D Start-up, announcement of the 2nd call of 2026, November 6, 2026, Sec. 6. Call calendar" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1507_KOBI_Ar-Ge_Baslangic_Destek_Programlari_2026-2_Proje_Cagri_Metni_06.11.2026_0.pdf"
+    },
+    "tubitak-1833-presentation-2026-1": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1833 SAYEM Yeşil Dönüşüm 2026-1 bilgilendirme sunumu, Nisan 2026, slayt 8. Konsorsiyum bütçesi ve toplam süre", "en": "1833 SAYEM Green Transformation 2026-1 information presentation, April 2026, slide 8. Consortium budget and total duration" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-05/1833_SAYEM_2026_CAGRISI_BILGILENDIRME_WEB_13.04.26_1.pdf"
+    },
+    "tubitak-1831-call-2024-1": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1831-2024-1 çağrı duyurusu, 15.05.2025 güncellemesi, böl. 7–9. Süre, hizmet bedeli üst sınırı, oran ve başvuru süresi", "en": "1831-2024-1 call announcement, update of May 15, 2025, Sec. 7–9. Duration, upper limit of the service fee, rate and application period" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme_0.pdf"
     },
     "rd-centers-bulletin": {
       "group": "figures",
@@ -215,6 +371,12 @@
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
       "title": { "tr": "TEKMERLER sayfası, Türkiye haritası. 13 ilin listelerine bağlantılar", "en": "TEKMERs page, map of Türkiye. Links to the lists of 13 provinces" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/tekmerlerimiz"
+    },
+    "teydeb-upper-limits": {
+      "group": "figures",
+      "publisher": { "tr": "TÜBİTAK TEYDEB", "en": "TÜBİTAK TEYDEB" },
+      "title": { "tr": "Destek programları ve çağrıları üst limitleri (Excel), 22.12.2026’da alınan sürüm. 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Yönerge ve EUREKA seyahat-koordinatörlük sekmeleri", "en": "Upper limits of the support programs and calls (Excel), version taken on December 22, 2026. The 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Directive and EUREKA travel-coordination sheets" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx"
     }
   },
   "pages": {
@@ -274,6 +436,37 @@
       "kosgeb-tekmer-sirnak",
       "kosgeb-tekmer-call-2026-01",
       "kosgeb-tekmer-list"
+    ],
+    "tubitak": [
+      "tubitak-1501-rules",
+      "tubitak-1505-rules",
+      "tubitak-1509-rules",
+      "tubitak-1511-rules",
+      "tubitak-1515-rules",
+      "tubitak-1707-call-2026-3",
+      "tubitak-1711-call-2026",
+      "tubitak-1831-call",
+      "tubitak-1832-call-2026-3",
+      "tubitak-1833-call-2026-1",
+      "tubitak-1501-call-2026-2",
+      "tubitak-1507-call-2026-2",
+      "tubitak-1501",
+      "tubitak-1505",
+      "tubitak-1507",
+      "tubitak-1001",
+      "tubitak-1005",
+      "tubitak-1509",
+      "tubitak-1511",
+      "tubitak-1515",
+      "teydeb-financial-report-guide",
+      "tubitak-1602",
+      "tubitak-1711",
+      "tubitak-1833",
+      "tubitak-1833-presentation-2026-1",
+      "teydeb-upper-limits",
+      "tubitak-1831-call-2024-1",
+      "tubitak-1831",
+      "tubitak-1507-rules"
     ]
   }
 }

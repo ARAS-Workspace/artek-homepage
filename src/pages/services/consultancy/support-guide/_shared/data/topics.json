@@ -38,6 +38,7 @@
     "tubitak": {
       "group": "research",
       "goals": ["develop"],
+      "asOf": "2026-12-22",
       "name": { "tr": "TÜBİTAK Destekleri", "en": "TÜBİTAK Support" },
       "covers": { "tr": "Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar", "en": "R&D projects of companies, university collaborations and scientific research" }
     },

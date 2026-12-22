@@ -1,0 +1,10 @@
+{
+  "title": "Calculate the TÜBİTAK contribution",
+  "budget": "Project budget within the scope of support (TL)",
+  "large": "The customer organization is large-scale on the application date",
+  "result": "TÜBİTAK contribution",
+  "value": "{value} TL",
+  "rated": "The rate is {rate}%. The customer organization meets the remaining {customer} TL.",
+  "capped": "The amount found at the rate of {rate}% exceeds the upper limit of {ceiling} TL. The customer organization meets the remaining {customer} TL.",
+  "caution": "The budget is entered excluding the project incentive bonus and the institution share. These two items are not part of the split and are transferred separately by TÜBİTAK. The upper limit is the amount in the version of the TEYDEB limit table read on December 22, 2026. The limit of the year in which the support decision on the project is made applies."
+}

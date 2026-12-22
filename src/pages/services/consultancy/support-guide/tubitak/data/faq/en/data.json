@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Does 1501 support have to be repaid?",
+    "provision": "tubitak-1501-grant",
+    "answer": "In 1501, the support is given on a “non-repayable (grant)” basis. The rate is applied to the accepted expenditure of each period, and the payment is made period by period. However, in projects terminated because of an intentional act of the organization, all payments made are recovered with default interest. In the 1832 and 1833 green transformation calls, on the other hand, the support is repayable, and part of it turns into a grant at the end of the project."
+  },
+  {
+    "question": "Can TÜBİTAK support be used together with the R&D deduction?",
+    "provision": "tubitak-1501-rd-deduction",
+    "answer": "In 1501, non-repayable support received from national public sources for the same expenditures is deducted from the expense declared to TÜBİTAK. According to the paragraph on the card, the “R&D and Design Deduction” in Law No. 5746 is “not assessed within the scope of this article”, that is, it is not deducted from the expense. Repayable support in the form of loans is not deducted either. In 1505, no other public support in the form of a grant can be received for the same project, but the R&D and design deduction does not fall under this rule."
+  },
+  {
+    "question": "When can a 1505 project start at the earliest?",
+    "provision": "tubitak-1505-start",
+    "answer": "The start date is the first day of a month that is “at least ninety days after” the application. For example, for an application made on January 10, 2027, the ninetieth day is April 10, 2027, so the earliest start is May 1, 2027. If the project contract is not signed by this date, the start moves to the first day of the month following the date on which the contract is signed."
+  },
+  {
+    "question": "If the 1505 upper limit changes, which year’s amount applies?",
+    "provision": "tubitak-1505-decision-year",
+    "answer": "The deciding factor is not the year of application but the limit “in force in the year in which the support decision is made”. For example, if the support decision on an application made in December 2026 is made in 2027, the amount in force for 2027 applies. The 2,300,000 TL on this page is the amount in the version of the limit table read on December 22, 2026."
+  },
+  {
+    "question": "When is a new application to 1507 not allowed?",
+    "provision": "tubitak-1507-five-limit",
+    "answer": "Apart from joint applications made in 1505 with universities or with public research centers and institutes, all projects “under TÜBİTAK-TEYDEB support programs” that are under evaluation or have received a support decision are counted. An organization for which these projects “total five cannot make a new application”. For example, an SME that has had two projects supported in 1501 and one in 1507, and has two proposals under evaluation, cannot make a new application. If one of the proposals under evaluation is not supported, it can apply again, provided that it also meets the condition of at least two applications with partners."
+  }
+]

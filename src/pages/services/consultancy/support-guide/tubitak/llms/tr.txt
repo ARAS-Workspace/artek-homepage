@@ -1,0 +1,336 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/tubitak · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/tubitak/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / TÜBİTAK Destekleri. 2026-12-22 tarihi itibarıyladır.
+
+# TÜBİTAK Destekleri
+
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) desteklerinde program seçimi projenin amacı ve projeyi
+yürütecek taraflarla başlar. Teknoloji ve Yenilik Destek Programları Başkanlığı (TEYDEB) şirketlerin ürün ve süreç
+geliştirme projelerini destekler. 1501 ve 1507 programlarına yalnız küçük ve orta büyüklükteki işletmeler (KOBİ)
+başvurabilir. Araştırma Destek Programları Başkanlığı (ARDEB) ise bilimsel ve teknolojik araştırma projelerini
+destekler. [13] [14] [15] [16] [17]
+
+- **1501 destek oranı:** %75. 2026-2 çağrısında firmanın desteklenen ilk beş projesinde, sonraki projelerde %60. [11]
+- **1505’te TÜBİTAK katkısı üst sınırı:** 2.300.000 TL. Proje başına, proje teşvik ikramiyesi ve kurum hissesi hariç, 22 Aralık 2026’da okunan limit tablosuna göre. [2] [26]
+- **1507 proje bütçesi üst sınırı:** 3.500.000 TL. En az ikisi ortaklı ilk beş projede en fazla %75 hibe, 22 Aralık 2026’da okunan limit tablosuna göre. [15] [26] [29]
+- **1001 destek üst sınırı:** 3.000.000 TL. 2026 yılı 1. döneminden itibaren, burslar dâhil. [16]
+
+---
+
+## Projenin yapısına göre program seçimi
+
+| Faaliyet                                      | İlgili programlar | Başvuru yapısı                                                                                                                                                                    | Kaynak        |
+| --------------------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| İşletme içinde ürün veya süreç geliştirme     | 1501, 1507        | KOBİ başvurur. Destek oranı ve proje hakkı firmanın destek geçmişine ve çağrının koşullarına bağlıdır.                                                                            | [13] [15]     |
+| Üniversiteyle ortak teknik çözüm              | 1505              | Müşteri şirket ile araştırmayı yürüten kuruluş ortak başvuru yapar.                                                                                                               | [14]          |
+| Sipariş veya yapay zekâ çözümü                | 1707, 1711        | Müşteri kuruluş ile KOBİ ölçeğindeki tedarikçi ya da teknoloji sağlayıcı birlikte başvurur. 1711’de konsorsiyuma bir araştırma birimi ve TÜBİTAK Yapay Zekâ Enstitüsü de katılır. | [6] [7]       |
+| Yeşil dönüşüm                                 | 1831, 1832, 1833  | Mentörlük hizmeti, ürün geliştirme projesi veya platform programı desteklenir.                                                                                                    | [9] [10] [28] |
+| Bilimsel araştırma veya yeni ürün araştırması | 1001, 1005        | Başvuruda yürütücü araştırmacı ve projenin yürütüleceği kurum yer alır.                                                                                                           | [16] [17]     |
+
+Başvuru zamanı programa göre değişir. 1505, 1509, 1515 ve 1005’e yıl boyunca başvurulabilir. 1501 ve 1507 genel olarak
+yılda iki çağrıyla yürür ve başvurular çoğunlukla ocak–şubat ile temmuz–ağustos aylarında alınır. 1711 çağrısı yılda bir
+kez açılır. [13] [14] [15] [17] [18] [20] [23]
+
+---
+
+## KOBİ’lerin ürün ve süreç geliştirme projeleri
+
+| Koşul          | 1501 Sanayi Ar-Ge Projeleri Destekleme Programı                                  | 1507 KOBİ Ar-Ge Başlangıç Destek Programı           | Kaynak         |
+| -------------- | -------------------------------------------------------------------------------- | --------------------------------------------------- | -------------- |
+| Başvuru sahibi | Türkiye’de yerleşik, KOBİ ölçeğinde sermaye şirketi                              | Türkiye’de yerleşik, KOBİ ölçeğinde sermaye şirketi | [11] [13] [15] |
+| Azami süre     | 36 ay. 2026-2 çağrısında başvuru en çok 24 ay                                    | 18 ay                                               | [1] [11] [29]  |
+| Tutar sınırı   | 2026-2 çağrısında proje başına TÜBİTAK katkısı en çok 20.000.000 TL              | Proje bütçesi en çok 3.500.000 TL                   | [11] [15] [26] |
+| Destek oranı   | Firmanın desteklenen ilk beş projesinde %75, altıncı ve sonraki projelerinde %60 | En az ikisi ortaklı ilk beş projede %75             | [11] [15] [29] |
+| Son çağrı      | 2026-2, 26 Ekim 2026’da kapandı                                                  | 2026-2, 25 Kasım 2026’da kapandı                    | [11] [12]      |
+
+1501 ve 1507 Uygulama Esasları KOBİ’ler için oranı “en fazla %75” olarak yazar. Projeye uygulanacak oran değerlendirme
+puanı, bütçe ve firma ölçeği gibi ölçütlerle belirlenir ve projenin destek kapsamında belirtilir. 7. maddenin birinci
+fıkrasındaki bu düzenleme 1 Temmuz 2026’dan önce yapılan başvurulara uygulanmaz. [1] [29]
+
+> **1501’de başvuru sahibi**
+>
+> 1501 Uygulama Esasları, “çalışan sayısı ve/veya net satış tutarı” Yönetim Kurulu’nun belirlediği sınırın altında olan
+> büyük ölçekli sermaye şirketlerinin de başvurabileceğini yazar. Esaslar büyük kuruluşlar için oranı en fazla %60 olarak
+> belirler. Program sayfası ve 2026-2 çağrısı ise başvuruyu KOBİ ölçeğindeki sermaye şirketleriyle sınırlar. [1] [11] [13]
+
+1501’in ilk beş proje sayımına 1 Ocak 2020’den itibaren sözleşmesi imzalanan projeler girer. 1505, 1512/1812, 1831 ve 1702
+programlarında desteklenen projeler sayılmaz. 1707 ve 1711 çağrılarında yalnız tedarikçi kuruluş olarak desteklenen
+projeler dikkate alınır. Proje sayısı sınırı gibi özel koşullar her çağrının duyurusunda belirtilir. [11] [13]
+
+Teknolojik çalışmaların başarıyla tamamlandığına karar verilen projelerde ya da ticarileşme potansiyeli olan belirli
+çıktıları izlemek için ticarileşme izleme süreci başlatılır. Ticarileşme dönemleri proje destek bitiş tarihinden sonraki
+birinci, üçüncü ve beşinci yılın sonudur. İzleme sonuçları sonraki başvuruların değerlendirmesinde kullanılabilir. 2026-2
+çağrısında ticarileşme puanı −5 ile 5 arasında ek puana dönüştürüldü. [1] [11]
+
+### 1507’de ilk beş proje
+
+> **1507 Uygulama Esasları, madde 14/2-a** [29]
+>
+> “Program kapsamında KOBİ ölçeğindeki işletmelerin en az ikisi ortaklı başvuru olmak kaydıyla ilk beş projesi desteklenir. Ancak, TÜBİTAK 1512-Girişimcilik Destek Programı ve TÜBİTAK 1812-Yatırım Tabanlı Girişimcilik Destek Programı kapsamında desteklenen projeler, ilk beş projeden biri olarak değerlendirilmez.”
+
+1507 bir KOBİ’nin ilk beş projesini destekler ve sonraki başvurular diğer programlara yapılır. “En az ikisi ortaklı
+başvuru olmak kaydıyla” ifadesi bu beş projenin en az ikisinin ortaklı başvuru olmasını şart koşar. Örneğin ortaksız üç
+projesi desteklenen bir KOBİ’nin dördüncü ve beşinci projesinde ortaklı başvuru aranır. 1512 ve 1812 programlarında
+desteklenen projeler bu beş projeden biri sayılmaz. 1505’te üniversite ya da kamu araştırma merkez ve enstitüleriyle
+yapılan ortak başvurular da beş proje sınırına girmez. Teknogirişim Rozeti olan KOBİ’lerde ortaklı başvuru şartı
+aranmaz. [15] [29]
+
+---
+
+## Üniversite ve şirket ortaklıkları
+
+### 1505 Üniversite-Sanayi İşbirliği Destek Programı
+
+Müşteri kuruluş Türkiye’de yerleşik bir sermaye şirketidir ve KOBİ ya da büyük ölçekli olabilir. Araştırmayı yürüten
+kuruluş bir üniversite, eğitim ve araştırma hastanesi, araştırma altyapısı ya da kamu araştırma merkez ve enstitüsüdür. İki
+taraf başvurudan önce iş birliği sözleşmesi imzalar ve Proje Değerlendirme ve İzleme Sistemi (PRODİS) üzerinden ortak
+başvuru yapar. Başvurular yılın her günü yapılabilir. Proje destek süresi en fazla 24 aydır. [2] [14]
+
+Müşteri ve yürütücü kuruluş aynı proje için hibe şeklindeki diğer kamu desteklerinden yararlanamaz. Kredi şeklindeki
+destekler ile 5746 sayılı Kanun’daki Ar-Ge ve tasarım indirimi bu kurala girmez. [2]
+
+> **1505 Uygulama Esasları, madde 6/1** [2]
+>
+> “Proje başvuru tarihinde müşteri kuruluşun KOBİ ölçeğinde olması durumunda destek kapsamına alınan proje bütçesinin %75'i TÜBİTAK, kalan %25'i müşteri kuruluş tarafından karşılanır. Proje başvuru tarihinde müşteri kuruluşun büyük ölçekli olması durumunda destek kapsamına alınan proje bütçesinin %60'ı TÜBİTAK, kalan %40'ı müşteri kuruluş tarafından karşılanır. Proje bütçesinin TÜBİTAK ve müşteri kuruluş tarafından karşılanacak oranları, müşteri kuruluşun proje başvurusunu yaptığı tarihteki ölçeği dikkate alınarak belirlenir ve proje süresince bu oranlar değiştirilmez.”
+
+“Proje başvuru tarihinde” ifadesi oranın müşteri kuruluşun başvuru günündeki ölçeğine göre belirlendiğini gösterir. Şirket
+proje sırasında büyüse de küçülse de “proje süresince bu oranlar değiştirilmez”. Oran, değerlendirmede uygun bulunan
+giderlerin toplamı olan “destek kapsamına alınan proje bütçesi”ne uygulanır. [2]
+
+> **1505 Uygulama Esasları, madde 6/2** [2]
+>
+> “Proje bütçesinin TÜBİTAK tarafından karşılanacak kısmı Yönetim Kurulu tarafından belirlenir. PTİ ve kurum hissesi hariç proje bütçesinin kalan kısmı müşteri kuruluş tarafından karşılanır. Belirlenen bütçe TÜBİTAK tarafından TEYDEB internet adresinde yayımlanır.”
+
+Uygulama Esasları tutarı yazmaz. Tutar “Yönetim Kurulu tarafından belirlenir” ve “TEYDEB internet adresinde
+yayımlanır”. TEYDEB’in üst limit tablosunun 22 Aralık 2026’da okunan sürümünde bu tutar **2.300.000 TL**’dir. Sınır
+proje bütçesine değil, TÜBİTAK’ın karşılayacağı kısma uygulanır. Proje teşvik ikramiyesi (PTİ) ve kurum hissesi bu
+paylaşıma girmez ve TÜBİTAK tarafından ayrıca proje özel hesabına aktarılır. [2] [26]
+
+> **Örnek hesap**
+>
+> PTİ ve kurum hissesi hariç 4.000.000 TL’lik bütçenin tamamı destek kapsamına alınan bir KOBİ projesi varsayılsın. %75
+> oranıyla 3.000.000 TL hesaplanır. Bu tutar üst sınırı aştığı için TÜBİTAK katkısı **2.300.000 TL**, müşteri kuruluşun payı
+> **1.700.000 TL** olur. Müşteri kuruluş büyük ölçekli olsaydı %60 oranıyla 2.400.000 TL hesaplanırdı ve sonuç aynı kalırdı.
+> Üst sınır KOBİ’lerde yaklaşık 3.066.667 TL’yi, büyük ölçekli müşterilerde yaklaşık 3.833.333 TL’yi aşan bütçelerde
+> devreye girer. [2] [26]
+
+> [TubitakShareCalculator] 1505 projesinde destek kapsamındaki bütçeyi ve müşteri kuruluşun ölçeğini alıp TÜBİTAK katkısını ve müşteri kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.
+
+Proje özel hesabını yürütücü kuruluş açar. Müşteri kuruluş ilk dönemin payını hesabın açılmasından sonraki 10 gün içinde,
+sonraki dönemlerin payını her dönemin başlangıcından itibaren 30 gün içinde bu hesaba yatırır. TÜBİTAK’ın payı teminat
+alınmadan, müşteri kuruluşun payı yatırıldıktan sonra aktarılır. [2] [21]
+
+### 1707 ve 1711 sipariş ve yapay zekâ çağrıları
+
+- **1707 Sipariş Ar-Ge, 2026-3.** Müşteri kuruluş ile KOBİ ölçeğindeki tedarikçi kuruluş tek bir ortak başvuru yapar. Bir
+  projede birden çok müşteri kuruluş olamaz. Proje bütçesi en fazla 10.000.000 TL, süre en fazla 24 aydır. Müşteri,
+  tedarikçinin beyan ettiği giderin en az %40’ını tedarikçiye öder. TÜBİTAK kabul edilen harcama tutarının %40’ını
+  tedarikçiye hibe olarak verir. Bu çağrıda ön ödeme yapılmaz. Çağrı 27 Kasım 2026’da kapandı. [6]
+- **1711 Yapay Zekâ Ekosistem, 2026.** Müşteri kuruluş, en az bir teknoloji sağlayıcı KOBİ, en az bir üniversite
+  laboratuvarı veya kamu araştırma merkezi ve TÜBİTAK Yapay Zekâ Enstitüsü konsorsiyum oluşturur. Bütçe genel gider, PTİ
+  ve kurum hissesi hariç en fazla 10.000.000 TL, süre en fazla 24 aydır. Müşteri KOBİ ise sağlayıcının beyan ettiği
+  giderin %10’unu öder ve TÜBİTAK kabul edilen harcamanın %70’ini sağlayıcıya hibe olarak verir. Büyük ölçekli müşteride
+  bu oranlar %20 ve %60’tır. Teminat karşılığı ön ödeme kabul edilen bütçenin en fazla %25’idir. Çağrı yılda bir kez
+  açılır. 2026 çağrısı 2 Ekim 2026’da kapandı. [7] [23]
+
+> **1711 için limit tablosu ve çağrı**
+>
+> TEYDEB üst limit tablosunun 1711 sekmesi proje bütçesi için 5.000.000 TL, ön ödeme için proje bütçesinin %30’unu gösterir.
+> 2026 çağrısı bütçeyi 10.000.000 TL, ön ödemeyi kabul edilen bütçenin en fazla %25’i olarak belirler. Tablonun Yönerge
+> sekmesindeki genel nota göre bütçe, oran ve giderler ilgili çağrı duyurusunda belirtilir. [7] [26]
+
+---
+
+## Diğer sanayi programları
+
+| Program                                                                                        | Kapsam ve dikkat edilecek koşul                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Kaynak        |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| 1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı                                   | EUREKA araçlarına uluslararası ortaklı başvuru yapılmış projelerin Türkiye’de yerleşik ortakları TÜBİTAK’a ulusal başvuru yapar. Başvurular yılın her günü yapılabilir, ancak projenin uluslararası çağrının takvimine uygun sunulması beklenir. Oran KOBİ’lerde en fazla %75, büyük ölçekli kuruluşlarda en fazla %60’tır. Bu kural 1 Temmuz 2026’dan önce yapılan başvurulara uygulanmaz. Program sayfasına göre firmanın altıncı ve sonraki projelerinde oran KOBİ’lerde %60, büyük ölçekli kuruluşlarda %40’tır.                                                                              | [3] [18]      |
+| 1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı | Öncelikli alanlarda veya TÜBİTAK Yönetim Kurulu’nun belirlediği konularda açılan çağrılarla ve Teknoloji Odaklı Sanayi Hamlesi Programı kapsamında sunulan projelerle yürür. Hamle çağrılarını Sanayi ve Teknoloji Bakanlığı yayımlar ve başvurular Program Portalı üzerinden alınır. Destek süresi en fazla çağrıda belirtilen proje süresi üst sınırı kadardır. Teknoloji Hamlesi projelerinde destek süresi Hamle çağrısında belirtilen proje süresi üst sınırı kadardır.                                                                                                                      | [4] [19]      |
+| 1515 Öncül Ar-Ge Laboratuvarları Destekleme Programı                                           | Başvuru, ana kuruluşun TEYDEB’e niyet beyanıyla başlar. Ana kuruluşun son üç yıldan birindeki net satışlarının ve aynı yıldaki Ar-Ge harcamasının Yönetim Kurulu’nun belirlediği sınırın üzerinde olması aranır. Destek beş yıldır. Grup Yürütme Kurulu kararı ve Başkanlık onayıyla en fazla beş yıl uzatılabilir. Bir takvim yılındaki destek en çok 25.000.000 TL’dir. Destek kapsamındaki personelin en az %50’sinin Türk uyruklu, en az üçte birinin doktoralı olması aranır.                                                                                                                | [5] [20] [26] |
+| 1602 Patent Destek Programı                                                                    | Patent İşbirliği Antlaşması (PCT) kapsamındaki uluslararası başvuru desteği, uluslararası patent inceleme raporu desteği ve tescil ödülü ayrı aşamalardır. Gerçek kişiler bir takvim yılında en çok 5, tüzel kişiler en çok 20 patent başvurusu için desteklenir. Tescil ödülüne yalnız gerçek kişiler, üniversiteler ve KOBİ’ler başvurabilir. Ulusal patent başvurularına verilen destek ve ödüller, Yönetim Kurulu’nun 3 Ocak 2019 tarihli kararıyla başvuruya kapalıdır. Program sayfasının sorular bölümüne göre 1 Ocak 2019’dan önce tescil edilen ulusal patentler ödülden yararlanabilir. | [22]          |
+
+1515’te her transfer ödemesi destek kapsamına alınan toplam proje bütçesinin %30’unu geçemez. Ortaklı projelerde bu
+sınır her ortağın destek kapsamına alınan bütçesine ayrı uygulanır. Transfer ödemesi ayrıca Yönetim Kurulu’nun kuruluş
+bazında dönemsel olarak belirlediği bütçe üst sınırının %30’unu geçemez. [5]
+
+### 1511’de destek oranı
+
+> **1511 Uygulama Esasları, madde 7/1** [4]
+>
+> “Programda uygulanacak destek oranı büyük ölçekli kuruluşlar için en fazla % 60, KOBİ’ler için en fazla %75’tir. Projelere uygulanacak destek oranları projenin değerlendirme puanı, bütçesi, firma ölçeği, projenin başarı ile tamamlanma durumu vb. kriterler dikkate alınarak belirlenir. Destek oranının belirlenmesinde kullanılacak kriterler ve yöntem TEYDEB Başkanının teklifi üzerine TÜBİTAK Başkanı onayı ile belirlenir. Projeye uygulanacak destek oranı projenin destek kapsamında belirtilir.”
+
+“En fazla” ifadesi %75 ve %60’ın birer üst sınır olduğunu gösterir. Projeye uygulanacak oran puan, bütçe ve firma ölçeği
+gibi ölçütlerle belirlenir ve “projenin destek kapsamında belirtilir”. Fıkranın bu metni 1 Mayıs 2026’dan önce yapılan
+başvurulara uygulanmaz. [4]
+
+> **1511 program sayfasındaki oranlar**
+>
+> Program sayfasının destek kapsamı bölümü Teknoloji Hamlesi başvurularında KOBİ’ler için %75 oran ve en çok
+> 20.000.000 TL destek ödemesi yazar. Büyük ölçekli kuruluşlar için aynı bölüm %50 oran ve en çok 40.000.000 TL destek
+> ödemesi yazar. Aynı sayfanın sorular bölümü büyük ölçekli kuruluşlar için %60 verir. Uygulama Esasları’nda %60 bir üst
+> sınırdır ve projeye uygulanan oran destek kapsamında belirtilir. [4] [19]
+
+---
+
+## Yeşil dönüşüm çağrıları
+
+| Program                                            | Kapsam ve sınırlar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | Kaynak    |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| 1831 Yeşil İnovasyon Teknoloji Mentörlük           | KOBİ’nin çözüm ortağından aldığı teknoloji danışmanlığı, durum analizi ve yol haritası hizmetinin %90’ı hibe olarak karşılanır. KOBİ bedelin KDV hariç %10’unu ve KDV’yi öder. Destek süresi en az 3, en fazla 6 aydır. Program sayfasına göre proje bütçesi üst limiti 310.000 TL’dir. Çağrı, TÜBİTAK ayrıca duyuru yapana kadar açıktır.                                                                                                                                                                                                                                                                                                                                                                                                                                                   | [27] [28] |
+| 1832 Sanayide Yeşil Dönüşüm, 2026-3                | Prototip geliştirme, mevcut bir prototipin ileri geliştirilmesi ve doğrulama testleri desteklenir. Proje hangi aşamada başlarsa başlasın ölçek büyütme faaliyeti aranır. Süre en fazla 24 aydır. Çağrı beklenen proje bütçesi üst sınırını mikro ve küçük KOBİ’lerde 16.000.000 TL, orta KOBİ’lerde 26.000.000 TL, büyük ölçekli kuruluşlarda 55.000.000 TL olarak verir. 1832 kodlu çağrılarda kuruluş başına geri ödemeli destek mikro ve küçük KOBİ’lerde 500.000, orta KOBİ’lerde 800.000, büyük ölçekli kuruluşlarda 1.500.000 ABD dolarıyla sınırlıdır. Bu sınırlarda önceki çağrılarda desteklenen projelerin bütçeleri de dikkate alınır. TÜBİTAK onayına gönderilecek kuruluş bazlı ön kayıt ve bilgi güncellemeleri için son tarih 7 Ocak 2027’dir. Çağrı 11 Ocak 2027’de kapanır. | [9]       |
+| 1833 Sanayi Yenilik Ağ Mekanizması (SAYEM), 2026-1 | Özel sektör öncülüğünde, üniversite ve kamu iş birliğiyle kurulan platformlar bir ürünleştirme programı yürütür. Programın süresi ek süre dâhil en fazla 30 aydır. Bütçe üst limiti platformdaki her KOBİ için 28.000.000 TL, her büyük ölçekli firma için 70.000.000 TL’dir. Üniversite ve araştırma kurumlarının bütçesi platformdaki tüm kuruluşların toplam bütçesinin en çok %25’idir. Çağrı 4 Haziran 2026’da kapandı.                                                                                                                                                                                                                                                                                                                                                                 | [10] [24] |
+
+1832 ve 1833’te destek geri ödemelidir. TÜBİTAK kabul edilen bütçenin büyük ölçekli kuruluşlarda %70’ini, KOBİ’lerde
+%80’ini, çağrıda sayılan deprem bölgesi illerindeki KOBİ’lerde %90’ını öder. Proje sonunda bu tutarın büyük ölçekli
+kuruluşlarda %50’si, KOBİ’lerde %60’ı hibeye dönüşür ve kalanı geri ödenir. Geri ödeme proje destek bitiş tarihinden bir
+yıl sonra başlar, yılda iki taksitle yapılır ve geri ödemesiz süre dâhil en fazla 4 yıl sürer. 1833’te üniversiteler ve
+araştırma kurumları %100 hibe alır. [9] [10]
+
+> **1831 ve 1833 metinlerindeki farklar**
+>
+> 1831 için proje bütçesi üst limiti program sayfasında 310.000 TL, çağrı sayfasında 280.000 TL olarak yazılıdır. Çağrı
+> duyurusu hizmet bedelinin üst sınırını KDV hariç 7.000 ABD doları olarak belirler ve Türk lirası karşılığının dönemsel
+> olarak güncelleneceğini yazar. KOBİ, başvuru aşamasında geçerli olan üst sınır üzerinden hizmet alır. [8] [27] [28]
+>
+> 1833 2026-1 çağrı metninin 6. sayfasında ürünleştirme programı toplam bütçesinin üst sınırı rakamla 350.000.000 TL, yazıyla
+> “üç yüz milyon Türk Lirası” olarak geçer. Bilgilendirme sunumunun 8. slaytı 350.000.000 TL gösterir. Program sayfası
+> platform toplamı için bir tutar vermez. Çağrı metninin tanımlar bölümü programın süresi için “en fazla 36 ay” yazar, aynı
+> metnin 11. bölümü ve sunum ise ek süre dâhil 30 ay verir. [10] [24] [25]
+
+---
+
+## ARDEB araştırma programları
+
+| Program                                                               | Amaç                                                                                                                     | Azami süre | Destek üst sınırı                             | Kaynak |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------------------------------------- | ------ |
+| 1001 Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı | Yeni bilgi üretmek, bilimsel yorum yapmak veya teknolojik problemleri çözmek                                             | 36 ay      | 2026 yılı 1. döneminden itibaren 3.000.000 TL | [16]   |
+| 1005 Ulusal Yeni Fikirler ve Ürünler Araştırma Destek Programı        | Teknolojik dışa bağımlılığı azaltacak veya rekabet gücünü artıracak yeni bir ürün, süreç, yöntem ya da model geliştirmek | 18 ay      | 1 Şubat 2026’dan itibaren 1.200.000 TL        | [17]   |
+
+İki üst sınır da bursları içerir. Proje teşvik ikramiyesi ve kurum hissesi hariçtir. Proje bir özel kuruluşta
+yürütülecekse yürütücünün o kuruluşun kadrolu veya tam zamanlı personeli olması ve öneri tarihinde orada en az altı ay
+görev almış olması aranır. Yürütücüde 1001’de doktora veya eşdeğer derece, 1005’te en az dört yıllık lisans eğitimi
+aranır. Şahıs şirketleri ve adi ortaklıklar başvuru yapamaz. [16] [17]
+
+1001 başvuruları dönemler hâlinde alınır. 2026 yılının 2. dönemi 14 Eylül 2026’da kapandı. [16]
+
+---
+
+## Raporlama ve ödeme sınırları
+
+TEYDEB’in üst limit tablosunda 1501, 1505, 1507, 1509, 1511, 1515, 1707 ve 1711’in ayrı sekmeleri vardır. Aşağıdaki
+tutarlar tablonun 22 Aralık 2026’da okunan sürümündendir. Döneme özgü çağrı duyurusu bütçe, oran ve giderleri ayrıca
+düzenleyebilir. [13] [15] [26]
+
+| Konu                                | Programlar                         | Sınır ve koşul                                                                                                                                                                                                                                                                                   | Kaynak    |
+| ----------------------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- |
+| Ekonomik fizibilite raporu          | 1501, 1507, 1509, 1511, 1707       | Raporun hazırlatılması en çok 125.000 TL ile desteklenir. 1501 ve 1511’de bütçe 25.000.000 TL’yi aşarsa rapor zorunludur. Ortaklı projelerde tüm ortakların bütçesi birlikte sayılır. Rapor proje önerisiyle sunulmazsa bu destek verilmez.                                                      | [21] [26] |
+| Sunum                               | 1501                               | Bütçe 50.000.000 TL’yi aşarsa TÜBİTAK firmadan sunum yapmasını isteyebilir.                                                                                                                                                                                                                      | [26]      |
+| Başvuru belgelerinin hazırlatılması | 1507                               | Proje Öneri Bilgileri Formu (AGY101) ve Ar-Ge Yardımı İstek Formu (AGY301) danışmanlık alınarak hazırlatılırsa bu gider proje başına en çok 75.000 TL’ye kadar desteklenir. Gider bir seferde, projenin son dönemiyle beyan edilir.                                                              | [26] [29] |
+| Ön ödeme                            | 1501, 1507, 1509, 1511             | Teminat karşılığı yapılır. İlk dönemde destek kapsamındaki bütçenin, sonraki dönemlerde artırılmış kalan bütçenin %30’unu geçemez. 1501, 1509 ve 1511’de tavan 60.000.000 TL’dir. Senet karşılığı ön ödeme en çok 1.400.000 TL’dir. Destek bitişine üç aydan az kalan projeye ön ödeme yapılmaz. | [21] [26] |
+| Yerli malı                          | 1501, 1507, 1509, 1511, 1707, 1711 | Yerli malı belgesi olan alet, teçhizat ve yazılımın %15’i oranında ek destek tutarı, izleyici görüşü doğrultusunda dönemsel desteklemeye esas harcama tutarına eklenir.                                                                                                                          | [21] [26] |
+| Bağımsız değerlendirme raporu       | 1511                               | Teknoloji Hamlesi projelerinde raporun hizmet alım gideri yalnız büyük ölçekli firmalarda en çok 150.000 TL ile desteklenir.                                                                                                                                                                     | [19] [26] |
+
+> **Ekonomik fizibilite raporunda 25.000.000 TL sınırı**
+>
+> Limit tablosunun 1501 ve 1511 sekmelerindeki dipnot raporu, proje bütçesinin 25.000.000 TL’nin “üzerinde” olması hâlinde
+> zorunlu tutar. Mali Rapor Hazırlama Kılavuzu ise raporu, bütçesi TÜBİTAK’ın belirlediği “tutar ve üzeri” olan projelerde
+> zorunlu tutar. Bütçesi tam 25.000.000 TL olan bir proje için iki metin farklı sonuç verir. [21] [26]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### 1501 desteği geri ödenir mi?
+
+> **1501 Uygulama Esasları, madde 6/1** [1]
+>
+> “Program kapsamında desteklenen projeler, dönem tanımı içerisinde gerçekleşen faaliyetleri teknik ve mali yönden izlenir, değerlendirilir ve dönemsel olarak destek oranı uygulanarak geri ödemesiz (hibe) olarak desteklenir.”
+
+1501’de destek “geri ödemesiz (hibe)” olarak verilir. Oran her dönemin kabul edilen harcamasına uygulanır ve ödeme dönem dönem yapılır. Ancak kuruluşun kastı nedeniyle yürürlükten kaldırılan projelerde yapılan tüm ödemeler gecikme faiziyle geri alınır. 1832 ve 1833 yeşil dönüşüm çağrılarında ise destek geri ödemelidir ve bir kısmı proje sonunda hibeye dönüşür.
+
+### TÜBİTAK desteği Ar-Ge indirimiyle birlikte kullanılabilir mi?
+
+> **1501 Uygulama Esasları, madde 9/3** [1]
+>
+> “Kredi şeklinde geri ödemeli olarak alınan desteklerde bu madde uyarınca uygulama yapılmaz. 28/02/2008 tarih ve 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanunun “Ar-Ge ve Tasarım İndirimi” tanımı altında Ar-Ge faaliyetinde bulunan kuruluşlara sağlanan destekler bu madde kapsamında değerlendirilmez.”
+
+1501’de aynı harcamalar için ulusal kamu kaynaklarından alınan geri ödemesiz destekler TÜBİTAK’a beyan edilen giderden düşülür. Karttaki fıkraya göre 5746 sayılı Kanun’daki “Ar-Ge ve Tasarım İndirimi” bu “madde kapsamında değerlendirilmez”, yani giderden düşülmez. Kredi şeklindeki geri ödemeli destekler de düşülmez. 1505’te aynı proje için hibe şeklindeki başka bir kamu desteği alınamaz, ancak Ar-Ge ve tasarım indirimi bu kurala girmez.
+
+### 1505 projesi en erken ne zaman başlar?
+
+> **1505 Uygulama Esasları, madde 16/1** [2]
+>
+> “Proje destek başlangıç tarihi, başvuru tarihinden itibaren en az doksan gün sonrası olması kaydıyla, herhangi bir ayın birinci günü olarak belirlenir. Öngörülen bu tarihe kadar proje sözleşmesinin imzalanmaması durumunda proje destek başlangıç tarihi, proje sözleşmesinin imzalandığı tarihi takip eden ayın birinci günü olarak değiştirilir.”
+
+Başlangıç tarihi, başvurudan “en az doksan gün sonrası” olan bir ayın birinci günüdür. Örneğin 10 Ocak 2027’de yapılan bir başvuruda doksanıncı gün 10 Nisan 2027’dir, bu yüzden en erken başlangıç 1 Mayıs 2027’dir. Proje sözleşmesi bu tarihe kadar imzalanmazsa başlangıç, sözleşmenin imzalandığı tarihi izleyen ayın birinci gününe kayar.
+
+### 1505’te üst sınır değişirse hangi yılın tutarı uygulanır?
+
+> **1505 Uygulama Esasları, madde 6/4** [2]
+>
+> “Desteklenen projelere, destek kararının alındığı yılda geçerli olan proje destek oranı, bütçe ve toplam PTİ üst sınırları uygulanır.”
+
+Belirleyici olan başvuru yılı değil, “destek kararının alındığı yılda geçerli olan” sınırdır. Örneğin Aralık 2026’da yapılan bir başvurunun destek kararı 2027’de alınırsa 2027 için geçerli tutar uygulanır. Bu sayfadaki 2.300.000 TL, limit tablosunun 22 Aralık 2026’da okunan sürümündeki tutardır.
+
+### 1507’ye ne zaman yeni başvuru yapılamaz?
+
+> **1507 Uygulama Esasları, madde 14/2-b** [29]
+>
+> “TÜBİTAK-TEYDEB destek programları kapsamında değerlendirme sürecinde olan proje sayısı ile destek kararı verilmiş proje sayısı toplamı beş olan kuruluş yeni bir başvuru yapamaz. Ancak, değerlendirme süreci devam eden proje önerilerinden en az birinin desteklenmesi uygun bulunmaz ise, (a) bendindeki koşulu da sağlamak kaydıyla yeni bir proje başvurusunda bulunabilir.”
+
+1505’te üniversite ya da kamu araştırma merkez ve enstitüleriyle yapılan ortak başvurular dışında, “TÜBİTAK-TEYDEB destek programları kapsamında” değerlendirmedeki ve destek kararı verilmiş tüm projeler sayıma girer. Bu projelerin “toplamı beş olan kuruluş yeni bir başvuru yapamaz”. Örneğin 1501’de iki projesi, 1507’de bir projesi desteklenmiş ve iki önerisi değerlendirmede olan bir KOBİ yeni başvuru yapamaz. Değerlendirmedeki önerilerden biri desteklenmezse, en az ikisi ortaklı başvuru koşulunu da sağlayarak yeniden başvurabilir.
+
+---
+
+## İlgili konular
+
+- Uluslararası Programlar: Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- Yatırım Teşvik Sistemi: Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- KOSGEB Destekleri: İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+
+---
+
+## Resmî kaynaklar
+
+- [1] TÜBİTAK · [1501 Uygulama Esasları, 29.12.2025 tarihli 77 YK değişiklikleri işlenmiş metin, m. 4, 6–7, 9, 15, 41 ve geçici m. 17. Tanımlar, hibe, süre, destek oranı, diğer kamu destekleri, başvuru ve ticarileşme izlemesi](https://tubitak.gov.tr/sites/default/files/2026-01/77_YK_1501_islenmis_hali.pdf)
+- [2] TÜBİTAK · [1505 Uygulama Esasları, Mart 2026, m. 5–6. Süre, müşteri ve TÜBİTAK katkıları](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
+- [3] TÜBİTAK · [1509 Uygulama Esasları, 05.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 1, 7, 10–11, 13–14, 16–18, 30, 46 ve geçici m. 8. Kapsam, destek oranı, 1 Temmuz 2026 öncesi başvurular, giderler, başvuru, takvim ve transfer ödemesi](https://tubitak.gov.tr/sites/default/files/2026-03/05.03.2026_tarihli_Baskanlik_Olur_u_77YK_Yetki_1509_islenmis_hali.pdf)
+- [4] TÜBİTAK · [1511 Uygulama Esasları, 27.11.2026 tarihli metin, m. 5–7 ve geçici m. 9. Kapsam, süre ve destek oranı](https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf)
+- [5] TÜBİTAK · [1515 Uygulama Esasları, 06.03.2026 tarihli 77 YK metni, m. 4–5, 9–10 ve 15. Süre, destek sınırı, personel, başvuru ve transfer ödemesi](https://tubitak.gov.tr/sites/default/files/2026-03/1515_Uygulama_Esaslari_77YK_islenmis_0.pdf)
+- [6] TÜBİTAK · [1707 Sipariş Ar-Ge 2026-3 çağrı duyurusu, böl. 7–8, 10–15 ve 21. Bütçe, süre, destek oranı, takvim, başvuru ve ön ödeme](https://tubitak.gov.tr/sites/default/files/2026-11/Siparis_Ar-Ge_2026-3_Cagri_Dokumani-sure_uzatimi.pdf)
+- [7] TÜBİTAK · [1711 Yapay Zekâ Ekosistem 2026 çağrı metni, s. 3–10. Konsorsiyum, bütçe, süre, destek oranı, ön ödeme ve takvim](https://tubitak.gov.tr/sites/default/files/2026-09/1711_YZE_2026_Cagri_Metni_Guncel.pdf)
+- [8] TÜBİTAK · [1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı, çağrı sayfası. Hizmet, oran, süre ve proje bütçesi üst limiti](https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi)
+- [9] TÜBİTAK · [1832 Sanayide Yeşil Dönüşüm 2026-3 çağrı duyurusu, v2, böl. 6–9, 12–13 ve 15–16. Kapsam, tanımlar, bütçe ve geri ödemeli destek üst sınırları, süre, oranlar, geri ödeme ve takvim](https://tubitak.gov.tr/sites/default/files/2026-12/1832_2026_3_Cagri_Duyurusu_v2.pdf)
+- [10] TÜBİTAK · [1833 SAYEM Yeşil Dönüşüm 2026-1 çağrı duyurusu, böl. 3, 8, 10–11, 14–15 ve 17–18. Platform, tanımlar, bütçe üst sınırları, süre, oranlar, geri ödeme ve takvim](https://tubitak.gov.tr/sites/default/files/2026-04/1833_SAYEM_Cagri_Duyurusu.pdf)
+- [11] TÜBİTAK · [1501 Sanayi Ar-Ge 2026 yılı 2. çağrı duyurusu, 13.07.2026 v2, böl. 5–8, notlar ve kısa bilgi notu. Ek puan, takvim, süre, ilk beş proje, destek oranı, hibe üst sınırı ve başvuru sahibi](https://tubitak.gov.tr/sites/default/files/2026-07/1501_Sanayi_Ar-Ge_Destek_Programi_2026-2_Proje_Cagri_Metni_13.07.2026_v2.pdf)
+- [12] TÜBİTAK · [1507 KOBİ Ar-Ge Başlangıç 2026 yılı 2. çağrı duyurusu, 06.11.2026, böl. 6. Çağrı takvimi](https://tubitak.gov.tr/sites/default/files/2026-11/1507_KOBI_Ar-Ge_Baslangic_Destek_Programlari_2026-2_Proje_Cagri_Metni_06.11.2026_0.pdf)
+- [13] TÜBİTAK · [1501 Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Kimler başvurabilir, başvuru tarihleri, çağrıya özel koşullar ve sıkça sorulan sorular](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi)
+- [14] TÜBİTAK · [1505 Üniversite-Sanayi İşbirliği, ortak başvuru ve başvuru takvimi](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
+- [15] TÜBİTAK · [1507 KOBİ Ar-Ge Başlangıç Destek Programı, program sayfası. Kimler başvurabilir, proje bütçesi, destek oranı, ilk beş proje ve başvuru tarihleri](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi)
+- [16] TÜBİTAK ARDEB · [1001 Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı, program sayfası. Amaç, süre, destek üst limiti, yürütücü koşulları ve başvuru tarihleri](https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1001-bilimsel-ve-teknolojik-arastirma-projelerini-destekleme-programi)
+- [17] TÜBİTAK ARDEB · [1005 Ulusal Yeni Fikirler ve Ürünler Araştırma Destek Programı, program sayfası. Amaç, süre, destek üst limiti, yürütücü koşulları ve başvuru tarihleri](https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1005-ulusal-yeni-fikirler-ve-urunler-arastirma-destek-programi)
+- [18] TÜBİTAK · [1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Destek hakkında, kimler başvurabilir, başvuru tarihleri ve sıkça sorulan sorular](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
+- [19] TÜBİTAK · [1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı (Teknoloji Odaklı Sanayi Hamlesi Programı), program sayfası. Hamle başvurusu, destek oranları, destek ödemesi sınırları ve bağımsız değerlendirme raporu](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
+- [20] TÜBİTAK · [1515 Öncül Ar-Ge Laboratuvarları Destekleme Programı, program sayfası. Yıllık destek tutarı ve başvuru tarihleri](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi)
+- [21] TÜBİTAK TEYDEB · [Mali Rapor Hazırlama Kılavuzu, sürüm 01.04, 23.03.2026, böl. 44–47, 55 ve 78–79. Ön ödeme, teminat ve senet, 1505 ödemeleri, ekonomik fizibilite raporu ve yerli malı](https://tubitak.gov.tr/sites/default/files/2026-04/Mali_Rapor_Hazirlama_Kilavuzu.pdf)
+- [22] TÜBİTAK · [1602 Patent Destek Programı, program sayfası. Uluslararası patent destekleri, yıllık sınırlar, ulusal desteklerin kapanması ve önceki tescillere ödül](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1602-tubitak-patent-destek-programi)
+- [23] TÜBİTAK · [1711 Yapay Zekâ Ekosistem Çağrısı, program sayfası. Konsorsiyum ve çağrı takvimi](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1711-yapay-zeka-ekosistem-cagrisi)
+- [24] TÜBİTAK · [1833 SAYEM Yeşil Dönüşüm Çağrısı, program sayfası. Platform yapısı ve katılımcı bütçeleri](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1833-sayem-yesil-donusum-cagrisi)
+- [25] TÜBİTAK · [1833 SAYEM Yeşil Dönüşüm 2026-1 bilgilendirme sunumu, Nisan 2026, slayt 8. Konsorsiyum bütçesi ve toplam süre](https://tubitak.gov.tr/sites/default/files/2026-05/1833_SAYEM_2026_CAGRISI_BILGILENDIRME_WEB_13.04.26_1.pdf)
+- [26] TÜBİTAK TEYDEB · [Destek programları ve çağrıları üst limitleri (Excel), 22.12.2026’da alınan sürüm. 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Yönerge ve EUREKA seyahat-koordinatörlük sekmeleri](https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx)
+- [27] TÜBİTAK · [1831-2024-1 çağrı duyurusu, 15.05.2025 güncellemesi, böl. 7–9. Süre, hizmet bedeli üst sınırı, oran ve başvuru süresi](https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme_0.pdf)
+- [28] TÜBİTAK · [1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı, program sayfası. Hizmet, oran, süre ve proje bütçesi üst limiti](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi)
+- [29] TÜBİTAK · [1507 Uygulama Esasları, 25.09.2026 tarihli 84 YK değişiklikleri işlenmiş metin, m. 4, 6–7, 10, 14 ve geçici m. 9. Tanımlar, süre, destek oranı, belge hazırlatma ve ilk beş proje](https://tubitak.gov.tr/sites/default/files/2026-10/1507_UE_25.09.2026_84YK_islenmis_hali_0.pdf)

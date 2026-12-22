@@ -1,0 +1,10 @@
+{
+  "title": "TÜBİTAK katkısını hesaplayın",
+  "budget": "Destek kapsamındaki proje bütçesi (TL)",
+  "large": "Müşteri kuruluş başvuru tarihinde büyük ölçekli",
+  "result": "TÜBİTAK katkısı",
+  "value": "{value} TL",
+  "rated": "Oran %{rate}. Müşteri kuruluş kalan {customer} TL’yi karşılar.",
+  "capped": "%{rate} oranıyla bulunan tutar {ceiling} TL’lik üst sınırı aşıyor. Müşteri kuruluş kalan {customer} TL’yi karşılar.",
+  "caution": "Bütçe proje teşvik ikramiyesi ve kurum hissesi hariç yazılır. Bu iki kalem paylaşıma girmez ve TÜBİTAK tarafından ayrıca aktarılır. Üst sınır, TEYDEB limit tablosunun 22 Aralık 2026’da okunan sürümündeki tutardır. Projeye destek kararının alındığı yılın sınırı uygulanır."
+}

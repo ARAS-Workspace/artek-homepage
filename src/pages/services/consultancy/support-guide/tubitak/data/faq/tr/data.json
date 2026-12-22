@@ -1,0 +1,27 @@
+[
+  {
+    "question": "1501 desteği geri ödenir mi?",
+    "provision": "tubitak-1501-grant",
+    "answer": "1501’de destek “geri ödemesiz (hibe)” olarak verilir. Oran her dönemin kabul edilen harcamasına uygulanır ve ödeme dönem dönem yapılır. Ancak kuruluşun kastı nedeniyle yürürlükten kaldırılan projelerde yapılan tüm ödemeler gecikme faiziyle geri alınır. 1832 ve 1833 yeşil dönüşüm çağrılarında ise destek geri ödemelidir ve bir kısmı proje sonunda hibeye dönüşür."
+  },
+  {
+    "question": "TÜBİTAK desteği Ar-Ge indirimiyle birlikte kullanılabilir mi?",
+    "provision": "tubitak-1501-rd-deduction",
+    "answer": "1501’de aynı harcamalar için ulusal kamu kaynaklarından alınan geri ödemesiz destekler TÜBİTAK’a beyan edilen giderden düşülür. Karttaki fıkraya göre 5746 sayılı Kanun’daki “Ar-Ge ve Tasarım İndirimi” bu “madde kapsamında değerlendirilmez”, yani giderden düşülmez. Kredi şeklindeki geri ödemeli destekler de düşülmez. 1505’te aynı proje için hibe şeklindeki başka bir kamu desteği alınamaz, ancak Ar-Ge ve tasarım indirimi bu kurala girmez."
+  },
+  {
+    "question": "1505 projesi en erken ne zaman başlar?",
+    "provision": "tubitak-1505-start",
+    "answer": "Başlangıç tarihi, başvurudan “en az doksan gün sonrası” olan bir ayın birinci günüdür. Örneğin 10 Ocak 2027’de yapılan bir başvuruda doksanıncı gün 10 Nisan 2027’dir, bu yüzden en erken başlangıç 1 Mayıs 2027’dir. Proje sözleşmesi bu tarihe kadar imzalanmazsa başlangıç, sözleşmenin imzalandığı tarihi izleyen ayın birinci gününe kayar."
+  },
+  {
+    "question": "1505’te üst sınır değişirse hangi yılın tutarı uygulanır?",
+    "provision": "tubitak-1505-decision-year",
+    "answer": "Belirleyici olan başvuru yılı değil, “destek kararının alındığı yılda geçerli olan” sınırdır. Örneğin Aralık 2026’da yapılan bir başvurunun destek kararı 2027’de alınırsa 2027 için geçerli tutar uygulanır. Bu sayfadaki 2.300.000 TL, limit tablosunun 22 Aralık 2026’da okunan sürümündeki tutardır."
+  },
+  {
+    "question": "1507’ye ne zaman yeni başvuru yapılamaz?",
+    "provision": "tubitak-1507-five-limit",
+    "answer": "1505’te üniversite ya da kamu araştırma merkez ve enstitüleriyle yapılan ortak başvurular dışında, “TÜBİTAK-TEYDEB destek programları kapsamında” değerlendirmedeki ve destek kararı verilmiş tüm projeler sayıma girer. Bu projelerin “toplamı beş olan kuruluş yeni bir başvuru yapamaz”. Örneğin 1501’de iki projesi, 1507’de bir projesi desteklenmiş ve iki önerisi değerlendirmede olan bir KOBİ yeni başvuru yapamaz. Değerlendirmedeki önerilerden biri desteklenmezse, en az ikisi ortaklı başvuru koşulunu da sağlayarak yeniden başvurabilir."
+  }
+]

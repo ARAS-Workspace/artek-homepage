@@ -117,5 +117,59 @@
     "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 11/4", "en": "Implementation and Audit Regulation of Law No. 5746, Article 11/4" },
     "quote": "Sigorta primi işveren hissesi desteğinden, Kanunda aranılan şartların taşındığına ve bu Yönetmeliğin ilgili maddeleri gereğince destekten yararlanmaya hak kazanıldığına ilişkin ilgili kurum, kuruluş veya denetimle görevli şirket tarafından düzenlenen belgenin alındığı tarihi takip eden ay başından itibaren yararlanılır.",
     "translation": "The support for the employer's share of the social security premium is available from the beginning of the month following the date of receipt of the document issued by the relevant institution, organization or company charged with auditing, which shows that the conditions required by the Law are met and that the right to benefit from the support has been earned under the relevant articles of this Regulation."
+  },
+  "tubitak-1507-first-five": {
+    "source": "tubitak-1507-rules",
+    "where": { "tr": "1507 Uygulama Esasları, madde 14/2-a", "en": "1507 Implementation Principles, Article 14/2-a" },
+    "quote": "Program kapsamında KOBİ ölçeğindeki işletmelerin en az ikisi ortaklı başvuru olmak kaydıyla ilk beş projesi desteklenir. Ancak, TÜBİTAK 1512-Girişimcilik Destek Programı ve TÜBİTAK 1812-Yatırım Tabanlı Girişimcilik Destek Programı kapsamında desteklenen projeler, ilk beş projeden biri olarak değerlendirilmez.",
+    "translation": "Under the Program, the first five projects of SME-scale companies are supported, provided that at least two of them are applications with partners. However, projects supported under the TÜBİTAK 1512-Entrepreneurship Support Program and the TÜBİTAK 1812-Investment-Based Entrepreneurship Support Program are not considered one of the first five projects."
+  },
+  "tubitak-1505-share": {
+    "source": "tubitak-1505-rules",
+    "where": { "tr": "1505 Uygulama Esasları, madde 6/1", "en": "1505 Implementation Principles, Article 6/1" },
+    "quote": "Proje başvuru tarihinde müşteri kuruluşun KOBİ ölçeğinde olması durumunda destek kapsamına alınan proje bütçesinin %75'i TÜBİTAK, kalan %25'i müşteri kuruluş tarafından karşılanır. Proje başvuru tarihinde müşteri kuruluşun büyük ölçekli olması durumunda destek kapsamına alınan proje bütçesinin %60'ı TÜBİTAK, kalan %40'ı müşteri kuruluş tarafından karşılanır. Proje bütçesinin TÜBİTAK ve müşteri kuruluş tarafından karşılanacak oranları, müşteri kuruluşun proje başvurusunu yaptığı tarihteki ölçeği dikkate alınarak belirlenir ve proje süresince bu oranlar değiştirilmez.",
+    "translation": "If the customer organization is of SME scale on the project application date, 75% of the project budget included in the scope of support is met by TÜBİTAK and the remaining 25% by the customer organization. If the customer organization is large-scale on the project application date, 60% of the project budget included in the scope of support is met by TÜBİTAK and the remaining 40% by the customer organization. The rates of the project budget to be met by TÜBİTAK and by the customer organization are determined taking into account the size of the customer organization on the date on which it makes the project application, and these rates are not changed for the duration of the project."
+  },
+  "tubitak-1505-ceiling": {
+    "source": "tubitak-1505-rules",
+    "where": { "tr": "1505 Uygulama Esasları, madde 6/2", "en": "1505 Implementation Principles, Article 6/2" },
+    "quote": "Proje bütçesinin TÜBİTAK tarafından karşılanacak kısmı Yönetim Kurulu tarafından belirlenir. PTİ ve kurum hissesi hariç proje bütçesinin kalan kısmı müşteri kuruluş tarafından karşılanır. Belirlenen bütçe TÜBİTAK tarafından TEYDEB internet adresinde yayımlanır.",
+    "translation": "The part of the project budget to be met by TÜBİTAK is determined by the Board of Management. The remaining part of the project budget, excluding the project incentive bonus and the institution share, is met by the customer organization. The budget determined is published on the TEYDEB website by TÜBİTAK."
+  },
+  "tubitak-1511-rate": {
+    "source": "tubitak-1511-rules",
+    "where": { "tr": "1511 Uygulama Esasları, madde 7/1", "en": "1511 Implementation Principles, Article 7/1" },
+    "quote": "Programda uygulanacak destek oranı büyük ölçekli kuruluşlar için en fazla % 60, KOBİ’ler için en fazla %75’tir. Projelere uygulanacak destek oranları projenin değerlendirme puanı, bütçesi, firma ölçeği, projenin başarı ile tamamlanma durumu vb. kriterler dikkate alınarak belirlenir. Destek oranının belirlenmesinde kullanılacak kriterler ve yöntem TEYDEB Başkanının teklifi üzerine TÜBİTAK Başkanı onayı ile belirlenir. Projeye uygulanacak destek oranı projenin destek kapsamında belirtilir.",
+    "translation": "The support rate to be applied in the Program is at most 60% for large-scale organizations and at most 75% for SMEs. The support rates to be applied to projects are determined taking into account criteria such as the evaluation score of the project, its budget, the size of the company and whether the project is completed successfully. The criteria and the method to be used in determining the support rate are determined with the approval of the President of TÜBİTAK upon the proposal of the Head of TEYDEB. The support rate to be applied to the project is stated in the project's scope of support."
+  },
+  "tubitak-1501-grant": {
+    "source": "tubitak-1501-rules",
+    "where": { "tr": "1501 Uygulama Esasları, madde 6/1", "en": "1501 Implementation Principles, Article 6/1" },
+    "quote": "Program kapsamında desteklenen projeler, dönem tanımı içerisinde gerçekleşen faaliyetleri teknik ve mali yönden izlenir, değerlendirilir ve dönemsel olarak destek oranı uygulanarak geri ödemesiz (hibe) olarak desteklenir.",
+    "translation": "For projects supported under the Program, the activities carried out within the definition of the period are monitored and evaluated technically and financially, and the projects are supported on a non-repayable (grant) basis by applying the support rate periodically."
+  },
+  "tubitak-1501-rd-deduction": {
+    "source": "tubitak-1501-rules",
+    "where": { "tr": "1501 Uygulama Esasları, madde 9/3", "en": "1501 Implementation Principles, Article 9/3" },
+    "quote": "Kredi şeklinde geri ödemeli olarak alınan desteklerde bu madde uyarınca uygulama yapılmaz. 28/02/2008 tarih ve 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanunun “Ar-Ge ve Tasarım İndirimi” tanımı altında Ar-Ge faaliyetinde bulunan kuruluşlara sağlanan destekler bu madde kapsamında değerlendirilmez.",
+    "translation": "For support received in the form of a repayable loan, no action is taken under this article. Support provided to organizations engaged in R&D activity under the definition of “R&D and Design Deduction” of Law No. 5746 of February 28, 2008 on Supporting Research, Development and Design Activities is not assessed within the scope of this article."
+  },
+  "tubitak-1505-start": {
+    "source": "tubitak-1505-rules",
+    "where": { "tr": "1505 Uygulama Esasları, madde 16/1", "en": "1505 Implementation Principles, Article 16/1" },
+    "quote": "Proje destek başlangıç tarihi, başvuru tarihinden itibaren en az doksan gün sonrası olması kaydıyla, herhangi bir ayın birinci günü olarak belirlenir. Öngörülen bu tarihe kadar proje sözleşmesinin imzalanmaması durumunda proje destek başlangıç tarihi, proje sözleşmesinin imzalandığı tarihi takip eden ayın birinci günü olarak değiştirilir.",
+    "translation": "The project support start date is set as the first day of any month, provided that it is at least ninety days after the application date. If the project contract is not signed by this envisaged date, the project support start date is changed to the first day of the month following the date on which the project contract is signed."
+  },
+  "tubitak-1505-decision-year": {
+    "source": "tubitak-1505-rules",
+    "where": { "tr": "1505 Uygulama Esasları, madde 6/4", "en": "1505 Implementation Principles, Article 6/4" },
+    "quote": "Desteklenen projelere, destek kararının alındığı yılda geçerli olan proje destek oranı, bütçe ve toplam PTİ üst sınırları uygulanır.",
+    "translation": "The project support rate, budget and total project incentive bonus upper limits in force in the year in which the support decision is made are applied to the supported projects."
+  },
+  "tubitak-1507-five-limit": {
+    "source": "tubitak-1507-rules",
+    "where": { "tr": "1507 Uygulama Esasları, madde 14/2-b", "en": "1507 Implementation Principles, Article 14/2-b" },
+    "quote": "TÜBİTAK-TEYDEB destek programları kapsamında değerlendirme sürecinde olan proje sayısı ile destek kararı verilmiş proje sayısı toplamı beş olan kuruluş yeni bir başvuru yapamaz. Ancak, değerlendirme süreci devam eden proje önerilerinden en az birinin desteklenmesi uygun bulunmaz ise, (a) bendindeki koşulu da sağlamak kaydıyla yeni bir proje başvurusunda bulunabilir.",
+    "translation": "An organization for which the number of projects in the evaluation process and the number of projects with a support decision under TÜBİTAK-TEYDEB support programs total five cannot make a new application. However, if at least one of the project proposals whose evaluation process is ongoing is not found eligible for support, it can make a new project application, provided that it also meets the condition in subparagraph (a)."
   }
 }
