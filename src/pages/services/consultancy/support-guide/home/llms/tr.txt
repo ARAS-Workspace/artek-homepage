@@ -49,7 +49,7 @@ gösterir. [1] [2] [3]
 
 - [İhracat Destekleri](/services/consultancy/support-guide/export): Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
 - [Kalkınma Ajansları](/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
-- IPARD Destekleri: Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar
+- [IPARD Destekleri](/services/consultancy/support-guide/ipard): Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar
 
 ---
 

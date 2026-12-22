@@ -300,6 +300,18 @@
       "title": { "tr": "22.09.2002, sayı 24884, 2002/4720 sayılı Bakanlar Kurulu Kararı. İstatistiki Bölge Birimleri Sınıflandırması, m. 2–3 ve I sayılı cetvel", "en": "September 22, 2002, No. 24884, Council of Ministers Decision No. 2002/4720. Classification of Statistical Regional Units, Art. 2–3 and Schedule I" },
       "url": "https://www.resmigazete.gov.tr/eskiler/2002/09/20020922.htm"
     },
+    "decision-6537": {
+      "group": "legislation",
+      "publisher": { "tr": "Resmî Gazete", "en": "Official Gazette" },
+      "title": { "tr": "13.12.2022, sayı 32042, 6537 sayılı Cumhurbaşkanı Kararı eki IPA III Mali Çerçeve Ortaklık Anlaşması, m. 3, 29 ve 31. Tanımlar, harcamaların uygunluğu ve IPARD’a özel kurallar", "en": "December 13, 2022, No. 32042, IPA III Financial Framework Partnership Agreement annexed to Presidential Decision No. 6537, Art. 3, 29 and 31. Definitions, eligibility of expenditure and rules specific to IPARD" },
+      "url": "https://www.resmigazete.gov.tr/eskiler/2022/12/20221213-6.pdf"
+    },
+    "law-5648": {
+      "group": "legislation",
+      "publisher": { "tr": "Mevzuat Bilgi Sistemi", "en": "Legislation Information System" },
+      "title": { "tr": "5648 sayılı Tarım ve Kırsal Kalkınmayı Destekleme Hizmetleri Hakkında Kanun, m. 16. Avrupa Birliği kırsal kalkınma destekleri", "en": "Law No. 5648 on Agriculture and Rural Development Support Services, Art. 16. European Union rural development support" },
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5648&MevzuatTertip=5&MevzuatTur=1"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -521,6 +533,12 @@
       "publisher": { "tr": "Kalkınma Ajansları", "en": "Development Agencies" },
       "title": { "tr": "Güncel Destekler, 22.12.2026 tarihli liste. Ajans, program adı ve teklif teslimi tarihleri", "en": "Current Supports, list of December 22, 2026. Agency, program name and proposal submission dates" },
       "url": "https://ka.gov.tr/destekler"
+    },
+    "tkdk-ipard-guide-2026-05": {
+      "group": "programs",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III Bilgilendirme Kılavuzu, Mayıs 2026, 8 Mayıs 2026 tarihli dosya, s. 1–2. Harcama kalemleri, başvuru sahibi, kapasite, limitler, hibe oranları ve sıralama kriterleri", "en": "IPARD III Information Guide, May 2026, file dated May 8, 2026, pp. 1–2. Expenditure items, applicant, capacity, limits, grant rates and ranking criteria" },
+      "url": "https://www.tkdk.gov.tr/Content/File/Duyuru/files/Bro%c5%9f%c3%bcr%20Bas%c4%b1m-08_05_2026-(2).pdf"
     },
     "ipard-call-11": {
       "group": "calls",
@@ -870,6 +888,48 @@
       "title": { "tr": "2026 Yılı Teknik Destek Programı Kapanış İlanı, 02.09.2026. 5. ve 6. dönemlerin uygulanmaması", "en": "2026 Technical Support Program Closing Notice, September 2, 2026. Non-implementation of the 5th and 6th periods" },
       "url": "https://www.serka.gov.tr/duyuru/duyurular-2026-yili-teknik-destek-programi-kapanis-ilani/2969"
     },
+    "tkdk-ipard-calendar-2026": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 2026 yılı çağrı takvimi, s. 1–3. İller, tedbirler, planlanan dönemler, bütçeler ve dipnotlar", "en": "IPARD III call calendar for 2026, pp. 1–3. Provinces, measures, planned periods, budgets and footnotes" },
+      "url": "https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%20-%202026%20Y%C4%B1l%C4%B1%20%C3%87a%C4%9Fr%C4%B1%20Takvimi.pdf"
+    },
+    "tkdk-ipard-call-3": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 3. başvuru çağrı ilanı, 31 Temmuz 2024. M1 sektörleri, destek oranı ve bütçe", "en": "IPARD III 3rd application call announcement, July 31, 2024. M1 sectors, support rate and budget" },
+      "url": "https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%203_%20Ba%C5%9Fvuru%20%C3%87a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf"
+    },
+    "tkdk-ipard-call-11": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 11. başvuru çağrı ilanı, 2 Haziran 2026. M3 sektörleri, destek oranı, bütçe, tarihler, yararlanıcı sınırı ve dipnot", "en": "IPARD III 11th application call announcement, June 2, 2026. M3 sectors, support rate, budget, dates, limit per beneficiary and footnote" },
+      "url": "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf"
+    },
+    "tkdk-ipard-call-2": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 2. başvuru çağrı ilanı, 28 Haziran 2024. M7 sektörleri ve bütçe", "en": "IPARD III 2nd application call announcement, June 28, 2024. M7 sectors and budget" },
+      "url": "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_IkinciCagriIlani.pdf"
+    },
+    "tkdk-ipard-call-12": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 12. başvuru çağrı ilanı, 30 Haziran 2026. M1 sektörleri, destek oranı, bütçe, tarihler ve yararlanıcı sınırları", "en": "IPARD III 12th application call announcement, June 30, 2026. M1 sectors, support rate, budget, dates and limits per beneficiary" },
+      "url": "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnikinciCagriIlani.pdf"
+    },
+    "tkdk-ipard-call-13": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 13. başvuru çağrı ilanı, 18 Aralık 2026. M7 sektörleri, destek oranı, bütçe, tarihler, yatırım süresi ve yararlanıcı sınırı", "en": "IPARD III 13th application call announcement, December 18, 2026. M7 sectors, support rate, budget, dates, investment period and limit per beneficiary" },
+      "url": "https://www.tkdk.gov.tr/Content/File/Duyuru/files/13__%c3%87agri_Ilani.pdf"
+    },
+    "tkdk-ipard-advance-2025": {
+      "group": "calls",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III avans talebi duyurusunun güncellenmesi, 17 Eylül 2025. Avans talep süresi", "en": "Update of the IPARD III announcement on advance payment requests, September 17, 2025. Period for requesting an advance payment" },
+      "url": "https://www.tkdk.gov.tr/Duyuru/22-08-2025-tarihli-ipard-iii-programi-avans-talebi-hakkinda-adli-duyurunun-guncellenmesi-hakkinda-12907"
+    },
     "rd-centers-bulletin": {
       "group": "figures",
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
@@ -1055,6 +1115,12 @@
       "publisher": { "tr": "Kalkınma Ajansları", "en": "Development Agencies" },
       "title": { "tr": "Kalkınma Ajansları sayfası, 22.12.2026. 26 ajans ve ajans seçildiğinde haritada gösterilen ofis illeri", "en": "Development Agencies page, December 22, 2026. The 26 agencies, and the provinces of the offices shown on the map when an agency is selected" },
       "url": "https://ka.gov.tr/kalkinma-ajanslari"
+    },
+    "tkdk-ipard-eligible-1011-call-12": {
+      "group": "figures",
+      "publisher": { "tr": "TKDK", "en": "TKDK" },
+      "title": { "tr": "IPARD III 12. çağrı, 30 Haziran 2026, 101.1.0 süt üreten tarımsal işletmeler uygun harcamalar listesi, s. 1 ve 15. Genel harcamalar, iş planı ve uygun olmayan harcamalar", "en": "IPARD III 12th call, June 30, 2026, list of eligible expenditures 101.1.0 for agricultural holdings that produce milk, pp. 1 and 15. General costs, business plan and ineligible expenditures" },
+      "url": "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruPaketiHazirlamaDokumanlari/UygunHarcamalarListesi/1011/1011UygunHarcama.pdf"
     }
   },
   "pages": {
@@ -1292,6 +1358,19 @@
       "decision-2002-4720",
       "ka-agencies",
       "serka-technical-support-2026-closing"
+    ],
+    "ipard": [
+      "tkdk-ipard-calendar-2026",
+      "tkdk-ipard-call-3",
+      "tkdk-ipard-call-11",
+      "tkdk-ipard-call-2",
+      "tkdk-ipard-guide-2026-05",
+      "tkdk-ipard-eligible-1011-call-12",
+      "tkdk-ipard-call-12",
+      "tkdk-ipard-call-13",
+      "tkdk-ipard-advance-2025",
+      "decision-6537",
+      "law-5648"
     ]
   }
 }

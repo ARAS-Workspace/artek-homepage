@@ -101,6 +101,7 @@
     "ipard": {
       "group": "export",
       "goals": ["invest"],
+      "asOf": "2026-12-22",
       "name": { "tr": "IPARD Destekleri", "en": "IPARD Support" },
       "covers": { "tr": "Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar", "en": "Calls for applications in agricultural production, food processing and rural investment" }
     }

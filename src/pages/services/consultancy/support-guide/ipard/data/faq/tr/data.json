@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Destek geri ödenir mi?",
+    "provision": "ipard-durability",
+    "answer": "Çağrılar kamu katkısının program çerçevesinde gerçekleşmiş yatırımlar için “geri ödemesiz” kullandırıldığını yazar. Anlaşmaya göre ise son ödemeden itibaren “beş yıl içinde” proje “önemli bir değişiklik” geçirirse AB katkısı “geri ödenir”. Kılavuz da yatırımın nihai ödemeden sonra 5 yıl süreyle korunmasını ister."
+  },
+  {
+    "question": "Arazi ya da mevcut bina alımı desteklenir mi?",
+    "provision": "ipard-land",
+    "answer": "Anlaşma “arazi ve mevcut binaların satın alınması”nı finansmana uygun olmayan harcamalar arasında sayar. İstisna, finansman kararında “programın niteliği gereği meşru görülen durumlar”dır. TKDK’nın kılavuzu da arazi ve mevcut bina alımlarının desteklenmediğini yazar. Yapım işleri ise hibe verilen dört harcama kaleminden biridir."
+  },
+  {
+    "question": "Aynı harcamaya başka bir AB desteği alınabilir mi?",
+    "provision": "ipard-double-funding",
+    "answer": "Hayır. Harcamalar IPA III ile “bir defadan fazla finanse edilmez” ve IPA III ile finanse edilen harcamalara “AB bütçesinden başka bir finansman sağlanmaz”. AB katkısı olmadan krediye erişimi kolaylaştıran ulusal yardımlar ise anlaşmanın 31. maddesine göre kamu harcaması payının hesabında dikkate alınmaz."
+  }
+]

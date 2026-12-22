@@ -1,0 +1,265 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/ipard · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/ipard/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / IPARD Support. As of 2026-12-22.
+
+# IPARD Support
+
+IPARD III is the rural development program that the European Union (EU) and the Republic of Türkiye jointly finance for
+the 2021–2027 period. The Agriculture and Rural Development Support Institution (TKDK) assesses investments under
+different measures according to the type of activity. For example, a holding that produces milk falls under measure M1,
+and a facility that processes the milk under measure M3. The call calendar for 2026 provides for applications to be
+accepted from 81 provinces. [1] [3] [7] [10] [11]
+
+- **Submission deadline in the 13th call:** February 19, 2027. Measure M7, with the Online Project Application System closing on February 12, 2027. [8]
+- **Support rate:** 60–70%. The range announced for M7 in the 13th call. [8]
+- **Upper limit of the advance payment:** 50%. Of the project's base amount for support. [5]
+- **Retention period:** 5 years. After the last payment, the EU contribution is repaid in the event of a significant change. [5] [10]
+
+---
+
+## Subject of the investment and measure code
+
+TKDK's Information Guide dated May 2026 gives a base grant rate for each of measures 101, 103 and 302. The call
+announcement, on the other hand, sets out the range of rates to be applied in that call. According to the guide, the
+rate can increase depending on the characteristics of the applicant, the location of the investment and the type of
+expenditure. For example, in M1 an additional 5% is provided for if the applicant is under 40 years of age, and an
+additional 5% if the investment is in a mountainous area. An additional 10% is provided for investments in waste
+management, renewable energy and the circular economy. [5] [7]
+
+If the total support amount of the applications exceeds the call budget, the applications are ranked according to the
+ranking criteria of the measure, and as many applications are reviewed as the budget allows. In all three ranking lists
+in the guide, an applicant that has no contract signed under IPARD receives 20 points. In these lists, a project with a
+smaller total eligible expenditure receives a higher
+score. [1] [5] [8]
+
+| Measure  | Example activity                                                                                           | Base rate in the guide | Example call with its date           | Source  |
+| -------- | ---------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------ | ------- |
+| M1 / 101 | Investments of agricultural holdings that produce milk, red meat, poultry meat or eggs                     | 60%                    | June 30, 2026, 12th call, 60–70%     | [5] [7] |
+| M3 / 103 | Processing and marketing of milk, red meat, poultry meat, fishery products, fruit and vegetables, and eggs | 50%                    | June 2, 2026, 11th call, 50–70%      | [3] [5] |
+| M7 / 302 | Diversification of farm activities and business development                                                | 60%                    | December 18, 2026, 13th call, 60–70% | [5] [8] |
+
+### How is the grant amount calculated?
+
+> **IPA III Financial Framework Partnership Agreement, Article 31/d** [10]
+>
+> “Kamu harcaması payını, toplam uygun yatırım maliyetinin bir yüzdesi olarak belirlerken, (AB) 2021/1529 sayılı Tüzük kapsamında sağlanan Birlik katkısı olmaksızın verilen kredilere erişimi kolaylaştırmaya yönelik ulusal yardımlar dikkate alınmaz.”
+>
+> Our translation: “When determining the share of public expenditure as a percentage of the total eligible investment cost, national aid aimed at facilitating access to loans granted without the Union contribution provided under Regulation (EU) 2021/1529 is not taken into account.”
+
+According to the Financial Framework Partnership Agreement under the Instrument for Pre-accession Assistance (IPA III),
+the share of public expenditure is determined “as a percentage of the total eligible investment cost”. The grant is
+calculated by applying a rate to the amount of eligible expenditure. The calls refer to this support as the “public
+contribution”. National aid that is granted without an EU contribution and facilitates access to loans is “not taken
+into account” in the calculation of this share. [8] [10]
+
+> **Example calculation**
+>
+> If the base rate of 60% in the guide is applied to the eligible expenditure of 200,000 euros of a holding that produces
+> milk, the public contribution is **120,000 euros**. The remaining 80,000 euros and ineligible expenses such as value
+> added tax (VAT) fall outside the public contribution. The guide's “Limits (Euro)” column gives 20,000–750,000 euros for
+> this sector. A project of 200,000 euros falls in the band “equal to or less than 200,000 euros” of the 101 ranking list,
+> and receives the highest score for the criterion of total eligible expenditure, 15 points. [5] [6] [10]
+
+---
+
+## Preparing the application and eligible expenditures
+
+1. **Sector and capacity.** The line of production, the capacity and the location of the facility are compared with the
+   table of the relevant measure. For example, the guide requires a capacity of 10–150 dairy cows in milk production,
+   and of 30–250 cattle in red meat production. In 52 districts in 11 provinces with water constraints, setting up new
+   holdings for large livestock in milk and meat production is not covered. [5]
+2. **Expenditure list.** Construction works, machinery and equipment, service purchases and visibility expenses are
+   matched against the call's list of eligible expenditures. For example, the 12th call has list 101.1.0 for holdings
+   that produce milk. In this list, general costs such as architecture, engineering, consultancy and feasibility are
+   eligible up to 10% of the investment cost. The cost of preparing the business plan cannot exceed 5% of the eligible
+   expenditure in projects with eligible expenditure below 1,000,000 euros, 4% in projects between 1,000,000 and
+   3,000,000 euros, and 3% in projects above 3,000,000 euros. In no case can this cost exceed 6,000 euros in measures
+   101 and 302, or 9,000 euros in measure 103. [5] [6] [7]
+3. **Purchases not covered.** According to page 1 of the guide, purchases of live animals, annual plants, land, existing
+   buildings and second-hand machinery or equipment are not covered by the support. The list of eligible expenditures
+   also treats all taxes including VAT, customs and import duties, contributions in kind and bank charges as
+   ineligible. [5] [6]
+4. **Financing.** The applicant finances the investment first. The support is paid after the checks have been carried
+   out. The May 2026 guide states that an advance payment of up to 50% of the base amount for support can be made, and
+   that a “price adjustment practice” exists for fluctuations in construction, machinery and equipment prices. According
+   to TKDK's announcement of September 17, 2025, the period for requesting an advance payment is 3 months from the
+   signature of the contract. From the seventh call period onward, at most 1 month can be added to this period if the
+   beneficiary requests it and the provincial coordination unit considers it appropriate. [5] [9]
+
+### Conditions required of the applicant
+
+| Subject                    | Condition in the guide                                                                                                                                                                                                                                                     | Source   |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| Legal status               | The applicant is a natural or legal person. Public legal entities, and legal persons in which the public share is more than 25%, are not eligible. The Union of Chambers of Agriculture and the provincial and district chambers of agriculture are exempt from this rule. | [5]      |
+| Tax registration and debts | The applicant must be registered in the National Tax System. The applicant must have no tax debt and no debt to the Social Security Institution (SGK).                                                                                                                     | [5]      |
+| Age                        | The applicant must be between 18 and 65 years of age.                                                                                                                                                                                                                      | [5]      |
+| Number of projects         | In the 2021–2027 period, at most four projects of a beneficiary can be supported. Only one project can be submitted in the same call period. A new application can be made after the final payment of the previous investment.                                             | [5]      |
+| Retention                  | The investment must be economically sustainable and must be maintained for 5 years after the final payment.                                                                                                                                                                | [5] [10] |
+
+### Expenditures made before the contract
+
+> **IPA III Financial Framework Partnership Agreement, Article 29/2** [10]
+>
+> “Alıcılar tarafından yapılan harcamalar ve IPA III yararlanıcısı tarafından yapılan ödemeler, NDICI Tüzüğü’nün 27(6) maddesinde öngörülen durumlar hariç, ilgili finansman anlaşmasının, sözleşmelerin ve zeyilnamelerin imzalanmasından önce IPA III Tüzüğü kapsamında finansmana hak kazanmaz.”
+>
+> Our translation: “Expenditures incurred by recipients and payments made by the IPA III beneficiary, except for the cases provided for in Article 27(6) of the NDICI Regulation, do not qualify for financing under the IPA III Regulation before the signature of the relevant financing agreement, contracts and addenda.”
+
+The Agreement uses the word “recipient” for “any natural or legal person receiving financial assistance”, including a
+grant beneficiary. Accordingly, expenditures that the beneficiary incurs “before the signature” of the contracts “do not
+qualify for financing”. TKDK's list of eligible expenditures also treats expenditures made before the project is
+selected and contracted as ineligible, but exempts general costs from this
+rule. [6] [10]
+
+---
+
+## Announcements and budgets in 2026
+
+TKDK's call calendar for 2026 provides for a total budget of 241,000,000 euros for four measures. The calendar is for
+information purposes and states that the call announcements to be published for each measure will govern. The largest
+budget, 156,000,000 euros, is for M6 Public Infrastructure Investments in Rural Areas. [1]
+
+| Measure                                   | Plan in the calendar                                                     | Call published                                                                                  | Source  |
+| ----------------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- | ------- |
+| M7 · Diversification of farm activities   | Announcement in April, applications in April–May, 25,000,000 euros       | 13th call, December 18, 2026. Applications January 12 – February 19, 2027, 52,000,000 euros     | [1] [8] |
+| M3 · Processing and marketing             | Announcement in May, applications in June–July, 30,000,000 euros         | 11th call, June 2, 2026. Applications June 12 – July 20, 2026, 30,000,000 euros                 | [1] [3] |
+| M1 · Agricultural holdings                | Announcement in June, applications in July–August, 30,000,000 euros      | 12th call, June 30, 2026. Applications July 28 – September 7, 2026, 30,000,000 euros            | [1] [7] |
+| M6 · Public infrastructure in rural areas | Announcement in July, applications in August–November, 156,000,000 euros | According to the calendar, to be published after the European Commission's entrustment decision | [1]     |
+
+### M1 · Agricultural holdings
+
+TKDK published the 12th call for M1 on June 30, 2026. The call announced a support rate of 60–70% and a budget of
+30,000,000 euros for agricultural holdings that produce milk, red meat, poultry meat and eggs, in 81 provinces.
+Applications started on July 28, 2026, and the submission deadline was September 7, 2026 at 18:00. In the 3rd call in
+2024, the range for the same measure was 60–75%, and the budget was 90,000,000 euros. [2] [7]
+
+According to the call, the total eligible expenditure for which a beneficiary can receive support under this measure
+during IPARD I, II and III is limited to 1,000,000 euros. In the poultry meat sector, the limit is 500,000 euros for
+broilers and turkeys, and 250,000 euros for geese. In laying hen farming, capacity increase investments of active
+existing holdings are now also covered. According to the guide, in white meat production, new holdings are supported in
+39 provinces, and active existing holdings, including capacity increase, in 81
+provinces. [5] [7]
+
+### M3 · Processing and marketing
+
+TKDK allocated a budget of **30,000,000 euros** for the whole of the 11th call, which it published on June 2, 2026. The
+call announced a support rate of 50–70% for investments in the processing and marketing of milk, red meat, poultry
+meat, fishery products, fruit and vegetables, and eggs. Applications started on June 12, 2026, and the submission
+deadline was July 20, 2026 at 18:00. [3]
+
+The **3,000,000 euros** on page 2 of the announcement, on the other hand, is the upper limit of total eligible
+expenditure for one beneficiary in the same measure over the IPARD I, II and III periods. For example, the guide's
+“Limits (Euro)” column gives 30,000–3,000,000 euros for companies that process milk, 30,000–1,250,000 euros for fruit
+and vegetables, and 30,000–1,500,000 euros for fishery products. [3] [5]
+
+### M7 · Change in the announcement calendar
+
+The first plan in the calendar had left out open-field plant production, beekeeping, and rural tourism and recreation
+activities. [1]
+
+TKDK published the M7 call on December 18, 2026 as the 13th call. Its budget is **52,000,000 euros**, and its support
+rate is 60–70%. Applications start on January 12, 2027 at 09:00. The Online Project Application System closes on
+February 12, 2027 at 18:00, and the submission deadline is February 19, 2027 at 18:00. Applications are made to the
+TKDK provincial coordination unit or provincial contact office in the province where the investment will be
+made. [8]
+
+The call covers six sectors. One of them is the diversification of plant production and the processing and packaging
+of plant products. Open-field plant production is outside this sector. The others are the processing and packaging of
+honey and other beekeeping products, crafts and value-added products, aquaculture, machinery parks and renewable energy
+investments. According to the guide, only producer organizations and the Union of Chambers of Agriculture or the
+provincial and district chambers of agriculture can apply for machinery parks. No applications can be made in this call
+for open-field plant production, beekeeping, or rural tourism and recreation activities. As for beekeeping, the only
+sector in the call is the one with the code 302-2-2, the processing and packaging of honey and other beekeeping
+products. [5] [8]
+
+The total eligible expenditure for which a beneficiary can receive support under this measure during IPARD I, II and III
+is limited to 500,000 euros. The investment period is at most 9 months for investments that do not include construction
+works, and at most 18 months for those that do. [8]
+
+The 2nd call that TKDK published in 2024, on the other hand, covered seven sectors, including rural tourism and
+beekeeping, and its budget was 80,000,000 euros. [4]
+
+> **Changes awaiting approval**
+>
+> The upper limits per beneficiary and the change in the ranking criterion are marked with an asterisk in the 11th and
+> 12th calls, and the capacity increase in laying hen farming is marked in the 12th call. According to the footnote, the
+> requests concerning them have been forwarded to the European Commission, and the formal approval process was ongoing
+> on the date of the announcement. The guide also shows the upper limits per beneficiary and the capacity
+> increase in laying hen farming with the mark “!”. According to the guide, if the approval process cannot be completed,
+> the current IPARD III Program is taken as the basis on these matters. The limit of 500,000 euros in the 13th call,
+> published in December 2026, carries no such mark. [3] [5] [7] [8]
+
+> **Application documents**
+>
+> The call announcement leaves the detailed information on applications and the application rules to the Call for
+> Application Guide. For the thirteenth call, the version of this guide is 13.0, and it is obtained from TKDK's
+> website. [8]
+
+[Project Consultancy](/services/consultancy/project)
+
+---
+
+## Frequently asked questions
+
+### Is the support repaid?
+
+> **IPA III Financial Framework Partnership Agreement, Article 31/a** [10]
+>
+> “IPARD III programı kapsamında aşağıdaki özel hükümler uygulanır: (a) Kırsal kalkınma programları kapsamındaki yatırım projelerine yapılan AB katkısı, IPARD Ajansı tarafından son ödemenin yapılmasından itibaren beş yıl içinde proje önemli bir değişiklik geçirirse geri ödenir; …”
+>
+> Our translation: “The following specific provisions apply under the IPARD III program: (a) The EU contribution made to investment projects under rural development programs is repaid if, within five years from the last payment by the IPARD Agency, the project undergoes a significant change …”
+
+The calls state that the public contribution is provided on a “non-repayable” basis for investments carried out within the framework of the program. Under the Agreement, however, the EU contribution “is repaid” if, “within five years” from the last payment, the project undergoes “a significant change”. The guide also requires the investment to be maintained for 5 years after the final payment.
+
+### Is the purchase of land or an existing building supported?
+
+> **IPA III Financial Framework Partnership Agreement, Article 29/3-a** [10]
+>
+> “Aşağıdaki harcamalar, IPA III Tüzüğü kapsamında finansmana uygun değildir: (a) finansman kararında programın niteliği gereği meşru görülen durumlar haricinde, arazi ve mevcut binaların satın alınması; …”
+>
+> Our translation: “The following expenditures are not eligible for financing under the IPA III Regulation: (a) the purchase of land and existing buildings, except for cases regarded as justified by the nature of the program in the financing decision …”
+
+The Agreement counts “the purchase of land and existing buildings” among the expenditures that are not eligible for financing. The exception is the “cases regarded as justified by the nature of the program” in the financing decision. TKDK's guide also states that purchases of land and existing buildings are not supported. Construction works, on the other hand, are one of the four expenditure items that receive a grant.
+
+### Can other EU support be received for the same expenditure?
+
+> **IPA III Financial Framework Partnership Agreement, Article 29/1** [10]
+>
+> “Harcamalar IPA III ile bir defadan fazla finanse edilmez. Ayrıca, IPA III ile finanse edilen harcamalara, AB bütçesinden başka bir finansman sağlanmaz.”
+>
+> Our translation: “Expenditures are not financed more than once by IPA III. In addition, no other financing is provided from the EU budget for expenditures financed by IPA III.”
+
+No. Expenditures “are not financed more than once” by IPA III, and “no other financing is provided from the EU budget” for expenditures financed by IPA III. Under Article 31 of the Agreement, on the other hand, national aid that facilitates access to loans without an EU contribution is not taken into account in the calculation of the share of public expenditure.
+
+---
+
+## Related topics
+
+- [Development Agencies](/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
+- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+
+---
+
+## Official sources
+
+- [1] TKDK · [IPARD III call calendar for 2026, pp. 1–3. Provinces, measures, planned periods, budgets and footnotes](https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%20-%202026%20Y%C4%B1l%C4%B1%20%C3%87a%C4%9Fr%C4%B1%20Takvimi.pdf)
+- [2] TKDK · [IPARD III 3rd application call announcement, July 31, 2024. M1 sectors, support rate and budget](https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%203_%20Ba%C5%9Fvuru%20%C3%87a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf)
+- [3] TKDK · [IPARD III 11th application call announcement, June 2, 2026. M3 sectors, support rate, budget, dates, limit per beneficiary and footnote](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
+- [4] TKDK · [IPARD III 2nd application call announcement, June 28, 2024. M7 sectors and budget](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_IkinciCagriIlani.pdf)
+- [5] TKDK · [IPARD III Information Guide, May 2026, file dated May 8, 2026, pp. 1–2. Expenditure items, applicant, capacity, limits, grant rates and ranking criteria](https://www.tkdk.gov.tr/Content/File/Duyuru/files/Bro%c5%9f%c3%bcr%20Bas%c4%b1m-08_05_2026-(2).pdf)
+- [6] TKDK · [IPARD III 12th call, June 30, 2026, list of eligible expenditures 101.1.0 for agricultural holdings that produce milk, pp. 1 and 15. General costs, business plan and ineligible expenditures](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruPaketiHazirlamaDokumanlari/UygunHarcamalarListesi/1011/1011UygunHarcama.pdf)
+- [7] TKDK · [IPARD III 12th application call announcement, June 30, 2026. M1 sectors, support rate, budget, dates and limits per beneficiary](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnikinciCagriIlani.pdf)
+- [8] TKDK · [IPARD III 13th application call announcement, December 18, 2026. M7 sectors, support rate, budget, dates, investment period and limit per beneficiary](https://www.tkdk.gov.tr/Content/File/Duyuru/files/13__%c3%87agri_Ilani.pdf)
+- [9] TKDK · [Update of the IPARD III announcement on advance payment requests, September 17, 2025. Period for requesting an advance payment](https://www.tkdk.gov.tr/Duyuru/22-08-2025-tarihli-ipard-iii-programi-avans-talebi-hakkinda-adli-duyurunun-guncellenmesi-hakkinda-12907)
+- [10] Official Gazette · [December 13, 2022, No. 32042, IPA III Financial Framework Partnership Agreement annexed to Presidential Decision No. 6537, Art. 3, 29 and 31. Definitions, eligibility of expenditure and rules specific to IPARD](https://www.resmigazete.gov.tr/eskiler/2022/12/20221213-6.pdf)
+- [11] Legislation Information System · [Law No. 5648 on Agriculture and Rural Development Support Services, Art. 16. European Union rural development support](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5648&MevzuatTertip=5&MevzuatTur=1)

@@ -68,6 +68,7 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
       { label: 'guideDigitalTransformation', href: '/services/consultancy/support-guide/digital-transformation' },
       { label: 'guideExport', href: '/services/consultancy/support-guide/export' },
       { label: 'guideDevelopmentAgencies', href: '/services/consultancy/support-guide/development-agencies' },
+      { label: 'guideIpard', href: '/services/consultancy/support-guide/ipard' },
     ],
   },
   {

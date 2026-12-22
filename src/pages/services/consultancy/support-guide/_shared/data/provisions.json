@@ -630,5 +630,37 @@
     "where": { "tr": "Kalkınma Ajansları Proje ve Faaliyet Destekleme Yönetmeliği, madde 16/7", "en": "Regulation on Project and Activity Support by Development Agencies, Article 16/7" },
     "quote": "Başvuru sahipleri kendi kaynak ve imkanlarıyla, tamamen kendi tercihleri doğrultusunda, proje hazırlığı aşamasında, bu konularla ilgili yeterli uzmanlığı olan firma veya kişilerden dış destek temin edebilir. Ancak başvuru sahiplerinin söz konusu destekle ilgili olarak yaptıkları harcamalar, proje uygun maliyetlerinden sayılamaz ve proje bütçesinde gösterilemez. Bununla birlikte, başvuru rehberinde açıkça belirtilmek kaydıyla, özellikle proje hazırlama kapasitesi düşük olan hedef kitlelere yönelik proje teklif çağrılarında, proje hazırlanması ve sunulmasını teşvik etmek amacıyla, yararlanıcılar tarafından bu kapsamda temin edilen desteklerden danışmanlık ve kırtasiye giderlerine ilişkin olanlar, faturalandırılmaları şartıyla proje uygun maliyetlerinden sayılabilir ve talep edilen destek miktarının % 2’sini geçmemek üzere proje bütçesinde gösterilebilir.",
     "translation": "Applicants can, with their own resources and means and entirely in line with their own preferences, obtain external support at the project preparation stage from firms or persons with sufficient expertise in these matters. However, the expenditures that applicants make in relation to this support cannot be counted among the eligible costs of the project and cannot be shown in the project budget. Nevertheless, provided that it is explicitly stated in the application guide, in calls for project proposals aimed in particular at target groups with a low capacity to prepare projects, and in order to encourage the preparation and submission of projects, those of the supports obtained by beneficiaries in this context that relate to consultancy and stationery expenses can be counted among the eligible costs of the project, on condition that they are invoiced, and can be shown in the project budget provided that they do not exceed 2% of the amount of support requested."
+  },
+  "ipard-public-share": {
+    "source": "decision-6537",
+    "where": { "tr": "IPA III Mali Çerçeve Ortaklık Anlaşması, madde 31/d", "en": "IPA III Financial Framework Partnership Agreement, Article 31/d" },
+    "quote": "Kamu harcaması payını, toplam uygun yatırım maliyetinin bir yüzdesi olarak belirlerken, (AB) 2021/1529 sayılı Tüzük kapsamında sağlanan Birlik katkısı olmaksızın verilen kredilere erişimi kolaylaştırmaya yönelik ulusal yardımlar dikkate alınmaz.",
+    "translation": "When determining the share of public expenditure as a percentage of the total eligible investment cost, national aid aimed at facilitating access to loans granted without the Union contribution provided under Regulation (EU) 2021/1529 is not taken into account."
+  },
+  "ipard-before-contract": {
+    "source": "decision-6537",
+    "where": { "tr": "IPA III Mali Çerçeve Ortaklık Anlaşması, madde 29/2", "en": "IPA III Financial Framework Partnership Agreement, Article 29/2" },
+    "quote": "Alıcılar tarafından yapılan harcamalar ve IPA III yararlanıcısı tarafından yapılan ödemeler, NDICI Tüzüğü’nün 27(6) maddesinde öngörülen durumlar hariç, ilgili finansman anlaşmasının, sözleşmelerin ve zeyilnamelerin imzalanmasından önce IPA III Tüzüğü kapsamında finansmana hak kazanmaz.",
+    "translation": "Expenditures incurred by recipients and payments made by the IPA III beneficiary, except for the cases provided for in Article 27(6) of the NDICI Regulation, do not qualify for financing under the IPA III Regulation before the signature of the relevant financing agreement, contracts and addenda."
+  },
+  "ipard-durability": {
+    "source": "decision-6537",
+    "where": { "tr": "IPA III Mali Çerçeve Ortaklık Anlaşması, madde 31/a", "en": "IPA III Financial Framework Partnership Agreement, Article 31/a" },
+    "after": true,
+    "quote": "IPARD III programı kapsamında aşağıdaki özel hükümler uygulanır: (a) Kırsal kalkınma programları kapsamındaki yatırım projelerine yapılan AB katkısı, IPARD Ajansı tarafından son ödemenin yapılmasından itibaren beş yıl içinde proje önemli bir değişiklik geçirirse geri ödenir;",
+    "translation": "The following specific provisions apply under the IPARD III program: (a) The EU contribution made to investment projects under rural development programs is repaid if, within five years from the last payment by the IPARD Agency, the project undergoes a significant change"
+  },
+  "ipard-land": {
+    "source": "decision-6537",
+    "where": { "tr": "IPA III Mali Çerçeve Ortaklık Anlaşması, madde 29/3-a", "en": "IPA III Financial Framework Partnership Agreement, Article 29/3-a" },
+    "after": true,
+    "quote": "Aşağıdaki harcamalar, IPA III Tüzüğü kapsamında finansmana uygun değildir: (a) finansman kararında programın niteliği gereği meşru görülen durumlar haricinde, arazi ve mevcut binaların satın alınması;",
+    "translation": "The following expenditures are not eligible for financing under the IPA III Regulation: (a) the purchase of land and existing buildings, except for cases regarded as justified by the nature of the program in the financing decision"
+  },
+  "ipard-double-funding": {
+    "source": "decision-6537",
+    "where": { "tr": "IPA III Mali Çerçeve Ortaklık Anlaşması, madde 29/1", "en": "IPA III Financial Framework Partnership Agreement, Article 29/1" },
+    "quote": "Harcamalar IPA III ile bir defadan fazla finanse edilmez. Ayrıca, IPA III ile finanse edilen harcamalara, AB bütçesinden başka bir finansman sağlanmaz.",
+    "translation": "Expenditures are not financed more than once by IPA III. In addition, no other financing is provided from the EU budget for expenditures financed by IPA III."
   }
 }
