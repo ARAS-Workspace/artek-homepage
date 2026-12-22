@@ -160,7 +160,7 @@ Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi may
 
 - [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
 - [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- Teknoloji Merkezleri (TEKMER): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
+- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
 
 ---
 

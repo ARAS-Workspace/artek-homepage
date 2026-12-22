@@ -31,6 +31,7 @@
     "tekmer": {
       "group": "centers",
       "goals": ["develop", "establish"],
+      "asOf": "2026-12-22",
       "name": { "tr": "Teknoloji Merkezleri (TEKMER)", "en": "Technology Centers (TEKMER)" },
       "covers": { "tr": "Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler", "en": "Admission to incubation, project monitoring and the support given to the operator of the center" }
     },

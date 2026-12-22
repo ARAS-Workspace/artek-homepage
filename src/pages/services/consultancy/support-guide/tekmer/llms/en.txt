@@ -1,0 +1,331 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/tekmer · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/tekmer/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / Technology Centers (TEKMER). As of 2026-12-22.
+
+# Technology Centers (TEKMER)
+
+A technology center (TEKMER) is a center to which KOSGEB has granted the right to use the TEKMER name. The center offers
+incubation and business development services to entrepreneurs and companies with a technology- or innovation-focused
+business idea or project. A company admitted to the center with an R\&D and innovation project benefits from the
+incentives in Law No. 5746 for the duration of the project. The joint-stock company that runs the center (the operator),
+for its part, can receive support from KOSGEB's Technology Center Support Program. [1] [2]
+
+- **Withholding incentive:** 80–95%. The rate depends on the education level of the personnel of the company in the center. [2]
+- **End of the implementation period:** Dec 31, 2028. Implementation period of Law No. 5746. [2] [5]
+- **Annual support upper limit:** 6,506,000 TL. For 2026, in each of the Establishment, Performance and Acceleration Supports. [1] [4]
+- **Time to submit a new project:** 3 months. A company whose project has ended is removed from the TEKMER if it does not submit a new project within this time. [1]
+
+---
+
+## Admission of a startup and project monitoring
+
+1. **Application and preliminary evaluation.** The company applies electronically to the relevant TEKMER with its R\&D and
+   innovation project. The operator puts the applications through a preliminary evaluation and forwards those it finds
+   eligible to the members of the Project Evaluation Board. [1]
+2. **Board decision and settling in.** The Board has at least three members. A KOSGEB staff member is an ex officio
+   member of the Board, and at least two of the other members must be academics. The admitted company must open a branch
+   or a head office at the TEKMER address and employ its project personnel through this unit. [1]
+3. **Incentives.** The incentives in the Law are limited to the project period approved by the Board. Anchor firms, which
+   are given a place in the center without a project or duration requirement, cannot benefit from these incentives. [1] [3]
+
+In the pre-incubation, incubation and post-incubation processes, TEKMERs offer services such as business development,
+access to financial resources, management, training, consultancy, mentoring, workspace and participation in networks.
+Pre-incubation is for entrepreneurs who have not yet set up their company. Each TEKMER provides services in one or more
+related themes. [1]
+
+### For what period do the incentives apply?
+
+> **Technology Center Support Program Directive, Article 6/5** [1]
+>
+> “TEKMER işletmesi, Ar-Ge ve inovasyon projesinin Proje Değerlendirme Kurulu tarafından onaylanması halinde proje süresince 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun’da belirtilen indirim, istisna, destek ve teşvik unsurlarından faydalandırılır.”
+>
+> Our translation: “A TEKMER company, in the event of approval of its R&D and innovation project by the Project Evaluation Board, is allowed to benefit for the duration of the project from the deduction, exemption, support and incentive elements set out in Law No. 5746 on Supporting Research, Development and Design Activities.”
+
+The words “in the event of approval” show that the incentives depend on the approval of the project by the Project
+Evaluation Board. The words “for the duration of the project” mean that the incentives end when the project ends. The
+Implementation and Audit Regulation of Law No. 5746 also states that the incentives are applied from the date on which
+the project is approved and for the duration of the project. [1] [3]
+
+### Annual report and end of the project
+
+> **Technology Center Support Program Directive, Article 27/4** [1]
+>
+> “Yıllık raporunu her yılın mayıs ayı sonuna kadar elektronik ortamda işletici kuruluşa iletmesi gerekir. Bu süre içinde raporunu göndermeyen işletmelere işletici kuruluş tarafından 3 ay ek süre verilir. Ek süre sonunda raporun sunulmaması halinde, işletmelere muafiyet belgesi verilmez. Kasım ayı sonuna kadar raporun sunulmaması halinde, işletme TEKMER’den çıkarılması amacıyla Proje Değerlendirme Kurulu’na sunulur.”
+>
+> Our translation: “The company is required to send its annual report electronically to the operator by the end of May of each year. Companies that do not send their report within this period are given 3 months of additional time by the operator. If the report is not submitted at the end of the additional time, no exemption certificate is issued to the companies. If the report is not submitted by the end of November, the company is referred to the Project Evaluation Board for its removal from the TEKMER.”
+
+The report is sent to the operator, not to KOSGEB, and the time limit has two stages. A company that misses the end of
+May is given “3 months of additional time”. If the report does not arrive within this time either, “no exemption
+certificate is issued” to the company. A company that has still not submitted its report by the end of November is
+referred to the Project Evaluation Board for removal from the center. [1]
+
+The company sends the monthly and annual information required by the legislation to the operator within the time limit.
+It also submits to the operator the information and documents on the exemptions it uses. Monitoring the
+incentives is the task of the operator, but the TEKMER company is responsible for inconsistencies in the information and
+documents submitted. [1]
+
+When the project is completed or ends for any reason, the company cannot benefit from the incentives from that date on.
+This is reported within 10 working days to the tax office and to the Provincial Social Security Directorate to which the
+company is attached. A company that does not submit a new project within 3 months from the end date of the project is
+removed from the TEKMER. [1] [3]
+
+---
+
+## Companies running a project in the center
+
+Law No. 5746 names technology center companies separately in its provisions on the deduction, withholding and social
+security premium. The rules below apply for the duration of the project approved by the Board. [1] [2]
+
+| Rule                    | Limit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Source      |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| R\&D deduction          | All R\&D and innovation expenditures are deducted in determining corporate earnings or commercial earnings. The amount that cannot be deducted in a year in which the earnings are insufficient is carried forward to later periods, increased by the revaluation rate.                                                                                                                                                                                                                                                                                                  | [2] [3]     |
+| Income tax withholding  | The basis is the part of the wage of R\&D and support staff, excluding public-sector personnel, that does not exceed 40 times the gross minimum wage. The tax that corresponds to the minimum wage exemption is subtracted from the income tax calculated on this part. Of the remaining tax, 95% is cancelled on the tax return for holders of a doctorate and for holders of at least a master's degree in the designated programs. The rate is 90% for holders of a master's degree and for holders of a bachelor's degree in these programs, and 80% for the others. | [2]         |
+| Social security premium | For the personnel covered, half of the employer's share of the social security premium is met from the budget of the Ministry of Treasury and Finance. According to the Regulation, the company obtains a support decision letter or a project contract from the “TEKMER directorate”. With this document, it applies in writing to the Provincial Social Security Directorate or the Social Security Center to which the workplace is attached.                                                                                                                         | [2] [3] [5] |
+| Stamp duty and import   | Documents relating to R\&D and innovation activities are exempt from stamp duty. According to the Regulation, the document obtained from the “TEKMER directorate” for the exemption is shown at the time of the transaction. On wages, the exemption cannot exceed 40 times the gross minimum wage. Imported goods to be used in research related to the project are exempt from customs duty and from all kinds of fund levies.                                                                                                                                         | [2] [3]     |
+
+> **Difference between the Law and the Regulation**
+>
+> The 40-fold limit in the withholding incentive and in the stamp duty exemption on wages was added to the Law by
+> Law No. 7555. The amendment entered into force on August 1, 2025. This limit does not appear in Article 10 of the
+> Implementation and Audit Regulation, on withholding, or in its Article 12, on stamp duty. The last amendment of the
+> Regulation is dated August 25, 2022. [2] [3]
+
+The full-time equivalent (FTE) number of support staff who benefit from the withholding and social security premium
+incentives cannot exceed 10% of the total number of full-time R\&D personnel. Those who benefit from the deductions,
+exemptions, supports and incentives in Law No. 5746 cannot also benefit from the incentives in Provisional Article 2 of
+Law No. 4691. Law No. 5746 applies until December 31, 2028. [2] [5]
+
+> **Example calculation**
+>
+> In SGK's example based on the 2026 gross minimum wage, the premium amount without incentives, calculated on the minimum
+> earnings subject to premium in a non-manufacturing sector, is 12,799.13 TL. First the 2-point premium reduction is
+> applied, then half of the remaining employer's share. The incentive amount is 3,922.31 TL, and the amount after the
+> incentive is **8,876.81 TL**. [5]
+
+---
+
+## Support for the TEKMER operator
+
+The TEKMER operator and the technology development zone (TDZ) management company can benefit from the Technology Center
+Support Program. The operator is the joint-stock company with which the Agreement on the Right to Use the TEKMER Name has
+been signed. The TDZ management company can apply for the Establishment and Performance Supports for an incubation center
+it has opened outside the zone. The program lasts 10 years, and the rate of each support is 100%. [1] [4]
+
+| Support (2026)        | Annual upper limit | Maximum duration | Repayment | Source       |
+| --------------------- | ------------------ | ---------------- | --------- | ------------ |
+| Establishment Support | 6,506,000 TL       | 3 years          | No        | [1] [4]      |
+| Performance Support   | 6,506,000 TL       | 7 years          | No        | [1] [4]      |
+| Acceleration Support  | 6,506,000 TL       | 10 years         | Yes       | [1] [4] [19] |
+
+Under the Establishment and Performance Supports, software, personnel, training, consultancy, organization and promotion
+expenses are supported. Under the Acceleration Support, personnel expenses are not supported. For personnel expenses, the
+monthly upper limit is 6 times the gross minimum wage for a manager and 4 times for other personnel. Apart from tax,
+social security premium and similar legal obligations, support cannot be received from different institutions and
+organizations for the same expense. The Establishment Support can be used only once. [1] [4]
+
+### How is the annual upper limit updated?
+
+> **Technology Center Support Program Directive, Article 5/4** [1]
+>
+> “Program kapsamında her bir desteğin yıllık üst limiti bu yönergenin yürürlüğe girdiği yıl için 5.000.000 TL’dir. Yıllık destek üst limitleri, her takvim yılı başında bir önceki yıla göre, Tüketici Fiyat Endeksi ve Yurt İçi Üretici Fiyat Endeksinin on iki aylık ortalamalara göre değişim oranı dikkate alınarak (TÜFE+Yİ-ÜFE)/2 oranında güncellenir ve https://www.kosgeb.gov.tr/ adresinde yayınlanır.”
+>
+> Our translation: “Under the program, the annual upper limit of each support is 5,000,000 TL for the year in which this directive entered into force. The annual support upper limits are updated at the beginning of each calendar year, relative to the previous year, at the rate of (CPI+D-PPI)/2, taking into account the rate of change of the Consumer Price Index and the Domestic Producer Price Index according to the twelve-month averages, and are published at https://www.kosgeb.gov.tr/.”
+
+Because the Directive entered into force on October 7, 2025, “the year in which this directive entered into force”
+is 2025. KOSGEB has published the annual upper limit for 2026 as 6,506,000 TL. This amount is 1.3012 times the 2025
+limit. The limit is fixed at the amount in force at the beginning of each yearly period, counted from the date on which
+each support started, and does not change within the period. [1] [4]
+
+### Establishment and Performance Supports
+
+The Directive lists one by one who can found a TEKMER. Among them are universities, TDZ management companies, technology
+transfer offices, public institutions and firms that are legal entities. Founders other than a university or a TDZ
+management company apply in collaboration with at least one university or TDZ management company. The TEKMER area must
+not be within the boundaries of a technology development zone. [1]
+
+The jury scores an application for the Establishment Support out of 100. For a support decision, the average score of
+the members attending the meeting must be at least 70. A joint-stock company with the partnership structure given in the
+application is set up within 6 months at the latest from the notification of acceptance. Additional time of at most 6
+months can be requested with a written justification within 15 days from the end of this period. If the founder is a
+joint-stock company at least 50% of whose capital is publicly owned, it does not have to set up a new company. [1]
+
+> **Difference between the program page and the Directive**
+>
+> The frequently asked questions on KOSGEB's program page say that a TDZ management company that founds a TEKMER does not
+> have to set up an operator. Article 25 of the Directive says this only of a joint-stock company at least 50% of whose
+> capital is publicly owned. The earlier text, which also named the TDZ management company, was changed on June 24, 2026. [1] [4]
+
+In a newly established TEKMER, the date on which the letter of undertaking is approved is the start of the program and
+of the Establishment Support. For the TDZ management company and for TEKMERs coming from the earlier program, the program
+starts on the document registration date of the first jury or board decision on the acceptance of one of the supports.
+In this case, the Establishment Support also starts on the document registration date of the first decision on its
+acceptance. [1] [4]
+
+The Performance Support starts without a break after the end of the Establishment Support. The first period covers the
+first 4 years, and the second period the last 3 years. The targets of the first period and the expenses requested are
+submitted at the latest 3 months before the end of the Establishment Support. [1]
+
+The achievement rate of each target is calculated separately, and a rate above 100% counts as 100%. The support upper
+limit is found by multiplying the average of the rates by the annual upper limit. For example, if the rates for three
+targets are 120%, 80% and 70%, the average is 83.33%. In a period with an annual upper limit of 6,506,000 TL, this rate
+gives an upper limit of about **5,421,667 TL**. For payment, the rate has no minimum. [1] [4]
+
+### Acceleration Support
+
+The Acceleration Support is granted only through calls announced by KOSGEB. At least a system or subsystem model or a
+prototype of the product that is the subject of the program must have been demonstrated in a relevant environment. This
+level is Technology Readiness Level (TRL) 6. The beneficiary applies in collaboration with a fund, an angel investor
+network or a potential customer. [1]
+
+The acceleration program lasts at least 4 and at most 14 weeks, and is completed within 6 months at the latest from its
+start. The companies taking part in the program must meet the definition of small and medium-sized enterprises and
+attend 80% of the program. [1]
+
+> **Technology Center Support Program Directive, Article 40/1** [1]
+>
+> “Hızlandırma Desteği kapsamında yapılacak geri ödemeler, hızlandırma programının tamamlanmasına ilişkin kurul karar tarihinden itibaren 36 ayı ödemesiz olmak üzere, 3’er aylık dönemler halinde 4 eşit taksitte yapılır. İlk taksitin geri ödeme tarihi, 36 aylık süreyi takip eden ilk iş günüdür.”
+>
+> Our translation: “Repayments under the Acceleration Support are made in 4 equal installments in periods of 3 months each, with 36 months free of payment from the date of the board decision on the completion of the acceleration program. The repayment date of the first installment is the first working day following the 36-month period.”
+
+The words “36 months free of payment” mean that no repayment is made in the first 36 months after the board decision on
+the completion of the program. Then 4 equal installments are paid, one every 3 months. For example, where 6,506,000 TL
+of support was paid, each installment is **1,626,500 TL**. If the installments are paid on time, no interest or
+commission is applied. A guarantee is taken from the beneficiary before the support is paid. [1]
+
+The upper limit of the Acceleration Support is set separately in each call. In the 2026-01 COP31 Acceleration Call on
+the program page, this limit is 6,506,000 TL. In the call calendar, the application period is August 9–30, 2026, and
+the deadline for registering the final board decisions is September 30, 2026. The application period of this call has
+ended. The call requires that the program be held within the country and that at least one activity take place at the
+COP31 event in Antalya. [1] [4] [19]
+
+### Transition from the earlier program
+
+TEKMERs that had not completed three years in the earlier TEKMER Support Program on October 7, 2025, when the Directive
+entered into force, can apply for all three supports of this program. They can also start the program directly with the
+Acceleration Support. They can apply for the Establishment Support until December 31, 2026. Those that do not apply
+within this period can apply for the Performance Support if they have completed the third year of the earlier program.
+TEKMERs that had completed three years can apply for the Performance and Acceleration Supports. No application can be
+made to this program for applications rejected in the earlier program. [1] [4]
+
+---
+
+## Center records by province
+
+KOSGEB publishes the names, addresses, telephone numbers and websites of TEKMERs on its province pages. The map on
+KOSGEB's TEKMERs page links to the lists of 13 provinces. On December 22, 2026, the 13 lists below include 52 TEKMERs in
+total. [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [20]
+
+| Province  | Number of TEKMERs | Date the list was updated | Source |
+| --------- | ----------------- | ------------------------- | ------ |
+| Ankara    | 11                | October 8, 2026           | [6]    |
+| Antalya   | 1                 | February 9, 2026          | [7]    |
+| Bitlis    | 1                 | February 9, 2026          | [8]    |
+| Bursa     | 2                 | September 24, 2026        | [9]    |
+| Eskişehir | 2                 | October 30, 2026          | [10]   |
+| Gaziantep | 1                 | December 3, 2026          | [11]   |
+| Istanbul  | 25                | December 4, 2026          | [16]   |
+| Izmir     | 3                 | February 9, 2026          | [17]   |
+| Kayseri   | 1                 | November 24, 2026         | [12]   |
+| Kilis     | 1                 | August 5, 2026            | [13]   |
+| Şırnak    | 1                 | February 9, 2026          | [18]   |
+| Tekirdağ  | 2                 | December 21, 2026         | [14]   |
+| Yalova    | 1                 | February 9, 2026          | [15]   |
+
+[Project Consultancy](/services/consultancy/project)
+
+---
+
+## Frequently asked questions
+
+### Where is the application to a TEKMER made?
+
+> **Technology Center Support Program Directive, Article 30/1** [1]
+>
+> “TEKMER’de yer almak isteyen işletmeler, başvurularını elektronik ortamda ilgili TEKMER’e yapar.”
+>
+> Our translation: “Companies that want to be located in a TEKMER submit their applications electronically to the relevant TEKMER.”
+
+The application is made electronically “to the relevant TEKMER”, the one in which the company wants to be located. The operator puts the applications through a preliminary evaluation and forwards those it finds eligible to the members of the Project Evaluation Board. The Board takes its decisions by majority vote and meets at least twice a year.
+
+### Do anchor firms benefit from the incentives?
+
+> **Technology Center Support Program Directive, Article 6/5** [1]
+>
+> “TEKMER işletmelerine proje süresince, çapa firmalara ise proje ve süre şartı aranmaksızın TEKMER’de yer verilir. Çapa firmalar söz konusu unsurlardan faydalanamaz.”
+>
+> Our translation: “TEKMER companies are given a place in the TEKMER for the duration of the project, while anchor firms are given a place without a project or duration requirement. Anchor firms cannot benefit from the elements in question.”
+
+No. Anchor firms are given a place in a TEKMER “without a project or duration requirement”, but these firms “cannot benefit” from the deduction, exemption, support and incentive elements in Law No. 5746. An anchor firm is a person or organization located in the center to contribute to the business model development processes of the TEKMER companies.
+
+### Can a company whose project has ended stay in the center?
+
+> **Technology Center Support Program Directive, Article 30/5** [1]
+>
+> “İşletme, proje süresinin bitiş tarihinden itibaren 3 ay içinde yeni bir proje sunmaması durumunda, işletici kuruluş tarafından TEKMER'den çıkarılır.”
+>
+> Our translation: “If the company does not submit a new project within 3 months from the end date of the project period, it is removed from the TEKMER by the operator.”
+
+To stay, it must submit “a new project within 3 months” from the end date of the project. A company that does not submit one, or whose new project is not started in time, is removed from the TEKMER. For example, for a company whose project ends on June 30, 2027, this period expires on September 30, 2027. The incentives, however, no longer apply from the date on which the project ends.
+
+### From which month does the social security premium support apply?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 11/4** [3]
+>
+> “Sigorta primi işveren hissesi desteğinden, Kanunda aranılan şartların taşındığına ve bu Yönetmeliğin ilgili maddeleri gereğince destekten yararlanmaya hak kazanıldığına ilişkin ilgili kurum, kuruluş veya denetimle görevli şirket tarafından düzenlenen belgenin alındığı tarihi takip eden ay başından itibaren yararlanılır.”
+>
+> Our translation: “The support for the employer's share of the social security premium is available from the beginning of the month following the date of receipt of the document issued by the relevant institution, organization or company charged with auditing, which shows that the conditions required by the Law are met and that the right to benefit from the support has been earned under the relevant articles of this Regulation.”
+
+The support applies “from the beginning of the month following” the date on which the document showing that the conditions are met is received. According to the Regulation, a TEKMER company applying to the Provincial Social Security Directorate or the Social Security Center uses the support decision letter or the project contract it has received from the “TEKMER directorate”. For example, if the document is received on March 15, 2027, the support applies from April 1, 2027. If the monthly premium and service document is submitted outside its legal time limit, the support cannot be used.
+
+### Do support staff also benefit from the incentives?
+
+> **Implementation and Audit Regulation of Law No. 5746, Article 10/5** [3]
+>
+> “Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.”
+>
+> Our translation: “The full-time equivalent number of the support staff who will benefit from the income tax withholding incentive cannot exceed ten percent of the total number of full-time equivalent R&D or design personnel. Fractional numbers are brought up to a whole number.”
+
+Yes, but the full-time equivalent of the support staff “cannot exceed ten percent” of the R&D personnel. The same limit also applies to the social security premium support. The words “are brought up to a whole number” mean that a fraction is rounded up to a whole number. For example, in a company with 12 FTE of R&D personnel, the 10% share comes to 1.2 and the limit is 2 FTE.
+
+---
+
+## Related topics
+
+- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
+- KOSGEB Support: Starting a business, serial production, capacity increase and business finance
+- TÜBİTAK Support: R&D projects of companies, university collaborations and scientific research
+
+---
+
+## Official sources
+
+- [1] KOSGEB · [Technology Center Support Program Directive, December 18, 2026, Art. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 and Provisional Art. 1–3. Supports, admission, obligations and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [2] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [3] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15, 19–21 and 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
+- [4] KOSGEB · [Technology Center Support Program, support elements and application tables, upper limit for 2026 and frequently asked questions](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)
+- [5] SGK · [Social security premium incentives, table of supports coded 5746 and 15746. Duration and employer's share](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [6] KOSGEB · [Ankara TEKMER list, update of October 8, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9346/ankara)
+- [7] KOSGEB · [Antalya TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9350/antalyadaki-tekmerler)
+- [8] KOSGEB · [Bitlis TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9348/bitlisteki-tekmerler)
+- [9] KOSGEB · [Bursa TEKMER list, update of September 24, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9392/bursa)
+- [10] KOSGEB · [Eskişehir TEKMER list, update of October 30, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir)
+- [11] KOSGEB · [Gaziantep TEKMER list, update of December 3, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9511/gaziantep)
+- [12] KOSGEB · [Kayseri TEKMER list, update of November 24, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri)
+- [13] KOSGEB · [Kilis TEKMER list, update of August 5, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9447/kilis)
+- [14] KOSGEB · [Tekirdağ TEKMER list, update of December 21, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9349/tekirdagdaki-tekmerler)
+- [15] KOSGEB · [Yalova TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9351/yalovadaki-tekmerler)
+- [16] KOSGEB · [Istanbul TEKMER list, update of December 4, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler)
+- [17] KOSGEB · [Izmir TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler)
+- [18] KOSGEB · [Şırnak TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9352/sirnak)
+- [19] KOSGEB · [2026-01 COP31 Acceleration Call, August 9, 2026. Support upper limit, call calendar and conditions specific to the call](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Haber/2026/2026-01_COP31_H%C4%B1zland%C4%B1rma_%C3%87a%C4%9Fr%C4%B1s%C4%B1_09_08_2026.pdf)
+- [20] KOSGEB · [TEKMERs page, map of Türkiye. Links to the lists of 13 provinces](https://www.kosgeb.gov.tr/site/tr/genel/tekmerlerimiz)

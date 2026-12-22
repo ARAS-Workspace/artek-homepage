@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Where is the application to a TEKMER made?",
+    "provision": "tekmer-admission",
+    "answer": "The application is made electronically “to the relevant TEKMER”, the one in which the company wants to be located. The operator puts the applications through a preliminary evaluation and forwards those it finds eligible to the members of the Project Evaluation Board. The Board takes its decisions by majority vote and meets at least twice a year."
+  },
+  {
+    "question": "Do anchor firms benefit from the incentives?",
+    "provision": "tekmer-anchor",
+    "answer": "No. Anchor firms are given a place in a TEKMER “without a project or duration requirement”, but these firms “cannot benefit” from the deduction, exemption, support and incentive elements in Law No. 5746. An anchor firm is a person or organization located in the center to contribute to the business model development processes of the TEKMER companies."
+  },
+  {
+    "question": "Can a company whose project has ended stay in the center?",
+    "provision": "tekmer-new-project",
+    "answer": "To stay, it must submit “a new project within 3 months” from the end date of the project. A company that does not submit one, or whose new project is not started in time, is removed from the TEKMER. For example, for a company whose project ends on June 30, 2027, this period expires on September 30, 2027. The incentives, however, no longer apply from the date on which the project ends."
+  },
+  {
+    "question": "From which month does the social security premium support apply?",
+    "provision": "tekmer-premium-start",
+    "answer": "The support applies “from the beginning of the month following” the date on which the document showing that the conditions are met is received. According to the Regulation, a TEKMER company applying to the Provincial Social Security Directorate or the Social Security Center uses the support decision letter or the project contract it has received from the “TEKMER directorate”. For example, if the document is received on March 15, 2027, the support applies from April 1, 2027. If the monthly premium and service document is submitted outside its legal time limit, the support cannot be used."
+  },
+  {
+    "question": "Do support staff also benefit from the incentives?",
+    "provision": "centers-support-staff",
+    "answer": "Yes, but the full-time equivalent of the support staff “cannot exceed ten percent” of the R&D personnel. The same limit also applies to the social security premium support. The words “are brought up to a whole number” mean that a fraction is rounded up to a whole number. For example, in a company with 12 FTE of R&D personnel, the 10% share comes to 1.2 and the limit is 2 FTE."
+  }
+]

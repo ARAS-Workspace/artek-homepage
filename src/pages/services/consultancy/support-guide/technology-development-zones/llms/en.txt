@@ -117,7 +117,7 @@ possible to see which exemption is to be considered for the different transactio
 
 ## Related topics
 
-- Technology Centers (TEKMER): Admission to incubation, project monitoring and the support given to the operator of the center
+- [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
 - [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
 - [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
 

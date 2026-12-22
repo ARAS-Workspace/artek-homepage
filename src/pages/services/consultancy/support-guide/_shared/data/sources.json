@@ -60,6 +60,12 @@
       "title": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, m. 35. Destek personeli sınırı, küsurat ve sınırın aşılması", "en": "Implementing Regulation on Technology Development Zones, Art. 35. Support staff limit, fractions and exceeding the limit" },
       "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22742&MevzuatTertip=5&MevzuatTur=7"
     },
+    "kosgeb-tekmer-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme", "en": "Technology Center Support Program Directive, December 18, 2026, Art. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 and Provisional Art. 1–3. Supports, admission, obligations and repayment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -90,11 +96,23 @@
       "title": { "tr": "Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi", "en": "Social security premium incentives, table of supports coded 5746 and 15746. Duration and employer's share" },
       "url": "https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf"
     },
+    "kosgeb-tekmer": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular", "en": "Technology Center Support Program, support elements and application tables, upper limit for 2026 and frequently asked questions" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi"
+    },
     "ipard-call-11": {
       "group": "calls",
       "publisher": { "tr": "TKDK", "en": "TKDK" },
       "title": { "tr": "11. çağrı, 2 Haziran 2026, Batı Akdeniz İhracatçılar Birliği nüshası. M3 sektörleri, destek oranı, çağrı bütçesi ve yararlanıcı sınırı", "en": "11th call, June 2, 2026, copy from the West Mediterranean Exporters' Association. M3 sectors, support rate, call budget and limit per beneficiary" },
       "url": "https://www.baib.gov.tr/files/downloads/PageFiles/a89722b5-b764-f111-a96a-000c29511bae/Files/ek-1%20ipard%20iii%20on%20birinci%20ba%C5%9Fvuru%20%C3%A7a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf"
+    },
+    "kosgeb-tekmer-call-2026-01": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "2026-01 COP31 Hızlandırma Çağrısı, 09.08.2026. Destek üst limiti, çağrı takvimi ve çağrıya özel koşullar", "en": "2026-01 COP31 Acceleration Call, August 9, 2026. Support upper limit, call calendar and conditions specific to the call" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Haber/2026/2026-01_COP31_H%C4%B1zland%C4%B1rma_%C3%87a%C4%9Fr%C4%B1s%C4%B1_09_08_2026.pdf"
     },
     "rd-centers-bulletin": {
       "group": "figures",
@@ -113,6 +131,90 @@
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
       "title": { "tr": "Teknoloji geliştirme bölgeleri, Kasım 2026. Bölge sayısı, iller, firmalar ve istihdam", "en": "Technology development zones, November 2026. Number of zones, provinces, companies and employment" },
       "url": "https://www.sanayi.gov.tr/assets/pdf/istatistik/TGBIstatistikiBilgiler2026.pdf?1784628899286="
+    },
+    "kosgeb-tekmer-ankara": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Ankara TEKMER listesi, 8 Ekim 2026 güncellemesi. Merkez unvanları", "en": "Ankara TEKMER list, update of October 8, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9346/ankara"
+    },
+    "kosgeb-tekmer-antalya": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Antalya TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Antalya TEKMER list, update of February 9, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9350/antalyadaki-tekmerler"
+    },
+    "kosgeb-tekmer-bitlis": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Bitlis TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Bitlis TEKMER list, update of February 9, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9348/bitlisteki-tekmerler"
+    },
+    "kosgeb-tekmer-bursa": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Bursa TEKMER listesi, 24 Eylül 2026 güncellemesi. Merkez unvanları", "en": "Bursa TEKMER list, update of September 24, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9392/bursa"
+    },
+    "kosgeb-tekmer-eskisehir": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Eskişehir TEKMER listesi, 30 Ekim 2026 güncellemesi. Merkez unvanları", "en": "Eskişehir TEKMER list, update of October 30, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir"
+    },
+    "kosgeb-tekmer-gaziantep": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Gaziantep TEKMER listesi, 3 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Gaziantep TEKMER list, update of December 3, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9511/gaziantep"
+    },
+    "kosgeb-tekmer-kayseri": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kayseri TEKMER listesi, 24 Kasım 2026 güncellemesi. Merkez unvanları", "en": "Kayseri TEKMER list, update of November 24, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri"
+    },
+    "kosgeb-tekmer-kilis": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kilis TEKMER listesi, 5 Ağustos 2026 güncellemesi. Merkez unvanları", "en": "Kilis TEKMER list, update of August 5, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9447/kilis"
+    },
+    "kosgeb-tekmer-tekirdag": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Tekirdağ TEKMER listesi, 21 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Tekirdağ TEKMER list, update of December 21, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9349/tekirdagdaki-tekmerler"
+    },
+    "kosgeb-tekmer-yalova": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Yalova TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Yalova TEKMER list, update of February 9, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9351/yalovadaki-tekmerler"
+    },
+    "kosgeb-tekmer-istanbul": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "İstanbul TEKMER listesi, 4 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Istanbul TEKMER list, update of December 4, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler"
+    },
+    "kosgeb-tekmer-izmir": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "İzmir TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Izmir TEKMER list, update of February 9, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler"
+    },
+    "kosgeb-tekmer-sirnak": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Şırnak TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Şırnak TEKMER list, update of February 9, 2026. Names of the centers" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9352/sirnak"
+    },
+    "kosgeb-tekmer-list": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "TEKMERLER sayfası, Türkiye haritası. 13 ilin listelerine bağlantılar", "en": "TEKMERs page, map of Türkiye. Links to the lists of 13 provinces" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/tekmerlerimiz"
     }
   },
   "pages": {
@@ -150,6 +252,28 @@
       "sgk-incentives",
       "zones-bulletin",
       "regulation-4691"
+    ],
+    "tekmer": [
+      "kosgeb-tekmer-directive",
+      "law-5746",
+      "regulation-5746",
+      "kosgeb-tekmer",
+      "sgk-incentives",
+      "kosgeb-tekmer-ankara",
+      "kosgeb-tekmer-antalya",
+      "kosgeb-tekmer-bitlis",
+      "kosgeb-tekmer-bursa",
+      "kosgeb-tekmer-eskisehir",
+      "kosgeb-tekmer-gaziantep",
+      "kosgeb-tekmer-kayseri",
+      "kosgeb-tekmer-kilis",
+      "kosgeb-tekmer-tekirdag",
+      "kosgeb-tekmer-yalova",
+      "kosgeb-tekmer-istanbul",
+      "kosgeb-tekmer-izmir",
+      "kosgeb-tekmer-sirnak",
+      "kosgeb-tekmer-call-2026-01",
+      "kosgeb-tekmer-list"
     ]
   }
 }

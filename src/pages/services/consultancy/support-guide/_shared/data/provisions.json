@@ -69,5 +69,53 @@
     "where": { "tr": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği, madde 35", "en": "Implementing Regulation on Technology Development Zones, Article 35" },
     "quote": "Destek personeli sayısının toplam Ar-Ge ve tasarım personeli sayısının yüzde onunu aşması hâlinde, brüt ücreti en az olan destek personelinin ücretinden başlamak üzere teşvik uygulanır.",
     "translation": "If the number of support staff exceeds ten percent of the total number of R&D and design personnel, the incentive is applied starting from the wage of the support staff member with the lowest gross wage."
+  },
+  "tekmer-incentives": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 6/5", "en": "Technology Center Support Program Directive, Article 6/5" },
+    "quote": "TEKMER işletmesi, Ar-Ge ve inovasyon projesinin Proje Değerlendirme Kurulu tarafından onaylanması halinde proje süresince 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun’da belirtilen indirim, istisna, destek ve teşvik unsurlarından faydalandırılır.",
+    "translation": "A TEKMER company, in the event of approval of its R&D and innovation project by the Project Evaluation Board, is allowed to benefit for the duration of the project from the deduction, exemption, support and incentive elements set out in Law No. 5746 on Supporting Research, Development and Design Activities."
+  },
+  "tekmer-annual-report": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 27/4", "en": "Technology Center Support Program Directive, Article 27/4" },
+    "quote": "Yıllık raporunu her yılın mayıs ayı sonuna kadar elektronik ortamda işletici kuruluşa iletmesi gerekir. Bu süre içinde raporunu göndermeyen işletmelere işletici kuruluş tarafından 3 ay ek süre verilir. Ek süre sonunda raporun sunulmaması halinde, işletmelere muafiyet belgesi verilmez. Kasım ayı sonuna kadar raporun sunulmaması halinde, işletme TEKMER’den çıkarılması amacıyla Proje Değerlendirme Kurulu’na sunulur.",
+    "translation": "The company is required to send its annual report electronically to the operator by the end of May of each year. Companies that do not send their report within this period are given 3 months of additional time by the operator. If the report is not submitted at the end of the additional time, no exemption certificate is issued to the companies. If the report is not submitted by the end of November, the company is referred to the Project Evaluation Board for its removal from the TEKMER."
+  },
+  "tekmer-ceiling": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 5/4", "en": "Technology Center Support Program Directive, Article 5/4" },
+    "quote": "Program kapsamında her bir desteğin yıllık üst limiti bu yönergenin yürürlüğe girdiği yıl için 5.000.000 TL’dir. Yıllık destek üst limitleri, her takvim yılı başında bir önceki yıla göre, Tüketici Fiyat Endeksi ve Yurt İçi Üretici Fiyat Endeksinin on iki aylık ortalamalara göre değişim oranı dikkate alınarak (TÜFE+Yİ-ÜFE)/2 oranında güncellenir ve https://www.kosgeb.gov.tr/ adresinde yayınlanır.",
+    "translation": "Under the program, the annual upper limit of each support is 5,000,000 TL for the year in which this directive entered into force. The annual support upper limits are updated at the beginning of each calendar year, relative to the previous year, at the rate of (CPI+D-PPI)/2, taking into account the rate of change of the Consumer Price Index and the Domestic Producer Price Index according to the twelve-month averages, and are published at https://www.kosgeb.gov.tr/."
+  },
+  "tekmer-repayment": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 40/1", "en": "Technology Center Support Program Directive, Article 40/1" },
+    "quote": "Hızlandırma Desteği kapsamında yapılacak geri ödemeler, hızlandırma programının tamamlanmasına ilişkin kurul karar tarihinden itibaren 36 ayı ödemesiz olmak üzere, 3’er aylık dönemler halinde 4 eşit taksitte yapılır. İlk taksitin geri ödeme tarihi, 36 aylık süreyi takip eden ilk iş günüdür.",
+    "translation": "Repayments under the Acceleration Support are made in 4 equal installments in periods of 3 months each, with 36 months free of payment from the date of the board decision on the completion of the acceleration program. The repayment date of the first installment is the first working day following the 36-month period."
+  },
+  "tekmer-admission": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 30/1", "en": "Technology Center Support Program Directive, Article 30/1" },
+    "quote": "TEKMER’de yer almak isteyen işletmeler, başvurularını elektronik ortamda ilgili TEKMER’e yapar.",
+    "translation": "Companies that want to be located in a TEKMER submit their applications electronically to the relevant TEKMER."
+  },
+  "tekmer-anchor": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 6/5", "en": "Technology Center Support Program Directive, Article 6/5" },
+    "quote": "TEKMER işletmelerine proje süresince, çapa firmalara ise proje ve süre şartı aranmaksızın TEKMER’de yer verilir. Çapa firmalar söz konusu unsurlardan faydalanamaz.",
+    "translation": "TEKMER companies are given a place in the TEKMER for the duration of the project, while anchor firms are given a place without a project or duration requirement. Anchor firms cannot benefit from the elements in question."
+  },
+  "tekmer-new-project": {
+    "source": "kosgeb-tekmer-directive",
+    "where": { "tr": "Teknoloji Merkezi Destek Programı Yönergesi, madde 30/5", "en": "Technology Center Support Program Directive, Article 30/5" },
+    "quote": "İşletme, proje süresinin bitiş tarihinden itibaren 3 ay içinde yeni bir proje sunmaması durumunda, işletici kuruluş tarafından TEKMER'den çıkarılır.",
+    "translation": "If the company does not submit a new project within 3 months from the end date of the project period, it is removed from the TEKMER by the operator."
+  },
+  "tekmer-premium-start": {
+    "source": "regulation-5746",
+    "where": { "tr": "5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 11/4", "en": "Implementation and Audit Regulation of Law No. 5746, Article 11/4" },
+    "quote": "Sigorta primi işveren hissesi desteğinden, Kanunda aranılan şartların taşındığına ve bu Yönetmeliğin ilgili maddeleri gereğince destekten yararlanmaya hak kazanıldığına ilişkin ilgili kurum, kuruluş veya denetimle görevli şirket tarafından düzenlenen belgenin alındığı tarihi takip eden ay başından itibaren yararlanılır.",
+    "translation": "The support for the employer's share of the social security premium is available from the beginning of the month following the date of receipt of the document issued by the relevant institution, organization or company charged with auditing, which shows that the conditions required by the Law are met and that the right to benefit from the support has been earned under the relevant articles of this Regulation."
   }
 }

@@ -1,0 +1,297 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/tekmer · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/tekmer/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Teknoloji Merkezleri (TEKMER). 2026-12-22 tarihi itibarıyladır.
+
+# Teknoloji Merkezleri (TEKMER)
+
+Teknoloji merkezi (TEKMER), KOSGEB’in TEKMER adını kullanma hakkı tanıdığı merkezdir. Merkez, teknoloji veya yenilik
+odaklı iş fikri ya da proje sahibi girişimcilere ve işletmelere kuluçka (inkübasyon) ve iş geliştirme hizmetleri sunar.
+Ar-Ge ve inovasyon projesiyle merkeze kabul edilen işletme, proje süresince 5746 sayılı Kanun’daki teşviklerden
+yararlanır. Merkezi işleten anonim şirket (işletici kuruluş) ise KOSGEB’in Teknoloji Merkezi Destek Programı’ndan destek
+alabilir. [1] [2]
+
+- **Stopaj teşviki:** %80–95. Merkezdeki işletmenin personelinde oran eğitim durumuna göre değişir. [2]
+- **Uygulama süresinin sonu:** 31.12.2028. 5746 sayılı Kanun’un uygulama süresi. [2] [5]
+- **Yıllık destek üst limiti:** 6.506.000 TL. 2026 için Kuruluş, Performans ve Hızlandırma Desteğinin her birinde. [1] [4]
+- **Yeni proje sunma süresi:** 3 ay. Projesi biten işletme bu sürede yeni proje sunmazsa TEKMER’den çıkarılır. [1]
+
+---
+
+## Girişimin kabulü ve proje takibi
+
+1. **Başvuru ve ön değerlendirme.** İşletme, Ar-Ge ve inovasyon projesiyle ilgili TEKMER’e elektronik ortamda başvurur.
+   İşletici kuruluş başvuruları ön değerlendirmeden geçirir ve uygun bulduklarını Proje Değerlendirme Kurulu üyelerine
+   iletir. [1]
+2. **Kurul kararı ve yerleşim.** Kurul en az üç üyeden oluşur. KOSGEB personeli kurulun tabii üyesidir ve diğer
+   üyelerden en az ikisinin akademisyen olması zorunludur. Kabul edilen işletme TEKMER adresinde şube veya merkez açmak
+   ve proje personelini bu birim üzerinden istihdam etmek zorundadır. [1]
+3. **Teşvikler.** Kanun’daki teşvikler kurulun onayladığı proje süresiyle sınırlıdır. Merkezde proje ve süre şartı
+   aranmadan yer verilen çapa firmalar bu teşviklerden yararlanamaz. [1] [3]
+
+TEKMER’ler ön inkübasyon, inkübasyon ve inkübasyon sonrası süreçlerde iş geliştirme, mali kaynaklara erişim, yönetim,
+eğitim, danışmanlık, mentörlük, çalışma alanı ve ağlara katılım gibi hizmetler sunar. Ön inkübasyon, işletmesini henüz
+kurmamış girişimcilere yöneliktir. Her TEKMER bir veya birden çok ilişkili temada hizmet verir. [1]
+
+### Teşvikler hangi süre için uygulanır?
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 6/5** [1]
+>
+> “TEKMER işletmesi, Ar-Ge ve inovasyon projesinin Proje Değerlendirme Kurulu tarafından onaylanması halinde proje süresince 5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun’da belirtilen indirim, istisna, destek ve teşvik unsurlarından faydalandırılır.”
+
+“Onaylanması halinde” ifadesi, teşviklerin Proje Değerlendirme Kurulu’nun proje onayına bağlı olduğunu gösterir.
+“Proje süresince” ifadesi teşviklerin projenin bitişiyle sona erdiğini anlatır. 5746 sayılı Kanun’un Uygulama ve Denetim
+Yönetmeliği de teşviklerin projenin onaylandığı tarihten itibaren ve proje süresince uygulandığını belirtir. [1] [3]
+
+### Yıllık rapor ve proje sonu
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 27/4** [1]
+>
+> “Yıllık raporunu her yılın mayıs ayı sonuna kadar elektronik ortamda işletici kuruluşa iletmesi gerekir. Bu süre içinde raporunu göndermeyen işletmelere işletici kuruluş tarafından 3 ay ek süre verilir. Ek süre sonunda raporun sunulmaması halinde, işletmelere muafiyet belgesi verilmez. Kasım ayı sonuna kadar raporun sunulmaması halinde, işletme TEKMER’den çıkarılması amacıyla Proje Değerlendirme Kurulu’na sunulur.”
+
+Rapor KOSGEB’e değil işletici kuruluşa iletilir ve süre iki aşamalıdır. Mayıs ayının sonunu kaçıran işletmeye “3 ay
+ek süre” verilir. Rapor bu sürede de gelmezse işletmeye “muafiyet belgesi verilmez”. Kasım ayının sonuna kadar da
+raporunu sunmayan işletme, merkezden çıkarılması için Proje Değerlendirme Kurulu’na sunulur. [1]
+
+İşletme, mevzuatın istediği aylık ve yıllık bilgileri süresi içinde işletici kuruluşa iletir. Kullandığı muafiyet ve
+istisnalara ilişkin bilgi ve belgeleri de işletici kuruluşa sunar. Teşviklerin takibi işletici kuruluşa aittir, ancak
+sunulan bilgi ve belgelerdeki tutarsızlıktan TEKMER işletmesi sorumludur. [1]
+
+Proje tamamlandığında veya herhangi bir sebeple sona erdiğinde işletme bu tarihten itibaren teşviklerden yararlanamaz.
+Bu durum 10 iş günü içinde işletmenin bağlı olduğu vergi dairesine ve Sosyal Güvenlik İl Müdürlüğüne bildirilir. Proje
+bitiş tarihinden itibaren 3 ay içinde yeni proje sunmayan işletme TEKMER’den çıkarılır. [1] [3]
+
+---
+
+## Merkezde proje yürüten işletmeler
+
+5746 sayılı Kanun indirim, stopaj ve sigorta primi hükümlerinde teknoloji merkezi işletmelerini ayrıca sayar. Aşağıdaki
+uygulamalar kurulun onayladığı proje süresince geçerlidir. [1] [2]
+
+| Uygulama                 | Sınır                                                                                                                                                                                                                                                                                                                                                                                                                        | Kaynak      |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| Ar-Ge indirimi           | Ar-Ge ve yenilik harcamalarının tamamı kurum kazancının veya ticari kazancın tespitinde indirilir. Kazancın yetmediği yıl indirilemeyen tutar, yeniden değerleme oranında artırılarak sonraki dönemlere aktarılır.                                                                                                                                                                                                           | [2] [3]     |
+| Gelir vergisi stopajı    | Kamu personeli hariç Ar-Ge ve destek personelinin ücretinin brüt asgari ücretin 40 katını aşmayan kısmı esas alınır. Bu kısım üzerinden hesaplanan gelir vergisinden asgari ücret istisnasına düşen vergi çıkarılır. Kalan verginin %95’i doktoralılar ile desteklenecek programlarda en az yüksek lisanslılar için terkin edilir. Oran yüksek lisanslılar ile bu programlarda lisanslılar için %90, diğerleri için %80’dir. | [2]         |
+| Sigorta primi            | Kapsama giren personelde sigorta primi işveren hissesinin yarısı Hazine ve Maliye Bakanlığı bütçesinden karşılanır. Yönetmeliğe göre işletme “TEKMER müdürlüğünden” destek karar yazısı veya proje sözleşmesi alır. Bu belgeyle işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne veya Sosyal Güvenlik Merkezine yazılı olarak başvurur.                                                                                 | [2] [3] [5] |
+| Damga vergisi ve ithalat | Ar-Ge ve yenilik faaliyetlerine ilişkin kâğıtlar damga vergisinden istisnadır. Yönetmeliğe göre istisna için “TEKMER müdürlüğünden” alınan belge işlem sırasında gösterilir. Ücretlerde istisna brüt asgari ücretin 40 katını aşamaz. Projeyle ilgili araştırmalarda kullanılacak ithal eşya gümrük vergisinden ve her türlü fondan istisnadır.                                                                              | [2] [3]     |
+
+> **Kanun ile yönetmelik arasındaki fark**
+>
+> Stopaj teşvikindeki ve ücretlerdeki damga vergisi istisnasındaki 40 kat sınırını Kanun’a 7555 sayılı Kanun eklemiştir.
+> Değişiklik 1 Ağustos 2025’te yürürlüğe girmiştir. Uygulama ve Denetim Yönetmeliği’nin stopaja ilişkin 10. maddesinde ve
+> damga vergisine ilişkin 12. maddesinde bu sınır yer almaz. Yönetmeliğin son değişikliği 25 Ağustos 2022 tarihlidir. [2] [3]
+
+Stopaj ve sigorta primi teşviklerinden yararlanan destek personelinin tam zaman eşdeğeri (TZE) sayısı, toplam tam
+zamanlı Ar-Ge personeli sayısının %10’unu geçemez. 5746 sayılı Kanun’daki indirim, istisna, destek ve teşviklerden
+yararlananlar 4691 sayılı Kanun’un geçici 2. maddesindeki teşviklerden ayrıca yararlanamaz. 5746 sayılı Kanun 31 Aralık
+2028’e kadar uygulanır. [2] [5]
+
+> **Örnek hesap**
+>
+> SGK’nın 2026 brüt asgari ücretine göre verdiği örnekte, imalat dışı bir sektörde prime esas kazancın alt sınırı üzerinden
+> hesaplanan teşviksiz prim tutarı 12.799,13 TL’dir. Önce 2 puanlık prim indirimi, sonra kalan işveren payının yarısı
+> uygulanır. Teşvik tutarı 3.922,31 TL, teşvik sonrası tutar **8.876,81 TL** olur. [5]
+
+---
+
+## TEKMER işletici kuruluşuna yönelik destekler
+
+Teknoloji Merkezi Destek Programı’ndan TEKMER işletici kuruluşu ve teknoloji geliştirme bölgesi (TGB) yönetici şirketi
+yararlanabilir. İşletici kuruluş, TEKMER Adı Kullanım Hakkı Sözleşmesi imzalanan anonim şirkettir. TGB yönetici şirketi
+Kuruluş ve Performans Desteğine bölge dışında açtığı kuluçka merkezi için başvurabilir. Program 10 yıl sürer ve her
+desteğin oranı %100’dür. [1] [4]
+
+| Destek (2026)       | Yıllık üst limit | Azami süre | Geri ödeme | Kaynak       |
+| ------------------- | ---------------- | ---------- | ---------- | ------------ |
+| Kuruluş Desteği     | 6.506.000 TL     | 3 yıl      | Yok        | [1] [4]      |
+| Performans Desteği  | 6.506.000 TL     | 7 yıl      | Yok        | [1] [4]      |
+| Hızlandırma Desteği | 6.506.000 TL     | 10 yıl     | Var        | [1] [4] [19] |
+
+Kuruluş ve Performans Desteğinde yazılım, personel, eğitim, danışmanlık, organizasyon ve tanıtım giderleri desteklenir.
+Hızlandırma Desteğinde personel gideri desteklenmez. Personel giderinde aylık üst limit yönetici için brüt asgari ücretin
+6 katı, diğer personel için 4 katıdır. Vergi, sosyal güvenlik primi ve benzeri yasal yükümlülükler dışında aynı gider
+için farklı kurum ve kuruluşlardan destek alınamaz. Kuruluş Desteğinden yalnızca bir kez yararlanılabilir. [1] [4]
+
+### Yıllık üst limit nasıl güncellenir?
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 5/4** [1]
+>
+> “Program kapsamında her bir desteğin yıllık üst limiti bu yönergenin yürürlüğe girdiği yıl için 5.000.000 TL’dir. Yıllık destek üst limitleri, her takvim yılı başında bir önceki yıla göre, Tüketici Fiyat Endeksi ve Yurt İçi Üretici Fiyat Endeksinin on iki aylık ortalamalara göre değişim oranı dikkate alınarak (TÜFE+Yİ-ÜFE)/2 oranında güncellenir ve https://www.kosgeb.gov.tr/ adresinde yayınlanır.”
+
+Yönerge 7 Ekim 2025’te yürürlüğe girdiği için “yürürlüğe girdiği yıl” 2025’tir. KOSGEB 2026 için yıllık üst limiti
+6.506.000 TL olarak yayımlamıştır. Bu tutar 2025 limitinin 1,3012 katıdır. Limit, her desteğin başladığı tarihten
+sayılan yıllık dönemlerin başında geçerli olan tutara sabitlenir ve dönem içinde değişmez. [1] [4]
+
+### Kuruluş ve Performans Desteği
+
+Yönerge TEKMER kurucusu olabilecekleri tek tek sayar. Aralarında üniversiteler, TGB yönetici şirketleri, teknoloji
+transfer ofisleri, kamu kurumları ve tüzel kişi firmalar vardır. Üniversite ve TGB yönetici şirketi dışındaki kurucular
+en az bir üniversiteyle veya TGB yönetici şirketiyle iş birliği içinde başvurur. TEKMER alanı bir teknoloji geliştirme
+bölgesinin sınırları içinde olmamalıdır. [1]
+
+Jüri, Kuruluş Desteği başvurusunu 100 üzerinden puanlar. Destek kararı için toplantıya katılan üyelerin puan ortalaması
+en az 70 olmalıdır. Kabulün bildiriminden itibaren en geç 6 ay içinde başvurudaki ortaklık yapısıyla bir anonim şirket
+kurulur. Süre bitiminden itibaren 15 gün içinde yazılı gerekçeyle en fazla 6 ay ek süre istenebilir. Kurucu, sermayesinin
+en az %50’si kamuya ait bir anonim şirketse yeni şirket kurması zorunlu değildir. [1]
+
+> **Program sayfası ile yönerge arasındaki fark**
+>
+> KOSGEB’in program sayfasındaki sıkça sorulan sorular, TEKMER kurucusu olan TGB yönetici şirketinin işletici kuruluş
+> kurmak zorunda olmadığını söyler. Yönergenin 25. maddesi bunu yalnızca sermayesinin en az %50’si kamuya ait anonim
+> şirket için söyler. TGB yönetici şirketini de sayan önceki metin 24 Haziran 2026’da değiştirilmiştir. [1] [4]
+
+Yeni kurulan TEKMER’de taahhütnamenin onaylandığı tarih programın ve Kuruluş Desteğinin başlangıcıdır. TGB yönetici
+şirketinde ve önceki programdan gelen TEKMER’lerde program, desteklerden birinin kabulüne ilişkin ilk jüri veya kurul
+kararının evrak kayıt tarihinde başlar. Bu durumda Kuruluş Desteği de kabulüne ilişkin ilk kararın evrak kayıt
+tarihinde başlar. [1] [4]
+
+Performans Desteği, Kuruluş Desteğinin bitiminden sonra ara vermeden başlar. Birinci dönem ilk 4 yılı, ikinci dönem son
+3 yılı kapsar. Birinci dönemin hedefleri ve talep edilen giderler Kuruluş Desteğinin bitiminden en geç 3 ay önce
+sunulur. [1]
+
+Her hedefin gerçekleşme oranı ayrı hesaplanır ve %100’ü aşan oran %100 sayılır. Oranların ortalaması yıllık üst limitle
+çarpılarak destek üst limiti bulunur. Örneğin üç hedefte oranlar %120, %80 ve %70 ise ortalama %83,33 olur. Yıllık üst
+limiti 6.506.000 TL olan bir dönemde bu oran yaklaşık **5.421.667 TL**’lik üst limit verir. Ödeme için oranın bir alt
+sınırı yoktur. [1] [4]
+
+### Hızlandırma Desteği
+
+Hızlandırma Desteği yalnızca KOSGEB’in ilan ettiği çağrılarla verilir. Programa konu ürünün en az sistem veya alt sistem
+modelinin ya da prototipinin uygun çevresel ortamda gösterilmiş olması gerekir. Bu düzey Teknoloji Hazırlık Seviyesi
+(THS) 6’dır. Yararlanıcı bir fon, melek yatırımcı ağı veya potansiyel müşteriyle iş birliği içinde başvurur. [1]
+
+Hızlandırma programı en az 4, en fazla 14 hafta sürer ve başlangıcından itibaren en geç 6 ay içinde tamamlanır. Programa
+katılan işletmeler küçük ve orta büyüklükteki işletme tanımına uymalı ve programın %80’ine katılmalıdır. [1]
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 40/1** [1]
+>
+> “Hızlandırma Desteği kapsamında yapılacak geri ödemeler, hızlandırma programının tamamlanmasına ilişkin kurul karar tarihinden itibaren 36 ayı ödemesiz olmak üzere, 3’er aylık dönemler halinde 4 eşit taksitte yapılır. İlk taksitin geri ödeme tarihi, 36 aylık süreyi takip eden ilk iş günüdür.”
+
+“36 ayı ödemesiz” ifadesi, programın tamamlandığına ilişkin kurul kararından sonraki ilk 36 ayda geri ödeme yapılmadığını
+anlatır. Sonra 3 ayda bir olmak üzere 4 eşit taksit ödenir. Örneğin 6.506.000 TL ödenen bir destekte her taksit
+**1.626.500 TL** olur. Taksitler zamanında ödenirse faiz ve komisyon uygulanmaz. Destek ödemesinden önce yararlanıcıdan
+teminat alınır. [1]
+
+Hızlandırma Desteğinin üst limiti her çağrıda ayrıca belirlenir. Program sayfasında yer alan 2026-01 COP31 Hızlandırma
+Çağrısı’nda bu limit 6.506.000 TL’dir. Çağrı takviminde başvuru süreci 9–30 Ağustos 2026, nihai kurul kararlarının
+kaydı için son tarih 30 Eylül 2026’dır. Bu çağrının başvuru süreci sona ermiştir. Çağrı, programın yurt içinde
+düzenlenmesini ve Antalya’daki COP31 etkinliğinde en az bir faaliyet yapılmasını şart koşar. [1] [4] [19]
+
+### Önceki programdan geçiş
+
+Yönergenin yürürlüğe girdiği 7 Ekim 2025’te önceki TEKMER Destek Programı’nda üç yılını doldurmamış TEKMER’ler bu
+programın üç desteğine de başvurabilir. Programa doğrudan Hızlandırma Desteğiyle de başlayabilirler. Kuruluş Desteğine
+31 Aralık 2026’ya kadar başvurabilirler. Bu süre içinde başvurmayanlar, önceki programın üçüncü yılını tamamlamışlarsa
+Performans Desteğine başvurabilir. Üç yılını doldurmuş TEKMER’ler Performans ve Hızlandırma Desteğine başvurabilir.
+Önceki programda reddedilen başvurular için bu programa başvurulamaz. [1] [4]
+
+---
+
+## İllere göre merkez kayıtları
+
+KOSGEB, TEKMER’lerin unvanını, adresini, telefonunu ve internet adresini il sayfalarında yayımlar. KOSGEB’in TEKMER’ler
+sayfasındaki harita 13 ilin listesine bağlantı verir. Aşağıdaki 13 listede 22 Aralık 2026’da toplam 52 TEKMER yer alır. [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [20]
+
+| İl        | TEKMER sayısı | Listenin güncellendiği tarih | Kaynak |
+| --------- | ------------- | ---------------------------- | ------ |
+| Ankara    | 11            | 8 Ekim 2026                  | [6]    |
+| Antalya   | 1             | 9 Şubat 2026                 | [7]    |
+| Bitlis    | 1             | 9 Şubat 2026                 | [8]    |
+| Bursa     | 2             | 24 Eylül 2026                | [9]    |
+| Eskişehir | 2             | 30 Ekim 2026                 | [10]   |
+| Gaziantep | 1             | 3 Aralık 2026                | [11]   |
+| İstanbul  | 25            | 4 Aralık 2026                | [16]   |
+| İzmir     | 3             | 9 Şubat 2026                 | [17]   |
+| Kayseri   | 1             | 24 Kasım 2026                | [12]   |
+| Kilis     | 1             | 5 Ağustos 2026               | [13]   |
+| Şırnak    | 1             | 9 Şubat 2026                 | [18]   |
+| Tekirdağ  | 2             | 21 Aralık 2026               | [14]   |
+| Yalova    | 1             | 9 Şubat 2026                 | [15]   |
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### TEKMER’e başvuru nereye yapılır?
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 30/1** [1]
+>
+> “TEKMER’de yer almak isteyen işletmeler, başvurularını elektronik ortamda ilgili TEKMER’e yapar.”
+
+Başvuru, işletmenin yer almak istediği “ilgili TEKMER’e” elektronik ortamda yapılır. İşletici kuruluş başvuruları ön değerlendirmeden geçirir ve uygun bulduklarını Proje Değerlendirme Kurulu üyelerine iletir. Kurul kararlarını oy çokluğuyla alır ve yılda en az iki kez toplanır.
+
+### Çapa firmalar teşviklerden yararlanır mı?
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 6/5** [1]
+>
+> “TEKMER işletmelerine proje süresince, çapa firmalara ise proje ve süre şartı aranmaksızın TEKMER’de yer verilir. Çapa firmalar söz konusu unsurlardan faydalanamaz.”
+
+Hayır. Çapa firmalara TEKMER’de “proje ve süre şartı aranmaksızın” yer verilir, ancak bu firmalar 5746 sayılı Kanun’daki indirim, istisna, destek ve teşvik unsurlarından “faydalanamaz”. Çapa firma, TEKMER işletmelerinin iş modeli geliştirme süreçlerine katkı sağlamak için merkezde yer alan kişi veya kuruluştur.
+
+### Projesi biten işletme merkezde kalabilir mi?
+
+> **Teknoloji Merkezi Destek Programı Yönergesi, madde 30/5** [1]
+>
+> “İşletme, proje süresinin bitiş tarihinden itibaren 3 ay içinde yeni bir proje sunmaması durumunda, işletici kuruluş tarafından TEKMER'den çıkarılır.”
+
+Kalabilmesi için proje bitiş tarihinden itibaren “3 ay içinde yeni bir proje” sunması gerekir. Sunmayan ya da süresi içinde yeni projesi başlatılmayan işletme TEKMER’den çıkarılır. Örneğin projesi 30 Haziran 2027’de biten işletmenin bu süresi 30 Eylül 2027’de dolar. Teşvikler ise proje bittiği tarihten itibaren uygulanmaz.
+
+### Sigorta primi desteği hangi aydan itibaren uygulanır?
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 11/4** [3]
+>
+> “Sigorta primi işveren hissesi desteğinden, Kanunda aranılan şartların taşındığına ve bu Yönetmeliğin ilgili maddeleri gereğince destekten yararlanmaya hak kazanıldığına ilişkin ilgili kurum, kuruluş veya denetimle görevli şirket tarafından düzenlenen belgenin alındığı tarihi takip eden ay başından itibaren yararlanılır.”
+
+Destek, şartların sağlandığını gösteren belgenin alındığı tarihi “takip eden ay başından itibaren” uygulanır. Yönetmeliğe göre TEKMER işletmesi Sosyal Güvenlik İl Müdürlüğüne veya Sosyal Güvenlik Merkezine başvururken “TEKMER müdürlüğünden” aldığı destek karar yazısını veya proje sözleşmesini kullanır. Örneğin belge 15 Mart 2027’de alınırsa destek 1 Nisan 2027’den itibaren uygulanır. Aylık prim ve hizmet belgesi yasal süresi dışında verilirse destekten yararlanılamaz.
+
+### Destek personeli de teşviklerden yararlanır mı?
+
+> **5746 sayılı Kanun’un Uygulama ve Denetim Yönetmeliği, madde 10/5** [3]
+>
+> “Gelir vergisi stopajı teşvikinden yararlanacak olan destek personelinin tam zaman eşdeğeri sayısı, toplam tam zaman eşdeğer Ar-Ge veya tasarım personeli sayısının yüzde onunu aşamaz. Küsuratlı sayılar tama iblağ edilir.”
+
+Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin “yüzde onunu aşamaz”. Aynı sınır sigorta primi desteğinde de uygulanır. “Tama iblağ edilir” ifadesi küsuratın tam sayıya tamamlandığını anlatır. Örneğin 12 TZE Ar-Ge personeli olan işletmede %10’luk pay 1,2 eder ve sınır 2 TZE olur.
+
+---
+
+## İlgili konular
+
+- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- KOSGEB Destekleri: İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- TÜBİTAK Destekleri: Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+
+---
+
+## Resmî kaynaklar
+
+- [1] KOSGEB · [Teknoloji Merkezi Destek Programı Yönergesi, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [2] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [3] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15, 19–21 ve 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
+- [4] KOSGEB · [Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)
+- [5] SGK · [Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [6] KOSGEB · [Ankara TEKMER listesi, 8 Ekim 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9346/ankara)
+- [7] KOSGEB · [Antalya TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9350/antalyadaki-tekmerler)
+- [8] KOSGEB · [Bitlis TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9348/bitlisteki-tekmerler)
+- [9] KOSGEB · [Bursa TEKMER listesi, 24 Eylül 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9392/bursa)
+- [10] KOSGEB · [Eskişehir TEKMER listesi, 30 Ekim 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir)
+- [11] KOSGEB · [Gaziantep TEKMER listesi, 3 Aralık 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9511/gaziantep)
+- [12] KOSGEB · [Kayseri TEKMER listesi, 24 Kasım 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri)
+- [13] KOSGEB · [Kilis TEKMER listesi, 5 Ağustos 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9447/kilis)
+- [14] KOSGEB · [Tekirdağ TEKMER listesi, 21 Aralık 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9349/tekirdagdaki-tekmerler)
+- [15] KOSGEB · [Yalova TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9351/yalovadaki-tekmerler)
+- [16] KOSGEB · [İstanbul TEKMER listesi, 4 Aralık 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler)
+- [17] KOSGEB · [İzmir TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler)
+- [18] KOSGEB · [Şırnak TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9352/sirnak)
+- [19] KOSGEB · [2026-01 COP31 Hızlandırma Çağrısı, 09.08.2026. Destek üst limiti, çağrı takvimi ve çağrıya özel koşullar](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Haber/2026/2026-01_COP31_H%C4%B1zland%C4%B1rma_%C3%87a%C4%9Fr%C4%B1s%C4%B1_09_08_2026.pdf)
+- [20] KOSGEB · [TEKMERLER sayfası, Türkiye haritası. 13 ilin listelerine bağlantılar](https://www.kosgeb.gov.tr/site/tr/genel/tekmerlerimiz)

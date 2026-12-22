@@ -109,7 +109,7 @@ istisnanın değerlendirileceği görülebilir. [1] [2] [3] [4]
 
 ## İlgili konular
 
-- Teknoloji Merkezleri (TEKMER): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
+- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
 - [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
 - [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
 

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "TEKMER’e başvuru nereye yapılır?",
+    "provision": "tekmer-admission",
+    "answer": "Başvuru, işletmenin yer almak istediği “ilgili TEKMER’e” elektronik ortamda yapılır. İşletici kuruluş başvuruları ön değerlendirmeden geçirir ve uygun bulduklarını Proje Değerlendirme Kurulu üyelerine iletir. Kurul kararlarını oy çokluğuyla alır ve yılda en az iki kez toplanır."
+  },
+  {
+    "question": "Çapa firmalar teşviklerden yararlanır mı?",
+    "provision": "tekmer-anchor",
+    "answer": "Hayır. Çapa firmalara TEKMER’de “proje ve süre şartı aranmaksızın” yer verilir, ancak bu firmalar 5746 sayılı Kanun’daki indirim, istisna, destek ve teşvik unsurlarından “faydalanamaz”. Çapa firma, TEKMER işletmelerinin iş modeli geliştirme süreçlerine katkı sağlamak için merkezde yer alan kişi veya kuruluştur."
+  },
+  {
+    "question": "Projesi biten işletme merkezde kalabilir mi?",
+    "provision": "tekmer-new-project",
+    "answer": "Kalabilmesi için proje bitiş tarihinden itibaren “3 ay içinde yeni bir proje” sunması gerekir. Sunmayan ya da süresi içinde yeni projesi başlatılmayan işletme TEKMER’den çıkarılır. Örneğin projesi 30 Haziran 2027’de biten işletmenin bu süresi 30 Eylül 2027’de dolar. Teşvikler ise proje bittiği tarihten itibaren uygulanmaz."
+  },
+  {
+    "question": "Sigorta primi desteği hangi aydan itibaren uygulanır?",
+    "provision": "tekmer-premium-start",
+    "answer": "Destek, şartların sağlandığını gösteren belgenin alındığı tarihi “takip eden ay başından itibaren” uygulanır. Yönetmeliğe göre TEKMER işletmesi Sosyal Güvenlik İl Müdürlüğüne veya Sosyal Güvenlik Merkezine başvururken “TEKMER müdürlüğünden” aldığı destek karar yazısını veya proje sözleşmesini kullanır. Örneğin belge 15 Mart 2027’de alınırsa destek 1 Nisan 2027’den itibaren uygulanır. Aylık prim ve hizmet belgesi yasal süresi dışında verilirse destekten yararlanılamaz."
+  },
+  {
+    "question": "Destek personeli de teşviklerden yararlanır mı?",
+    "provision": "centers-support-staff",
+    "answer": "Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin “yüzde onunu aşamaz”. Aynı sınır sigorta primi desteğinde de uygulanır. “Tama iblağ edilir” ifadesi küsuratın tam sayıya tamamlandığını anlatır. Örneğin 12 TZE Ar-Ge personeli olan işletmede %10’luk pay 1,2 eder ve sınır 2 TZE olur."
+  }
+]

@@ -174,7 +174,7 @@ The report covers one calendar year. The words “at the latest within the month
 
 - [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
 - [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
-- Technology Centers (TEKMER): Admission to incubation, project monitoring and the support given to the operator of the center
+- [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
 
 ---
 
