@@ -23,7 +23,7 @@ determined, the programs published for that region are examined. [1] [2] [3] [4]
 - **Development agencies:** 26. Each operates in one Level 2 region. [3] [5] [8]
 - **Upper limit in direct financing:** 75%. Can be raised up to 90% in the priority areas specified in the guide, except for small-scale infrastructure projects. [1]
 - **Upper limit for other for-profit persons:** 50%. For the beneficiaries in subparagraph (b) of Article 7/A, the rate cannot be increased. [1]
-- **Upper limit of the project period:** 2 years. The contract period can be extended by at most 1 month, and by at most 6 months in cases such as force majeure. [1]
+- **Upper limit of the project period in financial support:** 2 years. The contract period can be extended by at most 1 month, and by at most 6 months in cases such as force majeure. [1]
 
 ---
 
@@ -52,13 +52,13 @@ signing the letter of undertaking generated in the system. The letter of underta
 delivered to the agency, within 5 working days at the latest from the application deadline. For applications not made on
 time, “no excuse is accepted”. [1] [2]
 
-Each application is scored out of 100 points by two independent evaluators, each unaware of the other. The agency sets
-the pass mark, and this mark cannot be less than 65. Projects that are successful but cannot be supported because the
-budget is not sufficient are placed on a reserve list. After the projects to be supported are announced, the applicant
-uploads the additional information and documents within 15 working days. The contract is notified electronically and is
-signed with an e-signature within 10 working days at the latest after notification. If an e-signature cannot be used, an
-application is made to the agency. An applicant who does not apply to the agency within this period “is deemed to have
-waived the support”. [1]
+In direct financing calls, each application is scored out of 100 points by two independent evaluators, each unaware of
+the other. The agency sets the pass mark, and this mark cannot be less than 65. Projects that are successful but cannot
+be supported because the budget is not sufficient are placed on a reserve list. After the projects to be supported are
+announced, the applicant uploads the additional information and documents within 15 working days. The contract is
+notified electronically and is signed with an e-signature within 10 working days at the latest after notification. If an
+e-signature cannot be used, an application is made to the agency. An applicant who does not apply to the agency within
+this period “is deemed to have waived the support”. [1]
 
 ---
 
@@ -132,7 +132,8 @@ According to the guide of SERKA's 2026 Technical Support Program, “no direct f
 the beneficiary, and no cash contribution is required from the beneficiary. The beneficiary or its partner covers the
 working materials and the organization expenses of activities such as training and workshops, and states these in-kind
 contributions in the request form. When support is provided through service procurement, its total cost to the agency
-cannot exceed 440,000 TL for consultancy, and 220,000 TL for training and other activities. These amounts include VAT. [2]
+cannot exceed 440,000 TL for consultancy, and 220,000 TL for training and other activities. These amounts include value
+added tax (VAT). [2]
 
 The 2026 budget of the program is 7,000,000 TL. Among for-profit applicants, only legal persons are accepted. An
 applicant can make at most 2 applications in a period and can receive support for at most 1 of them. In a calendar year,
@@ -163,11 +164,11 @@ delivered to the agency and accepted. [1]
 > share rises to 1,200,000 TL. For support of 1,000,000 TL, the guarantee is at least 100,000 TL, and under the general
 > rule the advance payment is 400,000 TL. [1]
 
-Expenses that are not directly related to the implementation of the project, such as bank transfer fees, notary costs
-and taxes, are not eligible costs and cannot be covered from the project budget. The beneficiary also bears the taxes,
-duties and fees relating to the contract, the guarantees and the payments. Financial support cannot exceed the amount in
-the contract “under any circumstances”. If the actual budget exceeds the contract budget, the beneficiary covers the
-excess. [1]
+Expenses between the agency and the beneficiary that are not directly related to the implementation of the project, such
+as bank transfer fees, notary costs and taxes, are not eligible costs and cannot be covered from the project budget. The
+beneficiary also bears the taxes, duties and fees relating to the contract, the guarantees and the payments. Financial
+support cannot exceed the amount in the contract “under any circumstances”. If the actual budget exceeds the contract
+budget, the beneficiary covers the excess. [1]
 
 ---
 
@@ -268,7 +269,7 @@ Applications start to be accepted “ten working days after” the announcement 
 >
 > Our translation: “Under calls for project proposals, an applicant can apply on its own to the relevant agency for support for at most six of its projects within the same calendar year. The agency can provide financial support to at most two projects of the applicants listed in subparagraph (a) of the first paragraph of Article 7/A of this Regulation, and to one project of the other applicants. If they are beneficiaries, the applicants listed in subparagraph (b) of the first paragraph of Article 7/A cannot apply to the same agency during the project implementation period or within the period of one year following the date on which the project is completed. Contracts relating to support implementations that exceed these limits are terminated, and the support provided is recovered together with its accessory claims.”
 
-In the same calendar year, an applicant can apply on its own to an agency for “at most six of its projects”. Companies in subparagraph (b) are among the “other applicants”, and financial support can be provided to only one of their projects. A company in subparagraph (b) that has received support cannot apply to the same agency during the project or within one year following the date on which the project is completed. Contracts that exceed these limits are terminated, and the support is recovered with related charges such as interest, that is, “together with its accessory claims”.
+Under calls for project proposals, an applicant can apply on its own to an agency for “at most six of its projects” in the same calendar year. Companies in subparagraph (b) are among the “other applicants”, and financial support can be provided to only one of their projects. A company in subparagraph (b) that has received support cannot apply to the same agency during the project or within one year following the date on which the project is completed. Contracts that exceed these limits are terminated, and the support is recovered with related charges such as interest, that is, “together with its accessory claims”.
 
 ### Is a guarantee required from the company?
 
@@ -314,10 +315,10 @@ An applicant can obtain consultancy from outside while preparing its project, bu
 
 - [1] Legislation Information System · [Regulation on Project and Activity Support by Development Agencies, Official Gazette of November 8, 2008, with the amendment of March 15, 2023, Art. 2, 4, 7, 7/A, 9–17, 21, 24–33, 36, 38–41, 43 and 44. Types of support, applicants, rates, application, payment and obligations](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=12584&MevzuatTertip=5&MevzuatTur=7)
 - [2] Serhat Development Agency · [2026 Technical Support Program Application Guide, TRA2/26/TD, February 9, 2026, Sec. 2.3–2.5, 3.1.1, 3.1.3, 3.2.1 and 3.2.3. Budget, support amount, co-financing, applicants, place of activity, application and calendar](https://www.serka.gov.tr/assets/upload/dosyalar/2026-yili-teknik-destek-programi-basvuru-rehberi.pdf)
-- [3] East Mediterranean Development Agency · [Regional Plan page. Development agencies operating in 26 Level 2 regions](https://www.dogaka.gov.tr/tr/planlama/bolge-plani)
+- [3] East Mediterranean Development Agency · [Regional Plan page, December 22, 2026. Development agencies operating in 26 Level 2 regions](https://www.dogaka.gov.tr/tr/planlama/bolge-plani)
 - [4] Development Agencies · [Current Supports, list of December 22, 2026. Agency, program name and proposal submission dates](https://ka.gov.tr/destekler)
 - [5] East Mediterranean Development Agency · [2026 Interim Activity Report, p. 8. Number of agencies across the country](https://www.dogaka.gov.tr/assets/upload/dosyalar/dogaka-2026-ara-faaliyet-raporu-1.pdf)
-- [6] Serhat Development Agency · [Classification of Statistical Regional Units in Development Planning page. 26 Level 2 and 12 Level 1 regions, codes and provinces](https://www.serka.gov.tr/kurumsal/kalkinma-ajanslari-hakkinda/kalkinma-planlamasinda-istatistiki-bolge-birimleri-siniflandirmasi/)
-- [7] Official Gazette · [September 22, 2002, No. 24884, Council of Ministers Decision No. 2002/4720. Classification of Statistical Regional Units, Art. 2–3 and Schedule I](https://www.resmigazete.gov.tr/eskiler/2002/09/20020922.htm)
+- [6] Serhat Development Agency · [Classification of Statistical Regional Units in Development Planning page, December 22, 2026. 26 Level 2 and 12 Level 1 regions, codes and provinces](https://www.serka.gov.tr/kurumsal/kalkinma-ajanslari-hakkinda/kalkinma-planlamasinda-istatistiki-bolge-birimleri-siniflandirmasi/)
+- [7] Official Gazette · [September 22, 2002, No. 24884, Council of Ministers Decision No. 2002/4720. Classification of Statistical Regional Units, Art. 1–3 and Schedule I](https://www.resmigazete.gov.tr/eskiler/2002/09/20020922.htm)
 - [8] Development Agencies · [Development Agencies page, December 22, 2026. The 26 agencies, and the provinces of the offices shown on the map when an agency is selected](https://ka.gov.tr/kalkinma-ajanslari)
 - [9] Serhat Development Agency · [2026 Technical Support Program Closing Notice, September 2, 2026. Non-implementation of the 5th and 6th periods](https://www.serka.gov.tr/duyuru/duyurular-2026-yili-teknik-destek-programi-kapanis-ilani/2969)

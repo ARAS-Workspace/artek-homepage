@@ -14,10 +14,10 @@
 
 # IPARD Destekleri
 
-IPARD III, Avrupa Birliği (AB) ve Türkiye Cumhuriyeti’nin 2021–2027 dönemi için ortaklaşa finanse ettiği kırsal kalkınma
-programıdır. Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK) yatırımları faaliyet türüne göre farklı tedbirlerde
-değerlendirir. Örneğin süt üreten işletme M1, sütü işleyen tesis M3 tedbirinde yer alır. 2026 yılı çağrı takvimi 81
-ilden başvuru alınmasını öngörür. [1] [3] [7] [10] [11]
+IPARD III, Katılım Öncesi Yardım Aracı (IPA III) kapsamında Avrupa Birliği (AB) ve Türkiye Cumhuriyeti’nin 2021–2027
+dönemi için ortaklaşa finanse ettiği kırsal kalkınma programıdır. Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK)
+yatırımları faaliyet türüne göre farklı tedbirlerde değerlendirir. Örneğin süt üreten işletme M1, sütü işleyen tesis
+M3 tedbirinde yer alır. 2026 yılı çağrı takvimi 81 ilden başvuru alınmasını öngörür. [1] [3] [7] [10] [11]
 
 - **13. çağrıda son teslim:** 19.02.2027. M7 tedbiri, Online Proje Başvuru Sistemi 12 Şubat 2027’de kapanır. [8]
 - **Destek oranı:** %60–70. 13. çağrıda M7 için ilan edilen aralık. [8]
@@ -35,9 +35,9 @@ dağlık alandaysa ilave %5 öngörülür. Atık yönetimi, yenilenebilir enerji
 %10 öngörülür. [5] [7]
 
 Başvuruların toplam destek tutarı çağrı bütçesini aşarsa başvurular tedbirin sıralama kriterlerine göre sıralanır ve
-bütçenin yeterli olduğu sayıda başvuru incelenir. Kılavuzdaki üç sıralama listesinde de başvuru sahibinin IPARD
-kapsamında imzalanmış bir sözleşmesinin olmaması 20 puan alır. Toplam uygun harcaması küçük olan proje bu listelerde
-daha yüksek puan alır. [1] [5] [8]
+bütçenin yeterli olduğu sayıda başvuru incelenir. Kılavuzdaki üç sıralama listesinde de IPARD kapsamında imzalanmış
+bir sözleşmesi olmayan başvuru sahibi 20 puan alır. Toplam uygun harcaması küçük olan proje bu listelerde daha yüksek
+puan alır. [1] [5] [8]
 
 | Tedbir   | Örnek faaliyet                                                                                     | Kılavuzdaki baz oran | Tarihli çağrı örneği               | Kaynak  |
 | -------- | -------------------------------------------------------------------------------------------------- | -------------------- | ---------------------------------- | ------- |
@@ -51,10 +51,10 @@ daha yüksek puan alır. [1] [5] [8]
 >
 > “Kamu harcaması payını, toplam uygun yatırım maliyetinin bir yüzdesi olarak belirlerken, (AB) 2021/1529 sayılı Tüzük kapsamında sağlanan Birlik katkısı olmaksızın verilen kredilere erişimi kolaylaştırmaya yönelik ulusal yardımlar dikkate alınmaz.”
 
-Katılım Öncesi Yardım Aracı (IPA III) Mali Çerçeve Ortaklık Anlaşması’na göre kamu harcaması payı “toplam uygun yatırım
-maliyetinin bir yüzdesi olarak” belirlenir. Hibe, uygun harcama tutarına bir oran uygulanarak bulunur. Çağrılar bu
-desteğe “kamu katkısı” der. AB katkısı olmadan verilen ve krediye erişimi kolaylaştıran ulusal yardımlar bu payın
-hesabında “dikkate alınmaz”. [8] [10]
+IPA III Mali Çerçeve Ortaklık Anlaşması’na göre kamu harcaması payı “toplam uygun yatırım maliyetinin bir yüzdesi
+olarak” belirlenir. Hibe, uygun harcama tutarına bir oran uygulanarak bulunur. Çağrılar bu
+desteğe “kamu katkısı” der. “Birlik katkısı olmaksızın verilen kredilere erişimi kolaylaştırmaya yönelik ulusal
+yardımlar” bu payın hesabında “dikkate alınmaz”. [8] [10]
 
 > **Örnek hesap**
 >
@@ -104,8 +104,9 @@ hesabında “dikkate alınmaz”. [8] [10]
 
 Anlaşma “alıcı” sözcüğünü hibe yararlanıcısı dâhil “mali yardım alan herhangi bir gerçek veya tüzel kişi” için
 kullanır. Buna göre yararlanıcının sözleşmelerin “imzalanmasından önce” yaptığı harcama “finansmana hak kazanmaz”.
-TKDK’nın uygun harcamalar listesi de projenin seçilmesi ve sözleşmeye bağlanması öncesindeki harcamaları uygun saymaz,
-genel harcamaları bu kuralın dışında tutar. [6] [10]
+İstisna, “NDICI Tüzüğü’nün 27(6) maddesinde öngörülen durumlar”dır. TKDK’nın uygun harcamalar listesi de projenin
+seçilmesi ve sözleşmeye bağlanması öncesindeki harcamaları uygun saymaz, genel harcamaları bu kuralın dışında
+tutar. [6] [10]
 
 ---
 
@@ -147,8 +148,8 @@ verir. [3] [5]
 
 ### M7 · İlan takvimindeki değişiklik
 
-Takvimdeki ilk plan açık alanda bitkisel üretim, arıcılık ile kırsal turizm ve rekreasyon faaliyetlerini dışarıda
-bırakmıştı. [1]
+Takvim M7 çağrı ilanını nisan ayı için planlamıştı. Takvime göre bu çağrı açık alanda bitkisel üretim, arıcılık ile
+kırsal turizm ve rekreasyon faaliyetlerini kapsamayacaktı. [1]
 
 TKDK, M7 çağrısını 18 Aralık 2026’da 13. çağrı olarak yayımladı. Bütçesi **52.000.000 avro**, destek oranı
 %60–70’tir. Başvurular 12 Ocak 2027 saat 09.00’da başlar. Online Proje Başvuru Sistemi 12 Şubat 2027 saat 18.00’de
@@ -170,14 +171,15 @@ aydır. [8]
 TKDK’nın 2024’te yayımladığı 2. çağrı ise kırsal turizm ve arıcılık dâhil yedi sektörü kapsıyordu ve bütçesi
 80.000.000 avroydu. [4]
 
-> **Onay bekleyen değişiklikler**
+> **Onaya sunulan değişiklikler**
 >
 > Yararlanıcı başına üst sınırlar ve sıralama kriterindeki değişiklik 11. ve 12. çağrılarda, yumurta tavukçuluğundaki
 > kapasite artırımı 12. çağrıda yıldızla işaretlidir. Dipnota göre bunlara ilişkin talepler Avrupa Komisyonu’na
 > iletilmiştir ve resmî onay süreci ilan tarihinde devam ediyordu. Kılavuz da yararlanıcı başına üst sınırları ve yumurta
 > tavukçuluğundaki kapasite artırımını “!” işaretiyle gösterir. Kılavuza göre onay süreci tamamlanamazsa bu hususlarda
 > mevcut IPARD III Programı esas alınır. Aralık 2026’da yayımlanan 13. çağrıdaki 500.000 avro sınırında böyle bir işaret
-> yoktur. [3] [5] [7] [8]
+> yoktur. Aynı çağrı, sıralama kriterindeki değişiklikte “engellilik” sözcüğünü yıldızla işaretler. Çağrıda bu
+> yıldızın dipnotu yoktur. [3] [5] [7] [8]
 
 > **Başvuru belgeleri**
 >
@@ -212,7 +214,7 @@ Anlaşma “arazi ve mevcut binaların satın alınması”nı finansmana uygun 
 >
 > “Harcamalar IPA III ile bir defadan fazla finanse edilmez. Ayrıca, IPA III ile finanse edilen harcamalara, AB bütçesinden başka bir finansman sağlanmaz.”
 
-Hayır. Harcamalar IPA III ile “bir defadan fazla finanse edilmez” ve IPA III ile finanse edilen harcamalara “AB bütçesinden başka bir finansman sağlanmaz”. AB katkısı olmadan krediye erişimi kolaylaştıran ulusal yardımlar ise anlaşmanın 31. maddesine göre kamu harcaması payının hesabında dikkate alınmaz.
+Hayır. Harcamalar IPA III ile “bir defadan fazla finanse edilmez” ve IPA III ile finanse edilen harcamalara “AB bütçesinden başka bir finansman sağlanmaz”.
 
 ---
 
@@ -226,14 +228,14 @@ Hayır. Harcamalar IPA III ile “bir defadan fazla finanse edilmez” ve IPA II
 
 ## Resmî kaynaklar
 
-- [1] TKDK · [IPARD III 2026 yılı çağrı takvimi, s. 1–3. İller, tedbirler, planlanan dönemler, bütçeler ve dipnotlar](https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%20-%202026%20Y%C4%B1l%C4%B1%20%C3%87a%C4%9Fr%C4%B1%20Takvimi.pdf)
+- [1] TKDK · [IPARD III 2026 yılı çağrı takvimi, s. 1–3. İller, tedbirler, planlanan dönemler, bütçeler, dipnotlar, sıralama ve takvimin bilgilendirme amacı](https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%20-%202026%20Y%C4%B1l%C4%B1%20%C3%87a%C4%9Fr%C4%B1%20Takvimi.pdf)
 - [2] TKDK · [IPARD III 3. başvuru çağrı ilanı, 31 Temmuz 2024. M1 sektörleri, destek oranı ve bütçe](https://www.tkdk.gov.tr/Content/File/Duyuru/files/IPARD%20III%203_%20Ba%C5%9Fvuru%20%C3%87a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf)
-- [3] TKDK · [IPARD III 11. başvuru çağrı ilanı, 2 Haziran 2026. M3 sektörleri, destek oranı, bütçe, tarihler, yararlanıcı sınırı ve dipnot](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
+- [3] TKDK · [IPARD III 11. başvuru çağrı ilanı, 2 Haziran 2026. M3 sektörleri, destek oranı, bütçe, tarihler, yararlanıcı sınırı, sıralama kriteri ve dipnot](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
 - [4] TKDK · [IPARD III 2. başvuru çağrı ilanı, 28 Haziran 2024. M7 sektörleri ve bütçe](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_IkinciCagriIlani.pdf)
-- [5] TKDK · [IPARD III Bilgilendirme Kılavuzu, Mayıs 2026, 8 Mayıs 2026 tarihli dosya, s. 1–2. Harcama kalemleri, başvuru sahibi, kapasite, limitler, hibe oranları ve sıralama kriterleri](https://www.tkdk.gov.tr/Content/File/Duyuru/files/Bro%c5%9f%c3%bcr%20Bas%c4%b1m-08_05_2026-(2).pdf)
+- [5] TKDK · [IPARD III Bilgilendirme Kılavuzu, Mayıs 2026, 8 Mayıs 2026 tarihli dosya, s. 1–2. Harcama kalemleri, finansman, avans ve fiyat farkı, başvuru sahibi ve uygunluk kriterleri, kapasite ve yer kısıtları, limitler, hibe oranları, sıralama kriterleri ve modifikasyon notu](https://www.tkdk.gov.tr/Content/File/Duyuru/files/Bro%c5%9f%c3%bcr%20Bas%c4%b1m-08_05_2026-(2).pdf)
 - [6] TKDK · [IPARD III 12. çağrı, 30 Haziran 2026, 101.1.0 süt üreten tarımsal işletmeler uygun harcamalar listesi, s. 1 ve 15. Genel harcamalar, iş planı ve uygun olmayan harcamalar](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruPaketiHazirlamaDokumanlari/UygunHarcamalarListesi/1011/1011UygunHarcama.pdf)
-- [7] TKDK · [IPARD III 12. başvuru çağrı ilanı, 30 Haziran 2026. M1 sektörleri, destek oranı, bütçe, tarihler ve yararlanıcı sınırları](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnikinciCagriIlani.pdf)
-- [8] TKDK · [IPARD III 13. başvuru çağrı ilanı, 18 Aralık 2026. M7 sektörleri, destek oranı, bütçe, tarihler, yatırım süresi ve yararlanıcı sınırı](https://www.tkdk.gov.tr/Content/File/Duyuru/files/13__%c3%87agri_Ilani.pdf)
+- [7] TKDK · [IPARD III 12. başvuru çağrı ilanı, 30 Haziran 2026. M1 sektörleri, desteklenen alımlar, destek oranı, bütçe, tarihler, yararlanıcı sınırları, kapasite artırımı, sıralama kriteri ve dipnot](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnikinciCagriIlani.pdf)
+- [8] TKDK · [IPARD III 13. başvuru çağrı ilanı, 18 Aralık 2026. Kamu katkısı, M7 sektörleri, destek oranı, bütçe, başvuru tarihleri ve yeri, yatırım süresi, yararlanıcı sınırı, sıralama ve Başvuru Çağrı Rehberi](https://www.tkdk.gov.tr/Content/File/Duyuru/files/13__%c3%87agri_Ilani.pdf)
 - [9] TKDK · [IPARD III avans talebi duyurusunun güncellenmesi, 17 Eylül 2025. Avans talep süresi](https://www.tkdk.gov.tr/Duyuru/22-08-2025-tarihli-ipard-iii-programi-avans-talebi-hakkinda-adli-duyurunun-guncellenmesi-hakkinda-12907)
 - [10] Resmî Gazete · [13.12.2022, sayı 32042, 6537 sayılı Cumhurbaşkanı Kararı eki IPA III Mali Çerçeve Ortaklık Anlaşması, m. 3, 29 ve 31. Tanımlar, harcamaların uygunluğu ve IPARD’a özel kurallar](https://www.resmigazete.gov.tr/eskiler/2022/12/20221213-6.pdf)
 - [11] Mevzuat Bilgi Sistemi · [5648 sayılı Tarım ve Kırsal Kalkınmayı Destekleme Hizmetleri Hakkında Kanun, m. 16. Avrupa Birliği kırsal kalkınma destekleri](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5648&MevzuatTertip=5&MevzuatTur=1)
