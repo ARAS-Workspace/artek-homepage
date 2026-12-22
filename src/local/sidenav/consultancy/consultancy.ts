@@ -60,6 +60,7 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
       { label: 'guideZones', href: '/services/consultancy/support-guide/technology-development-zones' },
       { label: 'guideTekmer', href: '/services/consultancy/support-guide/tekmer' },
       { label: 'guideTubitak', href: '/services/consultancy/support-guide/tubitak' },
+      { label: 'guideKosgeb', href: '/services/consultancy/support-guide/kosgeb' },
     ],
   },
   {

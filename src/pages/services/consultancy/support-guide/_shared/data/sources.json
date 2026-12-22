@@ -96,6 +96,78 @@
       "title": { "tr": "1507 Uygulama Esasları, 25.09.2026 tarihli 84 YK değişiklikleri işlenmiş metin, m. 4, 6–7, 10, 14 ve geçici m. 9. Tanımlar, süre, destek oranı, belge hazırlatma ve ilk beş proje", "en": "1507 Implementation Principles, text incorporating the 84 YK amendments of September 25, 2026, Art. 4, 6–7, 10, 14 and Provisional Art. 9. Definitions, duration, support rate, having documents prepared and first five projects" },
       "url": "https://tubitak.gov.tr/sites/default/files/2026-10/1507_UE_25.09.2026_84YK_islenmis_hali_0.pdf"
     },
+    "regulation-sme": {
+      "group": "legislation",
+      "publisher": { "tr": "Mevzuat Bilgi Sistemi", "en": "Legislation Information System" },
+      "title": { "tr": "Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliği, m. 4–6 ve 8–12. Sınıflar, KOBİ niteliği, işletme türleri ve çalışan sayısı", "en": "Regulation on Small and Medium-Sized Enterprises, Art. 4–6 and 8–12. Classes, SME status, types of enterprise and number of employees" },
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=7297&MevzuatTertip=5&MevzuatTur=21"
+    },
+    "kosgeb-employment-protection-directive-2026-1": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "İstihdamı Koruma Destek Programı Yönergesi, Rev. 5, 01.05.2026, 2026-1 dönemi, m. 10–11 ve 18. Performans desteği, finansman desteği ve ödeme", "en": "Employment Protection Support Program Directive, Rev. 5, May 1, 2026, 2026-1 period, Art. 10–11 and 18. Performance support, financing support and payment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2026/2026.05.01/%C4%B0stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Y%C3%B6nergesi_.pdf"
+    },
+    "kosgeb-entrepreneur-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Girişimci Destek Programı Yönergesi, Rev. 16, 06.11.2026, m. 4–8, 16–17, 37–38, geçici m. 4 ve değişiklik dipnotları. Destek unsurları, yararlanma koşulları ve geri ödeme", "en": "Entrepreneur Support Program Directive, Rev. 16, November 6, 2026, Art. 4–8, 16–17, 37–38, Provisional Art. 4 and the amendment footnotes. Support elements, eligibility conditions and repayment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.06/GDP_Yo%CC%88nergesi_%2816%29_%281%29.pdf"
+    },
+    "kosgeb-ai-credit-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Yapay Zeka Kredi Yönergesi, Rev. 02, 20.10.2026, m. 4–6, 8–9, 13 ve değişiklik dipnotları. Yürütme, üst limit, teminat, bloke ve geri ödeme", "en": "Artificial Intelligence Loan Directive, Rev. 02, October 20, 2026, Art. 4–6, 8–9, 13 and the amendment footnotes. Execution, upper limit, guarantee, block and repayment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/2026.09.28/Yapay_Zeka_Kredi_Yo%CC%88nergesi_Rev.02.pdf"
+    },
+    "kosgeb-capacity-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kapasite Geliştirme Destek Programı Yönergesi, Rev. 16, 15.11.2026, m. 4–7, 13, 22 ve 30. Tanımlar, kredi limitleri, başvuru koşulları ve kredi kullanımı", "en": "Capacity Development Support Program Directive, Rev. 16, November 15, 2026, Art. 4–7, 13, 22 and 30. Definitions, loan limits, application conditions and use of the loan" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.10.12/00-Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Yo%CC%88nergesi_15.11.26-796225.pdf"
+    },
+    "kosgeb-employment-protection-rules-2025": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "İstihdamı Koruma Destek Programı Uygulama Esasları, UE-39/03, 11.04.2025, m. 7–8. 2025 uygulamasında sektörler ve performans desteği", "en": "Employment Protection Support Program Implementation Principles, UE-39/03, April 11, 2025, Art. 7–8. Sectors and performance support in the 2025 implementation" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2025/2025.04.15/UE-39.02_%C4%B0stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Uygulama_Esaslar%C4%B1.pdf"
+    },
+    "kosgeb-green-industry-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Yeşil Sanayi Destek Programı Yönergesi, Rev. 01, 09.12.2026, m. 4 ve 7. Alt bileşenler, destek oranları ve üst limitler", "en": "Green Industry Support Program Directive, Rev. 01, December 9, 2026, Art. 4 and 7. Sub-components, support rates and upper limits" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Yes%CC%A7il_Sanayi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf"
+    },
+    "kosgeb-digital-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Yönergesi, Rev. 06, 09.10.2026, m. 5–7, 17 ve 18. Kapsam, kredi limitleri, vade, yararlanma koşulları, destek ödemesi ve diğer desteklerle ilişki", "en": "SME Digital Transformation Support Program Directive, Rev. 06, October 9, 2026, Art. 5–7, 17 and 18. Scope, loan limits, loan term, eligibility conditions, support payment and relation to other support" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf"
+    },
+    "kosgeb-segem-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "SEGEM Destek Programı Yönergesi, Rev. 02, 13.10.2026, m. 4–6, 13 ve 31. İşletici kuruluş, yıllık üst limit, dönemler ve yürürlük", "en": "SEGEM Support Program Directive, Rev. 02, October 13, 2026, Art. 4–6, 13 and 31. Operator, annual upper limit, periods and entry into force" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/2026/2026.10.14/SEGEM_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf"
+    },
+    "kosgeb-strategic-product-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Stratejik Ürün Destek Programı Yönergesi, Rev. 04, 06.05.2026, m. 5–7 ve 23. Başvuru, süre, oranlar, üst limitler ve geri ödeme", "en": "Strategic Product Support Program Directive, Rev. 04, May 6, 2026, Art. 5–7 and 23. Application, duration, rates, upper limits and repayment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/2026.05.06/Stratejik_%C3%9Cr%C3%BCn_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf"
+    },
+    "kosgeb-yonde-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, Rev. 5, 09.10.2026, m. 5–10 ve 18. Hizmetler, üst limitler ve yararlanma koşulları", "en": "YÖNDE - Mentoring and Assessment Support Program Directive, Rev. 5, October 9, 2026, Art. 5–10 and 18. Services, upper limits and eligibility conditions" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YONDE/2026/2026.10.12/YO%CC%88NDE_-_Yo%CC%88nderlik_ve_Deg%CC%86erlendirme_Destek_Program%C4%B1_Yo%CC%88nergesi_12.10.2026.pdf"
+    },
+    "kosgeb-global-competitiveness-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Küresel Rekabetçilik Destek Programı Yönergesi, Rev. 11, 15.11.2026, m. 4–7 ve 14. Kredi limitleri, destek puanı, başvuru yolları, kefalet ve çağrılar", "en": "Global Competitiveness Support Program Directive, Rev. 11, November 15, 2026, Art. 4–7 and 14. Loan limits, interest support points, application paths, surety and calls" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.11.23/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -204,6 +276,54 @@
       "title": { "tr": "1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı, program sayfası. Hizmet, oran, süre ve proje bütçesi üst limiti", "en": "1831 Green Innovation Technology Mentoring Call, program page. Service, rate, duration and upper limit of the project budget" },
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi"
     },
+    "kosgeb-entrepreneur": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Girişimci Destek Programı, başvuru şartları, destek unsurları ve iş kurma desteğindeki geçiş hükmü", "en": "Entrepreneur Support Program, application conditions, support elements and the transitional provision in the business start-up support" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
+    },
+    "kosgeb-segem": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Sektörel Gelişim Merkezi (SEGEM) Destek Programı, 20 Aralık 2025. Yararlanıcılar, yıllık üst limit, süre ve sıkça sorulan sorular", "en": "Sectoral Development Center (SEGEM) Support Program, December 20, 2025. Beneficiaries, annual upper limit, duration and frequently asked questions" },
+      "url": "https://kosgeb.gov.tr/site/tr/genel/detay/9327/sektorel-gelisim-merkezi-segem-destek-programi"
+    },
+    "kosgeb-capacity": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kapasite Geliştirme Destek Programı, başvuru şartları, destek unsurları tablosu ve EYDEP notu", "en": "Capacity Development Support Program, application conditions, table of support elements and the EYDEP note" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+    },
+    "kosgeb-teknoyatirim": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "KOBİ Teknolojik Ürün Yatırım (TEKNOYATIRIM) Destek Programı, program sayfası. Yürürlükten kaldırılan destekler arasındaki yeri ve başvuruya kapanış tarihi", "en": "SME Technological Product Investment (TEKNOYATIRIM) Support Program, program page. Its place among the repealed supports and the date it closed to applications" },
+      "url": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/6443/kobi-teknolojik-urun-yatirim-teknoyatirim-destek-programi"
+    },
+    "kosgeb-strategic-product": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Stratejik Ürün Destek Programı, başvuru şartları ve destek unsurları tablosu", "en": "Strategic Product Support Program, application conditions and table of support elements" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492"
+    },
+    "kosgeb-yonde": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı, program kapsamı ve hizmet başına destek limitleri", "en": "YÖNDE - Mentoring and Assessment Support Program, scope of the program and support limits per service" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi"
+    },
+    "kosgeb-global-competitiveness": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Küresel Rekabetçilik Destek Programı, başvuru şartları ve destek unsurları tablosu", "en": "Global Competitiveness Support Program, application conditions and table of support elements" },
+      "url": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9206"
+    },
+    "kosgeb-employment-protection": {
+      "group": "programs",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "İstihdamı Koruma Destek Programı, program sayfası. 2026 dönemlerinin başvuru tarihleri, 2026-2 dönemi koşulları ve mevzuat listesi", "en": "Employment Protection Support Program, program page. Application dates of the 2026 periods, conditions of the 2026-2 period and list of legislation" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi"
+    },
     "ipard-call-11": {
       "group": "calls",
       "publisher": { "tr": "TKDK", "en": "TKDK" },
@@ -269,6 +389,36 @@
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
       "title": { "tr": "1831-2024-1 çağrı duyurusu, 15.05.2025 güncellemesi, böl. 7–9. Süre, hizmet bedeli üst sınırı, oran ve başvuru süresi", "en": "1831-2024-1 call announcement, update of May 15, 2025, Sec. 7–9. Duration, upper limit of the service fee, rate and application period" },
       "url": "https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme_0.pdf"
+    },
+    "kosgeb-green-industry-call-2026-1": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Yeşil Sanayi Destek Programı, 2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı, 16 Kasım 2026. Takvim, başvuru koşulları, süre, bütçe, oran, giderler ve geri ödeme", "en": "Green Industry Support Program, 2026-01 Clean and Circular Economy in Industry Call for Project Proposals, November 16, 2026. Calendar, application conditions, duration, budget, rate, expenses and repayment" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Sanayide_Temiz_ve_Do%CC%88ngu%CC%88sel_Ekonomi_Proje_Teklif_C%CC%A7ag%CC%86r%C4%B1s%C4%B1.pdf"
+    },
+    "kosgeb-capacity-guide-2026-2": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kapasite Geliştirme Destek Programı Başvuru Kılavuzu, Haziran 2026, sürüm 2.0, PDF s. 6 ve 11. 2026-2 dönemi destek puanı ve hızlı büyüme hesabı", "en": "Capacity Development Support Program Application Guide, June 2026, version 2.0, PDF pp. 6 and 11. Interest support points and fast-growth calculation of the 2026-2 period" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Bas%CC%A7vuru_K%C4%B1lavuzu__2.0.pdf"
+    },
+    "kosgeb-capacity-guide-2026-3": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Kapasite Geliştirme Destek Programı Başvuru Kılavuzu, Ağustos 2026, sürüm 2.1, PDF s. 7 ve 12. 2026-3 dönemi destek puanı ve hızlı büyüme hesabı", "en": "Capacity Development Support Program Application Guide, August 2026, version 2.1, PDF pp. 7 and 12. Interest support points and fast-growth calculation of the 2026-3 period" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.08.21/Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Bas%CC%A7vuru_K%C4%B1lavuzu_v2.1.pdf"
+    },
+    "kosgeb-ai-credit-news": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "KOSGEB’den Teknoloji Girişimlerine Yapay Zekâ Kredi Programı, 9 Temmuz 2026 tarihli duyuru. Başvuru dönemi, kredi tutarı, geri ödeme ve hizmetler", "en": "Artificial Intelligence Loan Program from KOSGEB for Technology Startups, announcement of July 9, 2026. Application period, loan amount, repayment and services" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi"
+    },
+    "kosgeb-global-competitiveness-call-2026-1": {
+      "group": "calls",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Küresel Rekabetçilik Destek Programı 2026 yılı 1. başvuru dönemi duyurusu, 7 Eylül 2026. Başvuru tarihleri, başvuru yolları ve destek puanı", "en": "Announcement of the 1st application period of 2026 of the Global Competitiveness Support Program, September 7, 2026. Application dates, application paths and interest support points" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9476/kobilerin-kuresel-rekabet-gucunu-artiracak-destek-programina-basvurular-basladi"
     },
     "rd-centers-bulletin": {
       "group": "figures",
@@ -377,6 +527,12 @@
       "publisher": { "tr": "TÜBİTAK TEYDEB", "en": "TÜBİTAK TEYDEB" },
       "title": { "tr": "Destek programları ve çağrıları üst limitleri (Excel), 22.12.2026’da alınan sürüm. 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Yönerge ve EUREKA seyahat-koordinatörlük sekmeleri", "en": "Upper limits of the support programs and calls (Excel), version taken on December 22, 2026. The 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Directive and EUREKA travel-coordination sheets" },
       "url": "https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx"
+    },
+    "kosgeb-closed-programs": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "Yürürlükten Kaldırılan Destekler listesi, 22 Aralık 2026’da okunan sürüm. TEKNOYATIRIM’ın başvuruya kapandığı tarih", "en": "List of Repealed Supports, version read on December 22, 2026. The date TEKNOYATIRIM closed to applications" },
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/6530/yururlukten-kaldirilan-destekler"
     }
   },
   "pages": {
@@ -467,6 +623,35 @@
       "tubitak-1831-call-2024-1",
       "tubitak-1831",
       "tubitak-1507-rules"
+    ],
+    "kosgeb": [
+      "regulation-sme",
+      "kosgeb-employment-protection-directive-2026-1",
+      "kosgeb-entrepreneur-directive",
+      "kosgeb-ai-credit-directive",
+      "kosgeb-capacity-directive",
+      "kosgeb-employment-protection-rules-2025",
+      "kosgeb-green-industry-call-2026-1",
+      "kosgeb-capacity-guide-2026-2",
+      "kosgeb-capacity-guide-2026-3",
+      "kosgeb-entrepreneur",
+      "kosgeb-digital",
+      "kosgeb-segem",
+      "kosgeb-capacity",
+      "kosgeb-teknoyatirim",
+      "kosgeb-strategic-product",
+      "kosgeb-yonde",
+      "kosgeb-ai-credit-news",
+      "kosgeb-global-competitiveness",
+      "kosgeb-global-competitiveness-call-2026-1",
+      "kosgeb-employment-protection",
+      "kosgeb-green-industry-directive",
+      "kosgeb-digital-directive",
+      "kosgeb-segem-directive",
+      "kosgeb-closed-programs",
+      "kosgeb-strategic-product-directive",
+      "kosgeb-yonde-directive",
+      "kosgeb-global-competitiveness-directive"
     ]
   }
 }

@@ -1,0 +1,436 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/kosgeb · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/kosgeb/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / KOSGEB Destekleri. 2026-12-22 tarihi itibarıyladır.
+
+# KOSGEB Destekleri
+
+Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB), küçük ve orta büyüklükteki
+işletmelere (KOBİ) iş kurma, büyüme, dijitalleşme ve üretim yatırımları için destek programları yürütür. Bir programa
+hangi işletmenin başvurabileceğini çoğu zaman işletmenin ölçeği, yaşı ve ekonomik faaliyet kodu belirler. Desteklerin
+bir kısmı geri ödemesizdir, İş Geliştirme Desteği gibi bir kısmını ise işletme geri öder. Faiz desteği veren kredi
+programlarında işletme anaparayı bankaya öder, KOSGEB faiz veya kâr payı giderinin bir kısmını karşılar. [1] [3] [10] [11]
+
+- **KOBİ üst sınırı:** 1 milyar TL. Net satış hasılatı veya mali bilançodan biri bu tutarı aşmaz, çalışan sayısı 250’den azdır. [1]
+- **İş Geliştirme Desteği üst limiti:** 2.250.000 TL. %80 oranında ve geri ödemeli, belirli girişimci gruplarında 250.000 TL eklenir. [3]
+- **Faiz desteği puanı:** 20 puan. Kapasite Geliştirme, KOBİ Dijital Dönüşüm ve Küresel Rekabetçilik program sayfalarında. [11] [13] [18]
+- **YÖNDE üst limiti:** 700.000 TL. Dört hizmete %100 oranında geri ödemesiz destek, program süresi 36 ay. [26]
+
+---
+
+## İşletme ölçeği ve başvuru koşulları
+
+KOBİ’nin tanımı ve sınıfları Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliği’nde yer alır. Her sınıfta yıllık çalışan
+sayısının sınırın altında kalması, yıllık net satış hasılatı ile mali bilançodan en az birinin de ilgili tutarı aşmaması
+aranır. [1]
+
+| Sınıf                     | Yıllık çalışan sayısı | Net satış hasılatı veya mali bilançodan biri | Kaynak |
+| ------------------------- | --------------------- | -------------------------------------------- | ------ |
+| Mikro işletme             | 10’dan az             | En çok 10 milyon TL                          | [1]    |
+| Küçük işletme             | 50’den az             | En çok 100 milyon TL                         | [1]    |
+| Orta büyüklükteki işletme | 250’den az            | En çok 1 milyar TL                           | [1]    |
+
+Çalışan sayısı yıllık iş birimiyle ölçülür. Bir takvim yılında hizmet akdiyle çalışanların prim gün sayıları toplanır ve
+360’a bölünür. Çıraklar ve staj yapan öğrenciler sayılmaz. Bilanço esasına göre defter tutmayan işletmelerde yalnız
+çalışan sayısına bakılır. [1]
+
+İşletmenin başka işletmelerle sermaye ilişkisi de hesaba girer. Sermayede %25 veya daha fazla, %50 veya daha az pay
+ilişkisi bulunan ortak işletmenin verileri ortaklık oranında eklenir. Sermayenin çoğunluğuna dayanan bağlı işletmenin
+verileri ise tamamıyla eklenir. Sermayesinin %25 veya fazlası, Yönetmeliğin saydığı istisnalar dışındaki kamu kurum ve
+kuruluşlarının kontrolünde olan işletme KOBİ sayılmaz. [1]
+
+> **Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliği, madde 6/1** [1]
+>
+> “KOBİ niteliği belirlenirken dikkate alınan kriterlerden herhangi birini, son iki hesap dönemine ait verileri ile aşan işletmeler KOBİ niteliğini kaybeder. Son hesap dönemine ait verileri ile söz konusu kriterlerin altına düşen işletmeler KOBİ niteliği kazanır.”
+
+“Son iki hesap dönemine ait verileri ile” ifadesi, sınırın tek bir dönem aşılmasının KOBİ niteliğini kaldırmadığını
+gösterir. Örneğin yıllık çalışan sayısı yalnız son hesap döneminde 250’ye ulaşan işletme KOBİ niteliğini korur. Sayı art
+arda iki dönemde 250 veya üzerindeyse nitelik kaybedilir. Sınırın altına inen işletme niteliği tek bir dönemin verisiyle
+yeniden kazanır. İşletmenin mikro, küçük veya orta sınıfını ise son hesap döneminin verileri belirler. [1]
+
+KOSGEB programlarında işletmenin KOSGEB veri tabanında kayıtlı ve aktif olması, işletme beyanının da güncel olması
+aranır. KOBİ niteliğine, başvuru formunun sistemde ilk onaylandığı tarihteki güncel işletme beyanına göre bakılır.
+Programların sektör koşulu ekonomik faaliyet koduyla (NACE kodu) belirlenir. Örneğin İş Geliştirme Desteği ve Kapasite
+Geliştirme Destek Programı imalattaki (Kısım C) işletmelere açıktır. Telekomünikasyon (61), bilgisayar programlama ve
+danışmanlık (62), bilişim altyapısı ve veri işleme (63) ve bilimsel araştırma ve geliştirme (72) bölümlerindeki
+işletmeler de bu iki programa başvurabilir. [3] [5] [13]
+
+---
+
+## İş kurma ve iş geliştirme
+
+Girişimci Destek Programı’nın İş Kurma Desteği’ne, KOSGEB’in desteklediği sektörlerdeki işletmeler kuruluş tarihinden
+itibaren bir yıl içinde başvurabilir. 16 Aralık 2024 ve sonrasında kurulan işletmeler, diğer koşulları taşırlarsa bir
+yıl şartı aranmadan 31 Aralık 2026’ya kadar başvurabilir. İş Kurma Desteği’ne sürekli başvurulabilir. Dijital şirket
+tanımına uyan işletmeler dışında, girişimcinin başvurudan önce geleneksel girişimci eğitimini tamamlaması aranır. Destek
+%100 oranında geri ödemesizdir ve süresi 24 aydır. [3] [10]
+
+Desteğin iki unsuru vardır. Sanayi ve Teknoloji Bakanlığı’nın dijital şirket tanımına uygun kurulan işletmelere,
+Bakanlığın belirlediği platform kayıt ücreti kadar geri ödemesiz destek verilir. Girişimcisi genç, kadın, engelli, gazi
+veya birinci derecede şehit yakını olan işletmeler ise toplam 8 brüt asgari ücrete kadar performans desteği alabilir. Bu
+destek üçer aylık sekiz dönemde, her dönem için bir brüt asgari ücret olarak ödenir. Ödeme için dönemdeki satışların en
+az bir brüt asgari ücret, hizmet akdiyle çalışanların prim günleri toplamının da en az 90 olması aranır. [3]
+
+5 Ekim 2026 tarihli değişiklikle gerçek kişi işletmesine 10.000 TL, sermaye şirketine 20.000 TL ödenen kuruluş desteği
+ve iş kurma kapsamındaki personel giderleri desteği kaldırılmıştır. Aynı değişiklik İş Kurma Desteği’nin süresini 36
+aydan 24 aya indirmiştir. [3]
+
+İş Geliştirme Desteği’ne imalat ile 61, 62, 63 ve 72 kodlu bölümlerdeki işletmeler kuruluş tarihinden itibaren üç yıl
+içinde başvurabilir. Teknogirişim Rozeti sahibi işletmelerde yıl şartı aranmaz. Projedeki personel, makine-teçhizat ve
+kalıp, yazılım ve hizmet alımı giderleri %80 oranında ve geri ödemeli olarak desteklenir. Proje süresi 24 aydır.
+Başvurular takvim formunda ilan edilen dönemlerde yapılır ve ileri girişimci eğitiminin önceden tamamlanması
+aranır. [3] [10]
+
+> **Girişimci Destek Programı Yönergesi, madde 8/5** [3]
+>
+> “İş geliştirme desteği kapsamında toplamda 2.250.000.-TL’ye kadar geri ödemeli destek sağlanır. Girişimcinin genç, kadın, engelli, gazi veya birinci derecede şehit yakını olması durumunda destek üst limitine 250.000.-TL ilave edilir.”
+
+“Toplamda” sözcüğü sınırın proje boyunca ödenen desteğin tamamına uygulandığını gösterir. Girişimci bu gruplardan
+birindeyse sınır 2.500.000 TL olur. Genç girişimci, başvuru tarihinde 35 yaşını tamamlamamış kişidir. [3]
+
+---
+
+## Teknolojik ürünü üretime geçirme
+
+### TEKNOYATIRIM
+
+KOBİ Teknolojik Ürün Yatırım (TEKNOYATIRIM) Destek Programı 30 Haziran 2025’te başvuruya kapatılmıştır. Programın
+sayfası KOSGEB’in sitesinde yürürlükten kaldırılan destekler arasında yer alır. [14] [24]
+
+### Stratejik Ürün
+
+Stratejik Ürün Destek Programı’na Türkiye’de yerleşik, sermaye şirketi statüsündeki KOBİ’ler başvurabilir. İşletmenin,
+Teknoloji Odaklı Sanayi Hamlesi Programı çağrı planındaki ürünleri üretmek için Bakanlığa ön başvuru yapmış, kesin
+başvuruya davet edilmiş ve Program Portali üzerinden KOSGEB’e yönlendirilmiş olması aranır. Yatırım projesinin süresi
+üç ayın tam katları olarak belirlenir ve en çok 24 aydır. [15] [25]
+
+| Destek                         | Oran ve ödeme türü  | Üst limit     | Kaynak |
+| ------------------------------ | ------------------- | ------------- | ------ |
+| Bağımsız değerlendirme desteği | %100, geri ödemesiz | 50.000 TL     | [25]   |
+| Personel giderleri desteği     | %80, geri ödemeli   | 10.000.000 TL | [25]   |
+
+Personel desteği, başvurudan önceki son 4 ayda işletmede çalışmamış ve başvurudan sonra işe alınan personel için
+verilir. Kişi başına aylık üst limit, brüt asgari ücretin işverene toplam maliyetinin 2 katıdır. Geri ödeme, programın
+tamamlanmasından sonraki 6 aylık ödemesiz dönemin ardından üçer aylık dönemlerde 4 eşit taksitle yapılır. Taksitler
+zamanında ödenirse faiz ve komisyon uygulanmaz. [25]
+
+### Temiz ve döngüsel üretim
+
+Yeşil Sanayi Destek Programı’nın 2026-01 Sanayide Temiz ve Döngüsel Ekonomi çağrısı, imalattaki küçük ve orta
+büyüklükteki işletmelere açıktır. Mikro işletmeler başvuramaz. İşletmenin 16 Kasım 2026’daki ilan tarihinden en az 2 yıl
+önce kurulmuş olması, bilanço esasına göre defter tutması ve güncel Sanayi Sicil Belgesi taşıması aranır. Ön başvurular
+9 Aralık 2026’da kapanmıştır. 21 Aralık 2026–31 Ocak 2027 arasındaki proje başvurusunu yalnız birinci aşama
+değerlendirmesini geçen işletmeler yapabilir. [7]
+
+Proje süresi 12 aydır ve proje toplam bütçesinin en az 1.000.000 TL olması aranır. Personel, makine ve teçhizat, yazılım
+ve hizmet alımı giderleri katma değer vergisi (KDV) hariç %70 oranında ve geri ödemeli olarak, en çok 7.000.000 TL’ye
+kadar desteklenir. Geri ödeme, proje bitişinden sonraki 12 aylık ödemesiz dönemin ardından üçer aylık dönemlerde 4 eşit
+taksitle yapılır. Desteklenen projeler 1 Nisan 2027’de başlar. [7]
+
+Bu oran ve üst limit 2026-01 çağrısına aittir. Yönerge destek türünü geri ödemeli olarak sabitler, oranı ve TL
+cinsinden üst limiti her çağrıda ilan edilmek üzere bırakır. Enerji sistemlerinin karbonsuzlaştırılmasına yönelik alt
+bileşen 1.1 için yönergedeki oran %60, üst limit 500.000 ABD Doları karşılığıdır. Kaynak verimliliğine ve karbon ayak
+izinin azaltılmasına yönelik alt bileşen 1.2 için oran %70, üst limit 150.000 ABD Doları karşılığıdır. [21]
+
+---
+
+## Büyüme ve finansman
+
+### Kapasite Geliştirme
+
+Kapasite Geliştirme Destek Programı, ölçek büyütme ve dijital dönüşüm yatırımlarında kullanılan kredinin faiz veya kâr
+payı giderine geri ödemesiz destek verir. Programdan imalat ile 61, 62, 63 ve 72 kodlu bölümlerdeki küçük ve orta
+büyüklükteki işletmeler yararlanabilir. Mikro işletmeler başvuramaz. İmalattaki işletmenin, başvuru formunu ilk
+onayladığı tarihte geçerli bir Sanayi Sicil Belgesi taşıması ve Yalın Olgunluk Değerlendirme Analizi (YODA) yaptırmış
+olması aranır. Dijital dönüşüm yatırımına yönelik projelerde dijital dönüşüm veya olgunluk değerlendirmesi de
+istenir. [5] [13]
+
+> **Kapasite Geliştirme Destek Programı Yönergesi, madde 13/8** [5]
+>
+> “NACE kodu Kısım C – İmalat sektörlerinde faaliyet gösteren işletmenin YODA yaptırmış olması gerekir. YODA raporu tarihinin, ilan edilen son başvuru tarihi ve öncesinde olması esastır. Raporun başvuru formunun işletme tarafından ilk onaylandığı tarih itibariyle son bir yıl içerisinde alınmış olması gerekir.”
+
+“İlan edilen son başvuru tarihi ve öncesinde” ifadesi raporun en geç başvuru döneminin son günü tarihli olmasını ister.
+“Son bir yıl içerisinde” ifadesi ise süreyi, başvuru formunun ilk onaylandığı tarihten geriye doğru bir yılla sınırlar.
+Örneğin formu ilk onaylamadan 13 ay önce alınmış bir YODA raporu bu koşulu karşılamaz. Dijital dönüşüm veya olgunluk
+değerlendirme raporunda da aynı iki koşul aranır. [5]
+
+Program hızlı büyüyen işletmelere açıktır. Hızlı büyüyen işletmede, hesaplamaya esas başlangıç yılında en az 10 çalışan
+(3.600 prim günü) aranır. İstihdamın veya net satışların da üç yıllık dönemde yılda ortalama en az %10 artmış olması
+aranır. Hesapta ortak ve bağlı işletmeler dikkate alınmaz, yalnız başvuru sahibinin verileri kullanılır. Net
+satışlar gayrisafi yurt içi hasıla (GSYH) deflatörüyle düzeltilir. Geçerli Teknogirişim Rozeti olan işletmelerde ve
+KOSGEB ile protokol imzalayan paydaşların tedarikçi geliştirme için bildirdiği işletmelerde bu şart aranmaz. [5]
+
+2026-2 ve 2026-3 dönemlerinin başvuru kılavuzlarına göre başlangıç yılı 2022’dir ve hesap 2022–2025 verileriyle
+yapılır. [8] [9]
+
+İşletme başına kredi alt limiti 1.000.000 TL, üst limiti 20.000.000 TL’dir. Personel, makine-teçhizat ve kalıp, yazılım
+ve hizmet alımı giderleri ile işletme sermayesi kapsamdadır. Proje süresi 24 aydır. İşletme isterse kurul kararıyla 3
+veya 6 ay ek süre verilebilir, toplam süre 30 ayı geçemez. Her kredinin vadesi en çok 36 aydır. [5] [13]
+
+Destek puanı, KOSGEB’in karşıladığı faiz veya kâr payı puanıdır. Puanı Başkanlık Makamı Oluru belirler ve hesapta
+kredinin kullandırıldığı tarihte geçerli puan esas alınır. Program sayfası ve 2026 kılavuzları puanı 20 olarak
+verir. [5] [8] [9] [13]
+
+Savunma, havacılık ve uzay alanında KOSGEB ile iş birliği yapan paydaşların tedarikçi geliştirme için bildirdiği
+işletmelerde kredi üst limiti 30.000.000 TL’dir. Bu işletmeler savunma alanında proje sunarsa, başvuruyu ilk
+onayladıkları tarihte geçerli bir sertifika aranır. Sertifika, Savunma Sanayii Başkanlığı’nın Endüstriyel Yetkinlik
+Değerlendirme ve Destekleme Programı (EYDEP) kapsamında verilir. Üst limit EYDEP-C için 25.000.000 TL, EYDEP-B için
+27.500.000 TL, EYDEP-A için 30.000.000 TL’dir. Onaydan sonraki seviye değişiklikleri dikkate alınmaz. [5] [13]
+
+### Küresel Rekabetçilik
+
+Küresel Rekabetçilik Destek Programı da kredinin faiz veya kâr payı giderine geri ödemesiz destek verir. Kredi alt
+limiti 30.000.000 TL, üst limiti 75.000.000 TL’dir. Proje süresi 24 aydır ve işletmenin talebiyle en çok 30 aya
+uzatılabilir. Her kredinin vadesi en çok 36 aydır. Destekleme kararı alınan işletmelerin Kredi Garanti Fonu veya Katılım
+Finans Kefalet kefaletinden yararlanması sağlanır. [18] [27]
+
+Yönergeye göre destek puanı en fazla 20’dir ve Başkanlık Makamı Oluru ile belirlenir. KOSGEB, 2026 yılının birinci
+başvuru dönemini 7–30 Eylül 2026 olarak duyurmuş ve bu dönem için 20 puan açıklamıştır. Çağrılar Başkanlık Makamı Oluru
+ile yürürlüğe girer ve KOSGEB’in internet sitesinde ilan edilir. [19] [27]
+
+Başvuruda beş yoldan biri aranır. İlk iki yol hızlı büyüyen işletmeler içindir. Bunlardan biri orta-yüksek veya yüksek
+teknoloji düzeyinde son üç yılın her birinde ihracatı artırmayı, diğeri son üç yılın her birinde hem ihracatı hem Ar-Ge
+harcamasını artırmayı ister. Üçüncü yol, Teknoloji Odaklı Sanayi Hamlesi öncelikli ürünler listesindeki ürünlerle
+ilgili yüksek teknolojili orta ölçekli işletmelere, dördüncüsü Turcorn 100 Programı’na alınan işletmelere açıktır.
+7 Eylül 2026’da eklenen beşinci yol, ilan edilecek çağrılardaki sektörel ve bölgesel şartları sağlayan ihracatçılar
+içindir. [18] [27]
+
+> **Program sayfası ve duyuruda dört yol**
+>
+> Program sayfası ve 7 Eylül 2026 tarihli başvuru duyurusu ilk dört yolu sayar. Beşinci yol yalnız yönergede yer
+> alır. [18] [19] [27]
+
+---
+
+## Dijitalleşme ve işletme hizmetleri
+
+### KOBİ Dijital Dönüşüm
+
+KOBİ Dijital Dönüşüm Destek Programı, imalattaki küçük ve orta büyüklükteki işletmelerin yeni makine, teçhizat, yazılım
+ve donanım alımı için kullandığı kredinin faiz giderine geri ödemesiz destek verir. Mikro işletmeler yararlanamaz.
+Başvuru için program sayfasında sayılan kuruluşların belgelendirdiği danışmanlardan alınmış onaylı bir dijital dönüşüm
+veya olgunluk değerlendirme raporu aranır. Son mali yılda öz kaynak toplamının, son üç mali yılın en az birinde de
+faaliyet kârının pozitif olması gerekir. [11] [22]
+
+Kredi 1.000.000 TL ile 20.000.000 TL arasındadır ve program sayfasında destek puanı 20’dir. Program süresi 24 ay, kredi
+vadesi en çok 36 aydır. Banka uygun bulursa 36 aylık vadeyi aşmamak üzere 6 aya kadar ödemesiz dönem uygulanabilir.
+Program sayfası protokole taraf bankaları Türk Ekonomi Bankası, Türkiye İş Bankası ve Yapı ve Kredi Bankası olarak
+gösterir. [11] [22]
+
+### YÖNDE
+
+YÖNDE - Yönderlik ve Değerlendirme Destek Programı, dört danışmanlık ve değerlendirme hizmetine %100 oranında geri
+ödemesiz destek verir. Programın üst limiti 700.000 TL, süresi 36 aydır. [16] [26]
+
+| Hizmet                                                | Hizmet başına üst limit | Program boyunca üst limit | Kaynak |
+| ----------------------------------------------------- | ----------------------- | ------------------------- | ------ |
+| Dijital dönüşüm değerlendirme analizi ve yol haritası | 20.000 TL               | 40.000 TL                 | [26]   |
+| Sürdürülebilirlik raporlaması                         | 100.000 TL              | 200.000 TL                | [26]   |
+| YODA                                                  | 20.000 TL               | 40.000 TL                 | [26]   |
+| Bağımsız değerlendirme raporu                         | 150.000 TL              | 450.000 TL                | [26]   |
+
+Hizmetlerin program boyunca üst limitlerinin toplamı 730.000 TL’dir. Ödenen destek yine de programın 700.000 TL’lik üst
+limitini aşamaz. Dijital dönüşüm hizmetinden ve sürdürülebilirlik raporlamasından en fazla iki kez yararlanılır ve ikinci
+hizmetin öncekinin bitişinden en az bir yıl sonra başlaması aranır. Sürdürülebilirlik raporunun Türkiye Sürdürülebilirlik
+Raporlama Standartları’na uygun olması ve güvence denetiminin bağımsız denetim kuruluşunca yapılması gerekir. [26]
+
+> **YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, madde 10/2** [26]
+>
+> “Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Hizmeti Desteği, Sürdürülebilirlik Raporlaması Hizmeti Desteği ve Yalın Olgunluk Değerlendirme Analizi (YODA) Hizmeti Desteği’nden KOSGEB tarafından desteklenen sektörlerde faaliyet gösteren NACE kodu Kısım C – İmalat sektöründeki küçük ve orta büyüklükteki işletmeler yararlanabilir. Mikro ölçekli işletmeler bu desteklerden yararlanamaz.”
+
+“NACE kodu Kısım C – İmalat sektöründeki küçük ve orta büyüklükteki işletmeler” ifadesi üç hizmeti imalattaki küçük ve
+orta büyüklükteki işletmelerle sınırlar. Mikro işletmeler bu üç hizmetten yararlanamaz. Bağımsız değerlendirme
+hizmetinden ise mikro, küçük ve orta büyüklükteki işletmeler yararlanabilir. Bu hizmet, Teknoloji Odaklı Sanayi Hamlesi
+Programı başvurularına ait bağımsız değerlendirme raporlarını kapsar. Stratejik Ürün Destek Programı da bu raporlara
+50.000 TL’ye kadar destek verir, ancak aynı gider için iki KOSGEB programından destek alınamaz. [25] [26]
+
+### Yapay Zekâ Kredisi
+
+Yapay Zekâ Kredisi’ni KOSGEB iş birliğiyle GO Dijital Teknoloji Hizmetleri Anonim Şirketi (GO Dijital) yürütür.
+Yapay Zekâ Kredisi, başvuru tarihinde geçerli Teknogirişim Rozeti olan ve GO Dijital Cüzdan hesabı bulunan işletmelere
+açıktır. Kredi, KOSGEB’in yayımladığı hizmet sağlayıcılar listesindeki sağlayıcılardan, hizmet giderleri tablosundaki
+hizmetler için kullanılır. İşletme başına üst limit 5.000.000 TL’dir ve faiz ya da komisyon uygulanmaz. Vade 24 aydır,
+ilk 12 ay ödemesizdir. Geri ödeme dörder aylık dönemlerde 4 eşit taksitle yapılır. [4]
+
+GO Dijital, kesin teminat mektubu karşılığında en fazla 500.000 TL’lik kredi limiti tanımlar. İşletmenin hizmet
+sağlayıcılardan aldığı ücretsiz hizmet kullanım limiti varsa, teminat karşılığında bu tutar kadar ek limit de tanımlanır.
+Tanımlanan kredi kullanıldıktan sonra yeni teminat mektubuyla yeniden tanımlama yapılabilir. İlk blokeli aktarımdan
+itibaren 12 ay içinde en fazla dört tanımlama yapılır ve tanımlanan kredilerin toplamı 5.000.000 TL’yi aşamaz. [4]
+
+Kredi GO Dijital Cüzdan hesabına blokeli olarak aktarılır. İşletme hizmeti alıp faturayı cüzdana yükler, uygun bulunan
+gider kalemlerinin KDV hariç tutarı blokeden serbest bırakılır. KOSGEB’in duyurusu başvuruların 9 Temmuz–31 Aralık 2026
+arasında alınacağını belirtir ve hizmetleri yüksek performanslı işlem kaynakları, güvenli veri depolama ve yapay zekâ
+araçları olarak örnekler. [4] [17]
+
+> **Duyuru ile yönerge arasındaki farklar**
+>
+> KOSGEB’in 9 Temmuz 2026 tarihli duyurusu kredi tutarını 500.000 TL ile 5.000.000 TL arası olarak verir. Geri ödemenin
+> 12 aylık ödemesiz dönemden sonra “12 ay eşit taksit halinde” yapılacağını belirtir. Yönergenin 20 Ekim 2026 tarihli
+> metninde alt limit yoktur ve geri ödeme dörder aylık dönemlerde 4 eşit taksitle yapılır. Duyuru hizmetlerin KOSGEB
+> ile protokol imzalayan veri merkezlerinden alınacağını söyler, yönerge ise yayımlanan hizmet sağlayıcılar listesine
+> dayanır. [4] [17]
+
+---
+
+## İstihdamı koruma ve merkez işletmeciliği
+
+İstihdamı Koruma Destek Programı, imalat sektöründe istihdamını koruyan işletmelere destek verir. 2025 uygulamasında
+tekstil, giyim, deri, mobilya ile düğme ve fermuar gibi ürünlerin imalatında aylık 30 prim günü için 2.500 TL performans
+desteği öngörülmüştü. 2026’nın ilk döneminde (3 Mart–30 Nisan 2026 başvuruları) aynı sektörlerde bu tutar
+3.500 TL’ydi. Üst limit 249 çalışan ve 360 prim günü karşılığı 10.458.000 TL’ydi. Diğer imalat işletmelerine,
+protokollü bankalardan kullandıkları kredi için 10 destek puanına karşılık gelen tutarla sınırlı finansman desteği
+öngörülmüştü. Ödenen destek yalnız vergi dairesi ve Sosyal Güvenlik Kurumu (SGK) prim borçlarının ödenmesinde
+kullanılabilir. [2] [6] [20]
+
+1 Eylül–30 Kasım 2026 arasındaki ikinci dönemde yalnız finansman desteği için başvuru alındı ve KOBİ’lerin yanında büyük
+işletmeler de başvurabildi. Bu dönemde kredi üst limiti KOBİ’ler için 50 milyon TL, büyük işletmeler için
+150 milyon TL’ydi. Destek en çok 12 destek puanına karşılık gelen tutarla sınırlıydı. Performans desteği uygulanmadı.
+2026 yılının iki başvuru dönemi de kapanmıştır. [20]
+
+### Sektörel Gelişim Merkezi (SEGEM)
+
+SEGEM Destek Programı’na model fabrikalar, Rekabetçi Sektörler Programı kapsamındaki merkezler ve sektörün gelişimine
+katkı sunan işletmeler başvurabilir. Başvuru sahibinin anonim şirket olması ve bu statüyü program boyunca koruması
+aranır. Başvurusu kabul edilen ve kabul sözleşmesini imzalayan şirket işletici kuruluş olur. Personel, yazılım,
+eğitim, danışmanlık, organizasyon ve tanıtım giderleri %100 oranında geri ödemesiz desteklenir. Program 10 yıl sürer
+ve 3, 4 ve 3 yıllık üç dönem hâlinde uygulanır. Program sayfası başvuruların sürekli açık olduğunu belirtir. [12] [23]
+
+> **SEGEM Destek Programı Yönergesi, madde 5/4** [23]
+>
+> “Destek programı kapsamında her bir işletici kuruluş için yıllık destek üst limiti bu yönergenin yürürlüğe girdiği yıl için 5.000.000 TL’dir. Yıllık destek üst limiti, her takvim yılı başında, Tüketici Fiyat Endeksi ve Yurt İçi Üretici Fiyat Endeksinin on iki aylık ortalamalara göre değişim oranı dikkate alınarak (TÜFE+Yİ-ÜFE)/2 oranında güncellenerek https://www.kosgeb.gov.tr/ adresinde yayımlanır. Destek oranı %100 olarak uygulanır.”
+
+“Bu yönergenin yürürlüğe girdiği yıl için” ifadesi 5.000.000 TL’yi başlangıç yılına bağlar. Sonraki yıllarda limit,
+Tüketici Fiyat Endeksi ile Yurt İçi Üretici Fiyat Endeksi’nin on iki aylık ortalamalara göre değişim oranlarının
+ortalaması olan “(TÜFE+Yİ-ÜFE)/2” oranında güncellenir. Her işletici kuruluşun limiti, kendi yıllık döneminin
+başladığı tarihte geçerli tutara sabitlenir ve o dönem boyunca değişmez. [23]
+
+> **İki metinde başlangıç yılı**
+>
+> Program sayfası yıllık üst limiti 6.506.000 TL olarak verir ve bu tutarı uygulama esaslarının yürürlüğe girdiği 2026
+> yılına bağlar. Yönerge ise 21 Aralık 2025’te yürürlüğe girmiştir ve yürürlük yılı için 5.000.000 TL öngörür. İki metin
+> hangi yılın başlangıç yılı sayılacağında ayrılır. 2027 limiti yönergeye göre yıl başında güncellenip KOSGEB’in internet
+> sitesinde yayımlanır. [12] [23]
+
+---
+
+## Başvuru öncesi bütçe kontrolü
+
+Aşağıdaki tablo programları ödeme türüne göre gösterir. Geri ödemeli destek proje bittikten sonra taksitlerle KOSGEB’e
+geri ödenir. Faiz desteği programlarında anapara bankaya ödenir, KOSGEB faiz veya kâr payının belirli bir puanını
+karşılar. Yapay Zekâ Kredisi’nde ise krediyi GO Dijital tanımlar, faiz ve komisyon uygulanmaz. [3] [4] [5] [7] [25]
+
+| Program                                                           | Ödeme türü                                                      | Oran ve üst limit                                                     | Kaynak         |
+| ----------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------- | -------------- |
+| İş Kurma Desteği                                                  | Geri ödemesiz                                                   | %100                                                                  | [3]            |
+| İş Geliştirme Desteği                                             | Geri ödemeli                                                    | %80, en çok 2.250.000 TL (belirli girişimci gruplarında 2.500.000 TL) | [3]            |
+| Stratejik Ürün                                                    | Personelde geri ödemeli, bağımsız değerlendirmede geri ödemesiz | %80 ve 10.000.000 TL, %100 ve 50.000 TL                               | [25]           |
+| Yeşil Sanayi, 2026-01 çağrısı                                     | Geri ödemeli                                                    | %70, en çok 7.000.000 TL                                              | [7]            |
+| Kapasite Geliştirme, KOBİ Dijital Dönüşüm ve Küresel Rekabetçilik | Kredi faizine geri ödemesiz destek                              | 20 puan                                                               | [11] [13] [18] |
+| Yapay Zekâ Kredisi                                                | Faizsiz ve komisyonsuz kredi                                    | En çok 5.000.000 TL                                                   | [4]            |
+| YÖNDE                                                             | Geri ödemesiz                                                   | %100, en çok 700.000 TL                                               | [26]           |
+| SEGEM                                                             | Geri ödemesiz                                                   | %100, 2026 için yıllık 6.506.000 TL                                   | [12]           |
+
+> **Örnek hesap**
+>
+> İş Geliştirme Desteği’nde kurulun 2.812.500 TL’lik gideri uygun bulduğu varsayılsın. %80 oranla hesaplanan destek
+> 2.250.000 TL olur ve üst limite eşittir. Giderin 562.500 TL’sini işletme kendi kaynağından karşılar. Proje bitişinden
+> sonraki 12 aylık ödemesiz dönemin ardından destek, üçer aylık dönemlerde 562.500 TL’lik dört eşit taksitle geri ödenir.
+> Taksitler zamanında ödenirse faiz ve komisyon uygulanmaz. [3]
+
+İş Geliştirme Desteği’nde hangi giderin desteğe alınacağına, giderin konusuna, miktarına ve tutarına kurul karar verir.
+Kapasite Geliştirme’de de kredi kullandırımına esas proje giderlerini kurul belirler. [3] [5]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### Kuruluşunun üzerinden üç yıl geçen işletme İş Geliştirme Desteği’ne başvurabilir mi?
+
+> **Girişimci Destek Programı Yönergesi, madde 16/6** [3]
+>
+> “İşletme; iş kurma desteğine kuruluş tarihinden itibaren bir yıl içerisinde, iş geliştirme desteğine kuruluş tarihinden itibaren üç yıl içerisinde başvuru yapabilir. İşletmenin teknogirişim rozeti sahibi olması durumunda iş geliştirme ve iş geliştirme faiz/kar payı desteğinde yıl şartı aranmaz.”
+
+Yönerge İş Kurma Desteği için “bir yıl içerisinde”, İş Geliştirme Desteği için “üç yıl içerisinde” başvuru ister. Kuruluşunun üzerinden üç yıl geçen işletme bu desteğe başvuramaz. İşletme Teknogirişim Rozeti sahibiyse İş Geliştirme Desteği’nde ve İş Geliştirme Faiz/Kâr Payı Desteği’nde “yıl şartı aranmaz”. Kuruluş tarihi, şahıs işletmelerinde vergi levhasındaki işe başlama tarihi, şirketlerde ticaret siciline tescil tarihidir.
+
+### İş Geliştirme Desteği nasıl geri ödenir?
+
+> **Girişimci Destek Programı Yönergesi, madde 37/1** [3]
+>
+> “İş Geliştirme Desteği kapsamında yapılacak geri ödemeler; proje süresinin bitiş tarihinden sonra 12 ayı ödemesiz olmak üzere, üçer aylık dönemler halinde 4 eşit taksitte yapılır. İlk taksitin geri ödeme tarihi, proje süresinin bitiş tarihinden sonraki 12 aylık süreyi takip eden ilk iş günüdür.”
+
+Proje bitişini izleyen 12 ay ödemesiz geçer. Ardından destek “üçer aylık dönemler halinde 4 eşit taksitte” geri ödenir. Taksitler zamanında ödenirse faiz ve komisyon uygulanmaz. Destek ödemesinden önce işletmeden teminat alınır.
+
+### Kapasite Geliştirme’de ilk kredi ne zamana kadar kullanılmalı?
+
+> **Kapasite Geliştirme Destek Programı Yönergesi, madde 22/7-c** [5]
+>
+> “İşletmenin ilk kredi kullanımını proje başlangıç tarihinden itibaren 9 ay içerisinde gerçekleştirmesi gerekmektedir. Bu süre içerisinde de en az bir kredi kullandırımının gerçekleşmemesi durumunda işletmenin projesi iptal edilir. Projesi iptal edilen işletmeler programa tekrar başvurabilir.”
+
+İlk kredi kullanımı proje başlangıcından itibaren “9 ay içerisinde” gerçekleşmelidir. Proje başlangıç tarihi, desteklemeye ilişkin ilk kurul kararının evrak kaydına alındığı tarihtir. Bu sürede hiç kredi kullandırılmazsa proje iptal edilir, ancak işletme programa “tekrar başvurabilir”.
+
+### Kapasite Geliştirme desteği alan yatırım, yatırım teşvik belgesinin desteklerinden de yararlanabilir mi?
+
+> **Kapasite Geliştirme Destek Programı Yönergesi, madde 30/19** [5]
+>
+> “2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar Madde 33-(1) uyarınca, KOSGEB’in bu program kapsamındaki faiz/kar payı desteğinden yararlanılan yatırımlar için 2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar kapsamındaki faiz ve kâr payı desteği ile makine desteği dışındaki destek unsurlarından yararlanılabilir. Bu hususlarda sorumluluk işletmelere aittir.”
+
+Yararlanabilir, ancak her destek unsurundan değil. Faiz veya kâr payı desteği alınan yatırım, 9903 sayılı Karar’daki “faiz ve kâr payı desteği ile makine desteği dışındaki” unsurları kullanabilir. Bu iki unsur aynı yatırım için kullanılamaz. Yönerge bu konudaki sorumluluğu “işletmelere” bırakır.
+
+### Yapay Zekâ Kredisi’nde teminat mektubu ne zaman verilir?
+
+> **Yapay Zeka Kredi Yönergesi, madde 8/6** [4]
+>
+> “Tanımlanan kredi, teminat mektubu geldikten sonra GO Dijital Cüzdan hesabına blokeli olarak aktarılır.”
+
+Yürürlükteki metinde kredi, “teminat mektubu geldikten sonra” GO Dijital Cüzdan hesabına blokeli olarak aktarılır. Teminatın banka tarafından verilen kesin teminat mektubu olması aranır. Bloke, faturanın uygun bulunan gider kalemlerinin KDV hariç tutarı kadar serbest bırakılır. 28 Eylül 2026’daki değişiklikten önce ise teminat, blokenin kaldırılması için isteniyordu.
+
+---
+
+## İlgili konular
+
+- Dijital Dönüşüm Destekleri: Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- Yatırım Teşvik Sistemi: Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
+
+---
+
+## Resmî kaynaklar
+
+- [1] Mevzuat Bilgi Sistemi · [Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliği, m. 4–6 ve 8–12. Sınıflar, KOBİ niteliği, işletme türleri ve çalışan sayısı](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=7297&MevzuatTertip=5&MevzuatTur=21)
+- [2] KOSGEB · [İstihdamı Koruma Destek Programı Yönergesi, Rev. 5, 01.05.2026, 2026-1 dönemi, m. 10–11 ve 18. Performans desteği, finansman desteği ve ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2026/2026.05.01/%C4%B0stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Y%C3%B6nergesi_.pdf)
+- [3] KOSGEB · [Girişimci Destek Programı Yönergesi, Rev. 16, 06.11.2026, m. 4–8, 16–17, 37–38, geçici m. 4 ve değişiklik dipnotları. Destek unsurları, yararlanma koşulları ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.06/GDP_Yo%CC%88nergesi_%2816%29_%281%29.pdf)
+- [4] KOSGEB · [Yapay Zeka Kredi Yönergesi, Rev. 02, 20.10.2026, m. 4–6, 8–9, 13 ve değişiklik dipnotları. Yürütme, üst limit, teminat, bloke ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/2026.09.28/Yapay_Zeka_Kredi_Yo%CC%88nergesi_Rev.02.pdf)
+- [5] KOSGEB · [Kapasite Geliştirme Destek Programı Yönergesi, Rev. 16, 15.11.2026, m. 4–7, 13, 22 ve 30. Tanımlar, kredi limitleri, başvuru koşulları ve kredi kullanımı](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.10.12/00-Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Yo%CC%88nergesi_15.11.26-796225.pdf)
+- [6] KOSGEB · [İstihdamı Koruma Destek Programı Uygulama Esasları, UE-39/03, 11.04.2025, m. 7–8. 2025 uygulamasında sektörler ve performans desteği](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2025/2025.04.15/UE-39.02_%C4%B0stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Uygulama_Esaslar%C4%B1.pdf)
+- [7] KOSGEB · [Yeşil Sanayi Destek Programı, 2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı, 16 Kasım 2026. Takvim, başvuru koşulları, süre, bütçe, oran, giderler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Sanayide_Temiz_ve_Do%CC%88ngu%CC%88sel_Ekonomi_Proje_Teklif_C%CC%A7ag%CC%86r%C4%B1s%C4%B1.pdf)
+- [8] KOSGEB · [Kapasite Geliştirme Destek Programı Başvuru Kılavuzu, Haziran 2026, sürüm 2.0, PDF s. 6 ve 11. 2026-2 dönemi destek puanı ve hızlı büyüme hesabı](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Bas%CC%A7vuru_K%C4%B1lavuzu__2.0.pdf)
+- [9] KOSGEB · [Kapasite Geliştirme Destek Programı Başvuru Kılavuzu, Ağustos 2026, sürüm 2.1, PDF s. 7 ve 12. 2026-3 dönemi destek puanı ve hızlı büyüme hesabı](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.08.21/Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Bas%CC%A7vuru_K%C4%B1lavuzu_v2.1.pdf)
+- [10] KOSGEB · [Girişimci Destek Programı, başvuru şartları, destek unsurları ve iş kurma desteğindeki geçiş hükmü](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi)
+- [11] KOSGEB · [KOBİ Dijital Dönüşüm, koşullar, finansal kuruluşlar, vade ve destek puanı](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [12] KOSGEB · [Sektörel Gelişim Merkezi (SEGEM) Destek Programı, 20 Aralık 2025. Yararlanıcılar, yıllık üst limit, süre ve sıkça sorulan sorular](https://kosgeb.gov.tr/site/tr/genel/detay/9327/sektorel-gelisim-merkezi-segem-destek-programi)
+- [13] KOSGEB · [Kapasite Geliştirme Destek Programı, başvuru şartları, destek unsurları tablosu ve EYDEP notu](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi)
+- [14] KOSGEB · [KOBİ Teknolojik Ürün Yatırım (TEKNOYATIRIM) Destek Programı, program sayfası. Yürürlükten kaldırılan destekler arasındaki yeri ve başvuruya kapanış tarihi](https://kosgeb.gov.tr/site/tr/genel/destekdetay/6443/kobi-teknolojik-urun-yatirim-teknoyatirim-destek-programi)
+- [15] KOSGEB · [Stratejik Ürün Destek Programı, başvuru şartları ve destek unsurları tablosu](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
+- [16] KOSGEB · [YÖNDE - Yönderlik ve Değerlendirme Destek Programı, program kapsamı ve hizmet başına destek limitleri](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
+- [17] KOSGEB · [KOSGEB’den Teknoloji Girişimlerine Yapay Zekâ Kredi Programı, 9 Temmuz 2026 tarihli duyuru. Başvuru dönemi, kredi tutarı, geri ödeme ve hizmetler](https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi)
+- [18] KOSGEB · [Küresel Rekabetçilik Destek Programı, başvuru şartları ve destek unsurları tablosu](https://kosgeb.gov.tr/site/tr/genel/destekdetay/9206)
+- [19] KOSGEB · [Küresel Rekabetçilik Destek Programı 2026 yılı 1. başvuru dönemi duyurusu, 7 Eylül 2026. Başvuru tarihleri, başvuru yolları ve destek puanı](https://www.kosgeb.gov.tr/site/tr/genel/detay/9476/kobilerin-kuresel-rekabet-gucunu-artiracak-destek-programina-basvurular-basladi)
+- [20] KOSGEB · [İstihdamı Koruma Destek Programı, program sayfası. 2026 dönemlerinin başvuru tarihleri, 2026-2 dönemi koşulları ve mevzuat listesi](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi)
+- [21] KOSGEB · [Yeşil Sanayi Destek Programı Yönergesi, Rev. 01, 09.12.2026, m. 4 ve 7. Alt bileşenler, destek oranları ve üst limitler](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Yes%CC%A7il_Sanayi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [22] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı Yönergesi, Rev. 06, 09.10.2026, m. 5–7, 17 ve 18. Kapsam, kredi limitleri, vade, yararlanma koşulları, destek ödemesi ve diğer desteklerle ilişki](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)
+- [23] KOSGEB · [SEGEM Destek Programı Yönergesi, Rev. 02, 13.10.2026, m. 4–6, 13 ve 31. İşletici kuruluş, yıllık üst limit, dönemler ve yürürlük](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/2026/2026.10.14/SEGEM_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [24] KOSGEB · [Yürürlükten Kaldırılan Destekler listesi, 22 Aralık 2026’da okunan sürüm. TEKNOYATIRIM’ın başvuruya kapandığı tarih](https://www.kosgeb.gov.tr/site/tr/genel/destekler/6530/yururlukten-kaldirilan-destekler)
+- [25] KOSGEB · [Stratejik Ürün Destek Programı Yönergesi, Rev. 04, 06.05.2026, m. 5–7 ve 23. Başvuru, süre, oranlar, üst limitler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/2026.05.06/Stratejik_%C3%9Cr%C3%BCn_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf)
+- [26] KOSGEB · [YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, Rev. 5, 09.10.2026, m. 5–10 ve 18. Hizmetler, üst limitler ve yararlanma koşulları](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YONDE/2026/2026.10.12/YO%CC%88NDE_-_Yo%CC%88nderlik_ve_Deg%CC%86erlendirme_Destek_Program%C4%B1_Yo%CC%88nergesi_12.10.2026.pdf)
+- [27] KOSGEB · [Küresel Rekabetçilik Destek Programı Yönergesi, Rev. 11, 15.11.2026, m. 4–7 ve 14. Kredi limitleri, destek puanı, başvuru yolları, kefalet ve çağrılar](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.11.23/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)

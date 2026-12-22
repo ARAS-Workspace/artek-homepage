@@ -63,6 +63,7 @@
     "kosgeb": {
       "group": "business",
       "goals": ["establish", "invest", "export"],
+      "asOf": "2026-12-22",
       "name": { "tr": "KOSGEB Destekleri", "en": "KOSGEB Support" },
       "covers": { "tr": "İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı", "en": "Starting a business, serial production, capacity increase and business finance" }
     },

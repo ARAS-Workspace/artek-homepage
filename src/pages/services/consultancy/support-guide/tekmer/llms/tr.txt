@@ -268,7 +268,7 @@ Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin �
 ## İlgili konular
 
 - [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- KOSGEB Destekleri: İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
 
 ---

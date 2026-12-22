@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Can a company apply for the Business Development Support once three years have passed since its establishment?",
+    "provision": "kosgeb-entrepreneur-age",
+    "answer": "The Directive requires an application “within one year” for the Business Start-up Support and “within three years” for the Business Development Support. A company for which three years have passed since its establishment cannot apply for this support. If the company holds a Technology Startup Badge, “the year condition does not apply” to the Business Development Support and the Business Development Interest/Profit Share Support. The date of establishment is the business start date on the tax certificate for sole proprietorships and, for incorporated companies, the date of registration in the trade registry."
+  },
+  {
+    "question": "How is the Business Development Support repaid?",
+    "provision": "kosgeb-business-development-repayment",
+    "answer": "The 12 months following the end of the project are free of payment. The support is then repaid “in 4 equal installments in three-month periods”. If the installments are paid on time, no interest or commission is applied. A guarantee is taken from the company before the support is paid."
+  },
+  {
+    "question": "By when must the first loan be used in Capacity Development?",
+    "provision": "kosgeb-capacity-first-loan",
+    "answer": "The first use of the loan must take place “within 9 months” from the start of the project. The project start date is the document registration date of the first board decision on the support. If no loan is disbursed within this period, the project is cancelled, but the company “can apply to the program again”."
+  },
+  {
+    "question": "Can an investment that receives Capacity Development support also benefit from the supports of an investment incentive certificate?",
+    "provision": "kosgeb-capacity-incentives",
+    "answer": "It can, but not from every support element. An investment that receives interest or profit share support can use the elements of Decision No. 9903 “other than the interest and profit share support and the machinery support”. These two elements cannot be used for the same investment. The Directive leaves the responsibility in this matter “with the companies”."
+  },
+  {
+    "question": "When is the letter of guarantee given in the Artificial Intelligence Loan?",
+    "provision": "kosgeb-ai-credit-guarantee",
+    "answer": "In the text in force, the loan is transferred to the GO Dijital Wallet account as a blocked amount “after the letter of guarantee arrives”. The guarantee must be a definitive letter of guarantee issued by a bank. The block is released in the amount, excluding VAT, of the expense items of the invoice found eligible. Before the amendment of September 28, 2026, however, the guarantee was required for the removal of the block."
+  }
+]

@@ -171,5 +171,65 @@
     "where": { "tr": "1507 Uygulama Esasları, madde 14/2-b", "en": "1507 Implementation Principles, Article 14/2-b" },
     "quote": "TÜBİTAK-TEYDEB destek programları kapsamında değerlendirme sürecinde olan proje sayısı ile destek kararı verilmiş proje sayısı toplamı beş olan kuruluş yeni bir başvuru yapamaz. Ancak, değerlendirme süreci devam eden proje önerilerinden en az birinin desteklenmesi uygun bulunmaz ise, (a) bendindeki koşulu da sağlamak kaydıyla yeni bir proje başvurusunda bulunabilir.",
     "translation": "An organization for which the number of projects in the evaluation process and the number of projects with a support decision under TÜBİTAK-TEYDEB support programs total five cannot make a new application. However, if at least one of the project proposals whose evaluation process is ongoing is not found eligible for support, it can make a new project application, provided that it also meets the condition in subparagraph (a)."
+  },
+  "kosgeb-sme-status": {
+    "source": "regulation-sme",
+    "where": { "tr": "Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliği, madde 6/1", "en": "Regulation on Small and Medium-Sized Enterprises, Article 6/1" },
+    "quote": "KOBİ niteliği belirlenirken dikkate alınan kriterlerden herhangi birini, son iki hesap dönemine ait verileri ile aşan işletmeler KOBİ niteliğini kaybeder. Son hesap dönemine ait verileri ile söz konusu kriterlerin altına düşen işletmeler KOBİ niteliği kazanır.",
+    "translation": "Companies that exceed any of the criteria taken into account in determining SME status with their data for the last two accounting periods lose their SME status. Companies that fall below these criteria with their data for the last accounting period acquire SME status."
+  },
+  "kosgeb-business-development-limit": {
+    "source": "kosgeb-entrepreneur-directive",
+    "where": { "tr": "Girişimci Destek Programı Yönergesi, madde 8/5", "en": "Entrepreneur Support Program Directive, Article 8/5" },
+    "quote": "İş geliştirme desteği kapsamında toplamda 2.250.000.-TL’ye kadar geri ödemeli destek sağlanır. Girişimcinin genç, kadın, engelli, gazi veya birinci derecede şehit yakını olması durumunda destek üst limitine 250.000.-TL ilave edilir.",
+    "translation": "Under the business development support, repayable support of up to 2,250,000 TL in total is provided. If the entrepreneur is young, a woman, a person with a disability, a veteran or a first-degree relative of a martyr, 250,000 TL is added to the support upper limit."
+  },
+  "kosgeb-entrepreneur-age": {
+    "source": "kosgeb-entrepreneur-directive",
+    "where": { "tr": "Girişimci Destek Programı Yönergesi, madde 16/6", "en": "Entrepreneur Support Program Directive, Article 16/6" },
+    "quote": "İşletme; iş kurma desteğine kuruluş tarihinden itibaren bir yıl içerisinde, iş geliştirme desteğine kuruluş tarihinden itibaren üç yıl içerisinde başvuru yapabilir. İşletmenin teknogirişim rozeti sahibi olması durumunda iş geliştirme ve iş geliştirme faiz/kar payı desteğinde yıl şartı aranmaz.",
+    "translation": "A company can apply for the business start-up support within one year from its date of establishment, and for the business development support within three years from its date of establishment. If the company holds a technology startup badge, the year condition does not apply to the business development support and the business development interest/profit share support."
+  },
+  "kosgeb-business-development-repayment": {
+    "source": "kosgeb-entrepreneur-directive",
+    "where": { "tr": "Girişimci Destek Programı Yönergesi, madde 37/1", "en": "Entrepreneur Support Program Directive, Article 37/1" },
+    "quote": "İş Geliştirme Desteği kapsamında yapılacak geri ödemeler; proje süresinin bitiş tarihinden sonra 12 ayı ödemesiz olmak üzere, üçer aylık dönemler halinde 4 eşit taksitte yapılır. İlk taksitin geri ödeme tarihi, proje süresinin bitiş tarihinden sonraki 12 aylık süreyi takip eden ilk iş günüdür.",
+    "translation": "Repayments under the Business Development Support are made in 4 equal installments in three-month periods, with 12 months free of payment after the end date of the project period. The repayment date of the first installment is the first working day following the 12-month period after the end date of the project period."
+  },
+  "kosgeb-capacity-report-date": {
+    "source": "kosgeb-capacity-directive",
+    "where": { "tr": "Kapasite Geliştirme Destek Programı Yönergesi, madde 13/8", "en": "Capacity Development Support Program Directive, Article 13/8" },
+    "quote": "NACE kodu Kısım C – İmalat sektörlerinde faaliyet gösteren işletmenin YODA yaptırmış olması gerekir. YODA raporu tarihinin, ilan edilen son başvuru tarihi ve öncesinde olması esastır. Raporun başvuru formunun işletme tarafından ilk onaylandığı tarih itibariyle son bir yıl içerisinde alınmış olması gerekir.",
+    "translation": "A company operating in the NACE code Section C – Manufacturing sectors is required to have had a YODA carried out. As a rule, the date of the YODA report is on or before the announced last application date. The report is required to have been obtained within the last year as of the date on which the application form is first approved by the company."
+  },
+  "kosgeb-capacity-first-loan": {
+    "source": "kosgeb-capacity-directive",
+    "where": { "tr": "Kapasite Geliştirme Destek Programı Yönergesi, madde 22/7-c", "en": "Capacity Development Support Program Directive, Article 22/7-c" },
+    "quote": "İşletmenin ilk kredi kullanımını proje başlangıç tarihinden itibaren 9 ay içerisinde gerçekleştirmesi gerekmektedir. Bu süre içerisinde de en az bir kredi kullandırımının gerçekleşmemesi durumunda işletmenin projesi iptal edilir. Projesi iptal edilen işletmeler programa tekrar başvurabilir.",
+    "translation": "The company is required to make its first use of a loan within 9 months from the project start date. If not even one loan disbursement takes place within this period, the company's project is cancelled. Companies whose projects are cancelled can apply to the program again."
+  },
+  "kosgeb-capacity-incentives": {
+    "source": "kosgeb-capacity-directive",
+    "where": { "tr": "Kapasite Geliştirme Destek Programı Yönergesi, madde 30/19", "en": "Capacity Development Support Program Directive, Article 30/19" },
+    "quote": "2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar Madde 33-(1) uyarınca, KOSGEB’in bu program kapsamındaki faiz/kar payı desteğinden yararlanılan yatırımlar için 2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar kapsamındaki faiz ve kâr payı desteği ile makine desteği dışındaki destek unsurlarından yararlanılabilir. Bu hususlarda sorumluluk işletmelere aittir.",
+    "translation": "Pursuant to Article 33-(1) of Decision No. 2025/9903 on State Aid in Investments, for investments that benefit from KOSGEB's interest/profit share support under this program, the support elements under Decision No. 2025/9903 on State Aid in Investments other than the interest and profit share support and the machinery support can be used. The responsibility in these matters lies with the companies."
+  },
+  "kosgeb-yonde-eligibility": {
+    "source": "kosgeb-yonde-directive",
+    "where": { "tr": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, madde 10/2", "en": "YÖNDE - Mentoring and Assessment Support Program Directive, Article 10/2" },
+    "quote": "Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Hizmeti Desteği, Sürdürülebilirlik Raporlaması Hizmeti Desteği ve Yalın Olgunluk Değerlendirme Analizi (YODA) Hizmeti Desteği’nden KOSGEB tarafından desteklenen sektörlerde faaliyet gösteren NACE kodu Kısım C – İmalat sektöründeki küçük ve orta büyüklükteki işletmeler yararlanabilir. Mikro ölçekli işletmeler bu desteklerden yararlanamaz.",
+    "translation": "Small and medium-sized enterprises in the NACE code Section C – Manufacturing sector that operate in the sectors supported by KOSGEB can benefit from the Digital Transformation Assessment Analysis and Roadmap Service Support, the Sustainability Reporting Service Support and the Lean Maturity Assessment Analysis (YODA) Service Support. Micro-scale enterprises cannot benefit from these supports."
+  },
+  "kosgeb-segem-limit": {
+    "source": "kosgeb-segem-directive",
+    "where": { "tr": "SEGEM Destek Programı Yönergesi, madde 5/4", "en": "SEGEM Support Program Directive, Article 5/4" },
+    "quote": "Destek programı kapsamında her bir işletici kuruluş için yıllık destek üst limiti bu yönergenin yürürlüğe girdiği yıl için 5.000.000 TL’dir. Yıllık destek üst limiti, her takvim yılı başında, Tüketici Fiyat Endeksi ve Yurt İçi Üretici Fiyat Endeksinin on iki aylık ortalamalara göre değişim oranı dikkate alınarak (TÜFE+Yİ-ÜFE)/2 oranında güncellenerek https://www.kosgeb.gov.tr/ adresinde yayımlanır. Destek oranı %100 olarak uygulanır.",
+    "translation": "Under the support program, the annual support upper limit for each operator is 5,000,000 TL for the year in which this directive entered into force. The annual support upper limit is updated at the beginning of each calendar year at the rate of (CPI+D-PPI)/2, taking into account the rate of change of the Consumer Price Index and the Domestic Producer Price Index according to the twelve-month averages, and is published at https://www.kosgeb.gov.tr/. The support rate is applied as 100%."
+  },
+  "kosgeb-ai-credit-guarantee": {
+    "source": "kosgeb-ai-credit-directive",
+    "where": { "tr": "Yapay Zeka Kredi Yönergesi, madde 8/6", "en": "Artificial Intelligence Loan Directive, Article 8/6" },
+    "quote": "Tanımlanan kredi, teminat mektubu geldikten sonra GO Dijital Cüzdan hesabına blokeli olarak aktarılır.",
+    "translation": "The allocated loan is transferred to the GO Dijital Wallet account as a blocked amount after the letter of guarantee arrives."
   }
 }

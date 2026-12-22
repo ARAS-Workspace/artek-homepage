@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Kuruluşunun üzerinden üç yıl geçen işletme İş Geliştirme Desteği’ne başvurabilir mi?",
+    "provision": "kosgeb-entrepreneur-age",
+    "answer": "Yönerge İş Kurma Desteği için “bir yıl içerisinde”, İş Geliştirme Desteği için “üç yıl içerisinde” başvuru ister. Kuruluşunun üzerinden üç yıl geçen işletme bu desteğe başvuramaz. İşletme Teknogirişim Rozeti sahibiyse İş Geliştirme Desteği’nde ve İş Geliştirme Faiz/Kâr Payı Desteği’nde “yıl şartı aranmaz”. Kuruluş tarihi, şahıs işletmelerinde vergi levhasındaki işe başlama tarihi, şirketlerde ticaret siciline tescil tarihidir."
+  },
+  {
+    "question": "İş Geliştirme Desteği nasıl geri ödenir?",
+    "provision": "kosgeb-business-development-repayment",
+    "answer": "Proje bitişini izleyen 12 ay ödemesiz geçer. Ardından destek “üçer aylık dönemler halinde 4 eşit taksitte” geri ödenir. Taksitler zamanında ödenirse faiz ve komisyon uygulanmaz. Destek ödemesinden önce işletmeden teminat alınır."
+  },
+  {
+    "question": "Kapasite Geliştirme’de ilk kredi ne zamana kadar kullanılmalı?",
+    "provision": "kosgeb-capacity-first-loan",
+    "answer": "İlk kredi kullanımı proje başlangıcından itibaren “9 ay içerisinde” gerçekleşmelidir. Proje başlangıç tarihi, desteklemeye ilişkin ilk kurul kararının evrak kaydına alındığı tarihtir. Bu sürede hiç kredi kullandırılmazsa proje iptal edilir, ancak işletme programa “tekrar başvurabilir”."
+  },
+  {
+    "question": "Kapasite Geliştirme desteği alan yatırım, yatırım teşvik belgesinin desteklerinden de yararlanabilir mi?",
+    "provision": "kosgeb-capacity-incentives",
+    "answer": "Yararlanabilir, ancak her destek unsurundan değil. Faiz veya kâr payı desteği alınan yatırım, 9903 sayılı Karar’daki “faiz ve kâr payı desteği ile makine desteği dışındaki” unsurları kullanabilir. Bu iki unsur aynı yatırım için kullanılamaz. Yönerge bu konudaki sorumluluğu “işletmelere” bırakır."
+  },
+  {
+    "question": "Yapay Zekâ Kredisi’nde teminat mektubu ne zaman verilir?",
+    "provision": "kosgeb-ai-credit-guarantee",
+    "answer": "Yürürlükteki metinde kredi, “teminat mektubu geldikten sonra” GO Dijital Cüzdan hesabına blokeli olarak aktarılır. Teminatın banka tarafından verilen kesin teminat mektubu olması aranır. Bloke, faturanın uygun bulunan gider kalemlerinin KDV hariç tutarı kadar serbest bırakılır. 28 Eylül 2026’daki değişiklikten önce ise teminat, blokenin kaldırılması için isteniyordu."
+  }
+]

@@ -302,7 +302,7 @@ Yes, but the full-time equivalent of the support staff “cannot exceed ten perc
 ## Related topics
 
 - [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
-- KOSGEB Support: Starting a business, serial production, capacity increase and business finance
+- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
 
 ---
