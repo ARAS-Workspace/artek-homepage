@@ -246,6 +246,18 @@
       "title": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, 08.05.2026 değişikliği işlenmiş metin, m. 5, 10, 12 ve 22. Ürün listesi, çağrı koşulları, bağımsız değerlendirme raporu ve teşvik belgesiyle ilişki", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, text incorporating the amendment of May 8, 2026, Art. 5, 10, 12 and 22. Product list, call conditions, independent evaluation report and relation to the incentive certificate" },
       "url": "https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf"
     },
+    "communique-digital-transformation": {
+      "group": "legislation",
+      "publisher": { "tr": "Resmî Gazete", "en": "Official Gazette" },
+      "title": { "tr": "26.07.2024, sayı 32613, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğ, m. 3–13. Tanımlar, kapsam, başvuru, inceleme, izleme ve tamamlama", "en": "July 26, 2024, No. 32613, Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 3–13. Definitions, scope, application, review, monitoring and completion" },
+      "url": "https://www.resmigazete.gov.tr/eskiler/2024/07/20240726-16.htm"
+    },
+    "communique-digital-transformation-amendment-2025": {
+      "group": "legislation",
+      "publisher": { "tr": "Resmî Gazete", "en": "Official Gazette" },
+      "title": { "tr": "12.07.2025, sayı 32954, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, m. 1, 5 ve 6. Yeni ad, teşvik sistemi ve asgari sabit yatırım tutarı", "en": "July 12, 2025, No. 32954, Communiqué Amending the Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 1, 5 and 6. New name, incentive system and minimum fixed investment amount" },
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -431,6 +443,18 @@
       "publisher": { "tr": "Avrupa Komisyonu", "en": "European Commission" },
       "title": { "tr": "Horizon Europe program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi", "en": "Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034" },
       "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en"
+    },
+    "incentive-presentation-v11": {
+      "group": "programs",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Yatırım Teşvik Sistemi sunumu, V11, s. 21 ve 44. Stratejik Hamle Programı ile dijital ve yeşil dönüşüm yatırımları", "en": "Investment Incentive System presentation, V11, pp. 21 and 44. The Strategic Initiative Program and digital and green transformation investments" },
+      "url": "https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YatirimTesvikSistemiSunumuV11.pdf"
+    },
+    "incentive-note-6": {
+      "group": "programs",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Teşvik Sistemi Bilgi Notu 6, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar", "en": "Incentive System Information Note 6, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation" },
+      "url": "https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf"
     },
     "ipard-call-11": {
       "group": "calls",
@@ -899,6 +923,12 @@
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
       "title": { "tr": "Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Kapsamındaki Öncelikli Ürün Listesi, Aralık 2026. GTİP kodlu ürünler ve yenilikçi teknoloji alanları", "en": "Priority Product List of the Electronics, Machinery and Artificial Intelligence Technologies Call, December 2026. Products with GTİP codes and innovative technology areas" },
       "url": "https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf"
+    },
+    "kosgeb-digital-calculation-table": {
+      "group": "figures",
+      "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
+      "title": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Destek Hesaplama Tablosu, Yönerge Ek-15, Rev. 01, 11.05.2026. Örnek: 20.000.000 TL kredi, 36 ay vade ve 20 destek puanı", "en": "SME Digital Transformation Support Program Support Calculation Table, Annex 15 to the Directive, Rev. 01, May 11, 2026. Example: 20,000,000 TL loan, 36-month loan term and 20 interest support points" },
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Destek_Hesaplama_Tablosu.xlsx"
     }
   },
   "pages": {
@@ -1097,6 +1127,19 @@
       "technology-initiative-call-plan",
       "technology-initiative-products-emyz-2026",
       "kosgeb-strategic-product-directive"
+    ],
+    "digital-transformation": [
+      "communique-digital-transformation",
+      "decision-9903",
+      "kosgeb-digital",
+      "incentive-amounts-2026",
+      "incentive-presentation-v11",
+      "incentive-note-6",
+      "kosgeb-yonde",
+      "communique-digital-transformation-amendment-2025",
+      "kosgeb-digital-directive",
+      "kosgeb-digital-calculation-table",
+      "kosgeb-yonde-directive"
     ]
   }
 }

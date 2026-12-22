@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Bakanlık programında teşvik belgesi müracaatından önce yapılan harcamalar desteklenir mi?",
+    "provision": "digital-prior-spending",
+    "answer": "Bakanlık yolunda destekler teşvik belgesi üzerinden uygulanır. Belge için yapılan müracaattan önce gerçekleşen yatırım harcamaları “teşvik belgesi kapsamına alınmaz”. Örneğin teşvik belgesi müracaatından bir ay önce satın alınan bir yazılım lisansı belgenin kapsamına girmez."
+  },
+  {
+    "question": "Bakanlık programına başvuruda hangi belgeler yüklenir?",
+    "provision": "digital-roadmap",
+    "answer": "Yatırımcı başvuru sırasında yatırım planını ve yol haritasını birlikte Portale yükler. Yol haritasındaki dijital olgunluk değerlendirmesi “son 6 ay içerisinde” hazırlanmış olmalıdır. Yol haritası en az 5 yıllık planlama dönemini kapsar. Başvuruda istenen diğer bilgi ve belgeler Portalde yayımlanır."
+  },
+  {
+    "question": "Gelişme raporu ne zaman verilir?",
+    "provision": "digital-progress-report",
+    "answer": "Rapor bir takvim yılında gerçekleştirilen dijital dönüşüm yatırımlarını kapsar. “Takip eden takvim yılının ocak ayının sonuna kadar” ifadesi son günü 31 Ocak yapar. Örneğin 2026 yılının raporu en geç 31 Ocak 2027’de Portal üzerinden bildirilir. Güncel gelişme raporu sunmayan yatırımcının revizyon talepleri değerlendirmeye alınmaz."
+  },
+  {
+    "question": "KOSGEB’in faiz desteği hangi puanla hesaplanır?",
+    "provision": "digital-kosgeb-points",
+    "answer": "Puan yönergede yazılı değildir. KOSGEB Başkanlık Makamı Oluru ile belirlenir ve program sayfasında 20’dir. Hesapta bankanın “aktif kredi kullandırımının yapıldığı tarihte geçerli olan” puan esas alınır. Bu yüzden puan sonradan değişse de kredinin kullandırıldığı tarihteki puan uygulanır."
+  },
+  {
+    "question": "Destekle alınan makine satılabilir mi?",
+    "provision": "digital-kosgeb-ownership",
+    "answer": "Destekle alınan makine, teçhizat, yazılım ve donanım işletmenin mülkiyetindedir. Bunlar “son kredi vadesinin bitiş tarihinden 1 (bir) yıl sonrasına kadar” satılamaz, başkasına hiçbir şekilde kiralanamaz veya aktarılamaz ve rehin gösterilemez. Örneğin son kredi vadesi 30 Haziran 2029’da biten işletmede bu sınır 30 Haziran 2030’a kadar sürer. Kredi Garanti Fonu (KGF) kefalet mektubuyla yapılan alımlarda KGF, kefalet karşılığı olarak rehin, bloke ve hapis hakkı tesis edebilir."
+  }
+]

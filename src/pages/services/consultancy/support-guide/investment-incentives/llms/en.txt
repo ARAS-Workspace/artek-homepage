@@ -306,7 +306,7 @@ In the Electronics, Machinery and Artificial Intelligence Technologies call, the
 
 ## Related topics
 
-- Digital Transformation Support: Digitalization in production, the digital maturity report, the investment plan and loan interest
+- [Digital Transformation Support](/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
 - [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 

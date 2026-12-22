@@ -1,0 +1,27 @@
+[
+  {
+    "question": "In the Ministry's program, are expenditures made before the application for the incentive certificate supported?",
+    "provision": "digital-prior-spending",
+    "answer": "On the Ministry's path, the supports are applied through the incentive certificate. Investment expenditures made before the application for the certificate “are not included in the scope of the incentive certificate”. For example, a software license purchased one month before the application for the incentive certificate is not covered by the certificate."
+  },
+  {
+    "question": "Which documents are uploaded when applying to the Ministry's program?",
+    "provision": "digital-roadmap",
+    "answer": "During the application, the investor uploads the investment plan and the roadmap together to the Portal. The digital maturity assessment in the roadmap must have been prepared “within the last 6 months”. The roadmap covers a planning period of at least 5 years. The other information and documents required for the application are published on the Portal."
+  },
+  {
+    "question": "When is the progress report submitted?",
+    "provision": "digital-progress-report",
+    "answer": "The report covers the digital transformation investments carried out in a calendar year. The words “by the end of January of the following calendar year” make January 31 the last day. For example, the report for 2026 is submitted through the Portal by January 31, 2027 at the latest. The revision requests of an investor that does not submit a current progress report are not considered."
+  },
+  {
+    "question": "Which points are used to calculate KOSGEB's interest support?",
+    "provision": "digital-kosgeb-points",
+    "answer": "The points are not written in the Directive. They are set by an approval of the President of KOSGEB, and on the program page they are 20. The calculation is based on the points “in force on the date on which the active disbursement of the loan is made” by the bank. So even if the points change later, the points in force on the date on which the loan was disbursed are applied."
+  },
+  {
+    "question": "Can machinery bought with the support be sold?",
+    "provision": "digital-kosgeb-ownership",
+    "answer": "The machinery, equipment, software and hardware bought with the support are owned by the company. They cannot be sold, cannot in any way be rented or transferred to others, and cannot be pledged “until 1 (one) year after the end date of the last loan term”. For example, for a company whose last loan term ends on June 30, 2029, this restriction lasts until June 30, 2030. For purchases made with a letter of surety of the Credit Guarantee Fund (KGF), KGF can establish a pledge, a block and a right of retention in return for the surety."
+  }
+]

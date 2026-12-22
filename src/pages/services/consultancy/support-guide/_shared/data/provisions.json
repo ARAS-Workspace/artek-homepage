@@ -450,5 +450,66 @@
     "where": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 12/4", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 12/4" },
     "quote": "KOBİ vasfı taşıyan yatırımcılar için bağımsız değerlendirme raporunun maliyeti, ilgili mevzuatta öngörülen usullere göre, karşılama oranı nispetince KOSGEB tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından TÜBİTAK Ar-Ge süreci desteklerinden yararlandırılması kararlaştırılan yatırım projeleri için bağımsız değerlendirme raporunun maliyeti, Ar-Ge süreci desteklerinin fiilen sağlanmaya başlamasını müteakiben, ilgili mevzuatta belirlenen limitler dahilinde TÜBİTAK tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından Ar-Ge süreci desteklerinden yararlandırılmayan projeler için bağımsız değerlendirme raporunun maliyeti karşılanmaz.",
     "translation": "For investors with SME status, the cost of the independent evaluation report is met by KOSGEB in proportion to the coverage rate, according to the procedures provided for in the relevant legislation. For investment projects that are submitted by large-scale investors and that the Committee has decided to allow to benefit from the TÜBİTAK R&D process supports, the cost of the independent evaluation report is met by TÜBİTAK within the limits set in the relevant legislation, after the R&D process supports start to be actually provided. For projects that are submitted by large-scale investors and that the Committee does not allow to benefit from the R&D process supports, the cost of the independent evaluation report is not met."
+  },
+  "digital-scope": {
+    "source": "communique-digital-transformation",
+    "where": { "tr": "Dijital Dönüşüm Programı Uygulama Esaslarına İlişkin Tebliğ, madde 4/2", "en": "Communiqué on the Implementation Principles of the Digital Transformation Program, Article 4/2" },
+    "quote": "Program kapsamında, yatırımcının mevcut faaliyetleri kapsamında maliyet azaltımı, verimlilik ve kalite artışı, çalışan ve müşteri memnuniyeti gibi sonuçlar elde etmesini amaçlayan dijital dönüşüm yatırımları desteklenir. Doğrudan kapasite artırmaya yönelik komple hat modernizasyonu ile yeni veya tevsi yatırımlar Program kapsamında desteklenmez.",
+    "translation": "Under the Program, digital transformation investments that aim for the investor to achieve results such as cost reduction, increased efficiency and quality, and employee and customer satisfaction within the scope of its existing activities are supported. Complete line modernization aimed directly at increasing capacity, and new or expansion investments, are not supported under the Program."
+  },
+  "digital-threshold": {
+    "source": "communique-digital-transformation-amendment-2025",
+    "where": { "tr": "Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, madde 6", "en": "Communiqué Amending the Communiqué on the Implementation Principles of the Digital Transformation Support Program, Article 6" },
+    "quote": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrasının (c) bendinde yer alan “30 milyon Türk Lirası” ibaresi “öncelikli yatırımlar teşvik sistemi kapsamında yapılacak başvurular için Kararın 5 inci maddesinin ikinci fıkrasında belirtilen tutarda; stratejik hamle programı kapsamında yapılacak başvurular için Kararın 8 inci maddesinin sekizinci fıkrasında belirtilen tutarda” şeklinde değiştirilmiş ve ikinci fıkrası yürürlükten kaldırılmıştır.",
+    "translation": "The phrase “30 million Turkish lira” in subparagraph (c) of the first paragraph of Article 6 of the same Communiqué has been changed to “in the amount specified in the second paragraph of Article 5 of the Decision for applications to be made under the priority investments incentive system, and in the amount specified in the eighth paragraph of Article 8 of the Decision for applications to be made under the strategic initiative program”, and its second paragraph has been repealed."
+  },
+  "digital-kosgeb-finance": {
+    "source": "kosgeb-digital-directive",
+    "where": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Yönergesi, madde 7/7", "en": "SME Digital Transformation Support Program Directive, Article 7/7" },
+    "quote": "İşletmenin destek programına başvuru yapabilmesi için; -Son mali yıl “Öz Kaynaklar Toplamı” nın pozitif olması ve -Son 3 mali yıl “Faaliyet Karı” ndan en az birinin pozitif olması gerekir. Son 3 yıl içinde kurulmuş işletmeler için onaylı “Faaliyet Karı” veya “Öz Kaynaklar Toplamı” üzerinden değerlendirme yapılır.",
+    "translation": "For the company to be able to apply to the support program, it is required that the “Total Equity” of the last financial year is positive and that at least one of the “Operating Profit” figures of the last 3 financial years is positive. For companies established within the last 3 years, the assessment is made on the approved “Operating Profit” or “Total Equity”."
+  },
+  "digital-yonde-service-limit": {
+    "source": "kosgeb-yonde-directive",
+    "where": { "tr": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, madde 6/9", "en": "YÖNDE - Mentoring and Assessment Support Program Directive, Article 6/9" },
+    "quote": "Her bir dijital dönüşüm danışmanlığı hizmeti için destek üst limiti 20.000 TL’dir.",
+    "translation": "The support upper limit for each digital transformation consultancy service is 20,000 TL."
+  },
+  "digital-combining": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 33/1", "en": "Decision No. 9903 on State Aid in Investments, Article 33/1" },
+    "quote": "Ancak, diğer kamu kurum ve kuruluşlarının sadece sübvansiyonlu kredi desteğinden veya yatırım kapsamında kullanılan krediyle ilgili başka bir desteğinden yararlanan yatırımlar, söz konusu krediye bu Karar kapsamında yer alan faiz veya kâr payı desteği veya makine desteği sağlanmaması kaydıyla, bu Karar kapsamındaki diğer destek unsurlarından yararlandırılabilir.",
+    "translation": "However, investments that benefit only from the subsidized loan support of other public institutions and organizations, or from another support of theirs relating to the loan used for the investment, can be allowed to benefit from the other support elements under this Decision, provided that the interest or profit share support or the machinery support under this Decision is not provided for the loan in question."
+  },
+  "digital-prior-spending": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 5/6", "en": "Decision No. 9903 on State Aid in Investments, Article 5/6" },
+    "quote": "Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.",
+    "translation": "Investment expenditures made before the date of the application for the issue of an incentive certificate are not included in the scope of the incentive certificate."
+  },
+  "digital-roadmap": {
+    "source": "communique-digital-transformation",
+    "where": { "tr": "Dijital Dönüşüm Programı Uygulama Esaslarına İlişkin Tebliğ, madde 6/3", "en": "Communiqué on the Implementation Principles of the Digital Transformation Program, Article 6/3" },
+    "quote": "Yatırımcı, yatırım planı ile son 6 ay içerisinde hazırlanan dijital olgunluk değerlendirmesini de içeren yol haritasını başvuru sırasında Portale yükler.",
+    "translation": "During the application, the investor uploads to the Portal the investment plan and the roadmap that also includes the digital maturity assessment prepared within the last 6 months."
+  },
+  "digital-progress-report": {
+    "source": "communique-digital-transformation",
+    "where": { "tr": "Dijital Dönüşüm Programı Uygulama Esaslarına İlişkin Tebliğ, madde 8/1", "en": "Communiqué on the Implementation Principles of the Digital Transformation Program, Article 8/1" },
+    "quote": "Yatırımcı, teşvik belgesi süresi boyunca, her bir takvim yılında gerçekleştirdiği dijital dönüşüm yatırımlarına ilişkin gelişme raporunu, takip eden takvim yılının ocak ayının sonuna kadar Portal üzerinden Bakanlığa bildirmekle yükümlüdür.",
+    "translation": "Throughout the period of the incentive certificate, the investor is obliged to submit to the Ministry through the Portal, by the end of January of the following calendar year, the progress report on the digital transformation investments it has carried out in each calendar year."
+  },
+  "digital-kosgeb-points": {
+    "source": "kosgeb-digital-directive",
+    "where": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Yönergesi, madde 6/3", "en": "SME Digital Transformation Support Program Directive, Article 6/3" },
+    "quote": "Destek Puanı, Başkanlık Makamı Oluru ile belirlenir. Banka tarafından aktif kredi kullandırımının yapıldığı tarihte geçerli olan destek puanı üzerinden faiz desteği hesabı yapılır.",
+    "translation": "The interest support points are set by an approval of the President of KOSGEB. The interest support is calculated on the basis of the interest support points in force on the date on which the active disbursement of the loan is made by the bank."
+  },
+  "digital-kosgeb-ownership": {
+    "source": "kosgeb-digital-directive",
+    "where": { "tr": "KOBİ Dijital Dönüşüm Destek Programı Yönergesi, madde 18/12-a", "en": "SME Digital Transformation Support Program Directive, Article 18/12-a" },
+    "after": true,
+    "quote": "Destek programı kapsamında desteklenerek satın alınan makine, teçhizat, yazılım ve donanımın mülkiyeti, işletme tüzel kişiliğine ait olup, son kredi vadesinin bitiş tarihinden 1 (bir) yıl sonrasına kadar; a) Söz konusu taşınırlar satılamaz, başka şahıs, kurum/kuruluşlara hiçbir şekilde kiralanamaz veya devredilemez, rehin gösterilemez. Ancak; söz konusu taşınırlar üzerine, KGF tarafından düzenlenmiş kefalet mektubu ile satın alınması halinde KGF tarafından kefalet karşılığı olarak, rehin, bloke, hapis hakkı tesis edilebilir.",
+    "translation": "The ownership of the machinery, equipment, software and hardware purchased with support under the support program belongs to the legal entity of the company, and until 1 (one) year after the end date of the last loan term: a) The movable assets in question cannot be sold, cannot in any way be rented or transferred to other persons, institutions/organizations, and cannot be pledged. However, in the event of their purchase with a letter of surety issued by the Credit Guarantee Fund, a pledge, a block and a right of retention can be established on the movable assets in question by the Credit Guarantee Fund in return for the surety."
   }
 }

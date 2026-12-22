@@ -268,7 +268,7 @@ Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında yatırımcının 
 
 ## İlgili konular
 
-- Dijital Dönüşüm Destekleri: Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [Dijital Dönüşüm Destekleri](/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
 - [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
 

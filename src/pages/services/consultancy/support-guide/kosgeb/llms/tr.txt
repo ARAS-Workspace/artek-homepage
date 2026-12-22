@@ -399,7 +399,7 @@ Yürürlükteki metinde kredi, “teminat mektubu geldikten sonra” GO Dijital 
 
 ## İlgili konular
 
-- Dijital Dönüşüm Destekleri: Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [Dijital Dönüşüm Destekleri](/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
 - [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
 - [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
 

@@ -43,7 +43,7 @@ section when it exhibits the product at a fair abroad. [1] [2] [3]
 
 - [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 - [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
-- Digital Transformation Support: Digitalization in production, the digital maturity report, the investment plan and loan interest
+- [Digital Transformation Support](/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
 
 ### Export and development
 

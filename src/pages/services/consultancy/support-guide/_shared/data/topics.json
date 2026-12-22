@@ -80,6 +80,7 @@
     "digital-transformation": {
       "group": "business",
       "goals": ["invest"],
+      "asOf": "2026-12-22",
       "name": { "tr": "Dijital Dönüşüm Destekleri", "en": "Digital Transformation Support" },
       "covers": { "tr": "Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi", "en": "Digitalization in production, the digital maturity report, the investment plan and loan interest" }
     },
