@@ -320,7 +320,7 @@ The Priority R&D principles allow the duration to be extended “by at most half
 ## Related topics
 
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 - [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
 
 ---

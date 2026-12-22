@@ -347,5 +347,53 @@
     "where": { "tr": "Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 24/4", "en": "Regulation on Supporting Research and Development Projects, Article 24/4" },
     "quote": "Proje sahibinin kusur veya ihmalleri nedeniyle olumsuzluk saptanan ve yürütülemeyeceği anlaşılan projeler ile 31 inci maddede belirtilen etik kurallarına uyma yükümlülüğüne aykırı davranıldığı tespit edilen projelere ilişkin destek, Bakanlık onayı ile iptal edilir. Desteği iptal edilen proje sahibine beş yıl boyunca Bakanlığımızca başka bir destek ve teşvik verilmez. Proje sahibinden daha önce verilmiş olan destekleri bir aylık süre zarfında iade etmesi istenir.",
     "translation": "The support for projects in which an adverse situation is found due to the faults or negligence of the project owner and which are understood to be impossible to carry out, and for projects in which it is established that the obligation to comply with the ethical rules set out in Article 31 has been breached, is cancelled with the approval of the Ministry. The project owner whose support is cancelled is not given any other support or incentive by our Ministry for five years. The project owner is asked to return the support given earlier within a period of one month."
+  },
+  "intl-1509-calendar": {
+    "source": "tubitak-1509-rules",
+    "where": { "tr": "1509 Uygulama Esasları, madde 17/2", "en": "1509 Implementation Principles, Article 17/2" },
+    "quote": "Uluslararası proje başvurusunun çağrı ile alınacağının belirtildiği durumlarda, projenin, çağrının değerlendirme takvimine uygun şekilde TÜBİTAK’a sunulması gerekmektedir. Çağrı duyurusu TÜBİTAK internet sitesinde yayımlanır. Bu duyuruda ön kayıt başvuru son tarihi ve proje önerisi (AGY 103) son başvuru tarihi belirtilmiş ise, bu tarihlerden sonra gönderilen ön kayıt başvuruları ve proje öneri başvuruları (AGY 103) işleme alınmaz.",
+    "translation": "Where it is stated that the international project application is to be received through a call, the project is required to be submitted to TÜBİTAK in line with the evaluation calendar of the call. The call announcement is published on TÜBİTAK's website. If this announcement states the deadline for pre-registration applications and the application deadline for the project proposal (AGY 103), pre-registration applications and project proposal applications (AGY 103) sent after these dates are not processed."
+  },
+  "intl-1509-rate": {
+    "source": "tubitak-1509-rules",
+    "where": { "tr": "1509 Uygulama Esasları, madde 7/1", "en": "1509 Implementation Principles, Article 7/1" },
+    "quote": "Programda uygulanacak destek oranı büyük ölçekli kuruluşlar için en fazla %60, KOBİ’ler için en fazla %75’tir. Projelere uygulanacak destek oranları projenin değerlendirme puanı, bütçesi, firma ölçeği, projenin başarı ile tamamlanma durumu vb. kriterler dikkate alınarak belirlenir. Destek oranının belirlenmesinde kullanılacak kriterler ve yöntem TEYDEB Başkanının teklifi üzerine TÜBİTAK Başkanı onayı ile belirlenir.",
+    "translation": "The support rate to be applied in the Program is at most 60% for large-scale organizations and at most 75% for SMEs. The support rates to be applied to projects are determined taking into account criteria such as the evaluation score of the project, its budget, the size of the company and whether the project is completed successfully. The criteria and the method to be used in determining the support rate are determined with the approval of the President of TÜBİTAK upon the proposal of the Head of TEYDEB."
+  },
+  "intl-1509-domestic-goods": {
+    "source": "tubitak-1509-rules",
+    "where": { "tr": "1509 Uygulama Esasları, madde 10/3", "en": "1509 Implementation Principles, Article 10/3" },
+    "quote": "Proje kapsamında kullanılan alet/teçhizat/yazılımdan yerli malı belgesine sahip olanlar için izleyici görüşü doğrultusunda ilgili alet/teçhizat/yazılımın %15’i oranında ek destek tutarı dönemsel desteklemeye esas harcama tutarına ilave edilir. Kuruluşların proje kapsamında TÜBİTAK’a beyan ettikleri yerli alet/teçhizat/yazılım için yerli malı belgesini satıcı firmadan istemeleri ve izleme aşamasında proje izleyicisine sunmaları gerekmektedir.",
+    "translation": "For the instruments/equipment/software used in the project that hold a domestic goods certificate, an additional support amount at the rate of 15% of the relevant instrument/equipment/software is added, in line with the opinion of the monitor, to the expenditure amount on which the periodic support is based. Organizations are required to request the domestic goods certificate from the seller company for the domestic instruments/equipment/software they declare to TÜBİTAK in the project, and to submit it to the project monitor at the monitoring stage."
+  },
+  "intl-1509-joint": {
+    "source": "tubitak-1509-rules",
+    "where": { "tr": "1509 Uygulama Esasları, madde 16/1", "en": "1509 Implementation Principles, Article 16/1" },
+    "quote": "Uluslararası destek programları kapsamındaki aynı projeye Türkiye’den birden fazla kuruluşun katılması halinde, bu kuruluşlar ortak proje önerisi başvurusunda bulunmalıdır. Aynı uluslararası projede yer alan kuruluşların ayrı başvuru yapmaları durumunda, bu başvurular kabul edilmez. Ortak proje başvurusu tek bir proje başvurusu biçiminde sunulur.",
+    "translation": "If more than one organization from Türkiye takes part in the same project under international support programs, these organizations must make a joint project proposal application. If organizations that take part in the same international project apply separately, these applications are not accepted. The joint project application is submitted in the form of a single project application."
+  },
+  "intl-1509-start": {
+    "source": "tubitak-1509-rules",
+    "where": { "tr": "1509 Uygulama Esasları, madde 18/1", "en": "1509 Implementation Principles, Article 18/1" },
+    "quote": "Proje destek başlangıç tarihi, proje önerisinin PRODİS üzerinden gönderildiği başvuru tarihinin bulunduğu ayın birinci günü veya başvuru tarihini takip eden herhangi bir ayın birinci günü olarak kuruluş tarafından belirlenir. Ancak, bu tarih en erken proje önerisinde belirtilen uluslararası proje başlangıç tarihi olması gerekir.",
+    "translation": "The project support start date is set by the organization as the first day of the month of the application date, on which the project proposal is sent through PRODİS, or as the first day of any month following the application date. However, this date is required to be no earlier than the international project start date stated in the project proposal."
+  },
+  "intl-partner-services": {
+    "source": "tubitak-innovation-support-directive",
+    "where": { "tr": "Yenilik Destek Programı Uygulama Esasları Yönergesi, madde 23/3", "en": "Innovation Support Program Implementation Principles Directive, Article 23/3" },
+    "quote": "Uluslararası ortaklı projelerde, uluslararası proje ortaklarından alınan danışmanlık ve hizmet alımı giderleri (yurtiçi üniversite veya araştırma kurumları hariç) desteklenmez.",
+    "translation": "In projects with international partners, the costs of consultancy and services procured from the international project partners (except domestic universities or research institutions) are not supported."
+  },
+  "intl-advance-guarantee": {
+    "source": "tubitak-innovation-support-directive",
+    "where": { "tr": "Yenilik Destek Programı Uygulama Esasları Yönergesi, madde 82/2", "en": "Innovation Support Program Implementation Principles Directive, Article 82/2" },
+    "quote": "Ön ödeme kapsamında kuruluştan alınacak teminatın, proje sözleşmesinde belirtilen proje destek bitiş tarihinden sonraki en az yirmi dört aylık süreyi kapsaması gerekmektedir.",
+    "translation": "The guarantee to be obtained from the organization for the advance payment is required to cover a period of at least twenty-four months after the project support end date stated in the project contract."
+  },
+  "intl-coordination-choice": {
+    "source": "tubitak-eureka-coordination-rules",
+    "where": { "tr": "EUREKA Seyahat ve Koordinatörlük Desteği Uygulama Esasları, madde 5/A, fıkra 5", "en": "EUREKA Travel and Coordination Support Implementation Principles, Article 5/A, Paragraph 5" },
+    "quote": "Proje yazma - sunma eğitimi desteğinden faydalanan koordinatör adayı, Proje Yazdırma Desteğinden faydalanamaz.",
+    "translation": "A coordinator candidate who benefits from the project writing and presentation training support cannot benefit from the Commissioned Project Writing Support."
   }
 }

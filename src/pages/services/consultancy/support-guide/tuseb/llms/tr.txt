@@ -282,7 +282,7 @@ Yönetmelik bu kalemleri “masraf olarak kabul edilmez” diye sayar. Yönetmel
 ## İlgili konular
 
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- Uluslararası Programlar: Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
 - [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
 
 ---

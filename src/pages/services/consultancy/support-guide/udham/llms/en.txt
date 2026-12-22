@@ -303,7 +303,7 @@ The support is cancelled if it is understood that a project cannot be carried ou
 ## Related topics
 
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 - [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
 
 ---

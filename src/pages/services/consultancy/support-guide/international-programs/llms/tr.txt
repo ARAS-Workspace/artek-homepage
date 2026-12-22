@@ -1,0 +1,349 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/international-programs · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/international-programs/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Uluslararası Programlar. 2026-12-22 tarihi itibarıyladır.
+
+# Uluslararası Programlar
+
+Uluslararası programlar, Türkiye’deki kuruluşların yurt dışındaki ortaklarla yürüttüğü Ar-Ge ve yenilik projelerini
+destekler. Böyle bir projede önce uluslararası ortaklık koşullarına, ardından Türkiye’deki katılımcının bütçe sınırına
+ve destek oranına bakılır. Örneğin Eurostars’ta konsorsiyumun uygunluğunu uluslararası çağrı, Türk tarafının bütçesini
+TÜBİTAK’ın ulusal çağrısı belirler. [3] [6] [7] [9]
+
+- **Eurostars-3 12. çağrısının kapanışı:** 04.03.2027. Uluslararası başvurular Brüksel saatiyle 14.00’e kadar alınır. [17]
+- **Eurostars’ta Türk ortakların bütçe üst sınırı:** 600.000 avro. 2026/2 ulusal çağrısında, Türk kuruluşların ortak başvurusunda en fazla 850.000 avro. [3]
+- **1509 destek oranı üst sınırı:** %60–75. Büyük ölçekli kuruluşlarda %60, KOBİ’lerde %75. [2]
+- **Ufuk Avrupa fonlama oranı:** %100. Araştırma ve inovasyon eyleminde en yüksek oran, inovasyon eyleminde %70. [1] [5]
+
+---
+
+## Programların karşılaştırılması
+
+| Program                          | İlk kontrol                                                                               | Başvuru açısından belirleyici unsur                                 | Kaynak       |
+| -------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------ |
+| 1509 · Uluslararası Sanayi Ar-Ge | Türkiye’de yerleşik sermaye şirketinin bir Eureka aracına uluslararası başvurusu          | Uluslararası çağrının takvimi, kuruluşun ölçeği ve oranın ölçütleri | [2] [9]      |
+| Ufuk Avrupa                      | Çağrı konusu, eylem türü ve konsorsiyumun ülkeleri                                        | Eylem türüne göre fonlama oranı ve katılımcının hukuki statüsü      | [1] [5] [11] |
+| 1709 · Eurostars                 | Yenilikçi bir küçük ve orta büyüklükteki işletmenin (KOBİ) liderliği ve bağımsız ortaklar | Uluslararası uygunluk ve iki aşamalı ulusal süreç                   | [3] [6]      |
+| 1719 · Eureka Network            | Ortakların ülkeleri ve pazara sunulacak çıktı                                             | İlgili çağrının ulusal başvuru koşulları                            | [4] [12]     |
+
+---
+
+## 1509 · Uluslararası Sanayi Ar-Ge
+
+Program sayfasına göre 1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, Eureka Kümeleri ve Eureka Network
+gibi Eureka araçlarına sunulan uluslararası ortaklı projelerde Türkiye’deki kuruluşun faaliyetlerini destekler. Başvuru
+Türkiye’de yerleşik sermaye şirketlerine açıktır. Kanuni ve iş merkezi yurt dışında olan işletmelerin dar mükellef şube
+ve temsilcilikleri, vakıflar, dernekler ve bunların iktisadi işletmeleri, kooperatifler, birlikler, şahıs şirketleri ve
+adi ortaklıklar başvuramaz. Ulusal başvurudan önce uluslararası ortaklı proje başvurusunun yapılmış olması aranır. [2] [9]
+
+Başvurular yıl boyunca Proje Değerlendirme ve İzleme Sistemi (PRODİS) üzerinden yapılabilir. Çağrıyla yürüyen
+uluslararası programlarda ise ulusal başvurunun zamanını o çağrının takvimi belirler. [2] [9]
+
+> **1509 Uygulama Esasları, madde 17/2** [2]
+>
+> “Uluslararası proje başvurusunun çağrı ile alınacağının belirtildiği durumlarda, projenin, çağrının değerlendirme takvimine uygun şekilde TÜBİTAK’a sunulması gerekmektedir. Çağrı duyurusu TÜBİTAK internet sitesinde yayımlanır. Bu duyuruda ön kayıt başvuru son tarihi ve proje önerisi (AGY 103) son başvuru tarihi belirtilmiş ise, bu tarihlerden sonra gönderilen ön kayıt başvuruları ve proje öneri başvuruları (AGY 103) işleme alınmaz.”
+
+“Değerlendirme takvimine uygun şekilde” ifadesi, TÜBİTAK’a yapılan başvurunun uluslararası çağrının akışına göre
+zamanlandığını gösterir. Duyuruda ön kayıt ve proje önerisi için ayrı son tarihler yazılabilir. Bu tarihlerden sonra
+gönderilen ön kayıt başvuruları ve proje önerileri “işleme alınmaz”. [2]
+
+Bazı Eureka Network çağrıları da 1509 kapsamında yürür. Türkiye–İspanya 2026 çağrısında Türkiye’deki sermaye şirketi
+İspanya’dan en az bir firmayla başvurur. Üniversiteler ve araştırma enstitüleri doğrudan başvuramaz, projede hizmet
+sağlayıcı olarak yer alabilir. Uluslararası çağrı 3 Mart 2027’de kapanır. Ulusal ön başvuru ve başvuru tarihlerini
+TÜBİTAK katılımcılara e-postayla bildirir. [9] [18]
+
+### Destek oranı
+
+> **1509 Uygulama Esasları, madde 7/1** [2]
+>
+> “Programda uygulanacak destek oranı büyük ölçekli kuruluşlar için en fazla %60, KOBİ’ler için en fazla %75’tir. Projelere uygulanacak destek oranları projenin değerlendirme puanı, bütçesi, firma ölçeği, projenin başarı ile tamamlanma durumu vb. kriterler dikkate alınarak belirlenir. Destek oranının belirlenmesinde kullanılacak kriterler ve yöntem TEYDEB Başkanının teklifi üzerine TÜBİTAK Başkanı onayı ile belirlenir.”
+
+“En fazla” ifadesi, %60 ve %75’in her projeye uygulanan sabit oranlar değil üst sınırlar olduğunu gösterir. Projeye
+uygulanacak oran projenin destek kapsamında yazılır. Oranda kuruluşun ölçeği kullanılıyorsa başvuru tarihindeki ölçek
+esas alınır. Maddenin bu metni 5 Mart 2026 tarihli Başkanlık Olur’uyla gelmiştir. Geçici 8. maddeye göre bu değişiklik
+1 Temmuz 2026’dan önce yapılan başvurulara uygulanmaz. [2]
+
+Program sayfası oranları firmanın desteklenen proje sayısına göre kademelendirir. Sayıma kuruluşun 1509’dan destek
+aldığı ve 1 Ocak 2020’den itibaren sözleşmesi imzalanan projeler girer. Bu projelerde kuruluşun yürütücü ya da ortak
+olması fark etmez. [9]
+
+| Desteklenen proje sayısı    | KOBİ | Büyük ölçekli firma | Kaynak |
+| --------------------------- | ---- | ------------------- | ------ |
+| İlk beş proje               | %75  | %60                 | [9]    |
+| Altıncı ve sonraki projeler | %60  | %40                 | [9]    |
+
+> **Resmî metinler arasındaki farklar**
+>
+> Bu kademeler uygulama esaslarında yer almaz, program sayfasında yer alır. TÜBİTAK Teknoloji ve Yenilik Destek
+> Programları Başkanlığı’nın (TEYDEB) limit tablosu 1509 için yalnızca KOBİ’de %75 ve büyük ölçekli kuruluşta %60 oranını
+> gösterir. Uygulama esasları ise bu oranları üst sınır olarak yazar ve ölçütleri TÜBİTAK Başkanı’nın onayına bırakır. [2] [9] [13]
+>
+> Proje bütçesinde de metinler ayrışır. Program sayfası tek ortaklı projelerde 25.000.000 TL, ortaklı projelerde
+> 80.000.000 TL ve ortak başına 25.000.000 TL bütçe sınırı bildirir. Aynı sayfa, uluslararası çağrıda aksi yazmadıkça
+> proje bütçesinde kısıtlama olmadığını da yazar. Limit tablosunda 1509 için proje bütçesi üst limiti “Yok” olarak
+> gösterilir. Tablodaki 25.000.000 TL ise TÜBİTAK’ın kuruluştan sunum isteyebileceği bütçe eşiğidir. [9] [13]
+>
+> Programın kapsamında da metinler ayrışır. Program sayfası 1509’u Eureka Kümeleri ve Eureka Network gibi Eureka
+> araçlarına sunulan projelerle sınırlar. Uygulama esaslarının 1. maddesi ise programın amacını daha geniş yazar ve
+> Eureka, Eurostars, Avrupa Birliği Çerçeve Programları altında ortak proje çağrılarına çıkan programlar ile benzeri
+> uluslararası programları sayar. [9] [2]
+
+### Fizibilite raporu ve yerli malı
+
+Kuruluş ekonomik fizibilite raporunu hizmet alarak hazırlatıp proje önerisinin ekinde sunarsa ve bu alım projenin destek
+kapsamında değerlendirilirse bu gider TÜBİTAK Yönetim Kurulu’nun belirlediği tutara kadar desteklenir. TEYDEB limit
+tablosu 22 Aralık 2026 itibarıyla bu tutarı 1509 için 125.000 TL olarak gösterir. Rapora ait harcama belgesinin tarihi,
+proje destek başlangıç tarihinden en fazla üç ay önce olabilir. [2] [10] [13]
+
+> **1509 Uygulama Esasları, madde 10/3** [2]
+>
+> “Proje kapsamında kullanılan alet/teçhizat/yazılımdan yerli malı belgesine sahip olanlar için izleyici görüşü doğrultusunda ilgili alet/teçhizat/yazılımın %15’i oranında ek destek tutarı dönemsel desteklemeye esas harcama tutarına ilave edilir. Kuruluşların proje kapsamında TÜBİTAK’a beyan ettikleri yerli alet/teçhizat/yazılım için yerli malı belgesini satıcı firmadan istemeleri ve izleme aşamasında proje izleyicisine sunmaları gerekmektedir.”
+
+%15’lik tutar doğrudan ödenmez, “dönemsel desteklemeye esas harcama tutarına” eklenir. Destek bu tutara projenin oranı
+uygulanarak hesaplanır. Örneğin yerli malı belgeli 400.000 TL’lik bir cihazın tamamını izleyici uygun görürse
+harcama tutarına 60.000 TL eklenir. Projenin oranı %75 ise destek bu ekleme sayesinde 45.000 TL artar. [2] [10]
+
+### Transfer ödemesi
+
+Proje sözleşmesi imzalandıktan sonra teminat karşılığında transfer ödemesi istenebilir. Transfer ödemesi ilk dönemde
+destek kapsamına alınan proje bütçesinin, sonraki dönemlerde artırılmış kalan proje bütçesinin %30’unu geçemez. TEYDEB
+limit tablosuna göre 22 Aralık 2026 itibarıyla dönemsel transfer ödemesi 60.000.000 TL’yi, senet karşılığı transfer
+ödemesi proje başına 1.400.000 TL’yi aşamaz. Ortaklı projelerde bu kurallar her ortak için ayrı uygulanır. [2] [13]
+
+---
+
+## Ufuk Avrupa · 2021–2027
+
+Ufuk Avrupa, Avrupa Birliği’nin (AB) araştırma ve yenilik alanındaki ana finansman programıdır. Avrupa Komisyonu’nun
+program sayfasına göre çok yıllı mali çerçevenin ara dönem gözden geçirmesinden sonra 2021–2027 döneminin gösterge
+bütçesi **93,5 milyar avro**dur. Komisyon 16 Temmuz 2025’te 2028–2034 dönemi için 175 milyar avroluk yeni bir program
+önerdi. [14]
+
+2026–2027 çalışma programının genel eklerine göre Türkiye, Ufuk Avrupa’ya asosiye ülkeler arasındadır. Bu yüzden
+Türkiye’de yerleşik kuruluşlar fon almaya uygun başvuru sahipleri arasında yer alır. AB’nin stratejik varlıkları ve
+güvenliğiyle ilgili bazı konularda çağrı, katılımı yalnızca AB üyesi ülkelerde ya da AB üyeleriyle birlikte belirli
+asosiye veya üçüncü ülkelerde yerleşik kuruluşlarla sınırlayabilir. Çağrı koşullarında aksi yazmıyorsa konsorsiyumda
+yararlanıcı olarak birbirinden bağımsız ve farklı ülkelerde yerleşik en az üç tüzel kişi aranır. Bunlardan en az biri AB
+üyesi bir ülkede, diğerlerinden en az ikisi farklı üye veya asosiye ülkelerde yerleşiktir. Eğitim ve hareketlilik,
+program eş finansmanı ile koordinasyon ve destek eylemlerine tek bir tüzel kişi de başvurabilir. [5]
+
+Bir projede karşılanan uygun maliyet payı (AB) 2021/695 sayılı Tüzük’ün 34. maddesine ve çalışma programına bağlıdır.
+Her eylemde tek bir fonlama oranı uygulanır ve en yüksek oranı çalışma programı belirler. Çağrının kendi koşulları başka
+oranlar öngörebilir. [1] [5]
+
+| Eylem türü                             | Uygun maliyetlere uygulanan oran                                  | Kaynak       |
+| -------------------------------------- | ----------------------------------------------------------------- | ------------ |
+| Araştırma ve inovasyon eylemi (RIA)    | En fazla %100                                                     | [5] [11]     |
+| İnovasyon eylemi (IA)                  | En fazla %70, kâr amacı gütmeyen tüzel kişilerde %100’e kadar     | [1] [5] [11] |
+| Program eş finansmanı eylemi (Co-fund) | En az %30, belirlenen ve gerekçelendirilen durumlarda %70’e kadar | [1] [5]      |
+
+Dolaylı maliyetler, çalışma programı başka bir biçim öngörmedikçe sabit oranla hesaplanır. Oran, alt yüklenicilik ve
+üçüncü taraflara verilen mali destek gibi kalemler dışındaki doğrudan uygun maliyetlerin %25’idir. Örneğin doğrudan
+uygun maliyeti 400.000 avro olan ve bu kalemleri içermeyen bir bütçeye 100.000 avro dolaylı maliyet eklenir. Kâr
+amacı güden bir şirketin inovasyon eyleminde 500.000 avroluk toplamın en fazla %70’i, yani 350.000 avro karşılanabilir. [1] [5] [11]
+
+---
+
+## 1709 · Eurostars-3
+
+### Uluslararası başvuru
+
+Eurostars-3, Ufuk Avrupa’dan eş finansman alan Yenilikçi KOBİ’ler için Avrupa Ortaklığı’nın bir parçasıdır. Uygunluk
+kontrolünü ve değerlendirmeyi Eureka yürütür. Her ortağın alacağı desteği ise kendi ülkesindeki ulusal finansman
+kuruluşu belirler. Eurostars-3’ün 11. çağrısında başvurular 9 Temmuz–10 Eylül 2026 arasında alındı.
+Eurostars-3’ün 12. çağrısı ise 17 Aralık 2026’da açıldı ve 4 Mart 2027’de Brüksel saatiyle 14.00’te kapanır. [6] [7] [17]
+
+Başvuruların yedi uygunluk ölçütünü karşılaması aranır. Ölçütler 11. ve 12. çağrıda aynıdır. [6] [17]
+
+- **Konsorsiyum.** Konsorsiyuma bir Eurostars ülkesinden yenilikçi bir KOBİ liderlik eder. Birbirinden bağımsız en az
+  iki kuruluş ve en az iki Eurostars ülkesi aranır. Kuruluşlardan en az biri AB üyesi ya da Ufuk Avrupa’ya asosiye bir
+  ülkedendir. [6]
+- **Bütçe.** Eurostars ülkelerindeki KOBİ’lerin alt yüklenicilik hariç bütçesi toplam proje maliyetinin en az
+  %50’sidir. Tek bir katılımcı veya ülke bütçenin %70’inden fazlasını üstlenmez. [6]
+- **Süre ve amaç.** Proje süresi en fazla 36 aydır. Proje yalnızca sivil uygulamalara odaklanır. [6]
+
+Türkiye hem Eurostars ülkeleri hem de Ufuk Avrupa’ya asosiye ülkeler arasındadır. Bu yüzden Türkiye’den katılan bir
+kuruluş, AB üyesi veya asosiye ülke koşulunu da karşılar. [5] [6]
+
+### Türkiye başvurusu · 2026/2
+
+Türkiye’de ulusal süreç iki aşamalıdır. İlk aşamada kuruluş bazlı ön kayıttan sonra PRODİS üzerinden ön proje
+başvurusu yapılır. Uluslararası değerlendirmede olumlu bulunan projeler ikinci aşamaya “Uluslararası Kabul Dokümanı”
+ile başvurur. [3]
+
+Türk ekip, projeyi birlikte yürüteceği en az bir yabancı ortakla kendisi anlaşır. Üniversiteler, kamu araştırma merkez
+ve enstitüleri, eğitim ve araştırma hastaneleri ile 6550 sayılı Kanun kapsamındaki araştırma altyapıları tek başına
+başvuramaz. Bu kurumlar en az bir sermaye şirketiyle başvurur ve yürütücü kuruluş sermaye şirketi olur. [3] [7]
+
+Proje bütçesinin üst sınırını her çağrının duyurusu belirler. Aşağıdaki kurallar 11. çağrıya bağlı 2026/2 ulusal
+çağrısınındır. Bu çağrıda uluslararası kabul alan projelerin ikinci aşama başvuruları 8 Ocak–10 Mayıs 2027 arasında
+alınır. [3] [15]
+
+| Konu                               | 2026/2 kuralı                                                                                                                                                                                                | Kaynak  |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| Ulusal çağrı bütçesi               | 4.000.000 avro                                                                                                                                                                                               | [3]     |
+| Türk ortakların proje bütçesi      | En fazla 600.000 avro, Türk kuruluşların ortak başvurusunda en fazla 850.000 avro                                                                                                                            | [3]     |
+| Sermaye şirketi dışındaki kurumlar | Toplam proje bütçesinin en fazla %50’si ve en fazla 300.000 avro                                                                                                                                             | [3]     |
+| Proje süresi                       | En fazla 36 ay. Proje başladıktan sonra gerekçeli bir uzatma için Eureka Sekretaryası’nın ve ilgili ulusal finansman kuruluşlarının onayı aranır.                                                            | [3] [6] |
+| Destek oranı                       | KOBİ için %75, büyük ölçekli kuruluş için %60, genel bütçeli kamu idareleri, özel bütçeli idareler, vakıf üniversiteleri, eğitim ve araştırma hastaneleri ile kamu araştırma merkez ve enstitüleri için %100 | [3]     |
+| Genel gider                        | Uluslararası projede koordinatör olan sermaye şirketi için %20, diğer sermaye şirketleri için %10                                                                                                            | [3]     |
+
+> **Destek oranları**
+>
+> 2026/2 çağrısı oranları sabit sayılar olarak yazar. Çağrının dayandığı Yenilik Destek Programı Uygulama Esasları
+> Yönergesi’nin 19. maddesi ise aynı oranları üst sınır olarak koyar. Yönerge’ye göre projeye uygulanacak oran
+> değerlendirme puanı, bütçe ve firma ölçeği gibi ölçütlerle belirlenir. Bu hüküm 1 Temmuz 2026’dan önce yapılan
+> başvurulara uygulanmaz. [3] [15]
+
+> **Örnek hesap**
+>
+> Bir KOBİ ile bir üniversitenin 850.000 avroluk ortak bütçeyle başvurduğu varsayılsın. Toplam bütçenin %50’si 425.000
+> avro eder, ama sermaye şirketi dışındaki kurumların bütçesi 300.000 avroyu geçemez. Bu yüzden üniversitenin bütçesi en
+> fazla 300.000 avro olur ve KOBİ’nin bütçesi en az 550.000 avro kalır. [3]
+
+Eurostars’ta uluslararası değerlendirmenin sonucu nihai karar sayılır. Olumlu bulunan projeler yeniden ulusal hakem
+değerlendirmesine alınmaz. Destek kapsamını belirlemek için yürütücü kuruluştan Grup Yürütme Kurulu’na (GYK) sunum
+yapması istenir. [3] [15]
+
+Her sermaye şirketinde proje konusuyla ilgili en az lisans derecesine sahip bir proje personeli bulunması aranır.
+Üniversiteler ile eğitim ve araştırma hastanelerinde ise doktora veya tıpta uzmanlık derecesine sahip en az bir proje
+personeli aranır. Konsorsiyumdaki kuruluşların birbirinden aldığı danışmanlık ve hizmetler ile ticarileşme aşamasının
+giderleri desteklenmez. Konsorsiyumdaki yurt içi üniversite ve araştırma kurumlarından alınan hizmetler bu kuralın
+dışındadır. [3]
+
+Sermaye şirketlerine talep ederlerse teminat karşılığında ön ödeme yapılabilir. 2026/2 çağrısında ön ödeme, destek
+kapsamına alınan proje bütçesinin %30’unu geçemez. Genel bütçeli kamu idareleri, özel bütçeli idareler ve vakıf
+üniversitelerine ön ödeme teminat alınmadan yapılır. Destek bitiş tarihine üç aydan az kalan projelere ön ödeme
+yapılmaz. [3] [15]
+
+TEYDEB limit tablosu 22 Aralık 2026 itibarıyla 1709 için ekonomik fizibilite raporu ve teknoloji değerleme raporu
+desteğinde ayrı ayrı 125.000 TL üst sınır gösterir. Yönerge’ye göre bu gider, rapor proje önerisinin ekinde sunulursa ve
+alım projenin destek kapsamında değerlendirilirse desteklenir. Gider belgesinin tarihi proje başlama tarihinden en fazla
+üç ay önce olabilir. Bir kalem için tutar belirlenmiş olması o giderin her projede kabul edileceğini göstermez. [13] [15]
+
+### Eurostars koordinatörlük desteği
+
+Koordinatörlük desteği, Eurostars’a koordinatör olarak başvuracak sermaye şirketlerine yöneliktir ve yalnızca
+Eurostars’a sunulacak projeler için geçerlidir. Destek, proje yazma-sunma eğitimi desteği veya proje yazdırma desteği
+olarak verilir. 2026/2 çağrısında başvuru KOBİ tanımına uyan kuruluşlara açıktı ve destek oranı %100’dü. Bu çağrının
+başvuruları 27 Temmuz 2026’da kapandı. [8] [16]
+
+2026/2 çağrısında üst limitler, uzman kişi veya kuruluş Türkiye’deyse her iki destekte 150.000 TL, yurt dışındaysa
+5.000 avrodur. Eğitime yönelik seyahat giderleri en fazla 1.500 avro desteklenir. TEYDEB limit tablosu eğitim ve
+yazdırma desteği için aynı tutarları gösterir. [8] [13]
+
+Koordinatör adayı eğitim desteğinden yalnızca bir kez yararlanır. Proje yazdırma desteğinden de aynı konu ve
+kapsamdaki proje için yalnızca bir kez yararlanılır. Ödeme için harcama belgeleri, hizmet alındıktan sonra 1709 ön
+proje başvurusuyla ilişkilendirilerek TÜBİTAK’a iletilir. Değerlendirmede hizmet kapsamında en az bir Eurostars proje
+başvurusu sunulmuş olmasına bakılır. [8] [16]
+
+---
+
+## 1719 · Eureka Network
+
+1719 Eureka Network çağrılarında en az iki Eureka üyesi ülkeden kuruluş aranır. Bu ülkelerden en az biri AB üyesi ya
+da Ufuk Avrupa’ya asosiye ülkedir. Amaç piyasaya sürülebilecek ürün, süreç veya hizmet geliştirmektir. Proje bütçesi ve
+süresi her çağrının kendi duyurusunda belirlenir. [4] [12]
+
+2026 Afetlere Dayanıklılık, Müdahale ve İyileştirme çağrısının ulusal başvuruları 16 Aralık 2026’da kapandı. Çağrıda
+ulusal bütçe 2.500.000 avro, Türk ortakların proje bütçesi en fazla 500.000 avro, proje süresi en fazla 36 aydır.
+Sermaye şirketi dışındaki kurumların payı toplam proje bütçesinin en fazla %30’udur. Ulusal başvurular kuruluş bazlı ön
+kayıttan sonra PRODİS üzerinden **tek aşamada** alınır. [4]
+
+Çağrıda yazılı oranlar KOBİ için %75, büyük ölçekli kuruluş için %60, sayılan kamu kurumları ve vakıf üniversiteleri
+için %100’dür. Projelerin teknoloji hazırlık seviyesi (TRL) 5 veya üzerinden başlaması ve sonuçlarının proje bitiminden
+sonraki 24 ay içinde uygulanabilirlik veya ticarileşme potansiyeli taşıması öngörülür. [4]
+
+> **Destek oranları**
+>
+> Bu çağrı da oranları sabit sayılar olarak yazar. Yönerge’nin 19. maddesi ise aynı oranları üst sınır olarak koyar. [4] [15]
+
+Hakem değerlendirmesi ziyaretli yapılır. Kurul değerlendirmesinde eşik değer 100 üzerinden 55’tir. Dönem raporları
+ocak–haziran ve temmuz–aralık dönemleri için verilir. Her rapor dönemin bitişini izleyen ikinci ayın sonuna kadar
+sunulur. Örneğin ocak–haziran döneminin raporu en geç 31 Ağustos’ta verilir. [4]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### Aynı projede Türkiye’den birden fazla kuruluş varsa nasıl başvurulur?
+
+> **1509 Uygulama Esasları, madde 16/1** [2]
+>
+> “Uluslararası destek programları kapsamındaki aynı projeye Türkiye’den birden fazla kuruluşun katılması halinde, bu kuruluşlar ortak proje önerisi başvurusunda bulunmalıdır. Aynı uluslararası projede yer alan kuruluşların ayrı başvuru yapmaları durumunda, bu başvurular kabul edilmez. Ortak proje başvurusu tek bir proje başvurusu biçiminde sunulur.”
+
+Türkiye’den katılan kuruluşlar “tek bir proje başvurusu” yapar ve her kuruluşun faaliyetleri ile bütçesi ayrı hazırlanır. Ayrı ayrı yapılan başvurular “kabul edilmez”. Desteklenen ortak projelerde her dönemin harcamalarından sonra her kuruluşa kendi destek oranıyla ayrı ödeme yapılır. 2026/2 Eurostars ve 2026 Eureka Network çağrıları da aynı kuralı koyar.
+
+### 1509 projesinde destek başlangıç tarihi nasıl belirlenir?
+
+> **1509 Uygulama Esasları, madde 18/1** [2]
+>
+> “Proje destek başlangıç tarihi, proje önerisinin PRODİS üzerinden gönderildiği başvuru tarihinin bulunduğu ayın birinci günü veya başvuru tarihini takip eden herhangi bir ayın birinci günü olarak kuruluş tarafından belirlenir. Ancak, bu tarih en erken proje önerisinde belirtilen uluslararası proje başlangıç tarihi olması gerekir.”
+
+1509’da kuruluş başlangıç tarihini başvuru ayının ya da sonraki bir ayın “birinci günü” olarak seçer. Bu tarih uluslararası projenin başlangıcından önce olamaz. Örneğin 10 Mart 2027’de başvuran ve uluslararası projesi 1 Mayıs 2027’de başlayan bir şirket için en erken tarih 1 Mayıs 2027’dir. TÜBİTAK değerlendirme sonunda başlangıç tarihini ve destek süresini değiştirebilir.
+
+### Yabancı proje ortağından alınan hizmet desteklenir mi?
+
+> **Yenilik Destek Programı Uygulama Esasları Yönergesi, madde 23/3** [15]
+>
+> “Uluslararası ortaklı projelerde, uluslararası proje ortaklarından alınan danışmanlık ve hizmet alımı giderleri (yurtiçi üniversite veya araştırma kurumları hariç) desteklenmez.”
+
+Eurostars ve Eureka Network projelerinde uluslararası ortaklardan alınan danışmanlık ve hizmet giderleri “desteklenmez”. 1509 uygulama esasları da ulusal ve uluslararası proje ortaklarından alınan bu giderleri kapsam dışında tutar. Yurt içi üniversite veya araştırma kurumlarından alınan hizmetler bu kuralın dışındadır. Yurt dışından alınan danışmanlık ve hizmetlerin projenin kabul edilen harcamaları içindeki payı %20 ile sınırlıdır ve 1709 ile 1719 çağrılarında bu oran ancak çağrı duyurusunda belirtilmişse “GYK önerisi ve Başkan onayı ile” proje bazında %50’ye kadar artırılabilir.
+
+### Ön ödeme teminatı ne kadar süre geçerli olmalı?
+
+> **Yenilik Destek Programı Uygulama Esasları Yönergesi, madde 82/2** [15]
+>
+> “Ön ödeme kapsamında kuruluştan alınacak teminatın, proje sözleşmesinde belirtilen proje destek bitiş tarihinden sonraki en az yirmi dört aylık süreyi kapsaması gerekmektedir.”
+
+Teminat mektubu, kefalet mektubu veya kefalet senedi “proje destek bitiş tarihinden sonraki en az yirmi dört aylık süreyi” kapsar. Örneğin destek süresi 31 Aralık 2028’de biten bir projede teminat en az 31 Aralık 2030’a kadar geçerli olur. Mali Rapor Hazırlama Kılavuzu süresiz düzenlenen teminatları da kabul eder ve aynı süreyi 1509 projelerinde de arar. Yenilik Destek Programı çağrılarında senet karşılığı ön ödeme yalnızca çağrı duyurusunda belirtilmişse yapılır.
+
+### Koordinatörlük desteğinin iki türünden birlikte yararlanılabilir mi?
+
+> **EUREKA Seyahat ve Koordinatörlük Desteği Uygulama Esasları, madde 5/A, fıkra 5** [16]
+>
+> “Proje yazma - sunma eğitimi desteğinden faydalanan koordinatör adayı, Proje Yazdırma Desteğinden faydalanamaz.”
+
+Eğitim desteğinden yararlanan koordinatör adayı “Proje Yazdırma Desteğinden faydalanamaz”. 2026/2 çağrısı da aynı proje için tek başvuruda iki desteğin birlikte istenemeyeceğini yazar. Koordinatör adayı aynı proje için koordinatörlük desteğinden ikinci kez de yararlanamaz.
+
+---
+
+## İlgili konular
+
+- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [TÜSEB Destekleri](/services/consultancy/support-guide/tuseb): Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
+- [UDHAM Destekleri](/services/consultancy/support-guide/udham): Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi
+
+---
+
+## Resmî kaynaklar
+
+- [1] EUR-Lex · [(AB) 2021/695 sayılı Ufuk Avrupa Tüzüğü, 24.12.2025 tarihli İngilizce konsolide metin, m. 34 ve 35. Fonlama oranları ve dolaylı maliyetler](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0695-20251224)
+- [2] TÜBİTAK · [1509 Uygulama Esasları, 05.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 1, 7, 10–11, 13–14, 16–18, 30, 46 ve geçici m. 8. Kapsam, destek oranı, 1 Temmuz 2026 öncesi başvurular, giderler, başvuru, takvim ve transfer ödemesi](https://tubitak.gov.tr/sites/default/files/2026-03/05.03.2026_tarihli_Baskanlik_Olur_u_77YK_Yetki_1509_islenmis_hali.pdf)
+- [3] TÜBİTAK · [1709-EUREKA-EUROSTARS 2026/2, Eurostars-3 Programı Ulusal Çağrı Duyurusu, böl. 3–4 ve 8–17. Ortaklık, bütçe, süre, oran, ön ödeme, takvim ve başvuru](https://tubitak.gov.tr/sites/default/files/2026-09/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20262.pdf)
+- [4] TÜBİTAK · [1719 Eureka Network 2026 Afetlere Dayanıklılık, Müdahale ve İyileştirme Ulusal Çağrı Duyurusu, böl. 3–4, 8–11, 13, 15 ve 17–19. Ortaklık, bütçe, oran, takvim ve değerlendirme](https://tubitak.gov.tr/sites/default/files/2026-06/Eureka_Network_Afetlerde_Direnclilik_Ulusal_Cagri_Metni-2026.pdf)
+- [5] Avrupa Komisyonu · [Ufuk Avrupa 2026–2027 Çalışma Programı Genel Ekleri, 29.09.2026, Ek B ve G. Uygun ülkeler, konsorsiyum, fonlama oranları ve dolaylı maliyetler](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-15-general-annexes_horizon-2026-2027_en.pdf)
+- [6] Eureka · [Eurostars-3 11. çağrı sayfası, Eureka proje platformu. 9 Temmuz–10 Eylül 2026, yedi uygunluk ölçütü, Eurostars ülkeleri ve süre uzatımı](https://myeurekaproject.org/competition/29/overview)
+- [7] TÜBİTAK · [1709-EUREKA-EUROSTARS 2026 yılı 2. çağrısı duyurusu, 20.07.2026. Türkiye’den katılım ve yabancı ortak](https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2026-yili-2-cagrisi-acildi)
+- [8] TÜBİTAK · [Eurostars Koordinatörlük Desteği Programı 2026/2 Ulusal Çağrı Duyurusu, böl. 3, 6, 8–13 ve 17. Destek türleri, üst limitler, oran ve takvim](https://tubitak.gov.tr/sites/default/files/2026-06/Eurostars_Koordinatorluk_Destegi_Programi_2026-2_Ulusal_Cagri_Duyurusu.pdf)
+- [9] TÜBİTAK · [1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Destek hakkında, kimler başvurabilir, başvuru tarihleri ve sıkça sorulan sorular](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
+- [10] TÜBİTAK TEYDEB · [Mali Rapor Hazırlama Kılavuzu, sürüm 01.04, 23.03.2026, böl. 44–47, 55 ve 78–79. Ön ödeme, teminat ve senet, 1505 ödemeleri, ekonomik fizibilite raporu ve yerli malı](https://tubitak.gov.tr/sites/default/files/2026-04/Mali_Rapor_Hazirlama_Kilavuzu.pdf)
+- [11] TÜBİTAK · [Ufuk Avrupa portalı, Çağrılar / Konu Başlıkları / Fonlama Çeşitleri. Eylem türleri, destek oranları ve dolaylı maliyet desteği](https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri)
+- [12] TÜBİTAK · [1719 Eureka Network Çağrıları, program sayfası. Ortaklık şartı, bütçe ve süre için çağrı duyurusu](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
+- [13] TÜBİTAK TEYDEB · [Destek programları ve çağrıları üst limitleri (Excel), 22.12.2026’da alınan sürüm. 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Yönerge ve EUREKA seyahat-koordinatörlük sekmeleri](https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx)
+- [14] Avrupa Komisyonu · [Horizon Europe program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
+- [15] TÜBİTAK · [Yenilik Destek Programı Uygulama Esasları Yönergesi, 06.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 19–20, 23, 39, 62, 82–83 ve geçici m. 9. Oran, bütçe, giderler, değerlendirme ve ön ödeme](https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf)
+- [16] TÜBİTAK · [EUREKA Programı Kapsamında Proje Konsorsiyumları Oluşturma Amaçlı Seyahat ve Koordinatörlük Desteği Uygulama Esasları, 27.09.2024, m. 5/A–5/C, 6/A, 7/A ve 8. Koordinatörlük desteği](https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf)
+- [17] Eureka · [Eurostars-3 12. çağrı sayfası, Eureka proje platformu. 17 Aralık 2026–4 Mart 2027, uygunluk ölçütleri](https://myeurekaproject.org/competition/31/overview)
+- [18] TÜBİTAK · [Eureka Network Türkiye–İspanya 2026 yılı çağrısı duyurusu, 26.10.2026. 1509 kapsamı, başvuranlar ve takvim](https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi)

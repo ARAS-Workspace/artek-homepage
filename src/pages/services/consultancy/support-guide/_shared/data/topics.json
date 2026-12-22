@@ -59,6 +59,7 @@
     "international-programs": {
       "group": "research",
       "goals": ["develop"],
+      "asOf": "2026-12-22",
       "name": { "tr": "Uluslararası Programlar", "en": "International Programs" },
       "covers": { "tr": "Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları", "en": "Partnership and national application conditions for Horizon Europe, Eurostars and Eureka" }
     },

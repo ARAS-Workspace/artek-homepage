@@ -37,7 +37,7 @@ section when it exhibits the product at a fair abroad. [1] [2] [3]
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
 - [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
 - [UDHAM Support](/services/consultancy/support-guide/udham): Transport and communications technologies, co-financing and project monitoring
-- International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 
 ### Business and investment
 

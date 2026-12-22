@@ -210,6 +210,24 @@
       "title": { "tr": "Proje Başvuru ve Değerlendirme Usul ve Esasları, RS-2025-01 çağrısıyla yayımlanan metin, m. 3, 5–10, 12–13, 15–16 ve 19. Sektör, başvuru, puanlama, giderler, iptal ve fikri haklar", "en": "Procedures and Principles for Project Application and Evaluation, text published with the call RS-2025-01, Art. 3, 5–10, 12–13, 15–16 and 19. Sector, application, scoring, expenses, cancellation and intellectual property rights" },
       "url": "https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf"
     },
+    "regulation-eu-2021-695": {
+      "group": "legislation",
+      "publisher": { "tr": "EUR-Lex", "en": "EUR-Lex" },
+      "title": { "tr": "(AB) 2021/695 sayılı Ufuk Avrupa Tüzüğü, 24.12.2025 tarihli İngilizce konsolide metin, m. 34 ve 35. Fonlama oranları ve dolaylı maliyetler", "en": "Horizon Europe Regulation (EU) 2021/695, consolidated English text of December 24, 2025, Art. 34 and 35. Funding rates and indirect costs" },
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0695-20251224"
+    },
+    "tubitak-innovation-support-directive": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "Yenilik Destek Programı Uygulama Esasları Yönergesi, 06.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 19–20, 23, 39, 62, 82–83 ve geçici m. 9. Oran, bütçe, giderler, değerlendirme ve ön ödeme", "en": "Innovation Support Program Implementation Principles Directive, text consolidated with the President's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf"
+    },
+    "tubitak-eureka-coordination-rules": {
+      "group": "legislation",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "EUREKA Programı Kapsamında Proje Konsorsiyumları Oluşturma Amaçlı Seyahat ve Koordinatörlük Desteği Uygulama Esasları, 27.09.2024, m. 5/A–5/C, 6/A, 7/A ve 8. Koordinatörlük desteği", "en": "Implementation Principles of the Travel and Coordination Support for Forming Project Consortia under the EUREKA Program, September 27, 2024, Art. 5/A–5/C, 6/A, 7/A and 8. Coordination support" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -377,6 +395,24 @@
       "publisher": { "tr": "UDHAM", "en": "UDHAM" },
       "title": { "tr": "Ar-Ge Destekleri, Sık Sorulan Sorular, 22.12.2026 tarihinde okunan sayfa. Personel ücretleri ve ödeme takvimi", "en": "R&D Support, Frequently Asked Questions, page read on December 22, 2026. Personnel wages and payment schedule" },
       "url": "https://udham.uab.gov.tr/ar-ge-destekleri/sik-sorulan-sorular/"
+    },
+    "tubitak-horizon-funding-types": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "Ufuk Avrupa portalı, Çağrılar / Konu Başlıkları / Fonlama Çeşitleri. Eylem türleri, destek oranları ve dolaylı maliyet desteği", "en": "Horizon Europe portal, Calls / Topics / Funding Types. Types of action, support rates and indirect cost support" },
+      "url": "https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri"
+    },
+    "tubitak-1719": {
+      "group": "programs",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1719 Eureka Network Çağrıları, program sayfası. Ortaklık şartı, bütçe ve süre için çağrı duyurusu", "en": "1719 Eureka Network Calls, program page. Partnership requirement, and the call announcement for budget and duration" },
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari"
+    },
+    "ec-horizon-europe": {
+      "group": "programs",
+      "publisher": { "tr": "Avrupa Komisyonu", "en": "European Commission" },
+      "title": { "tr": "Horizon Europe program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi", "en": "Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034" },
+      "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en"
     },
     "ipard-call-11": {
       "group": "calls",
@@ -647,6 +683,54 @@
       "publisher": { "tr": "Ulaştırma ve Altyapı Bakanlığı", "en": "Ministry of Transport and Infrastructure" },
       "title": { "tr": "Ar-Ge projeleri başvuru sistemi, 22.12.2026 tarihinde okunan giriş sayfası. Başvuruların durumu", "en": "R&D projects application system, entry page read on December 22, 2026. Status of applications" },
       "url": "https://arge.uab.gov.tr/basvuru/index.xhtml"
+    },
+    "tubitak-1709-call-2026-2": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1709-EUREKA-EUROSTARS 2026/2, Eurostars-3 Programı Ulusal Çağrı Duyurusu, böl. 3–4 ve 8–17. Ortaklık, bütçe, süre, oran, ön ödeme, takvim ve başvuru", "en": "1709-EUREKA-EUROSTARS 2026/2, Eurostars-3 Program National Call Announcement, Sec. 3–4 and 8–17. Partnership, budget, duration, rate, advance payment, calendar and application" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-09/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20262.pdf"
+    },
+    "tubitak-1719-call-2026-disaster": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1719 Eureka Network 2026 Afetlere Dayanıklılık, Müdahale ve İyileştirme Ulusal Çağrı Duyurusu, böl. 3–4, 8–11, 13, 15 ve 17–19. Ortaklık, bütçe, oran, takvim ve değerlendirme", "en": "1719 Eureka Network 2026 Disaster Resilience, Response and Recovery National Call Announcement, Sec. 3–4, 8–11, 13, 15 and 17–19. Partnership, budget, rate, calendar and evaluation" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-06/Eureka_Network_Afetlerde_Direnclilik_Ulusal_Cagri_Metni-2026.pdf"
+    },
+    "ec-horizon-general-annexes-2026-2027": {
+      "group": "calls",
+      "publisher": { "tr": "Avrupa Komisyonu", "en": "European Commission" },
+      "title": { "tr": "Ufuk Avrupa 2026–2027 Çalışma Programı Genel Ekleri, 29.09.2026, Ek B ve G. Uygun ülkeler, konsorsiyum, fonlama oranları ve dolaylı maliyetler", "en": "Horizon Europe Work Programme 2026–2027, General Annexes, September 29, 2026, Annexes B and G. Eligible countries, consortium, funding rates and indirect costs" },
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-15-general-annexes_horizon-2026-2027_en.pdf"
+    },
+    "eureka-eurostars-call-11": {
+      "group": "calls",
+      "publisher": { "tr": "Eureka", "en": "Eureka" },
+      "title": { "tr": "Eurostars-3 11. çağrı sayfası, Eureka proje platformu. 9 Temmuz–10 Eylül 2026, yedi uygunluk ölçütü, Eurostars ülkeleri ve süre uzatımı", "en": "Eurostars-3 Call 11 page, Eureka project platform. July 9–September 10, 2026, seven eligibility criteria, Eurostars countries and extension of duration" },
+      "url": "https://myeurekaproject.org/competition/29/overview"
+    },
+    "tubitak-1709-call-2026-2-news": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "1709-EUREKA-EUROSTARS 2026 yılı 2. çağrısı duyurusu, 20.07.2026. Türkiye’den katılım ve yabancı ortak", "en": "1709-EUREKA-EUROSTARS, announcement of the 2nd call of 2026, July 20, 2026. Participation from Türkiye and the foreign partner" },
+      "url": "https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2026-yili-2-cagrisi-acildi"
+    },
+    "tubitak-eurostars-coordination-call-2026-2": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "Eurostars Koordinatörlük Desteği Programı 2026/2 Ulusal Çağrı Duyurusu, böl. 3, 6, 8–13 ve 17. Destek türleri, üst limitler, oran ve takvim", "en": "Eurostars Coordination Support Program 2026/2 National Call Announcement, Sec. 3, 6, 8–13 and 17. Types of support, upper limits, rate and calendar" },
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-06/Eurostars_Koordinatorluk_Destegi_Programi_2026-2_Ulusal_Cagri_Duyurusu.pdf"
+    },
+    "eureka-eurostars-call-12": {
+      "group": "calls",
+      "publisher": { "tr": "Eureka", "en": "Eureka" },
+      "title": { "tr": "Eurostars-3 12. çağrı sayfası, Eureka proje platformu. 17 Aralık 2026–4 Mart 2027, uygunluk ölçütleri", "en": "Eurostars-3 Call 12 page, Eureka project platform. December 17, 2026–March 4, 2027, eligibility criteria" },
+      "url": "https://myeurekaproject.org/competition/31/overview"
+    },
+    "tubitak-eureka-spain-call-2026": {
+      "group": "calls",
+      "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
+      "title": { "tr": "Eureka Network Türkiye–İspanya 2026 yılı çağrısı duyurusu, 26.10.2026. 1509 kapsamı, başvuranlar ve takvim", "en": "Announcement of the Eureka Network Türkiye–Spain 2026 call, October 26, 2026. Scope of 1509, applicants and calendar" },
+      "url": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi"
     },
     "rd-centers-bulletin": {
       "group": "figures",
@@ -943,6 +1027,26 @@
       "udham-faq",
       "udham-announcements",
       "udham-application-system"
+    ],
+    "international-programs": [
+      "regulation-eu-2021-695",
+      "tubitak-1509-rules",
+      "tubitak-1709-call-2026-2",
+      "tubitak-1719-call-2026-disaster",
+      "ec-horizon-general-annexes-2026-2027",
+      "eureka-eurostars-call-11",
+      "tubitak-1709-call-2026-2-news",
+      "tubitak-eurostars-coordination-call-2026-2",
+      "tubitak-1509",
+      "teydeb-financial-report-guide",
+      "tubitak-horizon-funding-types",
+      "tubitak-1719",
+      "teydeb-upper-limits",
+      "ec-horizon-europe",
+      "tubitak-innovation-support-directive",
+      "tubitak-eureka-coordination-rules",
+      "eureka-eurostars-call-12",
+      "tubitak-eureka-spain-call-2026"
     ]
   }
 }

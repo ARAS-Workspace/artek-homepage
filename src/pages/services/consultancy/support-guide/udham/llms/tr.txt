@@ -266,7 +266,7 @@ Destek, proje sahibinin “kusur veya ihmalleri” nedeniyle yürütülemeyeceğ
 ## İlgili konular
 
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- Uluslararası Programlar: Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
 - [TÜSEB Destekleri](/services/consultancy/support-guide/tuseb): Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
 
 ---

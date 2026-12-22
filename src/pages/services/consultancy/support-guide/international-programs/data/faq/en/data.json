@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How is the application made if more than one organization from Türkiye is in the same project?",
+    "provision": "intl-1509-joint",
+    "answer": "The organizations taking part from Türkiye make “a single project application”, and the activities and the budget of each organization are prepared separately. Applications made separately “are not accepted”. In joint projects that are supported, each organization is paid separately at its own support rate after the expenditures of each period. The 2026/2 Eurostars and 2026 Eureka Network calls set the same rule."
+  },
+  {
+    "question": "How is the support start date set in a 1509 project?",
+    "provision": "intl-1509-start",
+    "answer": "Under 1509, the organization chooses the start date as “the first day” of the month of application or of a later month. This date cannot be before the start of the international project. For example, for a company that applies on March 10, 2027 and whose international project starts on May 1, 2027, the earliest date is May 1, 2027. TÜBİTAK can change the start date and the support period at the end of the evaluation."
+  },
+  {
+    "question": "Is a service procured from a foreign project partner supported?",
+    "provision": "intl-partner-services",
+    "answer": "In Eurostars and Eureka Network projects, consultancy and service costs procured from international partners “are not supported”. Under the 1509 implementation principles, these costs are also not covered when they are procured from national and international project partners. Services procured from domestic universities or research institutions are outside this rule. The share of consultancy and services procured from abroad in the accepted expenditures of the project is limited to 20%, and in 1709 and 1719 calls this rate can be raised per project to up to 50% “on the proposal of the GYK and with the approval of the President” only if the call announcement provides for it."
+  },
+  {
+    "question": "How long must the guarantee for an advance payment be valid?",
+    "provision": "intl-advance-guarantee",
+    "answer": "The letter of guarantee, the letter of surety or the surety bond covers “a period of at least twenty-four months after the project support end date”. For example, in a project whose support period ends on December 31, 2028, the guarantee is valid until at least December 31, 2030. The Financial Report Preparation Guide also accepts guarantees issued without a time limit, and requires the same period in 1509 projects as well. In Innovation Support Program calls, an advance payment against a promissory note is made only if the call announcement provides for it."
+  },
+  {
+    "question": "Can the two types of coordination support be used together?",
+    "provision": "intl-coordination-choice",
+    "answer": "A coordinator candidate who benefits from the training support “cannot benefit from the Commissioned Project Writing Support”. The 2026/2 call also states that the two types of support cannot be requested together in a single application for the same project. Nor can a coordinator candidate benefit from coordination support a second time for the same project."
+  }
+]

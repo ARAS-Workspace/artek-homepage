@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Aynı projede Türkiye’den birden fazla kuruluş varsa nasıl başvurulur?",
+    "provision": "intl-1509-joint",
+    "answer": "Türkiye’den katılan kuruluşlar “tek bir proje başvurusu” yapar ve her kuruluşun faaliyetleri ile bütçesi ayrı hazırlanır. Ayrı ayrı yapılan başvurular “kabul edilmez”. Desteklenen ortak projelerde her dönemin harcamalarından sonra her kuruluşa kendi destek oranıyla ayrı ödeme yapılır. 2026/2 Eurostars ve 2026 Eureka Network çağrıları da aynı kuralı koyar."
+  },
+  {
+    "question": "1509 projesinde destek başlangıç tarihi nasıl belirlenir?",
+    "provision": "intl-1509-start",
+    "answer": "1509’da kuruluş başlangıç tarihini başvuru ayının ya da sonraki bir ayın “birinci günü” olarak seçer. Bu tarih uluslararası projenin başlangıcından önce olamaz. Örneğin 10 Mart 2027’de başvuran ve uluslararası projesi 1 Mayıs 2027’de başlayan bir şirket için en erken tarih 1 Mayıs 2027’dir. TÜBİTAK değerlendirme sonunda başlangıç tarihini ve destek süresini değiştirebilir."
+  },
+  {
+    "question": "Yabancı proje ortağından alınan hizmet desteklenir mi?",
+    "provision": "intl-partner-services",
+    "answer": "Eurostars ve Eureka Network projelerinde uluslararası ortaklardan alınan danışmanlık ve hizmet giderleri “desteklenmez”. 1509 uygulama esasları da ulusal ve uluslararası proje ortaklarından alınan bu giderleri kapsam dışında tutar. Yurt içi üniversite veya araştırma kurumlarından alınan hizmetler bu kuralın dışındadır. Yurt dışından alınan danışmanlık ve hizmetlerin projenin kabul edilen harcamaları içindeki payı %20 ile sınırlıdır ve 1709 ile 1719 çağrılarında bu oran ancak çağrı duyurusunda belirtilmişse “GYK önerisi ve Başkan onayı ile” proje bazında %50’ye kadar artırılabilir."
+  },
+  {
+    "question": "Ön ödeme teminatı ne kadar süre geçerli olmalı?",
+    "provision": "intl-advance-guarantee",
+    "answer": "Teminat mektubu, kefalet mektubu veya kefalet senedi “proje destek bitiş tarihinden sonraki en az yirmi dört aylık süreyi” kapsar. Örneğin destek süresi 31 Aralık 2028’de biten bir projede teminat en az 31 Aralık 2030’a kadar geçerli olur. Mali Rapor Hazırlama Kılavuzu süresiz düzenlenen teminatları da kabul eder ve aynı süreyi 1509 projelerinde de arar. Yenilik Destek Programı çağrılarında senet karşılığı ön ödeme yalnızca çağrı duyurusunda belirtilmişse yapılır."
+  },
+  {
+    "question": "Koordinatörlük desteğinin iki türünden birlikte yararlanılabilir mi?",
+    "provision": "intl-coordination-choice",
+    "answer": "Eğitim desteğinden yararlanan koordinatör adayı “Proje Yazdırma Desteğinden faydalanamaz”. 2026/2 çağrısı da aynı proje için tek başvuruda iki desteğin birlikte istenemeyeceğini yazar. Koordinatör adayı aynı proje için koordinatörlük desteğinden ikinci kez de yararlanamaz."
+  }
+]
