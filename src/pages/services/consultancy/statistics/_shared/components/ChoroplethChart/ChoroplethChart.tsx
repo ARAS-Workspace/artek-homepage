@@ -141,9 +141,9 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = 
     },
     tooltip: {
       enabled: true,
-      // The province's own count, not its place on the scale.
-      valueFormatter: (_value: number, _label?: string, data?: { count?: number }) =>
-        String(data?.count ?? 0),
+      // The province's own count, not its place on the scale. Carbon gives the formatter the value and the
+      // label, the province's name, and nothing more: the count is looked up by the name.
+      valueFormatter: (_value: number, label?: string) => String(counts.get(label ?? '') ?? 0),
     },
     tabularRepModal: {
       tableHeadingFormatter: (headings: string[]) =>
