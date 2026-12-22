@@ -336,7 +336,7 @@ Apart from joint applications made in 1505 with universities or with public rese
 ## Related topics
 
 - [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
-- Investment Incentive System: Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
 - [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 
 ---

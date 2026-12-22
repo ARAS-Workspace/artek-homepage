@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Until when can an application for an incentive certificate be made?",
+    "provision": "incentive-application-deadline",
+    "answer": "The Decision assesses applications “to be made until December 31, 2030”. The provision looks at the date on which the application is made. In the Technology Initiative Program, each call's own calendar also applies. In the Electronics, Machinery and Artificial Intelligence Technologies call, the final application stage ends on April 9, 2027."
+  },
+  {
+    "question": "Are expenditures made before the application included in the incentive certificate?",
+    "provision": "incentive-prior-spending",
+    "answer": "No. The Decision does not include expenditures “made before the date of the application” in the scope of the certificate, and it takes the date of the application as the start date of the investment. For example, a machine paid for one month before the application is not covered by the certificate."
+  },
+  {
+    "question": "How are the machines in the incentive certificate purchased?",
+    "provision": "incentive-machine-purchase",
+    "answer": "For each machine and piece of equipment, a procedure is started in E-TUYS “before the purchase is made”. As long as the quantity written in the list for each machine is not exceeded, purchases whose amount is higher or lower than the amount in the list can be processed without a change to the list. For purchases that exceed the quantity, an application for a change to the list is made to the Ministry."
+  },
+  {
+    "question": "Can an application be made to the Technology Initiative Program for an investment that has an incentive certificate whose period is still running?",
+    "provision": "technology-initiative-running-certificate",
+    "answer": "No. According to the Communiqué, no application can be made to benefit from the supports in the Program for “incentive certificates whose period is still running” under Decision No. 9903 or Decision No. 2016/9495. No application can be made to the Program either if an application has been made for another scheme in Decision No. 9903 or Decision No. 2016/9495 for the same project. While the Program evaluation is ongoing, however, the investor can make an application, valid from the date of the final application, for an incentive certificate under the Sectoral Incentive System."
+  },
+  {
+    "question": "Who pays the fee for the independent evaluation report?",
+    "provision": "technology-initiative-evaluation-cost",
+    "answer": "In the Electronics, Machinery and Artificial Intelligence Technologies call, the fee the investor pays is 250,000 TL + VAT for SMEs and 350,000 TL + VAT for large-scale companies. For SMEs, KOSGEB meets this expense at the rate of 100% and on a non-repayable basis, but the support paid cannot exceed 50,000 TL. In this call, at most 50,000 TL of an SME's fee of 250,000 TL is met. For a large-scale investor, in projects for which the Committee has decided to grant TÜBİTAK R&D support, TÜBİTAK meets the cost “within the limits set in the relevant legislation” after this support starts to be “actually provided”."
+  }
+]

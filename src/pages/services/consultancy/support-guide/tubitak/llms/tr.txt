@@ -298,7 +298,7 @@ Belirleyici olan başvuru yılı değil, “destek kararının alındığı yıl
 ## İlgili konular
 
 - [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
-- Yatırım Teşvik Sistemi: Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
 - [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
 
 ---

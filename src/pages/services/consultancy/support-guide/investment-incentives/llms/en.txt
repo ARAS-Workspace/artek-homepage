@@ -1,0 +1,328 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/investment-incentives · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/investment-incentives/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / Investment Incentive System. As of 2026-12-22.
+
+# Investment Incentive System
+
+For an investment in a new plant, a capacity increase or modernization, the incentive review starts with the subject and
+the location of the investment. The field of activity, the region, the fixed investment amount and the conditions specific
+to the program are assessed together. The investment incentive certificate shows which support elements apply to the
+investment. Persons and organizations such as natural persons, ordinary partnerships, capital companies, cooperatives and
+the branches of foreign companies in Türkiye can apply electronically for an incentive certificate. [1] [2]
+
+- **Support for the employer's share:** 1–14 years. Varies by region, 14 years in region 6 for an investment in an organized industrial zone or an industrial zone. [1]
+- **Minimum fixed investment amount:** 7,500,000 TL. For 2026 in regions 3–6, 15,100,000 TL in regions 1 and 2. [1] [6]
+- **Minimum in the Technology Initiative call:** 40 million TL. Electronics, Machinery and Artificial Intelligence Technologies call, 15 million TL for projects aimed only at software development. [5]
+- **End of the application period:** Dec 31, 2030. The last day for applications for an incentive certificate under Decision No. 9903. [1]
+
+---
+
+## Incentive schemes
+
+Decision No. 9903 regulates two main schemes and the regional incentives. The Decision was published and entered into
+force on May 30, 2025, and it repealed Decision No. 2012/3305. Applications not concluded on that date are concluded under
+the decisions in force on the date of application. Of these applications, those made for a new incentive certificate are
+assessed under Decision No. 9903 if the investor so requests. For incentive certificates issued under earlier decisions,
+implementation continues under the decision on which the certificate is based. [1]
+
+| Scheme                                    | What it means for the investor                                                                                                                                                                                                                                                                                                                                                                                                | Source |
+| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| Century of Türkiye Development Initiative | It consists of the Technology Initiative, Local Development Initiative and Strategic Initiative programs. Investments supported under these programs can be allowed to benefit from other support elements together with the regional incentives. These are customs duty exemption, value added tax (VAT) exemption, tax reduction, interest or profit share support, machinery support and allocation of an investment site. | [1]    |
+| Sectoral Incentive System                 | It consists of the Priority Investments and Target Investments incentive systems. The support elements are customs duty exemption, VAT exemption, tax reduction, interest or profit share support and allocation of an investment site. Machinery support is not part of this system.                                                                                                                                         | [1]    |
+| Regional incentives                       | Investments supported under the two schemes benefit from the support for the employer's share of the social security premium according to the region of the investment. Investments in region 6 also benefit from social security premium support.                                                                                                                                                                            | [1]    |
+
+### Regions
+
+The Decision divides the provinces into six regions according to their level of socio-economic development. In the
+support for the employer's share of the social security premium, for the additional employment created by the investment,
+the part of the employer's share that corresponds to the minimum wage is met from the Ministry's budget in full in region
+6 and at the rate of 50% in the other regions. The durations in the table are for investments outside the Century of
+Türkiye Development Initiative. [1]
+
+| Region   | Provinces                                                                                                                                             | Duration of the support for the employer's share | Source |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------ |
+| Region 1 | Ankara, Antalya, Bursa, Eskişehir, Istanbul, Izmir, Kocaeli, Muğla                                                                                    | Not applied                                      | [1]    |
+| Region 2 | Aydın, Balıkesir, Bolu, Çanakkale, Denizli, Edirne, Kayseri, Konya, Manisa, Mersin, Sakarya, Tekirdağ, Yalova                                         | 1 year                                           | [1]    |
+| Region 3 | Adana, Bilecik, Burdur, Düzce, Gaziantep, Isparta, Karabük, Karaman, Kırıkkale, Kırklareli, Kütahya, Nevşehir, Rize, Samsun, Trabzon, Uşak, Zonguldak | 2 years                                          | [1]    |
+| Region 4 | Afyonkarahisar, Aksaray, Amasya, Artvin, Çorum, Elâzığ, Erzincan, Kastamonu, Kırşehir, Malatya, Sivas                                                 | 4 years                                          | [1]    |
+| Region 5 | Bartın, Bayburt, Çankırı, Erzurum, Giresun, Hatay, Kahramanmaraş, Kilis, Niğde, Ordu, Osmaniye, Sinop, Tokat, Tunceli, Yozgat                         | 8 years                                          | [1]    |
+| Region 6 | Adıyaman, Ağrı, Ardahan, Batman, Bingöl, Bitlis, Diyarbakır, Gümüşhane, Hakkâri, Iğdır, Kars, Mardin, Muş, Siirt, Şanlıurfa, Şırnak, Van              | 12 years                                         | [1]    |
+
+For investments under the Century of Türkiye Development Initiative, this support is applied for 12 years in region 6
+and for 8 years in the other regions. In the social security premium support, on the other hand, the part of the
+employee's share that corresponds to the minimum wage can be met in region 6 for 10 years after the completion visa. An
+investment made in an organized industrial zone or an industrial zone, or in the districts listed in Annex 5 of the
+Decision, can benefit from the conditions and duration of the next less developed region in the support for the
+employer's share. For an investment that meets both conditions, the region two levels less developed is taken as the
+basis. For investments in region 6 that meet at least one of these conditions, on the other hand, two years are added to
+the duration. [1]
+
+### Other public support
+
+> **Decision No. 9903, Article 33/1** [1]
+>
+> “Bu Karar kapsamındaki destek unsurlarından yararlanan yatırımlar, diğer kamu kurum ve kuruluşlarının desteklerinden yararlanamaz. Diğer kamu kurum ve kuruluşlarının desteklerinden yararlanılan veya yararlanılacak yatırımlar için, bu Karar kapsamındaki desteklerden yararlanmak üzere Bakanlığa müracaat edilemez.”
+>
+> Our translation: “Investments that benefit from the support elements under this Decision cannot benefit from the supports of other public institutions and organizations. No application can be made to the Ministry to benefit from the supports under this Decision for investments that have benefited or will benefit from the supports of other public institutions and organizations.”
+
+The rule works in two directions. An investment that benefits from the supports in the Decision cannot benefit from the
+support of another public institution. No application for an incentive certificate can be made either for investments
+that “have benefited or will benefit” from another public support. These words also cover a public support that has not
+been used yet but will be used. The rule has two exceptions. An investment that uses a public support tied only to a
+loan, such as a subsidized loan, can benefit from the other support elements. The condition is that no interest or
+profit share support or machinery support under the Decision is given for that loan. Investments for which a support
+decision has been made under the Technology Initiative Program can also be supported directly by KOSGEB and
+TÜBİTAK. [1]
+
+---
+
+## Minimum fixed investment amount
+
+The fixed investment amount is the total of land and plots, buildings and construction, machinery and equipment, and
+other investment expenditures. If no separate amount has been set for the investment subject, benefiting from the support
+elements requires this total to reach a minimum that depends on the region of the investment. [1]
+
+> **Decision No. 9903, Article 5/2** [1]
+>
+> “Asgari sabit yatırım tutarının ayrıca belirtilmemiş olduğu hallerde yatırımların destek unsurlarından yararlanabilmesi için asgari sabit yatırım tutarının; 1 inci ve 2 nci bölgelerde 12 milyon TL, diğer bölgelerde ise 6 milyon TL olması gerekir.”
+>
+> Our translation: “In cases where the minimum fixed investment amount is not specified separately, for investments to be able to benefit from the support elements, the minimum fixed investment amount is required to be 12 million TL in regions 1 and 2, and 6 million TL in the other regions.”
+
+The words “is not specified separately” show that this general minimum applies if there is no amount specific to the
+investment subject. Annex 3 of the Decision requires its own amounts for some investment subjects, and the Strategic
+Initiative Program requires its own minimum amounts. The “12 million TL” and “6 million TL” in the text of the Decision
+are the amounts of 2025, the year in which the Decision was published. [1]
+
+> **The amounts in the text of the Decision**
+>
+> The Turkish lira amounts in the Decision and its annexes are updated every year with the revaluation rate of the
+> previous year, and they apply from the beginning of the calendar year. According to Article 27 of Communiqué No. 2025/1,
+> the updated amounts are rounded and announced on the Ministry's website. The minimum fixed investment amount for a year
+> is read from this announcement. [1] [2]
+
+According to the Ministry's announcement, the general minimums that apply from January 1, 2026 are given
+below. [6]
+
+| Investment region     | Minimum that applies if no specific amount has been set | Source  |
+| --------------------- | ------------------------------------------------------: | ------- |
+| Regions 1 and 2       |                                           15,100,000 TL | [1] [6] |
+| Regions 3, 4, 5 and 6 |                                            7,500,000 TL | [1] [6] |
+
+For example, an investment of 10 million TL exceeds the general threshold in region 3 but stays below it in region 2.
+This comparison explains only the minimum amount. For the investment to be supported, the sector, province and program
+conditions must also be met. [1] [6]
+
+---
+
+## Application and scope of the certificate
+
+1. **Defining the investment.** The subject and the location of the investment are matched with the regions in Annex 2
+   of the Decision and the sector conditions in Annex 3. For investments under the Century of Türkiye Development
+   Initiative, the Digital Transformation Program and the Green Transformation Program, the Annex 3 condition is not
+   required. The type of investment is complete new investment, expansion, modernization, product diversification,
+   integration or relocation. [1] [2]
+2. **Permits and documents.** The documents listed in Article 7 of Communiqué No. 2025/1 are identified. Among them is a
+   document obtained from the Social Security Institution. This document shows that there is no premium or
+   administrative fine debt due to the Institution, or that this debt has been deferred, put into installments or
+   restructured and that the restructuring has not lapsed. Where necessary, an environmental impact assessment decision
+   is also required. The incentive certificate does not replace the permits and licenses required by other
+   legislation. [2]
+3. **Electronic application.** A user authorized on behalf of the investor submits the documents to the Ministry through
+   the Electronic Incentive Implementation and Foreign Capital Information System (E-TUYS). If no time limit is stated
+   for the deficiencies notified by the Ministry, this time limit is 30 days. For an investment found eligible, the
+   incentive certificate is approved together with the lists of imported and domestic machinery and equipment. These
+   lists are used to match expenditures with the scope of the certificate. [1] [2]
+
+> **Communiqué No. 2025/1, Article 7/1-d** [2]
+>
+> “… Yatırım tutarı 1 milyar TL ve üzerinde olan yatırımlar için 17/10/2016 tarihli ve 2016/9495 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Yatırımlara Proje Bazlı Devlet Yardımı Verilmesine İlişkin Kararın EK-1’inde belirtilen formatta hazırlanmış fizibilite raporu.”
+>
+> Our translation: “… For investments with an investment amount of 1 billion TL and above, a feasibility report prepared in the format specified in Annex 1 of the Decision on Granting Project-Based State Aid to Investments, put into force by Council of Ministers Decision No. 2016/9495 of October 17, 2016.”
+
+The words “1 billion TL and above” also cover an investment of exactly 1 billion TL. The report is prepared in the format
+in Annex 1 of Decision No. 2016/9495 and is uploaded to E-TUYS with the application. For example, in a plant investment
+of 1.2 billion TL, the report is among the application documents. [2]
+
+### Investment period and completion visa
+
+The start date of the investment is the date of the application to the Ministry for the incentive certificate. The
+investor states the time needed to complete the investment. If this time is longer than 3 years, the Ministry can reduce
+it down to 3 years. If the investment is not carried out within the planned time, additional time equal to half of the
+initial period in the certificate can be granted. Since January 1, 2026, an electronic invoice or an electronic archive
+invoice must be issued for goods and services procured within the country under the certificate. [1]
+
+Within three months after the end of the period or of the additional time, an application for the completion visa is
+made through E-TUYS. If no application is made, the Ministry sends a notification to the investor. If no application is
+made within two months after the notification either, the incentive certificate is cancelled. [1] [2]
+
+---
+
+## Technology Initiative Program
+
+The **Technology Initiative Program** is one of the three programs of the Century of Türkiye Development Initiative in
+Decision No. 9903. With the amendment of July 9, 2025, the name of the program's implementing communiqué became
+“Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program”. The earlier name,
+Technology-Focused Industry Initiative Program, is given alongside the new name in the Communiqué's definition. The
+earlier name appears on the program pages of TÜBİTAK and
+KOSGEB. [1] [3] [7] [8]
+
+Under the program, investments aimed at the products or technologies in the Ministry's priority product list can be
+supported. The Ministry announces calls for these products, and a call can cover only part of the products in the list.
+The Technology Initiative Program Evaluation Committee evaluates the projects on a project-by-project basis. The
+priority product list and the technology headings in the call determine the scope of the application. [1] [9]
+
+> **Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 10/5** [9]
+>
+> “Program kapsamında desteklenecek yatırım projelerinde, çağrı duyurusunda yer alan ürünlere yönelik olma ve çağrı duyurusunda belirlenen asgari yatırım projesi tutarını karşılama koşulu aranır.”
+>
+> Our translation: “In investment projects to be supported under the Program, the condition of being aimed at the products in the call announcement and of meeting the minimum investment project amount set in the call announcement is required.”
+
+A project can include more than one product, but the main product must be in the product list of the call. For example,
+in the call below, a machinery production project with total expenditures of 30 million TL does not meet “the minimum
+investment project amount”. The same amount exceeds the minimum of 15 million TL in a project aimed only at software
+development. According to the call, the expenditures made by the time the project is completed cannot be less than this
+minimum amount either. [9] [5]
+
+### Electronics, Machinery and Artificial Intelligence Technologies call
+
+The call, opened on December 9, 2026, defines the pre-application and final application stages for capital companies
+resident in Türkiye. Applications are received through the Program Portal. According to the call calendar, the
+pre-application stage ends on February 12, 2027, and the final application stage on April 9, 2027. The end dates in the
+calendar run until the end of that day (23:59). The thresholds below are those of this
+call. [5] [10]
+
+| Condition                                                         | Value in this call                                                                                                                                                                                                                                                                                                                                                                  | Source   |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| Total of R\&D and production investment expenditures              | At least 40 million TL                                                                                                                                                                                                                                                                                                                                                              | [5]      |
+| Project aimed only at software development                        | At least 15 million TL                                                                                                                                                                                                                                                                                                                                                              | [5]      |
+| R\&D component, if any                                            | At least 5 million TL                                                                                                                                                                                                                                                                                                                                                               | [5]      |
+| R\&D application                                                  | At most 24 months. For projects that cannot be completed in 24 months because of work that turns the project output into a commercial product, such as prototype or clinical tests, the period can be extended. The extension is made after an evaluation carried out at the organization's request during the monitoring process, in whole months and without exceeding 36 months. | [5]      |
+| Part of the investment for which support is requested from KOSGEB | At most 24 months                                                                                                                                                                                                                                                                                                                                                                   | [5] [12] |
+| Fee for the independent evaluation report                         | 250,000 TL + VAT for small and medium-sized enterprises (SMEs), 350,000 TL + VAT for large-scale companies. The investor pays the fee.                                                                                                                                                                                                                                              | [5]      |
+
+> **The product list of the call**
+>
+> The priority product list of the call has two parts. The first part contains 781 products listed by their Customs Tariff
+> Statistical Position (GTİP) code. The second part has 106 innovative technology areas under the heading “Electronics and
+> Machinery Technologies” and 86 under the heading “New Generation Information and Communication Technologies”. The GTİP
+> codes follow their 2024 definition. [11] [5]
+
+In the final application, a company that requests R\&D support completes the forms of the relevant TÜBİTAK support
+program, as directed by the Program Portal. At TÜBİTAK, R\&D applications under the Technology Initiative are received
+through the 1511 Research, Technology Development and Innovation Projects in Priority Areas Grant Program. SMEs that want
+to benefit from KOSGEB support complete the forms of KOSGEB's Strategic Product Support Program for personnel support and
+independent evaluation support. For the part of the production investment that is outside personnel support and that
+KOSGEB does not support, an incentive certificate can be requested under Decision No. 9903. In projects that meet the
+investment size condition, this certificate can also be requested under Decision No. 2016/9495. [5] [4] [7]
+
+> **1511 support rates**
+>
+> The 1511 Implementation Principles set the support rate at “at most 60%” for large-scale organizations and “at most
+> 75%” for SMEs. The rate to be applied to a project is determined by criteria such as the evaluation score, the budget and
+> the size of the company, and it is written in the project's scope of support. For Technology Initiative applications,
+> TÜBİTAK's 1511 page gives a rate of 75% and a support payment of at most 20 million TL for SMEs. For large-scale
+> organizations, the same section has a rate of 50% and a support payment of at most 40 million TL. The frequently asked
+> questions section of the same page, on the other hand, gives 75% for SMEs and 60% for large-scale organizations as “fixed
+> support rates”, and it mentions an overhead support of 10%. The paragraph added to Provisional Article 9 of the
+> Implementation Principles on March 6, 2026 states that in projects whose support was decided in 2025, overheads are paid
+> at the rates in the relevant call announcement. [4] [7]
+
+KOSGEB's Strategic Product Support Program provides two supports. The independent evaluation support is given at the
+rate of 100% and is non-repayable. The amount paid for this support cannot exceed 50,000 TL. The personnel expense
+support is given at the rate of 80% and on a repayable basis, for the expenses of the personnel that the company will
+newly employ in the investment project. Personnel who did not work in the company within the 4 months before the
+application for this support and who were hired after the application count as new employees. The monthly upper limit
+for each person is 2 times the total cost of the gross minimum wage to the employer, and the total support cannot exceed
+10,000,000 TL. The duration of the investment project is a whole multiple of 3 months and cannot exceed 24 months
+including additional time. [12] [8]
+
+[Project Consultancy](/services/consultancy/project)
+
+---
+
+## Frequently asked questions
+
+### Until when can an application for an incentive certificate be made?
+
+> **Decision No. 9903, Article 5/5** [1]
+>
+> “Bu Karar kapsamında 31/12/2030 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir.”
+>
+> Our translation: “Under this Decision, applications for an incentive certificate to be made until December 31, 2030 are assessed.”
+
+The Decision assesses applications “to be made until December 31, 2030”. The provision looks at the date on which the application is made. In the Technology Initiative Program, each call's own calendar also applies. In the Electronics, Machinery and Artificial Intelligence Technologies call, the final application stage ends on April 9, 2027.
+
+### Are expenditures made before the application included in the incentive certificate?
+
+> **Decision No. 9903, Article 5/6** [1]
+>
+> “Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.”
+>
+> Our translation: “Investment expenditures made before the date of the application for the issue of an incentive certificate are not included in the scope of the incentive certificate.”
+
+No. The Decision does not include expenditures “made before the date of the application” in the scope of the certificate, and it takes the date of the application as the start date of the investment. For example, a machine paid for one month before the application is not covered by the certificate.
+
+### How are the machines in the incentive certificate purchased?
+
+> **Communiqué No. 2025/1, Article 20/1** [2]
+>
+> “Teşvik belgesi kapsamında gerçekleştirilecek ithal ve yerli makine ve teçhizat teminlerinde, alımı gerçekleştirilecek her bir makine ve teçhizat için alım yapılmadan önce kullanıcı tarafından E-TUYS üzerinden kullanım kılavuzunda belirtilen şekilde işlem başlatılması gerekir.”
+>
+> Our translation: “In the procurement of imported and domestic machinery and equipment to be carried out under the incentive certificate, a procedure is required to be started by the user through E-TUYS, in the manner set out in the user guide, for each machine and piece of equipment to be purchased, before the purchase is made.”
+
+For each machine and piece of equipment, a procedure is started in E-TUYS “before the purchase is made”. As long as the quantity written in the list for each machine is not exceeded, purchases whose amount is higher or lower than the amount in the list can be processed without a change to the list. For purchases that exceed the quantity, an application for a change to the list is made to the Ministry.
+
+### Can an application be made to the Technology Initiative Program for an investment that has an incentive certificate whose period is still running?
+
+> **Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 22/2** [9]
+>
+> “9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamında süresi devam eden teşvik belgeleri için Program kapsamındaki desteklerden yararlanmak üzere başvuru yapılamaz. Ayrıca, aynı yatırım projesine yönelik olarak 9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamındaki diğer uygulamalar için Bakanlığa başvurulması halinde Programa başvuru yapılamaz.”
+>
+> Our translation: “No application can be made to benefit from the supports under the Program for incentive certificates whose period is still running under Decision No. 9903 and/or Decision No. 2016/9495. In addition, if an application is made to the Ministry for the other schemes under Decision No. 9903 and/or Decision No. 2016/9495 concerning the same investment project, no application can be made to the Program.”
+
+No. According to the Communiqué, no application can be made to benefit from the supports in the Program for “incentive certificates whose period is still running” under Decision No. 9903 or Decision No. 2016/9495. No application can be made to the Program either if an application has been made for another scheme in Decision No. 9903 or Decision No. 2016/9495 for the same project. While the Program evaluation is ongoing, however, the investor can make an application, valid from the date of the final application, for an incentive certificate under the Sectoral Incentive System.
+
+### Who pays the fee for the independent evaluation report?
+
+> **Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 12/4** [9]
+>
+> “KOBİ vasfı taşıyan yatırımcılar için bağımsız değerlendirme raporunun maliyeti, ilgili mevzuatta öngörülen usullere göre, karşılama oranı nispetince KOSGEB tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından TÜBİTAK Ar-Ge süreci desteklerinden yararlandırılması kararlaştırılan yatırım projeleri için bağımsız değerlendirme raporunun maliyeti, Ar-Ge süreci desteklerinin fiilen sağlanmaya başlamasını müteakiben, ilgili mevzuatta belirlenen limitler dahilinde TÜBİTAK tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından Ar-Ge süreci desteklerinden yararlandırılmayan projeler için bağımsız değerlendirme raporunun maliyeti karşılanmaz.”
+>
+> Our translation: “For investors with SME status, the cost of the independent evaluation report is met by KOSGEB in proportion to the coverage rate, according to the procedures provided for in the relevant legislation. For investment projects that are submitted by large-scale investors and that the Committee has decided to allow to benefit from the TÜBİTAK R&D process supports, the cost of the independent evaluation report is met by TÜBİTAK within the limits set in the relevant legislation, after the R&D process supports start to be actually provided. For projects that are submitted by large-scale investors and that the Committee does not allow to benefit from the R&D process supports, the cost of the independent evaluation report is not met.”
+
+In the Electronics, Machinery and Artificial Intelligence Technologies call, the fee the investor pays is 250,000 TL + VAT for SMEs and 350,000 TL + VAT for large-scale companies. For SMEs, KOSGEB meets this expense at the rate of 100% and on a non-repayable basis, but the support paid cannot exceed 50,000 TL. In this call, at most 50,000 TL of an SME's fee of 250,000 TL is met. For a large-scale investor, in projects for which the Committee has decided to grant TÜBİTAK R&D support, TÜBİTAK meets the cost “within the limits set in the relevant legislation” after this support starts to be “actually provided”.
+
+---
+
+## Related topics
+
+- Digital Transformation Support: Digitalization in production, the digital maturity report, the investment plan and loan interest
+- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+
+---
+
+## Official sources
+
+- [1] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 4–8 and 34, and the transitional provisions](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [2] Official Gazette · [June 21, 2025, Communiqué No. 2025/1 on the Implementation of the Decision on State Aid in Investments, Art. 3–8, 11, 20 and 26–27. Application, documents, machinery lists, completion visa and update of the amounts](https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-14.htm)
+- [3] Official Gazette · [July 9, 2025, Communiqué Amending the Communiqué on the Implementation Procedures and Principles of the Technology-Focused Industry Initiative Program, Art. 1 and 4. New name of the Communiqué and definition of the Program](https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm)
+- [4] TÜBİTAK · [1511 Implementation Principles, text of November 27, 2026, Art. 5–7 and Provisional Art. 9. Scope, duration and support rate](https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf)
+- [5] Ministry of Industry and Technology · [Technology Initiative Program Electronics, Machinery and Artificial Intelligence Technologies Call Announcement, December 2026, Art. 1–3, 9–10, 13–15, 18 and 31. Application stages, minimum amounts, durations and independent evaluation fee](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_CagriDuyurusu2026.pdf)
+- [6] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [7] TÜBİTAK · [1511 Research, Technology Development and Innovation Projects in Priority Areas Grant Program (Technology-Focused Industry Initiative Program), program page. Initiative application, support rates, support payment limits and independent evaluation report](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
+- [8] KOSGEB · [Strategic Product Support Program, application conditions and table of support elements](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
+- [9] Ministry of Industry and Technology · [Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, text incorporating the amendment of May 8, 2026, Art. 5, 10, 12 and 22. Product list, call conditions, independent evaluation report and relation to the incentive certificate](https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf)
+- [10] Ministry of Industry and Technology · [Technology Initiative Program Call Plan page, calendar of the Electronics, Machinery and Artificial Intelligence Technologies Call. Version read on December 22, 2026](https://www.hamle.gov.tr/Home/CagriPlani)
+- [11] Ministry of Industry and Technology · [Priority Product List of the Electronics, Machinery and Artificial Intelligence Technologies Call, December 2026. Products with GTİP codes and innovative technology areas](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf)
+- [12] KOSGEB · [Strategic Product Support Program Directive, Rev. 04, May 6, 2026, Art. 5–7 and 23. Application, duration, rates, upper limits and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/2026.05.06/Stratejik_%C3%9Cr%C3%BCn_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf)

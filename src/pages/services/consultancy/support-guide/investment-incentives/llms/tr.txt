@@ -1,0 +1,290 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/investment-incentives · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/investment-incentives/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / Yatırım Teşvik Sistemi. 2026-12-22 tarihi itibarıyladır.
+
+# Yatırım Teşvik Sistemi
+
+Yeni bir tesis, kapasite artışı veya modernizasyon yatırımı için teşvik incelemesi yatırımın konusu ve yeriyle başlar.
+Faaliyet alanı, bölge, sabit yatırım tutarı ve programa özgü şartlar birlikte değerlendirilir. Yatırım teşvik belgesi
+hangi destek unsurlarının yatırım için geçerli olduğunu gösterir. Teşvik belgesi için gerçek kişiler, adi ortaklıklar,
+sermaye şirketleri, kooperatifler ve yabancı şirketlerin Türkiye’deki şubeleri gibi kişi ve kuruluşlar elektronik ortamda
+müracaat edebilir. [1] [2]
+
+- **İşveren hissesi desteği:** 1–14 yıl. Bölgeye göre değişir, 6. bölgede organize sanayi veya endüstri bölgesindeki yatırımda 14 yıldır. [1]
+- **Asgari sabit yatırım tutarı:** 7.500.000 TL. 2026 için 3–6. bölgelerde, 1. ve 2. bölgelerde 15.100.000 TL. [1] [6]
+- **Teknoloji Hamlesi çağrısında alt sınır:** 40 milyon TL. Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısı, yalnız yazılım geliştirme projelerinde 15 milyon TL. [5]
+- **Müracaat süresinin sonu:** 31.12.2030. 9903 sayılı Karar kapsamındaki teşvik belgesi müracaatlarının son günü. [1]
+
+---
+
+## Teşvik uygulamaları
+
+9903 sayılı Karar iki ana uygulama ile bölgesel teşvikleri düzenler. Karar 30 Mayıs 2025’te yayımlanarak yürürlüğe girdi
+ve 2012/3305 sayılı Karar’ı yürürlükten kaldırdı. O tarihte sonuçlanmamış müracaatlar, müracaat tarihinde yürürlükte olan
+kararlara göre sonuçlandırılır. Bu müracaatlardan yeni teşvik belgesi için yapılanlar, yatırımcı isterse 9903 sayılı
+Karar’a göre değerlendirilir. Önceki kararlara göre düzenlenen teşvik belgelerinde uygulama, belgenin dayandığı kararla
+sürer. [1]
+
+| Uygulama                         | Yatırımcı açısından anlamı                                                                                                                                                                                                                                                                                                                                                | Kaynak |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| Türkiye Yüzyılı Kalkınma Hamlesi | Teknoloji Hamlesi, Yerel Kalkınma Hamlesi ve Stratejik Hamle programlarından oluşur. Bu programlarda desteklenen yatırımlar bölgesel teşviklerle birlikte başka destek unsurlarından da yararlandırılabilir. Bunlar gümrük vergisi muafiyeti, Katma Değer Vergisi (KDV) istisnası, vergi indirimi, faiz veya kâr payı desteği, makine desteği ve yatırım yeri tahsisidir. | [1]    |
+| Sektörel Teşvik Sistemi          | Öncelikli Yatırımlar ve Hedef Yatırımlar teşvik sistemlerinden oluşur. Destek unsurları gümrük vergisi muafiyeti, KDV istisnası, vergi indirimi, faiz veya kâr payı desteği ve yatırım yeri tahsisidir. Makine desteği bu sistemde yer almaz.                                                                                                                             | [1]    |
+| Bölgesel teşvikler               | İki uygulamada desteklenen yatırımlar, yatırım bölgesine göre sigorta primi işveren hissesi desteğinden yararlanır. 6. bölgedeki yatırımlar ayrıca sigorta primi desteğinden yararlanır.                                                                                                                                                                                  | [1]    |
+
+### Bölgeler
+
+Karar illeri sosyo-ekonomik gelişmişlik düzeylerine göre altı bölgeye ayırır. Sigorta primi işveren hissesi desteğinde,
+yatırımla sağlanan ilave istihdam için işveren hissesinin asgari ücrete düşen kısmı 6. bölgede tamamen, diğer bölgelerde
+%50 oranında Bakanlık bütçesinden karşılanır. Tablodaki süreler Türkiye Yüzyılı Kalkınma Hamlesi dışındaki yatırımlar
+içindir. [1]
+
+| Bölge    | İller                                                                                                                                                 | İşveren hissesi desteğinin süresi | Kaynak |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- | ------ |
+| 1. bölge | Ankara, Antalya, Bursa, Eskişehir, İstanbul, İzmir, Kocaeli, Muğla                                                                                    | Uygulanmaz                        | [1]    |
+| 2. bölge | Aydın, Balıkesir, Bolu, Çanakkale, Denizli, Edirne, Kayseri, Konya, Manisa, Mersin, Sakarya, Tekirdağ, Yalova                                         | 1 yıl                             | [1]    |
+| 3. bölge | Adana, Bilecik, Burdur, Düzce, Gaziantep, Isparta, Karabük, Karaman, Kırıkkale, Kırklareli, Kütahya, Nevşehir, Rize, Samsun, Trabzon, Uşak, Zonguldak | 2 yıl                             | [1]    |
+| 4. bölge | Afyonkarahisar, Aksaray, Amasya, Artvin, Çorum, Elâzığ, Erzincan, Kastamonu, Kırşehir, Malatya, Sivas                                                 | 4 yıl                             | [1]    |
+| 5. bölge | Bartın, Bayburt, Çankırı, Erzurum, Giresun, Hatay, Kahramanmaraş, Kilis, Niğde, Ordu, Osmaniye, Sinop, Tokat, Tunceli, Yozgat                         | 8 yıl                             | [1]    |
+| 6. bölge | Adıyaman, Ağrı, Ardahan, Batman, Bingöl, Bitlis, Diyarbakır, Gümüşhane, Hakkâri, Iğdır, Kars, Mardin, Muş, Siirt, Şanlıurfa, Şırnak, Van              | 12 yıl                            | [1]    |
+
+Türkiye Yüzyılı Kalkınma Hamlesi kapsamındaki yatırımlarda bu destek 6. bölgede 12 yıl, diğer bölgelerde 8 yıl uygulanır.
+Sigorta primi desteğinde ise 6. bölgede işçi hissesinin asgari ücrete düşen kısmı, tamamlama vizesinden sonra 10 yıl
+süreyle karşılanabilir. Organize sanayi bölgesinde veya endüstri bölgesinde ya da Karar’ın ek-5’inde sayılan ilçelerde
+yapılan yatırım, işveren hissesi desteğinde bir alt bölgenin şart ve süresinden yararlanabilir. İki koşulu birlikte
+sağlayan yatırımda iki alt bölge esas alınır. Bu koşullardan en az birini sağlayan 6. bölge yatırımlarında ise süreye iki
+yıl eklenir. [1]
+
+### Diğer kamu destekleri
+
+> **9903 sayılı Karar, madde 33/1** [1]
+>
+> “Bu Karar kapsamındaki destek unsurlarından yararlanan yatırımlar, diğer kamu kurum ve kuruluşlarının desteklerinden yararlanamaz. Diğer kamu kurum ve kuruluşlarının desteklerinden yararlanılan veya yararlanılacak yatırımlar için, bu Karar kapsamındaki desteklerden yararlanmak üzere Bakanlığa müracaat edilemez.”
+
+Kural iki yönde işler. Karar’daki desteklerden yararlanan yatırım başka bir kamu kurumunun desteğinden yararlanamaz.
+Başka bir kamu desteğinden “yararlanılan veya yararlanılacak” yatırım için de teşvik belgesi müracaatı yapılamaz. Bu
+ifade, henüz kullanılmamış ama kullanılacak bir kamu desteğini de kapsar. Bu kuralın iki istisnası vardır. Sübvansiyonlu
+kredi gibi yalnız krediye bağlı bir kamu desteği kullanan yatırım diğer destek unsurlarından yararlanabilir. Koşul, o
+krediye Karar’dan faiz veya kâr payı desteği ya da makine desteği verilmemesidir. Teknoloji Hamlesi Programı kapsamında
+desteklenmesine karar verilen yatırımlar ise KOSGEB ve TÜBİTAK tarafından da doğrudan desteklenebilir. [1]
+
+---
+
+## Asgari sabit yatırım tutarı
+
+Sabit yatırım tutarı arazi-arsa, bina-inşaat, makine ve teçhizat ile diğer yatırım harcamalarının toplamıdır. Yatırım
+konusu için ayrıca bir tutar belirlenmemişse destek unsurlarından yararlanmak için bu toplamın yatırım bölgesine göre bir
+alt sınıra ulaşması aranır. [1]
+
+> **9903 sayılı Karar, madde 5/2** [1]
+>
+> “Asgari sabit yatırım tutarının ayrıca belirtilmemiş olduğu hallerde yatırımların destek unsurlarından yararlanabilmesi için asgari sabit yatırım tutarının; 1 inci ve 2 nci bölgelerde 12 milyon TL, diğer bölgelerde ise 6 milyon TL olması gerekir.”
+
+“Ayrıca belirtilmemiş olduğu hallerde” ifadesi, yatırım konusuna özgü bir tutar yoksa bu genel alt sınırın uygulandığını
+gösterir. Karar’ın ek-3’ü bazı yatırım konuları için kendi tutarlarını, Stratejik Hamle Programı da kendi asgari
+tutarlarını arar. Karar’ın metnindeki “12 milyon TL” ve “6 milyon TL” Karar’ın yayımlandığı 2025 yılına aittir. [1]
+
+> **Karar metnindeki tutarlar**
+>
+> Karar ve eklerindeki Türk lirası tutarları her yıl, bir önceki yılın yeniden değerleme oranıyla güncellenir ve takvim yılı
+> başından geçerli olur. 2025/1 sayılı Tebliğ’in 27. maddesine göre güncellenen tutarlar yuvarlanır ve Bakanlığın internet
+> sitesinden ilan edilir. Bir yılın asgari sabit yatırım tutarı bu ilandan okunur. [1] [2]
+
+Bakanlığın ilanına göre 1 Ocak 2026’dan geçerli genel alt sınırlar aşağıdadır. [6]
+
+| Yatırım bölgesi        | Özel bir tutar belirlenmemişse geçerli alt sınır | Kaynak  |
+| ---------------------- | -----------------------------------------------: | ------- |
+| 1. ve 2. bölgeler      |                                    15.100.000 TL | [1] [6] |
+| 3, 4, 5 ve 6. bölgeler |                                     7.500.000 TL | [1] [6] |
+
+Örneğin 10 milyon TL tutarında bir yatırım 3. bölgede genel eşiği aşar, 2. bölgede ise genel eşiğin altında kalır. Bu
+karşılaştırma yalnızca asgari tutarı açıklar. Yatırımın desteklenebilmesi için sektör, il ve program koşullarının da
+sağlanması gerekir. [1] [6]
+
+---
+
+## Başvuru ve belge kapsamı
+
+1. **Yatırımın tanımı.** Yatırımın konusu ve yeri, Karar’ın ek-2’sindeki bölgeler ve ek-3’teki sektör koşullarıyla
+   eşleştirilir. Türkiye Yüzyılı Kalkınma Hamlesi, Dijital Dönüşüm Programı ve Yeşil Dönüşüm Programı kapsamındaki
+   yatırımlarda ek-3 şartı aranmaz. Yatırımın cinsi komple yeni, tevsi, modernizasyon, ürün çeşitlendirme, entegrasyon veya
+   nakildir. [1] [2]
+2. **İzin ve belgeler.** 2025/1 sayılı Tebliğ’in 7. maddesindeki belgeler belirlenir. Bunlar arasında Sosyal Güvenlik
+   Kurumundan alınan bir belge yer alır. Bu belge, Kuruma vadesi gelmiş prim ve idari para cezası borcu bulunmadığını ya
+   da bu borcun ertelendiğini, taksitlendirildiğini veya yapılandırıldığını ve yapılandırmanın bozulmadığını gösterir.
+   Gerekiyorsa çevresel etki değerlendirmesi kararı da aranır. Teşvik belgesi, başka mevzuatın aradığı izin ve ruhsatların
+   yerini tutmaz. [2]
+3. **Elektronik başvuru.** Yatırımcı adına yetkilendirilmiş kullanıcı, belgeleri Elektronik Teşvik Uygulama ve Yabancı
+   Sermaye Bilgi Sistemi (E-TUYS) üzerinden Bakanlığa iletir. Bakanlığın bildirdiği eksikler için süre belirtilmemişse bu
+   süre 30 gündür. Uygun bulunan yatırımın teşvik belgesi, ithal ve yerli makine ve teçhizat listeleriyle birlikte
+   onaylanır. Bu listeler, harcamaların belge kapsamıyla eşleştirilmesinde kullanılır. [1] [2]
+
+> **2025/1 sayılı Tebliğ, madde 7/1-d** [2]
+>
+> “… Yatırım tutarı 1 milyar TL ve üzerinde olan yatırımlar için 17/10/2016 tarihli ve 2016/9495 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Yatırımlara Proje Bazlı Devlet Yardımı Verilmesine İlişkin Kararın EK-1’inde belirtilen formatta hazırlanmış fizibilite raporu.”
+
+“1 milyar TL ve üzerinde” ifadesi, tutarı tam 1 milyar TL olan yatırımı da kapsar. Rapor 2016/9495 sayılı Karar’ın
+ek-1’indeki formatta hazırlanır ve müracaatta E-TUYS’a yüklenir. Örneğin 1,2 milyar TL’lik bir tesis yatırımında rapor
+müracaat belgeleri arasında yer alır. [2]
+
+### Yatırım süresi ve tamamlama vizesi
+
+Yatırımın başlangıç tarihi, teşvik belgesi için Bakanlığa müracaat tarihidir. Yatırımın tamamlanması için gereken süreyi
+yatırımcı bildirir. Bu süre 3 yıldan uzunsa Bakanlık süreyi 3 yıla kadar düşürebilir. Yatırım öngörülen sürede
+gerçekleşmezse belgedeki ilk sürenin yarısı kadar ek süre verilebilir. 1 Ocak 2026’dan beri belge kapsamında yurt içinden
+alınan mal ve hizmetler için elektronik fatura veya elektronik arşiv fatura düzenlenmesi zorunludur. [1]
+
+Süre veya ek süre bittikten sonra üç ay içinde tamamlama vizesi için E-TUYS üzerinden müracaat edilir. Müracaat
+edilmezse Bakanlık yatırımcıya bildirimde bulunur. Bildirimden sonraki iki ay içinde de müracaat edilmezse teşvik belgesi
+iptal edilir. [1] [2]
+
+---
+
+## Teknoloji Hamlesi Programı
+
+**Teknoloji Hamlesi Programı**, 9903 sayılı Karar’da Türkiye Yüzyılı Kalkınma Hamlesi’nin üç programından biridir.
+Programın uygulama tebliğinin adı 9 Temmuz 2025 tarihli değişiklikle “Teknoloji Hamlesi Programı Uygulama Usul ve
+Esasları Tebliği” oldu. Önceki ad olan Teknoloji Odaklı Sanayi Hamlesi Programı, Tebliğ’in tanımında yeni adla birlikte
+yer alır. TÜBİTAK ve KOSGEB’in program sayfalarında önceki ad geçer. [1] [3] [7] [8]
+
+Programda Bakanlığın öncelikli ürün listesindeki ürünlere ya da teknolojilere yönelik yatırımlar desteklenebilir. Bakanlık
+bu ürünler için çağrı duyurusu yapar ve bir çağrı listedeki ürünlerin yalnız bir bölümünü kapsayabilir. Projeleri
+Teknoloji Hamlesi Programı Değerlendirme Komitesi proje bazında değerlendirir. Öncelikli ürün listesi ve çağrıdaki
+teknoloji başlıkları başvurunun kapsamını belirler. [1] [9]
+
+> **Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 10/5** [9]
+>
+> “Program kapsamında desteklenecek yatırım projelerinde, çağrı duyurusunda yer alan ürünlere yönelik olma ve çağrı duyurusunda belirlenen asgari yatırım projesi tutarını karşılama koşulu aranır.”
+
+Projede birden çok ürün olabilir, ancak temel ürünün çağrının ürün listesinde yer alması zorunludur. Örneğin aşağıdaki
+çağrıda toplam harcaması 30 milyon TL olan bir makine üretimi projesi “asgari yatırım projesi tutarını” karşılamaz. Aynı
+tutar, yalnız yazılım geliştirmeyi amaçlayan bir projede 15 milyon TL’lik alt sınırı aşar. Çağrıya göre proje
+tamamlandığında yapılan harcamalar da bu asgari tutardan az olamaz. [9] [5]
+
+### Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısı
+
+9 Aralık 2026’da açılan çağrı, Türkiye’de yerleşik sermaye şirketleri için ön başvuru ve kesin başvuru aşamalarını
+tanımlar. Başvurular Program Portali üzerinden alınır. Çağrı takvimine göre ön başvuru 12 Şubat 2027’de, kesin başvuru
+9 Nisan 2027’de sona erer. Takvimdeki bitiş tarihleri o günün sonunu (23:59) kapsar. Aşağıdaki eşikler bu çağrıya
+aittir. [5] [10]
+
+| Koşul                                       | Bu çağrıdaki değer                                                                                                                                                                                                                                                                                | Kaynak   |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| Ar-Ge ve üretim yatırım harcamaları toplamı | En az 40 milyon TL                                                                                                                                                                                                                                                                                | [5]      |
+| Yalnız yazılım geliştirme projesi           | En az 15 milyon TL                                                                                                                                                                                                                                                                                | [5]      |
+| Varsa Ar-Ge bileşeni                        | En az 5 milyon TL                                                                                                                                                                                                                                                                                 | [5]      |
+| Ar-Ge başvurusu                             | En fazla 24 ay. Prototip veya klinik testler gibi, proje çıktısını ticari ürüne dönüştüren çalışmalar nedeniyle 24 ayda tamamlanamayacak projelerde süre uzatılabilir. Uzatma, izleme sürecinde kuruluşun talebi üzerine yapılan değerlendirmeyle ve 36 ayı geçmemek üzere tam ay olarak yapılır. | [5]      |
+| KOSGEB’den destek istenen yatırım bölümü    | En fazla 24 ay                                                                                                                                                                                                                                                                                    | [5] [12] |
+| Bağımsız değerlendirme raporu bedeli        | Küçük ve orta büyüklükteki işletmelerde (KOBİ) 250.000 TL + KDV, büyük ölçekli işletmelerde 350.000 TL + KDV. Bedeli yatırımcı öder.                                                                                                                                                              | [5]      |
+
+> **Çağrının ürün listesi**
+>
+> Çağrının öncelikli ürün listesi iki bölümdür. Birinci bölümde Gümrük Tarife İstatistik Pozisyonu (GTİP) koduyla sayılan
+> 781 ürün yer alır. İkinci bölümde “Elektronik ve Makine Teknolojileri” başlığında 106, “Yeni Nesil Bilgi ve İletişim
+> Teknolojileri” başlığında 86 yenilikçi teknoloji alanı vardır. GTİP kodları 2024 yılı tanımına göredir. [11] [5]
+
+Kesin başvuruda Ar-Ge desteği isteyen şirket, ilgili TÜBİTAK destek programının formlarını Program Portali’nin
+yönlendirmesiyle tamamlar. Teknoloji Hamlesi kapsamındaki Ar-Ge başvuruları TÜBİTAK’ta 1511 Öncelikli Alanlar Araştırma
+Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı üzerinden alınır. KOSGEB desteklerinden yararlanmak
+isteyen KOBİ’ler, personel ve bağımsız değerlendirme desteği için KOSGEB’in Stratejik Ürün Destek Programı formlarını
+tamamlar. Üretim yatırımının personel desteği dışında kalan ve KOSGEB’in desteklemediği bölümü için 9903 sayılı Karar’a
+göre teşvik belgesi istenebilir. Yatırım büyüklüğü koşulunu sağlayan projelerde bu belge 2016/9495 sayılı Karar’a göre de
+istenebilir. [5] [4] [7]
+
+> **1511 destek oranları**
+>
+> 1511 Uygulama Esasları destek oranını büyük ölçekli kuruluşlar için “en fazla % 60”, KOBİ’ler için “en fazla %75”
+> olarak belirler. Projeye uygulanacak oran değerlendirme puanı, bütçe ve firma ölçeği gibi ölçütlerle belirlenir ve
+> projenin destek kapsamında yazılır. TÜBİTAK’ın 1511 sayfası Teknoloji Hamlesi başvuruları için KOBİ’lerde %75 oran ve en
+> fazla 20 milyon TL destek ödemesi yazar. Büyük ölçekli kuruluşlar için aynı bölümde %50 oran ve en fazla 40 milyon TL
+> destek ödemesi yer alır. Aynı sayfanın sıkça sorulan sorular bölümü ise “sabit destek oranları” olarak KOBİ’lerde %75,
+> büyük ölçekli kuruluşlarda %60 yazar ve %10 genel gider desteğinden söz eder. Uygulama Esasları’nın geçici 9. maddesine
+> 6 Mart 2026’da eklenen fıkra, 2025’te desteklenmesine karar verilen projelerde genel giderin ilgili çağrı duyurusundaki
+> oranlarla ödeneceğini yazar. [4] [7]
+
+KOSGEB’in Stratejik Ürün Destek Programı iki destek sağlar. Bağımsız değerlendirme desteği %100 oranında ve geri
+ödemesizdir. Bu destek için ödenen tutar 50.000 TL’yi geçemez. Personel giderleri desteği, işletmenin yatırım projesinde
+yeni istihdam edeceği personelin giderlerine %80 oranında ve geri ödemeli olarak verilir. Bu desteğin başvurusundan
+önceki 4 ay içinde işletmede çalışmamış ve başvurudan sonra işe alınan personel yeni istihdam sayılır. Her personel için
+aylık üst sınır brüt asgari ücretin işverene toplam maliyetinin 2 katıdır ve toplam destek 10.000.000 TL’yi geçemez.
+Yatırım projesinin süresi 3 ayın tam katlarıdır ve ek sürelerle birlikte 24 ayı geçemez. [12] [8]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### Teşvik belgesi için ne zamana kadar müracaat edilebilir?
+
+> **9903 sayılı Karar, madde 5/5** [1]
+>
+> “Bu Karar kapsamında 31/12/2030 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir.”
+
+Karar, “31/12/2030 tarihine kadar yapılacak” müracaatları değerlendirir. Hüküm müracaatın yapıldığı tarihe bakar. Teknoloji Hamlesi Programı’nda ayrıca her çağrının kendi takvimi uygulanır. Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında kesin başvuru 9 Nisan 2027’de sona erer.
+
+### Müracaattan önce yapılan harcamalar teşvik belgesine girer mi?
+
+> **9903 sayılı Karar, madde 5/6** [1]
+>
+> “Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.”
+
+Girmez. Karar “müracaat tarihinden önce gerçekleştirilmiş” harcamaları belge kapsamına almaz ve yatırımın başlangıç tarihi olarak müracaat tarihini esas alır. Örneğin müracaattan bir ay önce bedeli ödenen bir makine belge kapsamında değerlendirilmez.
+
+### Teşvik belgesindeki makineler nasıl satın alınır?
+
+> **2025/1 sayılı Tebliğ, madde 20/1** [2]
+>
+> “Teşvik belgesi kapsamında gerçekleştirilecek ithal ve yerli makine ve teçhizat teminlerinde, alımı gerçekleştirilecek her bir makine ve teçhizat için alım yapılmadan önce kullanıcı tarafından E-TUYS üzerinden kullanım kılavuzunda belirtilen şekilde işlem başlatılması gerekir.”
+
+Her makine ve teçhizat için işlem “alım yapılmadan önce” E-TUYS’ta başlatılır. Listede her makine için yazan miktar aşılmadıkça, tutarı listedekinden yüksek veya düşük olan alımlar liste değişikliği yapılmadan işleme alınabilir. Miktarı aşan alımlar için Bakanlığa liste değişikliği müracaatı yapılır.
+
+### Süresi devam eden teşvik belgesi olan bir yatırım için Teknoloji Hamlesi Programı’na başvurulabilir mi?
+
+> **Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 22/2** [9]
+>
+> “9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamında süresi devam eden teşvik belgeleri için Program kapsamındaki desteklerden yararlanmak üzere başvuru yapılamaz. Ayrıca, aynı yatırım projesine yönelik olarak 9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamındaki diğer uygulamalar için Bakanlığa başvurulması halinde Programa başvuru yapılamaz.”
+
+Başvurulamaz. Tebliğ’e göre 9903 sayılı Karar veya 2016/9495 sayılı Karar kapsamında “süresi devam eden teşvik belgeleri” için Programdaki desteklerden yararlanmak üzere başvuru yapılamaz. Aynı proje için 9903 sayılı Karar’daki veya 2016/9495 sayılı Karar’daki başka bir uygulamaya müracaat edilmişse de Programa başvurulamaz. Program değerlendirmesi sürerken ise yatırımcı, Sektörel Teşvik Sistemi için kesin başvuru tarihinden geçerli bir teşvik belgesi müracaatı yapabilir.
+
+### Bağımsız değerlendirme raporunun bedelini kim karşılar?
+
+> **Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 12/4** [9]
+>
+> “KOBİ vasfı taşıyan yatırımcılar için bağımsız değerlendirme raporunun maliyeti, ilgili mevzuatta öngörülen usullere göre, karşılama oranı nispetince KOSGEB tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından TÜBİTAK Ar-Ge süreci desteklerinden yararlandırılması kararlaştırılan yatırım projeleri için bağımsız değerlendirme raporunun maliyeti, Ar-Ge süreci desteklerinin fiilen sağlanmaya başlamasını müteakiben, ilgili mevzuatta belirlenen limitler dahilinde TÜBİTAK tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından Ar-Ge süreci desteklerinden yararlandırılmayan projeler için bağımsız değerlendirme raporunun maliyeti karşılanmaz.”
+
+Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında yatırımcının ödediği bedel KOBİ’lerde 250.000 TL + KDV, büyük ölçekli işletmelerde 350.000 TL + KDV’dir. KOBİ’lerde KOSGEB bu gideri %100 oranında ve geri ödemesiz karşılar, ancak ödenen destek 50.000 TL’yi geçemez. Bu çağrıda KOBİ’nin 250.000 TL’lik bedelinin en çok 50.000 TL’si karşılanır. Büyük ölçekli yatırımcıda maliyeti, Komite’nin TÜBİTAK Ar-Ge desteği verilmesine karar verdiği projelerde TÜBİTAK, bu destek “fiilen sağlanmaya” başladıktan sonra “ilgili mevzuatta belirlenen limitler dahilinde” karşılar.
+
+---
+
+## İlgili konular
+
+- Dijital Dönüşüm Destekleri: Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+
+---
+
+## Resmî kaynaklar
+
+- [1] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 4–8, 34 ve geçici hükümler](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [2] Resmî Gazete · [21.06.2025, 2025/1 sayılı Yatırımlarda Devlet Yardımları Hakkında Kararın Uygulanmasına İlişkin Tebliğ, m. 3–8, 11, 20 ve 26–27. Müracaat, belgeler, makine listeleri, tamamlama vizesi ve tutarların güncellenmesi](https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-14.htm)
+- [3] Resmî Gazete · [09.07.2025, Teknoloji Odaklı Sanayi Hamlesi Programı Uygulama Usul ve Esasları Tebliğinde Değişiklik Yapılmasına Dair Tebliğ, m. 1 ve 4. Tebliğin yeni adı ve Program tanımı](https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm)
+- [4] TÜBİTAK · [1511 Uygulama Esasları, 27.11.2026 tarihli metin, m. 5–7 ve geçici m. 9. Kapsam, süre ve destek oranı](https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf)
+- [5] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Duyurusu, Aralık 2026, m. 1–3, 9–10, 13–15, 18 ve 31. Başvuru aşamaları, asgari tutarlar, süreler ve bağımsız değerlendirme bedeli](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_CagriDuyurusu2026.pdf)
+- [6] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2 ve 8/8](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [7] TÜBİTAK · [1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı (Teknoloji Odaklı Sanayi Hamlesi Programı), program sayfası. Hamle başvurusu, destek oranları, destek ödemesi sınırları ve bağımsız değerlendirme raporu](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
+- [8] KOSGEB · [Stratejik Ürün Destek Programı, başvuru şartları ve destek unsurları tablosu](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
+- [9] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, 08.05.2026 değişikliği işlenmiş metin, m. 5, 10, 12 ve 22. Ürün listesi, çağrı koşulları, bağımsız değerlendirme raporu ve teşvik belgesiyle ilişki](https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf)
+- [10] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Çağrı Planı sayfası, Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı takvimi. 22.12.2026 tarihinde okunan sürüm](https://www.hamle.gov.tr/Home/CagriPlani)
+- [11] Sanayi ve Teknoloji Bakanlığı · [Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Kapsamındaki Öncelikli Ürün Listesi, Aralık 2026. GTİP kodlu ürünler ve yenilikçi teknoloji alanları](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf)
+- [12] KOSGEB · [Stratejik Ürün Destek Programı Yönergesi, Rev. 04, 06.05.2026, m. 5–7 ve 23. Başvuru, süre, oranlar, üst limitler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/2026.05.06/Stratejik_%C3%9Cr%C3%BCn_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf)

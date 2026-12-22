@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Teşvik belgesi için ne zamana kadar müracaat edilebilir?",
+    "provision": "incentive-application-deadline",
+    "answer": "Karar, “31/12/2030 tarihine kadar yapılacak” müracaatları değerlendirir. Hüküm müracaatın yapıldığı tarihe bakar. Teknoloji Hamlesi Programı’nda ayrıca her çağrının kendi takvimi uygulanır. Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında kesin başvuru 9 Nisan 2027’de sona erer."
+  },
+  {
+    "question": "Müracaattan önce yapılan harcamalar teşvik belgesine girer mi?",
+    "provision": "incentive-prior-spending",
+    "answer": "Girmez. Karar “müracaat tarihinden önce gerçekleştirilmiş” harcamaları belge kapsamına almaz ve yatırımın başlangıç tarihi olarak müracaat tarihini esas alır. Örneğin müracaattan bir ay önce bedeli ödenen bir makine belge kapsamında değerlendirilmez."
+  },
+  {
+    "question": "Teşvik belgesindeki makineler nasıl satın alınır?",
+    "provision": "incentive-machine-purchase",
+    "answer": "Her makine ve teçhizat için işlem “alım yapılmadan önce” E-TUYS’ta başlatılır. Listede her makine için yazan miktar aşılmadıkça, tutarı listedekinden yüksek veya düşük olan alımlar liste değişikliği yapılmadan işleme alınabilir. Miktarı aşan alımlar için Bakanlığa liste değişikliği müracaatı yapılır."
+  },
+  {
+    "question": "Süresi devam eden teşvik belgesi olan bir yatırım için Teknoloji Hamlesi Programı’na başvurulabilir mi?",
+    "provision": "technology-initiative-running-certificate",
+    "answer": "Başvurulamaz. Tebliğ’e göre 9903 sayılı Karar veya 2016/9495 sayılı Karar kapsamında “süresi devam eden teşvik belgeleri” için Programdaki desteklerden yararlanmak üzere başvuru yapılamaz. Aynı proje için 9903 sayılı Karar’daki veya 2016/9495 sayılı Karar’daki başka bir uygulamaya müracaat edilmişse de Programa başvurulamaz. Program değerlendirmesi sürerken ise yatırımcı, Sektörel Teşvik Sistemi için kesin başvuru tarihinden geçerli bir teşvik belgesi müracaatı yapabilir."
+  },
+  {
+    "question": "Bağımsız değerlendirme raporunun bedelini kim karşılar?",
+    "provision": "technology-initiative-evaluation-cost",
+    "answer": "Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında yatırımcının ödediği bedel KOBİ’lerde 250.000 TL + KDV, büyük ölçekli işletmelerde 350.000 TL + KDV’dir. KOBİ’lerde KOSGEB bu gideri %100 oranında ve geri ödemesiz karşılar, ancak ödenen destek 50.000 TL’yi geçemez. Bu çağrıda KOBİ’nin 250.000 TL’lik bedelinin en çok 50.000 TL’si karşılanır. Büyük ölçekli yatırımcıda maliyeti, Komite’nin TÜBİTAK Ar-Ge desteği verilmesine karar verdiği projelerde TÜBİTAK, bu destek “fiilen sağlanmaya” başladıktan sonra “ilgili mevzuatta belirlenen limitler dahilinde” karşılar."
+  }
+]

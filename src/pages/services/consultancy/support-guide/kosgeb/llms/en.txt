@@ -456,7 +456,7 @@ In the text in force, the loan is transferred to the GO Dijital Wallet account a
 ## Related topics
 
 - Digital Transformation Support: Digitalization in production, the digital maturity report, the investment plan and loan interest
-- Investment Incentive System: Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
 - [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
 
 ---

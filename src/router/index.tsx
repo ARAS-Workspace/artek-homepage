@@ -82,6 +82,9 @@ const SupportGuideUdham = lazy(() => import('@pages/services/consultancy/support
 const SupportGuideInternationalPrograms = lazy(
   () => import('@pages/services/consultancy/support-guide/international-programs')
 );
+const SupportGuideInvestmentIncentives = lazy(
+  () => import('@pages/services/consultancy/support-guide/investment-incentives')
+);
 const CentersStatisticsHome = lazy(() => import('@pages/services/consultancy/statistics/home'));
 const CentersStatisticsRDCenters = lazy(
   () => import('@pages/services/consultancy/statistics/rd-centers')
@@ -193,6 +196,10 @@ export const routes: RouteObject[] = [
       {
         path: 'support-guide/international-programs',
         element: <SupportGuideInternationalPrograms />,
+      },
+      {
+        path: 'support-guide/investment-incentives',
+        element: <SupportGuideInvestmentIncentives />,
       },
       {
         path: 'statistics',

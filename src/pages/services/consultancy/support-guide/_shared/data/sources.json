@@ -228,6 +228,24 @@
       "title": { "tr": "EUREKA Programı Kapsamında Proje Konsorsiyumları Oluşturma Amaçlı Seyahat ve Koordinatörlük Desteği Uygulama Esasları, 27.09.2024, m. 5/A–5/C, 6/A, 7/A ve 8. Koordinatörlük desteği", "en": "Implementation Principles of the Travel and Coordination Support for Forming Project Consortia under the EUREKA Program, September 27, 2024, Art. 5/A–5/C, 6/A, 7/A and 8. Coordination support" },
       "url": "https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf"
     },
+    "incentive-communique-2025-1": {
+      "group": "legislation",
+      "publisher": { "tr": "Resmî Gazete", "en": "Official Gazette" },
+      "title": { "tr": "21.06.2025, 2025/1 sayılı Yatırımlarda Devlet Yardımları Hakkında Kararın Uygulanmasına İlişkin Tebliğ, m. 3–8, 11, 20 ve 26–27. Müracaat, belgeler, makine listeleri, tamamlama vizesi ve tutarların güncellenmesi", "en": "June 21, 2025, Communiqué No. 2025/1 on the Implementation of the Decision on State Aid in Investments, Art. 3–8, 11, 20 and 26–27. Application, documents, machinery lists, completion visa and update of the amounts" },
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-14.htm"
+    },
+    "technology-initiative-amendment-2025": {
+      "group": "legislation",
+      "publisher": { "tr": "Resmî Gazete", "en": "Official Gazette" },
+      "title": { "tr": "09.07.2025, Teknoloji Odaklı Sanayi Hamlesi Programı Uygulama Usul ve Esasları Tebliğinde Değişiklik Yapılmasına Dair Tebliğ, m. 1 ve 4. Tebliğin yeni adı ve Program tanımı", "en": "July 9, 2025, Communiqué Amending the Communiqué on the Implementation Procedures and Principles of the Technology-Focused Industry Initiative Program, Art. 1 and 4. New name of the Communiqué and definition of the Program" },
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm"
+    },
+    "technology-initiative-communique": {
+      "group": "legislation",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, 08.05.2026 değişikliği işlenmiş metin, m. 5, 10, 12 ve 22. Ürün listesi, çağrı koşulları, bağımsız değerlendirme raporu ve teşvik belgesiyle ilişki", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, text incorporating the amendment of May 8, 2026, Art. 5, 10, 12 and 22. Product list, call conditions, independent evaluation report and relation to the incentive certificate" },
+      "url": "https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -732,6 +750,18 @@
       "title": { "tr": "Eureka Network Türkiye–İspanya 2026 yılı çağrısı duyurusu, 26.10.2026. 1509 kapsamı, başvuranlar ve takvim", "en": "Announcement of the Eureka Network Türkiye–Spain 2026 call, October 26, 2026. Scope of 1509, applicants and calendar" },
       "url": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi"
     },
+    "technology-initiative-call-emyz-2026": {
+      "group": "calls",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Teknoloji Hamlesi Programı Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Duyurusu, Aralık 2026, m. 1–3, 9–10, 13–15, 18 ve 31. Başvuru aşamaları, asgari tutarlar, süreler ve bağımsız değerlendirme bedeli", "en": "Technology Initiative Program Electronics, Machinery and Artificial Intelligence Technologies Call Announcement, December 2026, Art. 1–3, 9–10, 13–15, 18 and 31. Application stages, minimum amounts, durations and independent evaluation fee" },
+      "url": "https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_CagriDuyurusu2026.pdf"
+    },
+    "technology-initiative-call-plan": {
+      "group": "calls",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Teknoloji Hamlesi Programı Çağrı Planı sayfası, Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı takvimi. 22.12.2026 tarihinde okunan sürüm", "en": "Technology Initiative Program Call Plan page, calendar of the Electronics, Machinery and Artificial Intelligence Technologies Call. Version read on December 22, 2026" },
+      "url": "https://www.hamle.gov.tr/Home/CagriPlani"
+    },
     "rd-centers-bulletin": {
       "group": "figures",
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
@@ -863,6 +893,12 @@
       "publisher": { "tr": "TÜSEB", "en": "TÜSEB" },
       "title": { "tr": "2026 A ve B Grubu Çağrıları Sonuçları Açıklandı, 05.06.2026. Başvuru, değerlendirme ve destek sayıları", "en": "Results of the 2026 Group A and B Calls Announced, June 5, 2026. Application, evaluation and support numbers" },
       "url": "https://proje-destek.tuseb.gov.tr/haberler/2026-a-ve-b-grubu-cagrilari-sonuclari-aciklandi-20260605"
+    },
+    "technology-initiative-products-emyz-2026": {
+      "group": "figures",
+      "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
+      "title": { "tr": "Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Kapsamındaki Öncelikli Ürün Listesi, Aralık 2026. GTİP kodlu ürünler ve yenilikçi teknoloji alanları", "en": "Priority Product List of the Electronics, Machinery and Artificial Intelligence Technologies Call, December 2026. Products with GTİP codes and innovative technology areas" },
+      "url": "https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf"
     }
   },
   "pages": {
@@ -1047,6 +1083,20 @@
       "tubitak-eureka-coordination-rules",
       "eureka-eurostars-call-12",
       "tubitak-eureka-spain-call-2026"
+    ],
+    "investment-incentives": [
+      "decision-9903",
+      "incentive-communique-2025-1",
+      "technology-initiative-amendment-2025",
+      "tubitak-1511-rules",
+      "technology-initiative-call-emyz-2026",
+      "incentive-amounts-2026",
+      "tubitak-1511",
+      "kosgeb-strategic-product",
+      "technology-initiative-communique",
+      "technology-initiative-call-plan",
+      "technology-initiative-products-emyz-2026",
+      "kosgeb-strategic-product-directive"
     ]
   }
 }

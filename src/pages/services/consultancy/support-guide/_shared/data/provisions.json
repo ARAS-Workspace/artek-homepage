@@ -395,5 +395,60 @@
     "where": { "tr": "EUREKA Seyahat ve Koordinatörlük Desteği Uygulama Esasları, madde 5/A, fıkra 5", "en": "EUREKA Travel and Coordination Support Implementation Principles, Article 5/A, Paragraph 5" },
     "quote": "Proje yazma - sunma eğitimi desteğinden faydalanan koordinatör adayı, Proje Yazdırma Desteğinden faydalanamaz.",
     "translation": "A coordinator candidate who benefits from the project writing and presentation training support cannot benefit from the Commissioned Project Writing Support."
+  },
+  "incentive-other-support": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Karar, madde 33/1", "en": "Decision No. 9903, Article 33/1" },
+    "quote": "Bu Karar kapsamındaki destek unsurlarından yararlanan yatırımlar, diğer kamu kurum ve kuruluşlarının desteklerinden yararlanamaz. Diğer kamu kurum ve kuruluşlarının desteklerinden yararlanılan veya yararlanılacak yatırımlar için, bu Karar kapsamındaki desteklerden yararlanmak üzere Bakanlığa müracaat edilemez.",
+    "translation": "Investments that benefit from the support elements under this Decision cannot benefit from the supports of other public institutions and organizations. No application can be made to the Ministry to benefit from the supports under this Decision for investments that have benefited or will benefit from the supports of other public institutions and organizations."
+  },
+  "incentive-minimum-amount": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Karar, madde 5/2", "en": "Decision No. 9903, Article 5/2" },
+    "quote": "Asgari sabit yatırım tutarının ayrıca belirtilmemiş olduğu hallerde yatırımların destek unsurlarından yararlanabilmesi için asgari sabit yatırım tutarının; 1 inci ve 2 nci bölgelerde 12 milyon TL, diğer bölgelerde ise 6 milyon TL olması gerekir.",
+    "translation": "In cases where the minimum fixed investment amount is not specified separately, for investments to be able to benefit from the support elements, the minimum fixed investment amount is required to be 12 million TL in regions 1 and 2, and 6 million TL in the other regions."
+  },
+  "incentive-feasibility-report": {
+    "source": "incentive-communique-2025-1",
+    "where": { "tr": "2025/1 sayılı Tebliğ, madde 7/1-d", "en": "Communiqué No. 2025/1, Article 7/1-d" },
+    "before": true,
+    "quote": "Yatırım tutarı 1 milyar TL ve üzerinde olan yatırımlar için 17/10/2016 tarihli ve 2016/9495 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Yatırımlara Proje Bazlı Devlet Yardımı Verilmesine İlişkin Kararın EK-1’inde belirtilen formatta hazırlanmış fizibilite raporu.",
+    "translation": "For investments with an investment amount of 1 billion TL and above, a feasibility report prepared in the format specified in Annex 1 of the Decision on Granting Project-Based State Aid to Investments, put into force by Council of Ministers Decision No. 2016/9495 of October 17, 2016."
+  },
+  "technology-initiative-call-conditions": {
+    "source": "technology-initiative-communique",
+    "where": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 10/5", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 10/5" },
+    "quote": "Program kapsamında desteklenecek yatırım projelerinde, çağrı duyurusunda yer alan ürünlere yönelik olma ve çağrı duyurusunda belirlenen asgari yatırım projesi tutarını karşılama koşulu aranır.",
+    "translation": "In investment projects to be supported under the Program, the condition of being aimed at the products in the call announcement and of meeting the minimum investment project amount set in the call announcement is required."
+  },
+  "incentive-application-deadline": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Karar, madde 5/5", "en": "Decision No. 9903, Article 5/5" },
+    "quote": "Bu Karar kapsamında 31/12/2030 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir.",
+    "translation": "Under this Decision, applications for an incentive certificate to be made until December 31, 2030 are assessed."
+  },
+  "incentive-prior-spending": {
+    "source": "decision-9903",
+    "where": { "tr": "9903 sayılı Karar, madde 5/6", "en": "Decision No. 9903, Article 5/6" },
+    "quote": "Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.",
+    "translation": "Investment expenditures made before the date of the application for the issue of an incentive certificate are not included in the scope of the incentive certificate."
+  },
+  "incentive-machine-purchase": {
+    "source": "incentive-communique-2025-1",
+    "where": { "tr": "2025/1 sayılı Tebliğ, madde 20/1", "en": "Communiqué No. 2025/1, Article 20/1" },
+    "quote": "Teşvik belgesi kapsamında gerçekleştirilecek ithal ve yerli makine ve teçhizat teminlerinde, alımı gerçekleştirilecek her bir makine ve teçhizat için alım yapılmadan önce kullanıcı tarafından E-TUYS üzerinden kullanım kılavuzunda belirtilen şekilde işlem başlatılması gerekir.",
+    "translation": "In the procurement of imported and domestic machinery and equipment to be carried out under the incentive certificate, a procedure is required to be started by the user through E-TUYS, in the manner set out in the user guide, for each machine and piece of equipment to be purchased, before the purchase is made."
+  },
+  "technology-initiative-running-certificate": {
+    "source": "technology-initiative-communique",
+    "where": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 22/2", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 22/2" },
+    "quote": "9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamında süresi devam eden teşvik belgeleri için Program kapsamındaki desteklerden yararlanmak üzere başvuru yapılamaz. Ayrıca, aynı yatırım projesine yönelik olarak 9903 sayılı Karar ve/veya 2016/9495 sayılı Karar kapsamındaki diğer uygulamalar için Bakanlığa başvurulması halinde Programa başvuru yapılamaz.",
+    "translation": "No application can be made to benefit from the supports under the Program for incentive certificates whose period is still running under Decision No. 9903 and/or Decision No. 2016/9495. In addition, if an application is made to the Ministry for the other schemes under Decision No. 9903 and/or Decision No. 2016/9495 concerning the same investment project, no application can be made to the Program."
+  },
+  "technology-initiative-evaluation-cost": {
+    "source": "technology-initiative-communique",
+    "where": { "tr": "Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, madde 12/4", "en": "Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, Article 12/4" },
+    "quote": "KOBİ vasfı taşıyan yatırımcılar için bağımsız değerlendirme raporunun maliyeti, ilgili mevzuatta öngörülen usullere göre, karşılama oranı nispetince KOSGEB tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından TÜBİTAK Ar-Ge süreci desteklerinden yararlandırılması kararlaştırılan yatırım projeleri için bağımsız değerlendirme raporunun maliyeti, Ar-Ge süreci desteklerinin fiilen sağlanmaya başlamasını müteakiben, ilgili mevzuatta belirlenen limitler dahilinde TÜBİTAK tarafından karşılanır. Büyük ölçekli yatırımcılar tarafından sunulan ve Komite tarafından Ar-Ge süreci desteklerinden yararlandırılmayan projeler için bağımsız değerlendirme raporunun maliyeti karşılanmaz.",
+    "translation": "For investors with SME status, the cost of the independent evaluation report is met by KOSGEB in proportion to the coverage rate, according to the procedures provided for in the relevant legislation. For investment projects that are submitted by large-scale investors and that the Committee has decided to allow to benefit from the TÜBİTAK R&D process supports, the cost of the independent evaluation report is met by TÜBİTAK within the limits set in the relevant legislation, after the R&D process supports start to be actually provided. For projects that are submitted by large-scale investors and that the Committee does not allow to benefit from the R&D process supports, the cost of the independent evaluation report is not met."
   }
 }
