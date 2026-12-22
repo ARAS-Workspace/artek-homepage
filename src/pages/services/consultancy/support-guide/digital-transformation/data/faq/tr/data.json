@@ -1,7 +1,7 @@
 [
   {
     "question": "Bakanlık programında teşvik belgesi müracaatından önce yapılan harcamalar desteklenir mi?",
-    "provision": "digital-prior-spending",
+    "provision": "incentive-prior-spending",
     "answer": "Bakanlık yolunda destekler teşvik belgesi üzerinden uygulanır. Belge için yapılan müracaattan önce gerçekleşen yatırım harcamaları “teşvik belgesi kapsamına alınmaz”. Örneğin teşvik belgesi müracaatından bir ay önce satın alınan bir yazılım lisansı belgenin kapsamına girmez."
   },
   {
@@ -17,7 +17,7 @@
   {
     "question": "KOSGEB’in faiz desteği hangi puanla hesaplanır?",
     "provision": "digital-kosgeb-points",
-    "answer": "Puan yönergede yazılı değildir. KOSGEB Başkanlık Makamı Oluru ile belirlenir ve program sayfasında 20’dir. Hesapta bankanın “aktif kredi kullandırımının yapıldığı tarihte geçerli olan” puan esas alınır. Bu yüzden puan sonradan değişse de kredinin kullandırıldığı tarihteki puan uygulanır."
+    "answer": "Puan Yönergede yazılı değildir. KOSGEB Başkanlık Makamı Oluru ile belirlenir ve program sayfasında 20’dir. Hesapta bankanın “aktif kredi kullandırımının yapıldığı tarihte geçerli olan” puan esas alınır. Bu yüzden puan sonradan değişse de kredinin kullandırıldığı tarihteki puan uygulanır."
   },
   {
     "question": "Destekle alınan makine satılabilir mi?",

@@ -477,15 +477,9 @@
   },
   "digital-combining": {
     "source": "decision-9903",
-    "where": { "tr": "9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 33/1", "en": "Decision No. 9903 on State Aid in Investments, Article 33/1" },
+    "where": { "tr": "9903 sayılı Karar, madde 33/1", "en": "Decision No. 9903, Article 33/1" },
     "quote": "Ancak, diğer kamu kurum ve kuruluşlarının sadece sübvansiyonlu kredi desteğinden veya yatırım kapsamında kullanılan krediyle ilgili başka bir desteğinden yararlanan yatırımlar, söz konusu krediye bu Karar kapsamında yer alan faiz veya kâr payı desteği veya makine desteği sağlanmaması kaydıyla, bu Karar kapsamındaki diğer destek unsurlarından yararlandırılabilir.",
     "translation": "However, investments that benefit only from the subsidized loan support of other public institutions and organizations, or from another support of theirs relating to the loan used for the investment, can be allowed to benefit from the other support elements under this Decision, provided that the interest or profit share support or the machinery support under this Decision is not provided for the loan in question."
-  },
-  "digital-prior-spending": {
-    "source": "decision-9903",
-    "where": { "tr": "9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 5/6", "en": "Decision No. 9903 on State Aid in Investments, Article 5/6" },
-    "quote": "Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.",
-    "translation": "Investment expenditures made before the date of the application for the issue of an incentive certificate are not included in the scope of the incentive certificate."
   },
   "digital-roadmap": {
     "source": "communique-digital-transformation",

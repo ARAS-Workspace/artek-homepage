@@ -1,7 +1,7 @@
 [
   {
     "question": "In the Ministry's program, are expenditures made before the application for the incentive certificate supported?",
-    "provision": "digital-prior-spending",
+    "provision": "incentive-prior-spending",
     "answer": "On the Ministry's path, the supports are applied through the incentive certificate. Investment expenditures made before the application for the certificate “are not included in the scope of the incentive certificate”. For example, a software license purchased one month before the application for the incentive certificate is not covered by the certificate."
   },
   {

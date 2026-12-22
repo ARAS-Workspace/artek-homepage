@@ -74,11 +74,12 @@ giderleri karşılığında metrekare başına ödenen ve Bakanlığın ilan ett
 toplam maliyetin %50’sini, hedef ülkelerde %70’ini, hedef ülkelerdeki fuarlara katılan hedef sektör şirketlerinde
 %75’ini geçemez. [1] [8]
 
-Bir takvim yılında başlayan en çok 5 fuar desteklenir. Genelgede nitelikleri belirlenen katılımcılarda bu sayı 10,
-desteğe esas tutar ise ülke ve sektör ayrımı olmadan maliyetin %75’idir. Prestijli fuarlar, Bakanlığın belirlediği ve
-sektöründe uluslararası düzeyde önde gelen fuarlardır. Bir takvim yılında en çok 2 prestijli fuar desteklenir. Üst
-sınırın hesabında fuarın gerçekleştiği takvim yılı esas alınır. Organizatörlerin tanıtım faaliyetleri için aynı tabloda
-ayrı üst sınırlar vardır. [1] [8]
+Bir takvim yılında başlayan en çok 5 fuar desteklenir. Karar’ın uygulama genelgesinde nitelikleri belirlenen
+katılımcılarda bu sayı 10, desteğe esas tutar ise ülke ve sektör ayrımı olmadan maliyetin %75’idir. Prestijli fuarlar,
+Bakanlığın belirlediği ve sektöründe uluslararası düzeyde önde gelen fuarlardır. Bir takvim yılında en çok 2 prestijli
+fuar desteklenir. Katılımcı olarak yararlanılan yurt içi prestijli fuar desteği bu sayıdan düşülür. Üst sınırın
+hesabında fuarın gerçekleştiği takvim yılı esas alınır. Organizatörlerin tanıtım faaliyetleri için aynı tabloda ayrı üst
+sınırlar vardır. [1] [8]
 
 ---
 
@@ -86,13 +87,13 @@ ayrı üst sınırlar vardır. [1] [8]
 
 Marka destek programına alınan şirketin Karar’da sayılan giderleri 4 yıl süresince %50 oranında desteklenir. Bu
 giderler arasında yurt dışı marka tescili, pazar araştırması, tanıtım, fuar, birim kirası, istihdam ve danışmanlık da
-vardır. TURQUALITY® programında da sayılan giderlerde oran %50’dir. Bu programda hedef pazarlara yönelik faaliyetler
-her hedef pazar için 5 yıl, kurumsal altyapı ve istihdam giderleri ilk 5 yıllık dönem için desteklenir. [1]
+vardır. TURQUALITY® destek programında da sayılan giderlerde oran %50’dir. Bu programda hedef pazarlara yönelik
+faaliyetler her hedef pazar için 5 yıl, kurumsal altyapı ve istihdam giderleri ilk 5 yıllık dönem için desteklenir. [1]
 
 Programdaki şirket destek süresi boyunca yukarıdaki tablodaki marka tescili, pazar araştırması, fuar, birim kirası ve
 tanıtım desteklerinden ayrıca yararlanamaz. Bu giderler programın kendi kapsamında desteklenir. 2026 için bir şirkete
-bir takvim yılında yapılacak ödeme, bütün markaları Marka programındaysa en çok 246.634.310 TL, en az bir markası
-TURQUALITY® programındaysa en çok 493.271.347 TL’dir. 1 Ocak 2027’den itibaren harcamalar için yapılacak destek
+bir takvim yılında yapılacak ödeme, bütün markaları Marka destek programındaysa en çok 246.634.310 TL, en az bir markası
+TURQUALITY® destek programındaysa en çok 493.271.347 TL’dir. Harcamalar için 1 Ocak 2027’den itibaren yapılacak destek
 başvurularında bir şirkete bir takvim yılında verilecek toplam destek, aynı yıldaki toplam ihracatının yarısını
 aşamaz. [1] [4] [13]
 
@@ -141,10 +142,10 @@ aşamaz. Örneğin tek bir yazılımın tanıtımına bir yılda 40.000.000 TL h
 eder, ancak destek en çok 15.000.000 TL olur. Her şirket bu destekten en çok 5 yıl yararlanır. [3]
 
 Hedef Ülkeler Listesi’ndeki ülkelere yönelik tanıtımda oran 20 puan artırılarak uygulanır. Tanıtım yabancı dilin yanı
-sıra Türkçe de yayımlanırsa yapım giderlerinde destek ödemenin %50’si üzerinden hesaplanır. Yalnız Türkçe yapılan
-tanıtımların, yurt içine yönelik tanıtımların ve arama motoru optimizasyonunun giderleri desteklenmez. Hizmet
-Sektörleri Atılım Programı’nda ilk destek ödemesinin yapıldığı yılı izleyen ikinci takvim yılından itibaren bir yılda
-ödenecek toplam destek, önceki yılın hizmet ihracatı ile yurt dışı kaynaklı gelirleri toplamının 1/3’ünü aşamaz. [3] [5]
+sıra Türkçe de kullanılırsa veya yayımlanırsa yapım giderlerinde destek ödemenin %50’si üzerinden hesaplanır. Yalnız
+Türkçe yapılan tanıtımların, yurt içine yönelik tanıtımların ve arama motoru optimizasyonunun giderleri desteklenmez.
+Hizmet Sektörleri Atılım Programı’nda ilk destek ödemesinin yapıldığı yılı izleyen ikinci takvim yılından itibaren bir
+yılda ödenecek toplam destek, önceki yılın hizmet ihracatı ile yurt dışı kaynaklı gelirleri toplamının 1/3’ünü aşamaz. [3] [5]
 
 Markalaşma Programı’na alınan şirket, bu programda desteklendiği süre boyunca işbirliği kuruluşlarına verilen
 destekler dışında Atılım Programı’ndan yararlanamaz. Markalaşma Programı’nın dijital ürün tanıtım desteğinde oran da
@@ -161,10 +162,10 @@ bu destekte de uygulanır. [3] [5]
 E-ihracat, uzaktan iletişim araçlarıyla başka bir ülkeye yapılan ve gümrük beyannamesi veya basitleştirilmiş gümrük
 beyannamesinde e-ticaret olarak beyan edilen mesafeli mal satışıdır. Desteklerden yararlanmak için ihracatçı birliğine
 üye olmak ve Bakanlığın Destek Yönetim Sistemi’ne (DYS) kayıt olmak gerekir. Ürünün üretiminin tamamı veya bir bölümü
-Türkiye’de yapılmış olmalı ya da ürün Marka ve TURQUALITY® programındaki bir markaya ait olmalıdır. Üründe ve satıldığı
-platformda Küresel Ticari Ürün Numarası (KTÜN) ve Türkiye’ye ait üretim yeri bilgisi aranır. Marka ve TURQUALITY®
-programındaki markaların ürünlerinde ise KTÜN bilgisi aranır. Ön onay başvurusunda markanın yurt içi tescil belgesi ve
-yurt dışı tescil başvurusu da sunulur. [2] [9]
+Türkiye’de yapılmış olmalı ya da ürün Marka ve TURQUALITY® destek programındaki bir markaya ait olmalıdır. Üründe ve
+satıldığı platformda Küresel Ticari Ürün Numarası (KTÜN) ve Türkiye’ye ait üretim yeri bilgisi aranır. Marka ve
+TURQUALITY® destek programındaki markaların ürünlerinde ise KTÜN bilgisi aranır. Ön onay başvurusunda markanın yurt içi
+tescil belgesi ve yurt dışı tescil başvurusu da sunulur. [2] [9]
 
 | Gider                      | Süre ve sınır                                                                                                                                                                                              | Kaynak   |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -176,11 +177,11 @@ Karar, oranların Bakanlığın e-ihracat için belirlediği hedef ülkelerde 20
 bu artışı pazaryeri tanıtımı ve sipariş karşılama desteklerinde 20 puan olarak uygular. Bu iki destekte hedef
 ülkelerdeki oran %70’tir. Komisyon desteğine ilave puan uygulanmaz. [2] [9]
 
-Tablodaki üst sınırlar şirketler içindir. Karar şirketlerin sınırını kademelerine göre belirler ve tablodaki tutarlar
-bu sınırların en yükseğidir. Perakende e-ticaret siteleri ve E-İhracat Konsorsiyumları için daha yüksek sınırlar
-vardır. 2026 için bir şirketin Karar’daki yararlanıcı desteklerinin tamamından bir yılda alabileceği destek
-en çok 73.990.019 TL’dir. 1 Ocak 2027’den itibaren gerçekleştirilen faaliyetlerde yıllık toplam destek,
-yararlanıcının toplam e-ihracat değerinin yarısını da geçemez. [2] [9] [10]
+Tablodaki üst sınırlar şirketler içindir. Karar şirketlerin sınırını “kademelerine göre” koyar. Genelge kademe sınırı
+belirlemediği için her şirket tablodaki üst sınıra tabidir. Perakende e-ticaret siteleri ve E-İhracat Konsorsiyumları
+için daha yüksek sınırlar vardır. 2026 için bir şirketin Karar’daki yararlanıcı desteklerinin tamamından bir yılda
+alabileceği destek en çok 73.990.019 TL’dir. 1 Ocak 2027’den itibaren gerçekleştirilen faaliyetlerde yıllık toplam
+destek, yararlanıcının toplam e-ihracat değerinin yarısını da geçemez. [2] [9] [10] [11]
 
 ### Pazaryeri tanıtımında %20 sınırı
 
@@ -217,7 +218,7 @@ listesindeki (EK E) ihracatçı birlikleri genel sekreterliklerine yapılır. [7
 >
 > “Gerçekleştirilen faaliyete ilişkin harcamanın desteklenmesini teminen ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde; bu Genelgenin 5 inci maddesi kapsamında yapılan başvurularda ise desteğe konu faaliyetin sona erdiği tarihten itibaren en geç 3 ay içerisinde; Ek-7’de belirtilen başvuru belgelerinin sistem üzerinden ilgili incelemeci kuruluşa ibraz edilmesi gerekir.”
 
-Süre giderin türüne göre değişir. Marka ve TURQUALITY® programında başvuru belgeleri “ödeme belgesi tarihinden
+Süre giderin türüne göre değişir. Marka ve TURQUALITY® destek programında başvuru belgeleri “ödeme belgesi tarihinden
 itibaren en geç 6 ay içerisinde” sunulur. Programdaki şirketlerin Genelge’nin 5. maddesindeki fuar desteğinde süre
 fuarın sona erdiği tarihten itibaren 3 aydır. Pazaryeri tanıtım desteğinde ve dijital ürün tanıtım desteğinde de
 başvuru ödeme belgesi tarihinden itibaren en geç 6 ay içinde yapılır. Eksik belgeler bildirimden itibaren 3 ay içinde
@@ -251,7 +252,7 @@ Hayır. Pazaryeri komisyon gideri desteği Karar’ın 9. maddesindedir ve bu de
 >
 > “Markalaşma Programı kapsamındaki destek unsurlarından faydalanabilmesi için; a) Kapsama alınma başvurusu tarihi itibarıyla yararlanıcının en az üç yıl önce kurulması, son üç takvim yılının her birinde hizmet ihracatı veya yurt dışı kaynaklı gelir elde etmesi ve bu gelirlerin son üç takvim yılı için ortalamasının yararlanıcı ve yararlanıcının “Harcama yetkilisi” başlıklı 61 inci maddeye göre organik bağı olan yurt içindeki şirket için toplamda en az 1.500.000 ABD doları olması …”
 
-Hayır. 5.000.000 ABD doları eşiği 5973 sayılı Karar kapsamındaki ürün markalarının Marka ve TURQUALITY® programına aittir. Bilişim dâhil hizmet sektörlerinin Markalaşma Programı’nda şirketin en az üç yıl önce kurulmuş olması ve son üç takvim yılındaki hizmet ihracatı ile yurt dışı kaynaklı gelir ortalamasının “en az 1.500.000 ABD doları” olması aranır. En az iki yıl önce kurulmuş ve son iki yılda toplam en az 10.000.000 ABD doları hizmet ihracatı ve yurt dışı kaynaklı gelir elde etmiş şirkette bu koşul aranmaz.
+Hayır. 5.000.000 ABD doları eşiği 5973 sayılı Karar kapsamındaki ürün markalarının Marka ve TURQUALITY® destek programına aittir. Bilişim dâhil hizmet sektörlerinin Markalaşma Programı’nda şirketin en az üç yıl önce kurulmuş olması ve son üç takvim yılındaki hizmet ihracatı ile yurt dışı kaynaklı gelir ortalamasının “en az 1.500.000 ABD doları” olması aranır. En az iki yıl önce kurulmuş ve son iki yılda toplam en az 10.000.000 ABD doları hizmet ihracatı ve yurt dışı kaynaklı gelir elde etmiş şirkette bu koşul aranmaz.
 
 ### Aynı gider için başka bir kurumdan da destek alınabilir mi?
 
@@ -259,7 +260,7 @@ Hayır. 5.000.000 ABD doları eşiği 5973 sayılı Karar kapsamındaki ürün m
 >
 > “Aynı harcama kalemi için, yararlanıcıların bu Karar dışında başka bir mevzuat/program kapsamında destek aldığının tespiti halinde, bu durum yanıltıcı bilgi ve belge sunulması olarak değerlendirilir ve üçüncü, dördüncü ve beşinci fıkralar çerçevesinde işlem tesis edilir.”
 
-Karar, aynı harcama kalemi için başka bir mevzuat veya program kapsamında destek alınmasını “yanıltıcı bilgi ve belge sunulması” sayar. Bu durumda başvuru dosyası değerlendirmeye alınmaz ve yaptırımın bildiriminden itibaren 6 ay içinde yapılan harcama ve faaliyetler için destek başvurusu yapılamaz. Ödeme alınmışsa tutar geri alınır ve şirket bildirimden itibaren 1 yıl boyunca ilgili döneme ait harcama ve faaliyetler için başvuruda bulunamaz. 5986 sayılı Karar’ın 20. maddesi ve 10962 sayılı Karar’ın 47. maddesi de başka bir mevzuat kapsamında destek alınmış harcamalar için aynı sonuçları öngörür.
+Karar, aynı harcama kalemi için başka bir mevzuat veya program kapsamında destek alınmasını “yanıltıcı bilgi ve belge sunulması” sayar. Bu durumda başvuru dosyası değerlendirmeye alınmaz ve yaptırımın bildiriminden itibaren 6 ay içinde yapılan harcama ve faaliyetler için destek başvurusu yapılamaz. Ödeme alınmışsa tutar geri alınır ve şirket bildirimden itibaren 1 yıl boyunca ilgili döneme ait harcama ve faaliyetler için başvuruda bulunamaz. 5986 sayılı Karar’ın 20. maddesi ve 10962 sayılı Karar’ın 47. maddesi de başka bir mevzuat kapsamında destek alınmış harcamalar için benzer yaptırımlar öngörür.
 
 ---
 
@@ -279,10 +280,10 @@ Karar, aynı harcama kalemi için başka bir mevzuat veya program kapsamında de
 - [4] Ticaret Bakanlığı · [Marka ve TURQUALITY® Desteğine İlişkin Genelge, 30.10.2026, m. 13–14, 22 ve geçici m. 1](https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/Marka%20ve%20TURQUALITY%C2%AE%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge.pdf)
 - [5] Ticaret Bakanlığı · [Hizmet Sektörlerinin Desteklenmesine İlişkin Genelge, 05.03.2026, m. 1, 5, 8, 51, 76, 98 ve 102–103](https://ticaret.gov.tr/data/69abe397269de14590bea074/0.%20Hizmet%20Sekt%C3%B6rlerinin%20Desteklenmesine%20%C4%B0li%C5%9Fkin%20Genelge.pdf)
 - [6] Ticaret Bakanlığı · [5973 sayılı Karar destek üst limitleri, 08.05.2026. Yıllık güncelleme yöntemi ve ekler](https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri)
-- [7] Ticaret Bakanlığı · [Destek Yönetim Sistemi (DYS). Yararlanıcı tanımlama, kullanıcı yetkilendirme ve başvuru merkezleri](https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys)
+- [7] Ticaret Bakanlığı · [Destek Yönetim Sistemi (DYS), 22.12.2026 tarihinde okunan sayfa. Yararlanıcı tanımlama, kullanıcı yetkilendirme ve başvuru merkezleri](https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys)
 - [8] Ticaret Bakanlığı · [2026 yılı fuar destek üst limitleri, 5973 sayılı Karar m. 7. Yurt dışı katılımcı ve organizatör sütunları](https://ticaret.gov.tr/data/5c500e9e13b87628e000a0d0/2026%20Destek%20%C3%9Cst%20Limitleri.pdf)
 - [9] Ticaret Bakanlığı · [E-İhracat Desteklerine İlişkin Genelge, 16.11.2026 değişiklikleriyle, m. 5, 13, 20/A, 27, 29 ve geçici m. 3](https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf)
 - [10] Ticaret Bakanlığı · [2026 yılına ilişkin e-ihracat destekleri üst limitleri. Şirketler, perakende e-ticaret siteleri ve E-İhracat Konsorsiyumları sütunları ve yıllık toplam](https://ticaret.gov.tr/data/632b145a13b8767974670b9a/2026%20Y%C4%B1l%C4%B1na%20%C4%B0li%C5%9Fkin%20E-%C4%B0hracat%20Destekleri%20%C3%9Cst%20Limitleri.xlsx)
-- [11] Ticaret Bakanlığı · [E-İhracat Destekleri Rehberi, Mayıs 2026, böl. 2.3. Dijital pazaryeri tanıtım desteği ve örnek hesap](https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf)
+- [11] Ticaret Bakanlığı · [E-İhracat Destekleri Rehberi, Mayıs 2026, böl. 1.9.1 ve 2.3. Kademelendirme, dijital pazaryeri tanıtım desteği ve örnek hesap](https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf)
 - [12] Ticaret Bakanlığı · [Uluslararası Rekabetçiliğin Geliştirilmesi ve Yeşil Dönüşüm Destekleri üst limitleri, 2022–2026. 5973 sayılı Karar m. 4 ve 6](https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/2026%20Destek%20%C3%9Cst%20Limitleri_Ur-GE%20ve%20Ye%C5%9Fil%20D%C3%B6n%C3%BC%C5%9F%C3%BCm%20Destekleri.pdf)
 - [13] Ticaret Bakanlığı · [Markalaşma ve Tasarım Destekleri üst limitleri, 2022–2026. 5973 sayılı Karar m. 11, 12 ve 17](https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/Markala%C5%9Fma%20Dairesi%20-%202026%20Destek%20Limitleri.pdf)

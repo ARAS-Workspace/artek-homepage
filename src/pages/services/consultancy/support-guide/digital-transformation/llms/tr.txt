@@ -20,9 +20,9 @@ Bakanlık, yatırım planını onayladığı yatırımı 9903 sayılı Karar’d
 Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB) ise koşulları sağlayan imalatçı küçük ve
 orta büyüklükteki işletmelerin (KOBİ) kullandığı banka kredisinin faizine katkı sağlar. [1] [2] [3]
 
-- **Öncelikli yatırım eşiği:** 15.100.000 TL. 1. ve 2. bölgelerde 2026 tutarı, diğer bölgelerde 7.500.000 TL. [8] [2] [4]
+- **Öncelikli yatırım eşiği:** 15.100.000 TL. 1. ve 2. bölgelerde 2026 tutarı, diğer bölgelerde 7.500.000 TL. [2] [4] [8]
 - **Stratejik Hamle eşiği:** 62.700.000 TL. Değerlendirme süreci olmaksızın desteklenebilen dijital dönüşüm yatırımları için 2026 tutarı. [2] [4]
-- **KOSGEB kredi üst limiti:** 20.000.000 TL. Alt limit 1.000.000 TL, vade en fazla 36 ay. [9] [3]
+- **KOSGEB kredi üst limiti:** 20.000.000 TL. Alt limit 1.000.000 TL, vade en fazla 36 ay. [3] [9]
 - **KOSGEB destek puanı:** 20 puan. Kredi faizine geri ödemesiz destek, program sayfasındaki puan. [3]
 
 ---
@@ -35,13 +35,13 @@ uygulaması üzerinden yapılır. KOSGEB programında sektör koşulu ekonomik f
 belirlenir. Bu programda aranan değerlendirme raporu yetkili danışmanlardan alınır. Danışmanları üç kurum
 belgelendirir ya da yetkilendirir. Bunlar TÜBİTAK Türkiye Sanayi Sevk ve İdare Enstitüsü (TÜSSİDE), Türkiye Metal
 Sanayicileri Sendikası (MESS) Teknoloji Merkezi (MEXT) ve İstanbul Hazır Giyim ve Konfeksiyon İhracatçıları Birliği
-(İHKİB) Dijital Dönüşüm Merkezidir. [2] [1] [8] [9] [3]
+(İHKİB) Dijital Dönüşüm Merkezidir. [1] [2] [3] [8] [9]
 
 | Başlık                | Bakanlığın Dijital Dönüşüm Programı                                                                                                                                           | KOSGEB KOBİ Dijital Dönüşüm Destek Programı                                                                                                                                                                                                                                                                                                                                                   | Kaynak      |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| Başvuran              | Türkiye’de yerleşik sermaye şirketi başvurabilir. Şirketin başvuru tarihinde en az 5 yıldır faaliyette olması ve Portalde ilan edilen ana faaliyet alanında çalışması aranır. | NACE Rev. 2’ye göre Kısım C – İmalat sektöründeki küçük veya orta büyüklükteki işletme başvurabilir. İşletmenin KOSGEB veri tabanında kayıtlı ve aktif, işletme beyanının güncel olması aranır. Mikro işletmeler yararlanamaz.                                                                                                                                                                | [1] [9] [3] |
+| Başvuran              | Türkiye’de yerleşik sermaye şirketi başvurabilir. Şirketin başvuru tarihinde en az 5 yıldır faaliyette olması ve Portalde ilan edilen ana faaliyet alanında çalışması aranır. | NACE Rev. 2’ye göre Kısım C – İmalat sektöründeki küçük veya orta büyüklükteki işletme başvurabilir. İşletmenin Türk Ticaret Kanunu’nda tanımlı gerçek veya tüzel kişi statüsünde, KOSGEB veri tabanında kayıtlı ve aktif olması ve işletme beyanının güncel olması aranır. Mikro işletmeler yararlanamaz.                                                                                    | [1] [3] [9] |
 | Değerlendirme belgesi | Yatırım planı ile son 6 ay içinde hazırlanan dijital olgunluk değerlendirmesini içeren yol haritası yüklenir. Yol haritası en az 5 yıllık planlama dönemini kapsar.           | Onaylı dijital dönüşüm veya olgunluk değerlendirme raporu aranır. Program sayfası TÜSSİDE’nin DDX Dijital Dönüşüm Değerlendirme ve MEXT ile İHKİB’in SIRI Dijital Olgunluk Değerlendirme rapor formatlarını sayar. Başvuru, raporda yazılı geçerlilik tarihi veya yol haritası süresi içinde yapılır. Bunlar raporda yazılı değilse başvuru, raporun onayından itibaren 1 yıl içinde yapılır. | [1] [3] [9] |
-| Yatırım kalemleri     | Ürün Listesindeki tanımlara uygun makine ve teçhizat, yazılım ve sistem harcamaları desteklenir.                                                                              | Değerlendirme kurulunun uygun bulduğu makine, teçhizat, yazılım ve donanım giderleri desteklenir. Hepsinin yeni olması aranır.                                                                                                                                                                                                                                                                | [1] [8] [9] |
+| Yatırım kalemleri     | Ürün Listesi’ndeki tanımlara uygun makine ve teçhizat, yazılım ve sistem harcamaları desteklenir.                                                                             | Değerlendirme kurulunun uygun bulduğu makine, teçhizat, yazılım ve donanım giderleri desteklenir. Hepsinin yeni olması aranır.                                                                                                                                                                                                                                                                | [1] [8] [9] |
 | Destek                | Yatırım, asgari sabit yatırım tutarına göre Stratejik Hamle Programı veya Öncelikli Yatırımlar Teşvik Sistemi desteklerinden yararlanır.                                      | Protokol imzalanan bankadan kullanılan yatırım kredisinin faiz giderine geri ödemesiz destek verilir.                                                                                                                                                                                                                                                                                         | [8] [9]     |
 
 ### Bakanlık programının kapsamı
@@ -97,7 +97,7 @@ Değişiklikten sonra eşik, başvurunun hangi teşvik sistemi kapsamında yapı
 Teşvik Sistemi kapsamındaki başvuruda “Kararın 5 inci maddesinin ikinci fıkrasında belirtilen” tutar aranır. Bu tutar
 Karar’ın bölgeye göre değişen genel asgari sabit yatırım tutarıdır. Stratejik Hamle Programı kapsamındaki başvuruda
 “8 inci maddesinin sekizinci fıkrasında belirtilen” tutar aranır. Karar en az bu tutardaki yeşil ve dijital dönüşüm
-yatırımlarının Stratejik Hamle Programı’nın değerlendirme süreci olmaksızın desteklenebileceğini söyler. [8] [2]
+yatırımlarının Stratejik Hamle Programı’nın değerlendirme süreci olmaksızın desteklenebileceğini söyler. [2] [8]
 
 > **2024 metnindeki 30 milyon TL**
 >
@@ -122,7 +122,7 @@ tutarları Bakanlığın 1 Ocak 2026’dan geçerli tutarlar listesinde yer alı
 > başvursun. Tutar 15.100.000 TL’yi aştığı için başvuru Öncelikli Yatırımlar Teşvik Sistemi kapsamında yapılabilir.
 > Stratejik Hamle Programı kapsamındaki başvuru için aranan 62.700.000 TL’nin ise altında kalır. Öncelikli yatırımlarda
 > faiz veya kâr payı desteği sabit yatırım tutarının %10’unu aşamaz. Bu yatırımda üst sınır 40.000.000 × %10 =
-> **4.000.000 TL** olur ve 2026’daki 30.100.000 TL sınırının altında kalır. [8] [2] [4]
+> **4.000.000 TL** olur ve 2026’daki 30.100.000 TL sınırının altında kalır. [2] [4] [8]
 
 ### Yatırımın yararlanabileceği destekler
 
@@ -143,6 +143,10 @@ puan, öncelikli yatırımlarda 1 puan üzerinden hesaplanır. Finansal kiralama
 | Vergi indirimi             | Gelir veya kurumlar vergisi, %40 yatırıma katkı oranı üzerinden hesaplanan tutara ulaşıncaya kadar %60 indirimli uygulanır.                                                                                                         | Gelir veya kurumlar vergisi, %30 yatırıma katkı oranı üzerinden hesaplanan tutara ulaşıncaya kadar %60 indirimli uygulanır.                                                                                                                                                                                   | [2]     |
 | Diğer destekler            | Gümrük vergisi muafiyeti, katma değer vergisi (KDV) istisnası ve yatırım yeri tahsisi. Sigorta primi işveren hissesi desteği 6. bölgede 12 yıl, diğer bölgelerde 8 yıl uygulanır. 6. bölgede sigorta primi desteği de sağlanabilir. | Gümrük vergisi muafiyeti, KDV istisnası ve yatırım yeri tahsisi. Sigorta primi işveren hissesi desteği 2. bölgede 1 yıl, 3. bölgede 2 yıl, 4. bölgede 4 yıl, 5. bölgede 8 yıl ve 6. bölgede 12 yıl uygulanır. Karar’daki tabloda 1. bölge için süre yoktur. 6. bölgede sigorta primi desteği de sağlanabilir. | [2]     |
 
+KOBİ sınıfında yer almayan yatırımcı, vergi indirimi öngörülen yatırımda Bakanlığın onayladığı bir ekosistem geliştirme
+planını gerçekleştirmekle yükümlüdür. Bu kapsamda tamamlama vizesi tarihine kadar yapılacak yatırım ve harcamaların
+tutarı sabit yatırım tutarının %2’sinden az olamaz. [2]
+
 Karar’ın alt bölge kuralı iki koşula bakar. Birinci koşul yatırımın organize sanayi bölgesinde veya endüstri bölgesinde
 yapılmasıdır. İkinci koşul yatırımın Karar’ın ek-5’indeki ilçelerde yapılmasıdır. Koşullardan birini sağlayan yatırım,
 sigorta primi işveren hissesi desteğinden bir alt bölgenin şart ve süresiyle yararlanabilir. İkisini birden sağlayan
@@ -158,7 +162,7 @@ ilerleme raporuna göre ödenir. [2]
 
 KOSGEB, protokol imzaladığı bankalardan kullanılan yatırım kredisinin faiz giderine geri ödemesiz destek verir. İşletme
 krediyi bankaya taksitlerle geri öder. KOSGEB, alım yapıldıktan ve vadesi gelen taksit ödendikten sonra hesaplanan faiz
-desteğini işletmeye öder. Bir işletme bu programdan bir kez yararlanabilir. [9] [3]
+desteğini işletmeye öder. Bir işletme bu programdan bir kez yararlanabilir. [3] [9]
 
 > **KOBİ Dijital Dönüşüm Destek Programı Yönergesi, madde 7/7** [9]
 >
@@ -169,16 +173,17 @@ kârlarından ise “en az birinin” pozitif olması yeter. Örneğin faaliyet 
 kaynakları pozitif olan işletme bu koşulu karşılar. Son üç yıl içinde kurulmuş işletmelerde onaylı faaliyet kârına veya
 öz kaynak toplamına bakılır. [9]
 
-| Konu              | Koşul                                                                                                                                                                                                                                                                                            | Kaynak  |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| Kredi tutarı      | İşletme başına en az 1.000.000 TL, en çok 20.000.000 TL. Değerlendirme kurulunun kararındaki desteklemeye esas tutar 1.000.000 TL’nin altında olamaz.                                                                                                                                            | [9] [3] |
-| Destek puanı      | Program sayfasında 20 puan, geri ödemesiz.                                                                                                                                                                                                                                                       | [3]     |
-| Program süresi    | 24 ay. Kredi kullanım süreçleri bu süre içinde tamamlanır. Süre boyunca kredi kullanmayan işletme programdan yararlanmamış sayılır.                                                                                                                                                              | [9]     |
-| Alım tarihi       | Alımların gerçekleşme ve fatura tarihlerinin, desteklemeye esas ilk kurul kararının evrak kaydına alındığı tarihten sonra ve program süresi içinde olması aranır.                                                                                                                                | [9]     |
-| Vade ve taksit    | Kredi vadesi en fazla 36 ay. Taksitler üç ayda bir eşit tutarda ödenir. Banka uygun bulursa 36 ayı aşmamak üzere 6 aya kadar ödemesiz dönem uygulanabilir.                                                                                                                                       | [9] [3] |
-| Ödeme talebi      | İşletme alımı yapıp vadesi gelen kredi taksitini ödedikten sonra sistem üzerinden ödeme talep formunu doldurur ve ödeme belgelerini yükler. Her taksit dönemi için ayrı bir form oluşturulur. Ödeme talebinin en geç son kredi vadesinin bitiş tarihinden itibaren 4 ay içinde yapılması aranır. | [9] [3] |
-| Bankalar          | Program sayfası protokole taraf bankaları Türk Ekonomi Bankası (TEB), Türkiye İş Bankası ve Yapı ve Kredi Bankası olarak gösterir.                                                                                                                                                               | [3]     |
-| Yararlanamayanlar | Mikro işletmeler, imalat dışındaki sektörler ve krediye kaynak sağlayan Avrupa İmar ve Kalkınma Bankasının (EBRD) uygun bulmadığı sektör ve faaliyetler.                                                                                                                                         | [9] [3] |
+| Konu                          | Koşul                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Kaynak  |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| Kredi tutarı                  | İşletme başına en az 1.000.000 TL, en çok 20.000.000 TL. Değerlendirme kurulunun kararındaki desteklemeye esas tutar 1.000.000 TL’nin altında olamaz.                                                                                                                                                                                                                                                                                                                                                                    | [3] [9] |
+| Destek puanı                  | Program sayfasında 20 puan, geri ödemesiz.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | [3]     |
+| Program süresi                | 24 ay. Kredi kullanım süreçleri bu süre içinde tamamlanır. Süre boyunca kredi kullanmayan işletme programdan yararlanmamış sayılır.                                                                                                                                                                                                                                                                                                                                                                                      | [9]     |
+| Alım tarihi                   | Alımların gerçekleşme ve fatura tarihlerinin, desteklemeye esas ilk kurul kararının evrak kaydına alındığı tarihten sonra ve program süresi içinde olması aranır.                                                                                                                                                                                                                                                                                                                                                        | [9]     |
+| Vade ve taksit                | Kredi vadesi en fazla 36 ay. Taksitler üç ayda bir eşit tutarda ödenir. Banka uygun bulursa 36 ayı aşmamak üzere 6 aya kadar ödemesiz dönem uygulanabilir.                                                                                                                                                                                                                                                                                                                                                               | [3] [9] |
+| Ödeme talebi                  | İşletme alımı yapıp vadesi gelen kredi taksitini ödedikten sonra sistem üzerinden ödeme talep formunu doldurur ve ödeme belgelerini yükler. Her taksit dönemi için ayrı bir form oluşturulur. Ödeme talebinin en geç son kredi vadesinin bitiş tarihinden itibaren 4 ay içinde yapılması aranır.                                                                                                                                                                                                                         | [3] [9] |
+| Program sonrası değerlendirme | Program süresinin bitişinden 12 ay sonra, 3 ay içinde, işletme başvuruda hizmet aldığı kuruluşun danışmanlarından yeniden dijital dönüşüm danışmanlığı hizmeti alır. Onaylı raporun dijital dönüşüm seviyesi bilgilerini sistem üzerinden gönderir. Gönderim yapılmazsa sistem üzerinden bildirim yapılır ve bilgilerin bildirimden itibaren 15 gün içinde gönderilmesi aranır. Bu ek sürede de gönderilmezse programın başarıyla tamamlanmadığına karar verilir ve işletmenin varsa bekleyen destek ödemeleri yapılmaz. | [9]     |
+| Bankalar                      | Program sayfası protokole taraf bankaları Türk Ekonomi Bankası (TEB), Türkiye İş Bankası ve Yapı ve Kredi Bankası olarak gösterir.                                                                                                                                                                                                                                                                                                                                                                                       | [3]     |
+| Yararlanamayanlar             | Mikro işletmeler, imalat dışındaki sektörler ve krediye kaynak sağlayan Avrupa İmar ve Kalkınma Bankasının (EBRD) uygun bulmadığı sektör ve faaliyetler.                                                                                                                                                                                                                                                                                                                                                                 | [3] [9] |
 
 > **Örnek hesap**
 >
@@ -193,13 +198,13 @@ KOSGEB’in YÖNDE - Yönderlik ve Değerlendirme Destek Programı, TÜSSİDE’
 danışmanlarından alınan danışmanlık hizmetine %100 oranında geri ödemesiz destek verir. Yalnız danışmanlık hizmet gideri
 desteklenir. İaşe, ulaşım ve konaklama gibi giderler desteklenmez. Bu destekten KOSGEB’in desteklediği sektörlerde
 faaliyet gösteren, NACE kodu Kısım C – İmalat sektöründeki küçük ve orta büyüklükteki işletmeler yararlanabilir. Mikro
-işletmeler yararlanamaz. [11] [7]
+işletmeler yararlanamaz. [7] [11]
 
 > **YÖNDE program sayfasındaki başvuru şartları**
 >
 > YÖNDE program sayfası başvuru şartlarında ve sıkça sorulan sorularında sektör ve ölçek koşulu yazmaz. Yönerge ise
 > dijital dönüşüm değerlendirme analizi ve yol haritası desteğini imalat sektöründeki küçük ve orta büyüklükteki
-> işletmelerle sınırlar. Mikro işletmeler yönergeye göre bu destekten yararlanamaz. [7] [11]
+> işletmelerle sınırlar. Mikro işletmeler Yönergeye göre bu destekten yararlanamaz. [7] [11]
 
 > **YÖNDE - Yönderlik ve Değerlendirme Destek Programı Yönergesi, madde 6/9** [11]
 >
@@ -208,7 +213,7 @@ işletmeler yararlanamaz. [11] [7]
 “Her bir dijital dönüşüm danışmanlığı hizmeti için” ifadesi 20.000 TL’nin tek bir hizmetin sınırı olduğunu gösterir.
 Yönerge program süresince bu desteğin üst limitini 40.000 TL olarak ayrıca belirler. İşletme bu destekten en fazla iki
 kez yararlanabilir. İkinci hizmetin, öncekinin bitişinden en az bir yıl sonra başlaması aranır. Örneğin bedeli
-25.000 TL olan bir hizmette destek 20.000 TL ile sınırlı kalır. [11] [7]
+25.000 TL olan bir hizmette destek 20.000 TL ile sınırlı kalır. [7] [11]
 
 KOBİ Dijital Dönüşüm Destek Programı TÜSSİDE, MEXT ve İHKİB’in belgelendirdiği veya yetkilendirdiği danışmanların
 raporlarını kabul eder. YÖNDE ise yalnız TÜSSİDE’nin belgelendirdiği danışmanlardan alınan hizmeti destekler. Analiz ve
@@ -221,7 +226,7 @@ yol haritası desteği, makine ve yazılım yatırımlarının finansmanından a
 9903 sayılı Karar’daki destek unsurlarından yararlanan yatırımlar kural olarak diğer kamu kurum ve kuruluşlarının
 desteklerinden yararlanamaz. Karar, krediye bağlı destekler için bir istisna tanır. [2]
 
-> **9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 33/1** [2]
+> **9903 sayılı Karar, madde 33/1** [2]
 >
 > “Ancak, diğer kamu kurum ve kuruluşlarının sadece sübvansiyonlu kredi desteğinden veya yatırım kapsamında kullanılan krediyle ilgili başka bir desteğinden yararlanan yatırımlar, söz konusu krediye bu Karar kapsamında yer alan faiz veya kâr payı desteği veya makine desteği sağlanmaması kaydıyla, bu Karar kapsamındaki diğer destek unsurlarından yararlandırılabilir.”
 
@@ -230,12 +235,12 @@ kullanılan krediyle ilgili başka bir desteğinden” ifadesi KOSGEB’in faiz 
 kapsar. Bu durumda aynı krediye Karar’daki faiz veya kâr payı desteği ya da makine desteği sağlanmaz. Gümrük vergisi
 muafiyeti, KDV istisnası ve vergi indirimi gibi diğer destek unsurlarından yararlanılabilir. [2] [9]
 
-> **KOSGEB Yönergesindeki atıf**
+> **KOSGEB Yönergesi’ndeki atıf**
 >
-> KOBİ Dijital Dönüşüm Destek Programı Yönergesinin 9 Ekim 2026 tarihli Rev. 06 metni bu konuda 2012/3305 sayılı
+> KOBİ Dijital Dönüşüm Destek Programı Yönergesi’nin 9 Ekim 2026 tarihli Rev. 06 metni bu konuda 2012/3305 sayılı
 > Karar’ın 29. maddesine atıf yapar. Yönergeye göre KOSGEB’in faiz desteğinden yararlanılan yatırım, o Karar’daki
 > “faiz ve kâr payı desteği dışındaki” destek unsurlarından yararlanabilir. 2012/3305 sayılı Karar, 9903 sayılı Karar’la
-> yürürlükten kaldırılmıştır. 9903 sayılı Karar ise aynı krediye makine desteği sağlanmamasını da şart koşar. [9] [2]
+> yürürlükten kaldırılmıştır. 9903 sayılı Karar ise aynı krediye makine desteği sağlanmamasını da şart koşar. [2] [9]
 
 [Proje Danışmanlığı](/services/consultancy/project)
 
@@ -245,7 +250,7 @@ muafiyeti, KDV istisnası ve vergi indirimi gibi diğer destek unsurlarından ya
 
 ### Bakanlık programında teşvik belgesi müracaatından önce yapılan harcamalar desteklenir mi?
 
-> **9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, madde 5/6** [2]
+> **9903 sayılı Karar, madde 5/6** [2]
 >
 > “Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.”
 
@@ -273,7 +278,7 @@ Rapor bir takvim yılında gerçekleştirilen dijital dönüşüm yatırımları
 >
 > “Destek Puanı, Başkanlık Makamı Oluru ile belirlenir. Banka tarafından aktif kredi kullandırımının yapıldığı tarihte geçerli olan destek puanı üzerinden faiz desteği hesabı yapılır.”
 
-Puan yönergede yazılı değildir. KOSGEB Başkanlık Makamı Oluru ile belirlenir ve program sayfasında 20’dir. Hesapta bankanın “aktif kredi kullandırımının yapıldığı tarihte geçerli olan” puan esas alınır. Bu yüzden puan sonradan değişse de kredinin kullandırıldığı tarihteki puan uygulanır.
+Puan Yönergede yazılı değildir. KOSGEB Başkanlık Makamı Oluru ile belirlenir ve program sayfasında 20’dir. Hesapta bankanın “aktif kredi kullandırımının yapıldığı tarihte geçerli olan” puan esas alınır. Bu yüzden puan sonradan değişse de kredinin kullandırıldığı tarihteki puan uygulanır.
 
 ### Destekle alınan makine satılabilir mi?
 
@@ -300,7 +305,7 @@ Destekle alınan makine, teçhizat, yazılım ve donanım işletmenin mülkiyeti
 - [3] KOSGEB · [KOBİ Dijital Dönüşüm, koşullar, finansal kuruluşlar, vade ve destek puanı](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
 - [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2 ve 8/8](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] Sanayi ve Teknoloji Bakanlığı · [Yatırım Teşvik Sistemi sunumu, V11, s. 21 ve 44. Stratejik Hamle Programı ile dijital ve yeşil dönüşüm yatırımları](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YatirimTesvikSistemiSunumuV11.pdf)
-- [6] Sanayi ve Teknoloji Bakanlığı · [Teşvik Sistemi Bilgi Notu 6, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
+- [6] Sanayi ve Teknoloji Bakanlığı · [Yatırım Teşvik Sistemi notu, 09.03.2026 tarihli dosya, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
 - [7] KOSGEB · [YÖNDE - Yönderlik ve Değerlendirme Destek Programı, başvuru şartları, destek unsurları tablosu ve sıkça sorulan sorular](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
 - [8] Resmî Gazete · [12.07.2025, sayı 32954, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, m. 1, 5 ve 6. Yeni ad, teşvik sistemi ve asgari sabit yatırım tutarı](https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm)
 - [9] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı Yönergesi, Rev. 06, 09.10.2026, m. 5–7 ve 16–18. Kapsam, kredi limitleri, vade, yararlanma koşulları, izleme, destek ödemesi ve diğer desteklerle ilişki](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)

@@ -21,9 +21,9 @@ whose investment plan it has approved. The Small and Medium Enterprises Developm
 contributes to the interest on the bank loan used by small and medium-sized enterprises (SMEs) in manufacturing that
 meet the conditions. [1] [2] [3]
 
-- **Priority investment threshold:** 15,100,000 TL. The 2026 amount in regions 1 and 2, 7,500,000 TL in the other regions. [8] [2] [4]
+- **Priority investment threshold:** 15,100,000 TL. The 2026 amount in regions 1 and 2, 7,500,000 TL in the other regions. [2] [4] [8]
 - **Strategic Initiative threshold:** 62,700,000 TL. The 2026 amount for digital transformation investments that can be supported without the evaluation process. [2] [4]
-- **KOSGEB loan upper limit:** 20,000,000 TL. Minimum 1,000,000 TL, loan term at most 36 months. [9] [3]
+- **KOSGEB loan upper limit:** 20,000,000 TL. Minimum 1,000,000 TL, loan term at most 36 months. [3] [9]
 - **KOSGEB interest support points:** 20 points. Non-repayable support for loan interest, the points on the program page. [3]
 
 ---
@@ -37,14 +37,14 @@ KOSGEB program, the sector condition is determined by the economic activity code
 required in this program is obtained from authorized consultants. Three organizations certify or authorize the
 consultants. These are the TÜBİTAK Turkish Management Sciences Institute (TÜSSİDE), the Turkish Employers' Association
 of Metal Industries (MESS) Technology Center (MEXT) and the Istanbul Apparel Exporters' Association (İHKİB) Digital
-Transformation Center. [2] [1] [8] [9] [3]
+Transformation Center. [1] [2] [3] [8] [9]
 
-| Item                | The Ministry's Digital Transformation Program                                                                                                                                                                | KOSGEB's SME Digital Transformation Support Program                                                                                                                                                                                                                                                                                                                                                                                                        | Source      |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| Applicant           | A capital company resident in Türkiye can apply. On the date of application, the company must have been in operation for at least 5 years and must work in a main field of activity announced on the Portal. | A small or medium-sized enterprise in the Section C – Manufacturing sector according to NACE Rev. 2 can apply. The company must be registered and active in the KOSGEB database, and its company declaration must be up to date. Micro enterprises cannot benefit.                                                                                                                                                                                         | [1] [9] [3] |
-| Assessment document | The investment plan and a roadmap that includes a digital maturity assessment prepared within the last 6 months are uploaded. The roadmap covers a planning period of at least 5 years.                      | An approved digital transformation or maturity assessment report is required. The program page lists TÜSSİDE's DDX Digital Transformation Assessment report format and the SIRI Digital Maturity Assessment report format of MEXT and İHKİB. The application is made by the validity date or within the roadmap period written in the report. If these are not written in the report, the application is made within 1 year of the approval of the report. | [1] [3] [9] |
-| Investment items    | Expenditures on machinery and equipment, software and systems that comply with the definitions in the Product List are supported.                                                                            | Machinery, equipment, software and hardware expenses found eligible by the evaluation board are supported. All of them must be new.                                                                                                                                                                                                                                                                                                                        | [1] [8] [9] |
-| Support             | Depending on the minimum fixed investment amount, the investment benefits from the supports of the Strategic Initiative Program or of the Priority Investments Incentive System.                             | Non-repayable support is given for the interest expense of the investment loan obtained from a bank with which a protocol has been signed.                                                                                                                                                                                                                                                                                                                 | [8] [9]     |
+| Item                | The Ministry's Digital Transformation Program                                                                                                                                                                | KOSGEB's SME Digital Transformation Support Program                                                                                                                                                                                                                                                                                                                                                                                                                | Source      |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| Applicant           | A capital company resident in Türkiye can apply. On the date of application, the company must have been in operation for at least 5 years and must work in a main field of activity announced on the Portal. | A small or medium-sized enterprise in the Section C – Manufacturing sector according to NACE Rev. 2 can apply. The company must have the status of a natural or legal person as defined in the Turkish Commercial Code and must be registered and active in the KOSGEB database, and its company declaration must be up to date. Micro enterprises cannot benefit.                                                                                                 | [1] [3] [9] |
+| Assessment document | The investment plan and a roadmap that includes a digital maturity assessment prepared within the last 6 months are uploaded. The roadmap covers a planning period of at least 5 years.                      | An approved digital transformation or digital maturity assessment report is required. The program page lists TÜSSİDE's DDX Digital Transformation Assessment report format and the SIRI Digital Maturity Assessment report format of MEXT and İHKİB. The application is made by the validity date or within the roadmap period written in the report. If these are not written in the report, the application is made within 1 year of the approval of the report. | [1] [3] [9] |
+| Investment items    | Expenditures on machinery and equipment, software and systems that comply with the definitions in the Product List are supported.                                                                            | Machinery, equipment, software and hardware expenses found eligible by the evaluation board are supported. All of them must be new.                                                                                                                                                                                                                                                                                                                                | [1] [8] [9] |
+| Support             | Depending on the minimum fixed investment amount, the investment benefits from the supports of the Strategic Initiative Program or of the Priority Investments Incentive System.                             | Non-repayable support is given for the interest expense of the investment loan obtained from a bank with which a protocol has been signed.                                                                                                                                                                                                                                                                                                                         | [8] [9]     |
 
 ### Scope of the Ministry's program
 
@@ -111,7 +111,7 @@ application under the Priority Investments Incentive System requires the amount 
 Article 5 of the Decision”. This amount is the general minimum fixed investment amount of the Decision, which varies by
 region. An application under the Strategic Initiative Program requires the amount “specified in the eighth paragraph of
 Article 8”. The Decision says that green and digital transformation investments of at least this amount can be
-supported without the evaluation process of the Strategic Initiative Program. [8] [2]
+supported without the evaluation process of the Strategic Initiative Program. [2] [8]
 
 > **The 30 million TL in the 2024 text**
 >
@@ -138,7 +138,7 @@ website. The 2026 amounts in the table appear in the Ministry's list of amounts 
 > Priority Investments Incentive System. The amount, on the other hand, stays below the 62,700,000 TL required for an
 > application under the Strategic Initiative Program. For priority investments, the interest or profit share support
 > cannot exceed 10% of the fixed investment amount. For this investment, the upper limit is 40,000,000 × 10% =
-> **4,000,000 TL**, and it stays below the limit of 30,100,000 TL in 2026. [8] [2] [4]
+> **4,000,000 TL**, and it stays below the limit of 30,100,000 TL in 2026. [2] [4] [8]
 
 ### Supports the investment can benefit from
 
@@ -161,12 +161,17 @@ plan that includes the interest or profit share payments is required. [2]
 | Tax reduction                    | Income or corporate tax is applied with a 60% reduction until the amount calculated at an investment contribution rate of 40% is reached.                                                                                                                                                                      | Income or corporate tax is applied with a 60% reduction until the amount calculated at an investment contribution rate of 30% is reached.                                                                                                                                                                                                                                                               | [2]     |
 | Other supports                   | Customs duty exemption, value added tax (VAT) exemption and allocation of an investment site. The support for the employer's share of the social security premium is applied for 12 years in region 6 and for 8 years in the other regions. In region 6, social security premium support can also be provided. | Customs duty exemption, VAT exemption and allocation of an investment site. The support for the employer's share of the social security premium is applied for 1 year in region 2, 2 years in region 3, 4 years in region 4, 8 years in region 5 and 12 years in region 6. The table in the Decision gives no duration for region 1. In region 6, social security premium support can also be provided. | [2]     |
 
+An investor outside the SME class is obliged to carry out an ecosystem development plan approved by the Ministry for an
+investment for which a tax reduction is provided. Under this plan, the amount of the investments and expenditures to be
+made until the date of the completion visa cannot be less than 2% of the fixed investment amount. [2]
+
 The lower-region rule of the Decision looks at two conditions. The first condition is that the investment is made in an
-organized industrial zone or an industrial zone. The second condition is that the investment is made in the districts
-in Annex 5 of the Decision. An investment that meets one of the conditions can benefit from the support for the
-employer's share of the social security premium under the conditions and duration of one region lower. An investment
-that meets both can benefit from it under the conditions and duration of two regions lower. For these investments in
-region 6, the support is applied by adding two years to the duration valid in the region. [2]
+organized industrial zone or an industrial zone. The second condition is that the investment is made in the districts in
+Annex 5 of the Decision. An investment that meets one of the conditions can benefit from the support for the employer's
+share of the social security premium under the conditions and duration of the next less developed region. An investment
+that meets both can benefit from it under the conditions and duration of the region two levels less developed. For these
+investments in region 6, the support is applied by adding two years to the duration valid in the
+region. [2]
 
 The interest and machinery supports under the Strategic Initiative are paid according to the investment progress report
 submitted to the Ministry in the year following the year in which the expenditure is made. [2]
@@ -178,7 +183,7 @@ submitted to the Ministry in the year following the year in which the expenditur
 KOSGEB gives non-repayable support for the interest expense of the investment loan obtained from the banks with which it
 has signed a protocol. The company repays the loan to the bank in installments. After the purchase has been made and
 the installment due has been paid, KOSGEB pays the calculated interest support to the company. A company can benefit
-from this program once. [9] [3]
+from this program once. [3] [9]
 
 > **SME Digital Transformation Support Program Directive, Article 7/7** [9]
 >
@@ -192,16 +197,17 @@ positive. For example, a company whose operating profit was negative in two year
 equity is positive, meets this condition. For companies established within the last three years, the approved
 operating profit or total equity is examined. [9]
 
-| Subject                    | Condition                                                                                                                                                                                                                                                                                                                          | Source  |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| Loan amount                | At least 1,000,000 TL and at most 20,000,000 TL per company. The amount on which the support is based in the decision of the evaluation board cannot be below 1,000,000 TL.                                                                                                                                                        | [9] [3] |
-| Interest support points    | 20 points on the program page, non-repayable.                                                                                                                                                                                                                                                                                      | [3]     |
-| Program duration           | 24 months. The loan use processes are completed within this period. A company that does not use a loan during the period is considered not to have benefited from the program.                                                                                                                                                     | [9]     |
-| Purchase date              | The dates on which the purchases take place and their invoice dates must be after the document registration date of the first board decision on which the support is based, and within the program duration.                                                                                                                       | [9]     |
-| Loan term and installments | The loan term is at most 36 months. The installments are paid in equal amounts every three months. If the bank finds it appropriate, a grace period of up to 6 months can be applied, provided that 36 months is not exceeded.                                                                                                     | [9] [3] |
-| Payment request            | After making the purchase and paying the loan installment due, the company fills in the payment request form through the system and uploads the payment documents. A separate form is created for each installment period. The payment request must be made at the latest within 4 months from the end date of the last loan term. | [9] [3] |
-| Banks                      | The program page shows the banks party to the protocol as Türk Ekonomi Bankası (TEB), Türkiye İş Bankası and Yapı ve Kredi Bankası.                                                                                                                                                                                                | [3]     |
-| Who cannot benefit         | Micro enterprises, sectors other than manufacturing, and the sectors and activities not found eligible by the European Bank for Reconstruction and Development (EBRD), which provides the funds for the loan.                                                                                                                      | [9] [3] |
+| Subject                    | Condition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Source  |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Loan amount                | At least 1,000,000 TL and at most 20,000,000 TL per company. The amount on which the support is based in the decision of the evaluation board cannot be below 1,000,000 TL.                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | [3] [9] |
+| Interest support points    | 20 points on the program page, non-repayable.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | [3]     |
+| Program duration           | 24 months. The loan use processes are completed within this period. A company that does not use a loan during the period is considered not to have benefited from the program.                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | [9]     |
+| Purchase date              | The dates on which the purchases take place and their invoice dates must be after the document registration date of the first board decision on which the support is based, and within the program duration.                                                                                                                                                                                                                                                                                                                                                                                                                                    | [9]     |
+| Loan term and installments | The loan term is at most 36 months. The installments are paid in equal amounts every three months. If the bank finds it appropriate, a grace period of up to 6 months can be applied, provided that 36 months is not exceeded.                                                                                                                                                                                                                                                                                                                                                                                                                  | [3] [9] |
+| Payment request            | After making the purchase and paying the loan installment due, the company fills in the payment request form through the system and uploads the payment documents. A separate form is created for each installment period. The payment request must be made at the latest within 4 months from the end date of the last loan term.                                                                                                                                                                                                                                                                                                              | [3] [9] |
+| Post-program assessment    | 12 months after the end of the program duration, within 3 months, the company again obtains a digital transformation consultancy service from the consultants of the organization it used for the application. It sends the digital transformation level information of the approved report through the system. If it does not, a notification is made through the system, and the information must be sent within 15 days from the notification. If it is not sent within this additional period either, it is decided that the program has not been completed successfully, and the company's pending support payments, if any, are not made. | [9]     |
+| Banks                      | The program page shows the banks party to the protocol as Türk Ekonomi Bankası (TEB), Türkiye İş Bankası and Yapı ve Kredi Bankası.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | [3]     |
+| Who cannot benefit         | Micro enterprises, sectors other than manufacturing, and the sectors and activities not found eligible by the European Bank for Reconstruction and Development (EBRD), which provides the funds for the loan.                                                                                                                                                                                                                                                                                                                                                                                                                                   | [3] [9] |
 
 > **Example calculation**
 >
@@ -217,7 +223,7 @@ KOSGEB's YÖNDE - Mentoring and Assessment Support Program gives non-repayable s
 consultancy service obtained from digital transformation consultants certified by TÜSSİDE. Only the consultancy service
 expense is supported. Expenses such as meals, transport and accommodation are not supported. Small and medium-sized
 enterprises in the NACE code Section C – Manufacturing sector that operate in the sectors supported by KOSGEB can
-benefit from this support. Micro enterprises cannot benefit. [11] [7]
+benefit from this support. Micro enterprises cannot benefit. [7] [11]
 
 > **Application conditions on the YÖNDE program page**
 >
@@ -235,7 +241,7 @@ benefit from this support. Micro enterprises cannot benefit. [11] [7]
 The words “for each digital transformation consultancy service” show that 20,000 TL is the limit of a single service.
 The Directive separately sets the upper limit of this support over the program duration at 40,000 TL. A company can
 benefit from this support at most twice. The second service must start at least one year after the end of the previous
-one. For example, for a service that costs 25,000 TL, the support remains limited to 20,000 TL. [11] [7]
+one. For example, for a service that costs 25,000 TL, the support remains limited to 20,000 TL. [7] [11]
 
 The SME Digital Transformation Support Program accepts the reports of consultants certified or authorized by TÜSSİDE,
 MEXT and İHKİB. YÖNDE, on the other hand, supports only the service obtained from consultants certified by TÜSSİDE. The
@@ -248,7 +254,7 @@ analysis and roadmap support is a program separate from the financing of machine
 As a rule, investments that benefit from the support elements in Decision No. 9903 cannot benefit from the supports of
 other public institutions and organizations. The Decision makes an exception for loan-related supports. [2]
 
-> **Decision No. 9903 on State Aid in Investments, Article 33/1** [2]
+> **Decision No. 9903, Article 33/1** [2]
 >
 > “Ancak, diğer kamu kurum ve kuruluşlarının sadece sübvansiyonlu kredi desteğinden veya yatırım kapsamında kullanılan krediyle ilgili başka bir desteğinden yararlanan yatırımlar, söz konusu krediye bu Karar kapsamında yer alan faiz veya kâr payı desteği veya makine desteği sağlanmaması kaydıyla, bu Karar kapsamındaki diğer destek unsurlarından yararlandırılabilir.”
 >
@@ -266,7 +272,7 @@ and the tax reduction, can be used. [2] [9]
 > refers to Article 29 of Decision No. 2012/3305. According to the Directive, an investment for which KOSGEB's interest
 > support is used can benefit from the support elements in that Decision “other than the interest and profit share
 > support”. Decision No. 2012/3305 has been repealed by Decision No. 9903. Decision No. 9903, for its part, also requires
-> that no machinery support be provided for the same loan. [9] [2]
+> that no machinery support be provided for the same loan. [2] [9]
 
 [Project Consultancy](/services/consultancy/project)
 
@@ -276,7 +282,7 @@ and the tax reduction, can be used. [2] [9]
 
 ### In the Ministry's program, are expenditures made before the application for the incentive certificate supported?
 
-> **Decision No. 9903 on State Aid in Investments, Article 5/6** [2]
+> **Decision No. 9903, Article 5/6** [2]
 >
 > “Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz.”
 >
@@ -341,7 +347,7 @@ The machinery, equipment, software and hardware bought with the support are owne
 - [3] KOSGEB · [SME Digital Transformation, conditions, financial institutions, loan term and interest support points](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
 - [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] Ministry of Industry and Technology · [Investment Incentive System presentation, V11, pp. 21 and 44. The Strategic Initiative Program and digital and green transformation investments](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YatirimTesvikSistemiSunumuV11.pdf)
-- [6] Ministry of Industry and Technology · [Incentive System Information Note 6, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
+- [6] Ministry of Industry and Technology · [Investment Incentive System note, file dated March 9, 2026, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
 - [7] KOSGEB · [YÖNDE - Mentoring and Assessment Support Program, application conditions, table of support elements and frequently asked questions](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
 - [8] Official Gazette · [July 12, 2025, No. 32954, Communiqué Amending the Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 1, 5 and 6. New name, incentive system and minimum fixed investment amount](https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm)
 - [9] KOSGEB · [SME Digital Transformation Support Program Directive, Rev. 06, October 9, 2026, Art. 5–7 and 16–18. Scope, loan limits, loan term, eligibility conditions, monitoring, support payment and relation to other support](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)

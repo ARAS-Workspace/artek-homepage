@@ -80,10 +80,11 @@ Ministry announces. This sum cannot exceed 50% of the approximate total cost per
 and 75% for companies of target sectors that take part in fairs in target countries. [1] [8]
 
 At most 5 fairs that start in a calendar year are supported. For participants whose qualifications are set in the
-Circular, this number is 10, and the base amount for support is 75% of the cost with no distinction of country or
-sector. Prestigious fairs are the fairs that the Ministry determines and that lead their sector at the international
-level. At most 2 prestigious fairs are supported in a calendar year. The calendar year in which the fair takes place is
-the basis for calculating the upper limit. The same table has separate upper limits for the promotion activities of
+implementing circular of the Decision, this number is 10, and the base amount for support is 75% of the cost with no
+distinction of country or sector. Prestigious fairs are the fairs that the Ministry determines and that lead their
+sector at the international level. At most 2 prestigious fairs are supported in a calendar year. Domestic prestigious
+fair support used as a participant is deducted from this number. The calendar year in which the fair takes place is the
+basis for calculating the upper limit. The same table has separate upper limits for the promotion activities of
 organizers. [1] [8]
 
 ---
@@ -92,16 +93,16 @@ organizers. [1] [8]
 
 For a company admitted to the Brand support program, the expenses listed in the Decision are supported at the rate of
 50% for 4 years. These expenses include trademark registration abroad, market research, promotion, fairs, unit rent,
-employment and consultancy. In the TURQUALITY® program, the rate for the listed expenses is also 50%. In this program,
-activities aimed at target markets are supported for 5 years for each target market, and corporate infrastructure and
-employment expenses for the first period of 5 years. [1]
+employment and consultancy. In the TURQUALITY® support program, the rate for the listed expenses is also 50%. In this
+program, activities aimed at target markets are supported for 5 years for each target market, and corporate
+infrastructure and employment expenses for the first period of 5 years. [1]
 
 During the support period, a company in the program cannot also benefit from the trademark registration, market
 research, fair, unit rent and promotion support in the table above. These expenses are supported within the program
 itself. For 2026, the payment to a company in a calendar year is at most 246,634,310 TL if all its brands are in the
-Brand program, and at most 493,271,347 TL if at least one of its brands is in the TURQUALITY® program. In support
-applications made from January 1, 2027 for expenses, the total support given to a company in a calendar year cannot
-exceed half of its total exports in the same year. [1] [4] [13]
+Brand support program, and at most 493,271,347 TL if at least one of its brands is in the TURQUALITY® support program.
+In support applications made from January 1, 2027 for expenses, the total support given to a company in a calendar year
+cannot exceed half of its total exports in the same year. [1] [4] [13]
 
 ### Application conditions
 
@@ -156,7 +157,7 @@ piece of software, 50% of the expense comes to 20,000,000 TL, but the support is
 benefits from this support for at most 5 years. [3]
 
 For promotion aimed at the countries on the Target Countries List, the rate is applied with an increase of 20 points. If
-the promotion is published in Turkish as well as in a foreign language, the support for production expenses is
+the promotion is used or published in Turkish as well as in a foreign language, the support for production expenses is
 calculated on 50% of the payment. The expenses of promotion made only in Turkish, of promotion aimed at the domestic
 market and of search engine optimization are not supported. In the Service Sectors Breakthrough Program, from the second
 calendar year after the year in which the first support payment is made, the total support to be paid in a year cannot
@@ -178,10 +179,10 @@ E-export is a distance sale of goods to another country, made by means of remote
 e-commerce in the customs declaration or the simplified customs declaration. To benefit from the support, membership of
 an exporters' association and registration with the Ministry's Support Management System (DYS) are required. The product
 must have been produced in Türkiye in whole or in part, or it must belong to a brand in the Brand and TURQUALITY®
-program. The Global Trade Item Number (GTIN) and information showing Türkiye as the place of production are required on
-the product and on the platform where it is sold. For the products of brands in the Brand and TURQUALITY® program, on
-the other hand, the GTIN information is required. In the pre-approval application, the domestic registration
-certificate of the brand and the application for registration abroad are also submitted. [2] [9]
+support program. The Global Trade Item Number (GTIN) and information showing Türkiye as the place of production are
+required on the product and on the platform where it is sold. For the products of brands in the Brand and TURQUALITY®
+support program, on the other hand, the GTIN information is required. In the pre-approval application, the domestic
+registration certificate of the brand and the application for registration abroad are also submitted. [2] [9]
 
 | Expense                       | Duration and limit                                                                                                                                                                                                                              | Source   |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -194,11 +195,11 @@ e-export. The Circular applies this increase as 20 points in the marketplace pro
 these two types of support, the rate in target countries is 70%. No additional points are applied to the commission
 support. [2] [9]
 
-The upper limits in the table are for companies. The Decision sets the limits for companies according to their tiers,
-and the amounts in the table are the highest of these limits. There are higher limits for retail e-commerce sites and
-E-Export Consortia. For 2026, the support a company can receive in a year from all of the Decision's support for
-beneficiaries is at most 73,990,019 TL. For activities carried out from January 1, 2027, the yearly total support also
-cannot exceed half of the beneficiary's total e-export value. [2] [9] [10]
+The upper limits in the table are for companies. The Decision sets the limit for companies “according to their tiers”.
+Since the Circular sets no tier limits, every company is subject to the upper limit in the table. There are higher
+limits for retail e-commerce sites and E-Export Consortia. For 2026, the support a company can receive in a year from
+all of the Decision's support for beneficiaries is at most 73,990,019 TL. For activities carried out from
+January 1, 2027, the yearly total support also cannot exceed half of the beneficiary's total e-export value. [2] [9] [10] [11]
 
 ### The 20% limit in marketplace promotion
 
@@ -241,9 +242,9 @@ associations on the list of Application Centers (Annex E). [7]
 >
 > Our translation: “For the expenditure relating to the activity carried out to be supported, the application documents specified in Annex 7 are required to be submitted through the system to the relevant reviewing organization within 6 months at the latest from the date of the payment document, and, in applications made under Article 5 of this Circular, within 3 months at the latest from the date on which the activity subject to support ends.”
 
-The time limit depends on the type of expense. In the Brand and TURQUALITY® program, the application documents are
-submitted “within 6 months at the latest from the date of the payment document”. In the fair support under Article 5 of
-the Circular for companies in the program, the time limit is 3 months from the date on which the fair ends. In the
+The time limit depends on the type of expense. In the Brand and TURQUALITY® support program, the application documents
+are submitted “within 6 months at the latest from the date of the payment document”. In the fair support under Article 5
+of the Circular for companies in the program, the time limit is 3 months from the date on which the fair ends. In the
 marketplace promotion support and the digital product promotion support, the application is also made within 6 months at
 the latest from the date of the payment document. Missing documents must be submitted within 3 months of the
 notification. [4] [5] [9]
@@ -282,7 +283,7 @@ No. The marketplace commission expense support is in Article 9 of the Decision, 
 >
 > Our translation: “In order to benefit from the support items under the Branding Program: a) that, as of the date of the application for admission, the beneficiary was established at least three years earlier, had service exports or income from abroad in each of the last three calendar years, and that the average of this income for the last three calendar years, in total for the beneficiary and the domestic company with which the beneficiary has an organic link under Article 61 titled “Spending authority”, is at least 1,500,000 US dollars …”
 
-No. The threshold of 5,000,000 US dollars belongs to the Brand and TURQUALITY® program of product brands under Decision No. 5973. In the Branding Program of the service sectors, information technology included, it is required that the company was established at least three years earlier and that the average of its service exports and income from abroad in the last three calendar years is “at least 1,500,000 US dollars”. This condition is not required of a company that was established at least two years earlier and has earned a total of at least 10,000,000 US dollars of service exports and income from abroad in the last two years.
+No. The threshold of 5,000,000 US dollars belongs to the Brand and TURQUALITY® support program of product brands under Decision No. 5973. In the Branding Program of the service sectors, information technology included, it is required that the company was established at least three years earlier and that the average of its service exports and income from abroad in the last three calendar years is “at least 1,500,000 US dollars”. This condition is not required of a company that was established at least two years earlier and has earned a total of at least 10,000,000 US dollars of service exports and income from abroad in the last two years.
 
 ### Can support also be received from another institution for the same expense?
 
@@ -292,7 +293,7 @@ No. The threshold of 5,000,000 US dollars belongs to the Brand and TURQUALITY® 
 >
 > Our translation: “If it is established that beneficiaries have received support for the same expenditure item under other legislation or another program outside this Decision, this is considered the submission of misleading information and documents, and action is taken under the third, fourth and fifth paragraphs.”
 
-The Decision counts receiving support for the same expenditure item under other legislation or another program as “the submission of misleading information and documents”. In this case, the application file is not assessed, and no support application can be made for the expenditures and activities made within 6 months from the notification of the sanction. If a payment has been received, the amount is recovered, and the company cannot apply for 1 year from the notification for the expenditures and activities of the period concerned. Article 20 of Decision No. 5986 and Article 47 of Decision No. 10962 also provide for the same consequences for expenditures for which support has been received under other legislation.
+The Decision counts receiving support for the same expenditure item under other legislation or another program as “the submission of misleading information and documents”. In this case, the application file is not assessed, and no support application can be made for the expenditures and activities made within 6 months from the notification of the sanction. If a payment has been received, the amount is recovered, and the company cannot apply for 1 year from the notification for the expenditures and activities of the period concerned. Article 20 of Decision No. 5986 and Article 47 of Decision No. 10962 also provide for similar sanctions for expenditures for which support has been received under other legislation.
 
 ---
 
@@ -312,10 +313,10 @@ The Decision counts receiving support for the same expenditure item under other 
 - [4] Ministry of Trade · [Circular on the Brand and TURQUALITY® Support, October 30, 2026, Art. 13–14 and 22, and Provisional Art. 1](https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/Marka%20ve%20TURQUALITY%C2%AE%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge.pdf)
 - [5] Ministry of Trade · [Circular on the Support of Service Sectors, March 5, 2026, Art. 1, 5, 8, 51, 76, 98 and 102–103](https://ticaret.gov.tr/data/69abe397269de14590bea074/0.%20Hizmet%20Sekt%C3%B6rlerinin%20Desteklenmesine%20%C4%B0li%C5%9Fkin%20Genelge.pdf)
 - [6] Ministry of Trade · [Upper support limits of Decision No. 5973, May 8, 2026. Method of the yearly update, and annexes](https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri)
-- [7] Ministry of Trade · [Support Management System (DYS). Registration of beneficiaries, authorization of users and application centers](https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys)
+- [7] Ministry of Trade · [Support Management System (DYS), page read on December 22, 2026. Registration of beneficiaries, authorization of users and application centers](https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys)
 - [8] Ministry of Trade · [Upper limits of fair support for 2026, Decision No. 5973, Art. 7. Columns for participants in fairs abroad and for organizers](https://ticaret.gov.tr/data/5c500e9e13b87628e000a0d0/2026%20Destek%20%C3%9Cst%20Limitleri.pdf)
 - [9] Ministry of Trade · [Circular on E-Export Support, with the amendments of November 16, 2026, Art. 5, 13, 20/A, 27 and 29, and Provisional Art. 3](https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf)
 - [10] Ministry of Trade · [Upper limits of e-export support for 2026. Columns for companies, retail e-commerce sites and E-Export Consortia, and the yearly total](https://ticaret.gov.tr/data/632b145a13b8767974670b9a/2026%20Y%C4%B1l%C4%B1na%20%C4%B0li%C5%9Fkin%20E-%C4%B0hracat%20Destekleri%20%C3%9Cst%20Limitleri.xlsx)
-- [11] Ministry of Trade · [E-Export Support Guide, May 2026, Sec. 2.3. Digital marketplace promotion support and example calculation](https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf)
+- [11] Ministry of Trade · [E-Export Support Guide, May 2026, Sec. 1.9.1 and 2.3. Tiering, digital marketplace promotion support and example calculation](https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf)
 - [12] Ministry of Trade · [Upper limits of the International Competitiveness Development and Green Transformation Support, 2022–2026. Decision No. 5973, Art. 4 and 6](https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/2026%20Destek%20%C3%9Cst%20Limitleri_Ur-GE%20ve%20Ye%C5%9Fil%20D%C3%B6n%C3%BC%C5%9F%C3%BCm%20Destekleri.pdf)
 - [13] Ministry of Trade · [Upper limits of the Branding and Design Support, 2022–2026. Decision No. 5973, Art. 11, 12 and 17](https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/Markala%C5%9Fma%20Dairesi%20-%202026%20Destek%20Limitleri.pdf)

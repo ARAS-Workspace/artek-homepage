@@ -507,7 +507,7 @@
     "incentive-note-6": {
       "group": "programs",
       "publisher": { "tr": "Sanayi ve Teknoloji Bakanlığı", "en": "Ministry of Industry and Technology" },
-      "title": { "tr": "Teşvik Sistemi Bilgi Notu 6, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar", "en": "Incentive System Information Note 6, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation" },
+      "title": { "tr": "Yatırım Teşvik Sistemi notu, 09.03.2026 tarihli dosya, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar", "en": "Investment Incentive System note, file dated March 9, 2026, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation" },
       "url": "https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf"
     },
     "trade-5973-upper-limits": {
@@ -519,7 +519,7 @@
     "trade-dys": {
       "group": "programs",
       "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
-      "title": { "tr": "Destek Yönetim Sistemi (DYS). Yararlanıcı tanımlama, kullanıcı yetkilendirme ve başvuru merkezleri", "en": "Support Management System (DYS). Registration of beneficiaries, authorization of users and application centers" },
+      "title": { "tr": "Destek Yönetim Sistemi (DYS), 22.12.2026 tarihinde okunan sayfa. Yararlanıcı tanımlama, kullanıcı yetkilendirme ve başvuru merkezleri", "en": "Support Management System (DYS), page read on December 22, 2026. Registration of beneficiaries, authorization of users and application centers" },
       "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys"
     },
     "dogaka-regional-plan": {
@@ -873,7 +873,7 @@
     "trade-e-export-guide-2026": {
       "group": "calls",
       "publisher": { "tr": "Ticaret Bakanlığı", "en": "Ministry of Trade" },
-      "title": { "tr": "E-İhracat Destekleri Rehberi, Mayıs 2026, böl. 2.3. Dijital pazaryeri tanıtım desteği ve örnek hesap", "en": "E-Export Support Guide, May 2026, Sec. 2.3. Digital marketplace promotion support and example calculation" },
+      "title": { "tr": "E-İhracat Destekleri Rehberi, Mayıs 2026, böl. 1.9.1 ve 2.3. Kademelendirme, dijital pazaryeri tanıtım desteği ve örnek hesap", "en": "E-Export Support Guide, May 2026, Sec. 1.9.1 and 2.3. Tiering, digital marketplace promotion support and example calculation" },
       "url": "https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf"
     },
     "serka-technical-support-2026": {
