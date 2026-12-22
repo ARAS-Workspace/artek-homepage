@@ -1,0 +1,14 @@
+{
+  "title": "Destek tutarınızı hesaplayın",
+  "cost": "Desteklemeye esas harcama tutarı (TL)",
+  "rate": "Destek oranı (%)",
+  "ceiling": "Çağrının proje başına üst sınırı (TL)",
+  "tooHigh": "Destek oranı %100’ü aşamaz.",
+  "result": "Destek tutarı",
+  "tl": "{value} TL",
+  "capped": "%{rate} oranıyla hesaplanan {value} üst sınırı aştığı için destek üst sınırda kalır.",
+  "noCeiling": "Üst sınır girilmediği için yalnız oran uygulandı.",
+  "own": "Kuruluşun payı {value} (%{share}).",
+  "above": "%{rate}’in üzerindeki oran yalnız kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde uygulanabilir.",
+  "caution": "Araç destek tutarını ve kuruluşun payını hesaplar. Gider türü sınırlarını, personel ücreti üst sınırlarını ve desteklenmeyen giderleri (KDV gibi) denetlemez. Oranı değerlendirme belirler. Son iki çağrı oranı başvuru sahibini ayırmadan en fazla %75 olarak yazmıştır. Üst sınır alanı RS-2025-01 çağrısının 40 milyon TL’lik sınırıyla açılır."
+}

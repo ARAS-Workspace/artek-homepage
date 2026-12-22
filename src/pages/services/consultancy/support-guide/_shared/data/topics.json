@@ -52,6 +52,7 @@
     "udham": {
       "group": "research",
       "goals": ["develop"],
+      "asOf": "2026-12-22",
       "name": { "tr": "UDHAM Destekleri", "en": "UDHAM Support" },
       "covers": { "tr": "Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi", "en": "Transport and communications technologies, co-financing and project monitoring" }
     },

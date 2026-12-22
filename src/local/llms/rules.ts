@@ -418,6 +418,12 @@ const TubitakShareCalculator: RuleFn = (_props, _node, context) =>
     en: '> [TubitakShareCalculator] A tool that takes the budget within the scope of support of a 1505 project and the size of the customer organization, and calculates the TÜBİTAK contribution and the share of the customer organization. It can be used on the live page.',
   }, context);
 
+const UdhamSupportCalculator: RuleFn = (_props, _node, context) =>
+  inLanguage({
+    tr: '> [UdhamSupportCalculator] Desteklemeye esas harcama tutarını, destek oranını ve çağrının proje başına üst sınırını alıp UDHAM’ın destek tutarını ve kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.',
+    en: '> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call\'s ceiling per project, and calculates UDHAM\'s support amount and the organization\'s share. It can be used on the live page.',
+  }, context);
+
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
   TeamMember,
@@ -446,4 +452,5 @@ export const rules: Record<string, RuleFn> = {
   FteCalculator,
   SupportStaffCalculator,
   TubitakShareCalculator,
+  UdhamSupportCalculator,
 };

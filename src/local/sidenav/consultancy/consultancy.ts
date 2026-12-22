@@ -62,6 +62,7 @@ const MENU: MenuEntry<keyof typeof tr>[] = [
       { label: 'guideTubitak', href: '/services/consultancy/support-guide/tubitak' },
       { label: 'guideKosgeb', href: '/services/consultancy/support-guide/kosgeb' },
       { label: 'guideTuseb', href: '/services/consultancy/support-guide/tuseb' },
+      { label: 'guideUdham', href: '/services/consultancy/support-guide/udham' },
     ],
   },
   {

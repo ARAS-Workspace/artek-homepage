@@ -1,0 +1,284 @@
+> **artek.tc — makine-okunur sayfa içeriği.**
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+
+**path:** /services/consultancy/support-guide/udham · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/udham/llms.txt?locale=en
+
+[Destek Rehberi](/services/consultancy/support-guide) / UDHAM Destekleri. 2026-12-22 tarihi itibarıyladır.
+
+# UDHAM Destekleri
+
+Ulaştırma, Denizcilik ve Haberleşme Araştırmaları Merkezi Başkanlığı (UDHAM), Ulaştırma ve Altyapı Bakanlığı’nın
+araştırma ve geliştirme programlarını hazırlayıp uygulayan birimidir. Kuruluşların ulaştırma ve haberleşme
+teknolojilerinde yerli tasarım ve üretime yönelik Ar-Ge projelerine çağrı yoluyla destek verir. Desteğin koşullarını
+Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik ve ona dayanan Proje Başvuru ve Değerlendirme
+Usul ve Esasları belirler. Desteklenecek konular, çağrının bütçesi, proje başına üst sınır ve çağrıya özgü şartlar çağrı
+metinleriyle ilan edilir. [1] [2] [3] [4] [5]
+
+- **Destek oranı üst sınırı:** %75. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde %100’e kadar. [1]
+- **Azami destek süresi:** 36 ay. Bakanlık ek bütçe vermeden projenin destek süresinin üçte birine kadar ilave süre verebilir. [1]
+- **Faaliyet süresi alt sınırı:** 1 yıl. Kamu kurum ve kuruluşları dışındaki başvuru sahiplerinde. [1]
+- **Eş finansman alt sınırı:** %25. UDHAM-RS-2025-01 ve UDHAM-EH-2024-01 çağrılarında. [2] [3]
+
+---
+
+## Kuruluş ve proje ekibi
+
+Başvuruyu kuruluşlar yapar. Yönetmelik kuruluşu Türkiye Cumhuriyeti kanunlarına göre kurulmuş özel hukuk veya kamu
+tüzel kişileri ile Türk Ticaret Siciline kayıtlı şirketler olarak tanımlar. Proje konusunun kuruluşun faaliyet alanıyla
+ilişkili olması aranır. Kamu kurum ve kuruluşları dışındaki başvuru sahiplerinin başvuru tarihinde en az bir yıldır
+faaliyette olması gerekir. [1]
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 6/4** [1]
+>
+> “Başvuruyu yapan kuruluşların, kamu kurumu ve kuruluşları hariç projede yer alan personel sayısının en az üçte biri kadar personeli en az bir yıldır bünyesinde çalıştırıyor olması gerekir. Projenin gerçekleştirilmesinde görev alması kaydıyla, kuruluş ortakları gerçek kişiler, kuruluşun bünyesinde çalışan olarak değerlendirilir.”
+
+“Projede yer alan personel sayısının” ifadesi, sayının kuruluşun bütün çalışanlarına değil projede yer alan personele
+göre hesaplandığını gösterir. Örneğin projede 9 kişi görev alıyorsa kuruluşun en az bir yıldır bünyesinde çalıştırdığı
+personel sayısının en az 3 olması gerekir. Projede görev alan gerçek kişi ortaklar bu sayıya “kuruluşun bünyesinde
+çalışan olarak” girer. Ortak başvurularda bu koşulu ortaklar birlikte sağlayabilir. [1]
+
+UDHAM’ın başvuru süresi kapanmış son iki proje çağrısı Raylı Sistem Teknolojileri (UDHAM-RS-2025-01) ve Herkes İçin
+Engelsiz Ulaşım (UDHAM-EH-2024-01) çağrılarıdır. İki çağrı da ayrıca proje süresince en az bir akademisyenden
+danışmanlık alınmasını ve en az bir öğrencinin proje bursiyeri olarak yer almasını zorunlu tutmuştur. RS-2025-01’de
+bursiyer bir lisans öğrencisidir ve bursu asgari ücretin üçte biri tutarındadır. EH-2024-01’de yüksek lisans öğrencisine
+2, lisans öğrencisine 1 asgari ücret tutarında burs öngörülmüştür. [2] [3] [6]
+
+Kuruluşlar bir başvuru döneminde her sektör için tek başına veya ortak olarak yalnızca bir proje başvurusu yapabilir.
+Ar-Ge projesine ait çalışmalar Türkiye’de yürütülür. [1]
+
+> **Sektörün iki tanımı**
+>
+> Yönetmelik amacını ve sektör tanımını elektronik haberleşme, havacılık ve uzay teknolojileriyle sınırlar. RS-2025-01
+> çağrısıyla yayımlanan Usul ve Esaslar ise sektör tanımına ulaştırma, raylı sistem ve denizcilik teknolojilerini de ekler.
+> Sektör başına tek proje kuralı yönetmelikte yer alır ve çağrı metinlerinde tekrarlanır. Kural sektöre göre sayıldığı
+> için iki tanım farklı sonuç verebilir. [1] [2] [3] [5]
+
+---
+
+## Çağrı bütçesi ve proje başına destek
+
+Destek oranı en fazla %75’tir. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde oran %100’e kadar
+uygulanabilir. Destek süresi en fazla 36 aydır. Bakanlık gerekirse ek bütçe vermeden projenin destek süresinin üçte
+birine kadar ilave süre verebilir. [1]
+
+Son iki çağrı toplam destek bütçesini, proje başına üst sınırı ve süreyi kendi metninde ilan etmiştir. Bu çağrılarda
+oran en fazla %75, eş finansman en az %25 olarak yazılmıştır. İki çağrının da başvuru süresi kapanmıştır. [2] [3] [6]
+
+| Çağrı                                        | Başvuru kapanışı | Toplam destek bütçesi | Proje başına üst sınır | Azami süre | Kaynak  |
+| -------------------------------------------- | ---------------- | --------------------- | ---------------------- | ---------- | ------- |
+| UDHAM-RS-2025-01 Raylı Sistem Teknolojileri  | 31 Ekim 2025     | 500 milyon TL         | 40 milyon TL           | 36 ay      | [2] [6] |
+| UDHAM-EH-2024-01 Herkes İçin Engelsiz Ulaşım | 31 Ekim 2024     | 100 milyon TL         | 15 milyon TL           | 24 ay      | [3] [6] |
+
+> **Güncel çağrılar**
+>
+> Sayfanın tarihinde Bakanlığın Ar-Ge başvuru sistemi “Ar-Ge projeleri için başvurular henüz açılmamıştır” bilgisini
+> verir. UDHAM’ın duyurularında RS-2025-01’den sonra yayımlanmış bir proje çağrısı yer almaz. [8] [9]
+
+### Destek tutarı nasıl hesaplanır?
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 3/1-g** [1]
+>
+> “… Destek oranı: Projenin değerlendirilmesi sonucunda projeye verilecek destek tutarını belirleyen ve desteklemeye esas harcama tutarına uygulanacak yüzdelik oranı …”
+
+Tanımdaki “desteklemeye esas harcama tutarı”, desteklenmesi tavsiye edilen projede kabul edilen giderlerin toplamıdır.
+Oranı da değerlendirme belirler. Destek tutarı bu iki değerin çarpımıdır ve çağrının proje başına üst sınırını
+aşamaz. [1] [2] [3]
+
+> **Örnek hesap**
+>
+> RS-2025-01 çağrısında 60 milyon TL’lik giderin tamamının desteklemeye esas kabul edildiği ve oranın %75 olarak
+> belirlendiği varsayılsın. 60 milyon TL × %75 = 45 milyon TL sonucu, çağrının 40 milyon TL’lik proje başına üst sınırını
+> aşar. Destek **40 milyon TL** olur ve kalan 20 milyon TL kuruluşun payıdır. Bu pay giderin üçte biridir ve çağrının
+> aradığı en az %25 eş finansmanı karşılar. [1] [2]
+
+> [UdhamSupportCalculator] Desteklemeye esas harcama tutarını, destek oranını ve çağrının proje başına üst sınırını alıp UDHAM’ın destek tutarını ve kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.
+
+### Gider türüne göre sınırlar
+
+Yönetmelik malzeme, alet, makine, teçhizat, yazılım ve donanım, proje yöneticisi ve personelinin ücretleri, laboratuvar
+test ve analiz giderleri ile danışmanlık ve eğitim hizmeti alımlarını destekler. Usul ve Esaslar bu listeye hizmet
+alımı, seyahat ve konaklama gibi kalemler ekler. [1] [5]
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 17/2** [1]
+>
+> “Proje bütçesinde yer alan “danışmanlık ve eğitim hizmeti alım giderleri” kalemi proje bütçesinin %10’undan fazla olamaz.”
+
+Sınır “proje bütçesinin” yüzdesi olarak yazılmıştır. Usul ve Esaslar aynı tabanla alet, makine, teçhizat, yazılım ve
+donanım giderlerini %50 ile sınırlar ve hizmet alımlarına tabanını yazmadan %20 sınırı koyar. RS-2025-01 çağrısı ise üç
+sınırı da “proje destek miktarının” yüzdesi olarak yazmıştır. [1] [2] [5]
+
+| Gider türü                                 | Usul ve Esaslar                  | RS-2025-01 çağrısı                      | Kaynak      |
+| ------------------------------------------ | -------------------------------- | --------------------------------------- | ----------- |
+| Alet, makine, teçhizat, yazılım ve donanım | Proje bütçesinin en fazla %50’si | Proje destek miktarının en fazla %50’si | [2] [5]     |
+| Hizmet alımı                               | En fazla %20, taban yazılmamış   | Proje destek miktarının en fazla %20’si | [2] [5]     |
+| Danışmanlık ve eğitim                      | Proje bütçesinin en fazla %10’u  | Proje destek miktarının en fazla %10’u  | [1] [2] [5] |
+
+> **Sınırların tabanı**
+>
+> Yönetmelik danışmanlık ve eğitim sınırını, Usul ve Esaslar bu sınırla birlikte alet ve ekipman sınırını proje bütçesine
+> göre yazar. Usul ve Esaslar hizmet alımı sınırının tabanını yazmaz. RS-2025-01 çağrısı ise üç sınırı da proje destek
+> miktarına göre yazar. Örnek hesaptaki proje 60 milyon TL bütçeli ve 40 milyon TL desteklidir. Bu projede alet ve ekipman
+> için %50 sınırı bütçeye göre 30 milyon TL, destek miktarına göre 20 milyon TL eder. EH-2024-01 çağrı metninde gider
+> türüne göre ayrı bir sınır yer almaz. [1] [2] [3] [5]
+
+### Personel ücretleri
+
+Usul ve Esaslar proje personelinin ücretine, ilgili dönemde geçerli brüt asgari ücretin katları olarak üst sınır koyar.
+UDHAM’ın açıklamasına göre başvuru bütçesinde ücretler brüt olarak yazılır. [5] [7]
+
+| Personel                                                                   | Ücret üst sınırı            | Kaynak |
+| -------------------------------------------------------------------------- | --------------------------- | ------ |
+| Proje konusu uzmanlık alanlarından birinde doktora derecesi olan           | Brüt asgari ücretin 10 katı | [5]    |
+| Proje konusu uzmanlık alanlarından birinde yüksek lisans derecesi olan     | Brüt asgari ücretin 8 katı  | [5]    |
+| En az lisans mezunu, lisans mezuniyetinden başvuruya 48 aydan fazla geçmiş | Brüt asgari ücretin 6 katı  | [5]    |
+| En az lisans mezunu, lisans mezuniyetinden başvuruya 48 aydan az geçmiş    | Brüt asgari ücretin 4 katı  | [5]    |
+| Ön lisans mezunu                                                           | Brüt asgari ücretin 3 katı  | [5]    |
+| Lise ve altı eğitim düzeyinde                                              | Brüt asgari ücretin 2 katı  | [5]    |
+
+### Desteklenmeyen giderler
+
+Usul ve Esaslar ödeme yapılmayan giderleri ayrıca sayar. KDV, indirim hakkı olmayan kuruluşlar dışında desteklenmez.
+Fazla mesai, prim ve ikramiye, amortisman, dağıtım, pazarlama ve reklam giderleri de listededir. Ofis, depo ve stant
+kirası ile enerji ve iletişim giderleri desteklenmez. Kuruluşun gerçek kişi ortaklarından, yönetim kurulu üyelerinden,
+müdürlerinden ve çalışanlarından alınan danışmanlık ve hizmetler de desteklenmez. Proje önerisini hazırlatmak için
+alınan danışmanlık da bu listededir. Banka aracılığıyla ödenmeyen net ücretler karşılanmaz. Desteklenebilecek kalemler
+arasında sayılmayan bir gider Bakanlıktan talep edilemez. [5]
+
+---
+
+## Başvuru ve değerlendirme
+
+Başvuru tarihleri, başvuru yöntemi ve başvuru dosyası Bakanlığın internet sitesinde ilan edilir. Başvuru, istenen
+belgelerle en geç son gün saat 16.00’ya kadar Bakanlık Gelen Evrak Birimine yapılır. Elektronik ortamda başvuru
+alınacaksa bu ayrıca ilan edilir. RS-2025-01 çağrısı belgelerin ıslak imzalı, kaşeli ve paraflı olarak elden teslim
+edilmesini ve aynı belgelerin iki USB kopyasını istemiştir. [5] [6]
+
+Başvuru dosyası Usul ve Esaslarda sayılan belgelerden oluşur. Bunlar arasında dilekçe, bilgi ve proje başvuru formları
+ve taahhütname vardır. Ticaret sicil gazetesi, imza sirküleri, önceki muhasebe dönemine ait bilanço ve gelir gider
+tablosu da istenir. Son 12 ayın SGK belgeleri ve personelin özgeçmişleri de dosyaya girer. Vergi ve SGK borcu olmadığını
+ve ihalelere giriş yasağı bulunmadığını gösteren belgeler de istenir. Belgelerin her sayfasında firma kaşesi ve paraf,
+son sayfasında yetkili imzası bulunması zorunludur. Eksik belgeyle yapılan başvuru değerlendirmeye alınmadan
+reddedilir. [5]
+
+Belgeleri tam olan başvurular ön değerlendirmeye alınır. Bu aşamada projenin başka bir kurumca desteklenmemiş olması,
+Ar-Ge tanımına, ilan edilen çağrıya ve Bakanlığın strateji ve politikalarına uygunluğu incelenir. Ölçütlerin hepsinde
+“Uygun” bulunan proje için üç asil ve bir yedek uzman belirlenir. Değerlendirme sırasında Bakanlık kuruluşta yerinde
+inceleme yapabilir ve Ar-Ge imkânları ve yeteneği yeterli bulunmayan kuruluşun projesini reddeder. [5]
+
+Uzmanlar her projeye 60 üzerinden puan verir. Ortalaması en az 35 olan proje sahipleri sunum için Bakanlığa davet
+edilir. İdare değerlendirmesi uzman puanlarını ve sunumu da dikkate alarak 40 üzerinden puan verir. [5]
+
+> **Proje Başvuru ve Değerlendirme Usul ve Esasları, madde 12/1** [5]
+>
+> “Uzmanların proje değerlendirme puanlarının aritmetik ortalaması ile İdare Değerlendirmesi sonucu verilen puanın toplamının 100 puan üzerinden en az 75 puan ve üzerinde olan projeler için destek tavsiye listesi oluşturulur.”
+
+“En az 75 puan” eşiği uzman ortalaması ile İdare puanının toplamına uygulanır. Örneğin uzman ortalaması 45 olan bir
+projenin listeye girmesi için İdare değerlendirmesinden en az 30 puan alması gerekir. Listedeki projeler için destek
+kararı proje puanına göre ve “bütçe imkânları çerçevesinde” verilir. [1] [5]
+
+---
+
+## Sözleşme ve raporlama
+
+1. **Sözleşme.** Desteklenmesi uygun bulunan proje için Bakanlık ile proje sahibi arasında tip sözleşme imzalanır.
+   Destek tutarı ve ödeme şartları sözleşmede yer alır. Sözleşme giderleri proje sahibine aittir. [1]
+2. **İzleme dönemleri.** İzleme dönemleri sözleşmede belirlenir ve proje süresine göre 3 ila 6 aylıktır. Proje sahibi
+   her dönemin sonunda gerçekleşme raporunu ve eki mali raporu Bakanlığa ve izleyiciye sunar. Mali rapor, kamu kurum ve
+   kuruluşları dışında yeminli mali müşavir tarafından onaylanır. [1]
+3. **Sonuç raporu.** Proje sonuç raporu, projenin tamamlanmasından sonra en geç bir ay içinde Bakanlığa ve izleyiciye
+   sunulur. Sonuç raporu reddedilen projenin kalan destek ödemeleri yapılmaz. [1]
+
+UDHAM’ın açıklamasına göre ödemeler, izleme dönemlerinin sonunda sunulan gerçekleşme raporlarındaki harcamalara destek
+oranı uygulanarak yapılır. Rapordaki eksikler tamamlanıncaya kadar ödeme yapılmaz. Avans ödenmez ve ilk ödeme toplam
+desteğin %20’sini aşamaz. Toplam desteğin en az %20’si, sonuç raporu onaylandıktan sonra yapılan nihai ödemeye
+bırakılır. [1] [5] [7]
+
+Harcama belgelerinin destek süresi içinde düzenlenmiş olması gerekir. Kapsam, süre ve idari konulardaki değişiklik
+talepleri Bakanlığın onayından sonra yürürlüğe girer. Projeye ait belgeler destek süreci tamamlandıktan sonra 5 yıl
+saklanır. [1]
+
+Fikri ve sınai mülkiyet haklarıyla ilgili hususlar sözleşmeyle düzenlenir. Usul ve Esaslara göre sözleşmede aksine
+hüküm yoksa projede ortaya çıkan fikri ürünlerin hakları, Bakanlığın hakları saklı kalmak ve yurt içinde
+değerlendirilmek kaydıyla proje sahibine aittir. [1] [5]
+
+> **İptalden sonra destek yasağı**
+>
+> Yönetmelik, desteği iptal edilen proje sahibine “beş yıl boyunca” Bakanlıkça başka bir destek ve teşvik verilmeyeceğini
+> yazar. Usul ve Esaslar ise proje yürütücüsü kuruluşun ihmal ve kusuru nedeniyle yürürlükten kaldırılan veya iptal edilen
+> projeyi ayrıca düzenler. Bu durumda kusuru bulunan yürütücü ve araştırmacılara “beş (5) yıla kadar” herhangi bir görev
+> veya destek verilmez. İki metin yasağın kime uygulanacağını ve ne kadar süreceğini farklı yazar. [1] [5]
+
+[Proje Danışmanlığı](/services/consultancy/project)
+
+---
+
+## Sıkça sorulan sorular
+
+### Başvuru ne zaman ve nereye yapılır?
+
+> **Proje Başvuru ve Değerlendirme Usul ve Esasları, madde 6/2** [5]
+>
+> “Başvurular, istenilen belgeler ile en geç başvuru tarihinin son günü saat 16.00’a kadar Bakanlık Gelen Evrak Birimine yapılır. Vaktinde yapılmayan başvurular kabul edilmez.”
+
+Başvuru, ilan edilen dönemin son günü “saat 16.00’a kadar” Bakanlık Gelen Evrak Birimine yapılır. Süre o günün sonunda değil saat 16.00’da biter. “Vaktinde yapılmayan başvurular kabul edilmez” cümlesi, bu saatten sonra gelen dosyanın alınmayacağını gösterir. Örneğin RS-2025-01’de son gün 31 Ekim 2025, son saat 16.00’ydı.
+
+### Kamu kurumu veya üniversiteyle yürütülen projede oran değişir mi?
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 12/2** [1]
+>
+> “Kamu kurum/ kuruluşları ve üniversiteler ile yürütülen projelerde bu oran %100’e kadar uygulanabilir.”
+
+Genel üst oran %75’tir. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde oran “%100’e kadar uygulanabilir”. Bu hüküm 2023’te eklenmiştir ve bir üst sınır koyar, %100 oranını zorunlu kılmaz. Son iki çağrı ise oranı başvuru sahibini ayırmadan en fazla %75 olarak yazmıştır.
+
+### Avans ödenir mi?
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 19/3** [1]
+>
+> “Proje sahibine avans ödemesi yapılmaz ve ilk ödeme tutarı toplam destek tutarının %20’sinden fazla olamaz.”
+
+Hayır. Yönetmeliğe göre “avans ödemesi yapılmaz” ve ilk ödeme toplam desteğin “%20’sinden fazla olamaz”. Toplam desteğin en az %20’si de sonuç raporu onaylandıktan sonra yapılan nihai ödemeye bırakılır. Örneğin 40 milyon TL’lik destekte ilk ödeme en çok 8 milyon TL olur ve en az 8 milyon TL nihai ödemeye kalır.
+
+### Aynı projeye başka bir kurumdan destek alınabilir mi?
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 17/3** [1]
+>
+> “Bakanlıkça desteklenen projeye başka bir kurum veya kuruluştan destek alınamaz. Ancak birden fazla projeyi içinde barındıran entegre projeler açısından başvuru esnasında bildirilmesi kaydı ile bir bölümü başka kurum veya kuruluşlarca desteklenen projelerin destek kapsamında olmayan diğer kısımlarına ilişkin projeler için Ar-Ge desteği başvurusunda bulunulabilir.”
+
+Bakanlığın desteklediği projeye “başka bir kurum veya kuruluştan destek alınamaz”. Başka bir kurumdan destek alındığı tespit edilirse proje, sözleşme imzalanmış olsa bile Bakanlıkça tek taraflı iptal edilir ve yapılan ödemeler vergi dairelerince tahsil edilir. İstisna “entegre projeler” içindir. Başvuruda bildirilmesi kaydıyla, bir bölümü başka bir kurumca desteklenen projenin destek kapsamı dışında kalan kısımları için başvuru yapılabilir.
+
+### Destek geri istenebilir mi?
+
+> **Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, madde 24/4** [1]
+>
+> “Proje sahibinin kusur veya ihmalleri nedeniyle olumsuzluk saptanan ve yürütülemeyeceği anlaşılan projeler ile 31 inci maddede belirtilen etik kurallarına uyma yükümlülüğüne aykırı davranıldığı tespit edilen projelere ilişkin destek, Bakanlık onayı ile iptal edilir. Desteği iptal edilen proje sahibine beş yıl boyunca Bakanlığımızca başka bir destek ve teşvik verilmez. Proje sahibinden daha önce verilmiş olan destekleri bir aylık süre zarfında iade etmesi istenir.”
+
+Destek, proje sahibinin “kusur veya ihmalleri” nedeniyle yürütülemeyeceği anlaşılan projede veya etik kurallara aykırı davranıldığında iptal edilir. Bu durumda verilmiş destekler “bir aylık süre zarfında” geri istenir ve proje sahibine beş yıl boyunca Bakanlıkça başka destek ve teşvik verilmez. Bakanlık projenin amacına ulaşmayacağını tespit edip desteği keserse o tarihe kadar yapılan ödemelerin iadesi istenmez.
+
+---
+
+## İlgili konular
+
+- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- Uluslararası Programlar: Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- [TÜSEB Destekleri](/services/consultancy/support-guide/tuseb): Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
+
+---
+
+## Resmî kaynaklar
+
+- [1] Mevzuat Bilgi Sistemi · [Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, Resmî Gazete 27.02.2015, 22.11.2023 değişikliğiyle, m. 1, 3, 6, 10–15, 17, 19, 23–24, 28 ve 30. Başvuru şartları, oran, süre, izleme, ödemeler ve iptal](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=20560&MevzuatTertip=5&MevzuatTur=7)
+- [2] UDHAM · [UDHAM-RS-2025-01 Raylı Sistem Teknolojileri çağrı metni, Temmuz 2025, PDF s. 4–7. Bütçe, başvuru şartları, gider sınırları, burs, süre ve oran](https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf)
+- [3] UDHAM · [UDHAM-EH-2024-01 Herkes İçin Engelsiz Ulaşım çağrı metni, Eylül 2024, PDF s. 4–6. Bütçe, başvuru şartları, burs, süre, oran ve üst sınır](https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf)
+- [4] UDHAM · [Kurumsal, Görevler, 22.12.2026 tarihinde okunan sayfa. Araştırma ve geliştirme programlarının hazırlanması ve uygulanması](https://udham.uab.gov.tr/kurumsal/gorevler/)
+- [5] UDHAM · [Proje Başvuru ve Değerlendirme Usul ve Esasları, RS-2025-01 çağrısıyla yayımlanan metin, m. 3, 5–10, 12–13, 15–16 ve 19. Sektör, başvuru, puanlama, giderler, iptal ve fikri haklar](https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf)
+- [6] UDHAM · [Ar-Ge Destekleri, Kapalı Çağrılar, 22.12.2026 tarihinde okunan sayfa. EH-2024-01 ve RS-2025-01 başvuru tarihleri ve başvuru şekli](https://udham.uab.gov.tr/ar-ge-destekleri/kapali-cagrilar/)
+- [7] UDHAM · [Ar-Ge Destekleri, Sık Sorulan Sorular, 22.12.2026 tarihinde okunan sayfa. Personel ücretleri ve ödeme takvimi](https://udham.uab.gov.tr/ar-ge-destekleri/sik-sorulan-sorular/)
+- [8] UDHAM · [Duyurular, 22.12.2026 tarihinde okunan liste. Çağrı ve yarışma duyuruları](https://udham.uab.gov.tr/duyurular/)
+- [9] Ulaştırma ve Altyapı Bakanlığı · [Ar-Ge projeleri başvuru sistemi, 22.12.2026 tarihinde okunan giriş sayfası. Başvuruların durumu](https://arge.uab.gov.tr/basvuru/index.xhtml)

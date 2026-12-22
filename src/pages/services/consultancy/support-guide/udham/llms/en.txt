@@ -1,0 +1,321 @@
+> **artek.tc — machine-readable page content.**
+>
+> **EN:** Auto-generated from this page's MDX source. Interactive components
+> are replaced by their source data or a short directive — read those as data
+> pointers, not missing content.
+>
+> **TR:** Bu sayfanın MDX kaynağından otomatik üretildi. İnteraktif bileşenler
+> kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
+> veri işaretçisi olarak okuyun.
+
+**path:** /services/consultancy/support-guide/udham · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/udham/llms.txt?locale=tr
+
+[Support Guide](/services/consultancy/support-guide) / UDHAM Support. As of 2026-12-22.
+
+# UDHAM Support
+
+The Transport, Maritime Affairs and Communications Research Center (UDHAM) is the unit that prepares and implements the
+research and development programs of the Ministry of Transport and Infrastructure. Through calls, it supports R\&D projects
+of organizations aimed at domestic design and production in transport and communications technologies. The conditions of
+the support are set by the Regulation on Supporting Research and Development Projects and by the Procedures and Principles
+for Project Application and Evaluation based on it. The topics to be supported, the budget of the call, the ceiling per
+project and the conditions specific to the call are announced in the call texts. [1] [2] [3] [4] [5]
+
+- **Maximum support rate:** 75%. Up to 100% in projects carried out with public institutions and organizations, and with universities. [1]
+- **Maximum support period:** 36 months. Without an additional budget, the Ministry can grant additional time of up to one third of the project's support period. [1]
+- **Minimum period of activity:** 1 year. For applicants other than public institutions and organizations. [1]
+- **Minimum co-financing:** 25%. In the calls UDHAM-RS-2025-01 and UDHAM-EH-2024-01. [2] [3]
+
+---
+
+## Organization and project team
+
+Applications are made by organizations. The Regulation defines organizations as legal persons under private or public law
+established under the laws of the Republic of Türkiye, and companies registered in the Turkish Trade Registry. The subject
+of the project must be related to the field of activity of the organization. Applicants other than public institutions
+and organizations must have been active for at least one year on the date of application. [1]
+
+> **Regulation on Supporting Research and Development Projects, Article 6/4** [1]
+>
+> “Başvuruyu yapan kuruluşların, kamu kurumu ve kuruluşları hariç projede yer alan personel sayısının en az üçte biri kadar personeli en az bir yıldır bünyesinde çalıştırıyor olması gerekir. Projenin gerçekleştirilmesinde görev alması kaydıyla, kuruluş ortakları gerçek kişiler, kuruluşun bünyesinde çalışan olarak değerlendirilir.”
+>
+> Our translation: “Applicant organizations, except public institutions and organizations, are required to have employed within their organization, for at least one year, a number of personnel equal to at least one third of the number of personnel taking part in the project. Provided that they take part in carrying out the project, partners of the organization who are natural persons are considered as employees of the organization.”
+
+The words “of the number of personnel taking part in the project” show that the number is calculated on the basis of the
+personnel taking part in the project, not of all the employees of the organization. For example, if 9 people take part
+in the project, the number of personnel that the organization has employed for at least one year must be at least 3. In
+joint applications, the partner organizations can meet this condition together. [1]
+
+UDHAM's last two project calls whose application period has closed are the Rail System Technologies (UDHAM-RS-2025-01)
+and Barrier-Free Transport for All (UDHAM-EH-2024-01) calls. In addition, both calls made it mandatory to obtain
+consultancy from at least one academic throughout the project, and for at least one student to take part as a project
+scholarship holder. In RS-2025-01 the scholarship holder is an undergraduate student, and the scholarship amounts to one
+third of the minimum wage. In EH-2024-01 a scholarship equal to 2 minimum wages was provided for a master's student, and
+equal to 1 minimum wage for an undergraduate student. [2] [3] [6]
+
+In one application period, organizations can submit only one project application for each sector, alone or jointly. The
+work of the R\&D project is carried out in Türkiye. [1]
+
+> **Two definitions of the sector**
+>
+> The Regulation limits its purpose and its definition of the sector to electronic communications, aviation and space
+> technologies. The Procedures and Principles published with the call RS-2025-01, however, add transport, rail system and
+> maritime technologies to the definition of the sector. The rule of one project per sector is in the Regulation and is
+> repeated in the call texts. Since the rule counts applications per sector, the two definitions can give different
+> results. [1] [2] [3] [5]
+
+---
+
+## Call budget and support per project
+
+The support rate is at most 75%. In projects carried out with public institutions and organizations, and with
+universities, the rate can be applied up to 100%. The support period is at most 36 months. If necessary, the Ministry can
+grant additional time of up to one third of the project's support period, without an additional budget. [1]
+
+The last two calls announced the total support budget, the ceiling per project and the duration in their own texts. In
+these calls the rate was stated as 75% at most, and co-financing as 25% at least. The application period of both calls
+has closed. [2] [3] [6]
+
+| Call                                            | Application closing date | Total support budget | Ceiling per project | Maximum duration | Source  |
+| ----------------------------------------------- | ------------------------ | -------------------- | ------------------- | ---------------- | ------- |
+| UDHAM-RS-2025-01 Rail System Technologies       | October 31, 2025         | 500 million TL       | 40 million TL       | 36 months        | [2] [6] |
+| UDHAM-EH-2024-01 Barrier-Free Transport for All | October 31, 2024         | 100 million TL       | 15 million TL       | 24 months        | [3] [6] |
+
+> **Current calls**
+>
+> On the date of this page, the Ministry's R&D application system states that “applications for R&D projects have not been
+> opened yet”. UDHAM's announcements contain no project call published after RS-2025-01. [8] [9]
+
+### How is the support amount calculated?
+
+> **Regulation on Supporting Research and Development Projects, Article 3/1-g** [1]
+>
+> “… Destek oranı: Projenin değerlendirilmesi sonucunda projeye verilecek destek tutarını belirleyen ve desteklemeye esas harcama tutarına uygulanacak yüzdelik oranı …”
+>
+> Our translation: “… Support rate: the percentage rate that determines the support amount to be given to the project as a result of the evaluation of the project, and that is applied to the expenditure amount on which the support is based …”
+
+The “expenditure amount on which the support is based” in the definition is the total of the expenses accepted in the
+project recommended for support. The rate is also set by the evaluation. The support amount is the product of these two
+values and cannot exceed the call's ceiling per project. [1] [2] [3]
+
+> **Example calculation**
+>
+> Suppose that in the call RS-2025-01 the whole of 60 million TL of expenses is accepted as the basis of the support, and
+> that the rate is set at 75%. The result of 60 million TL × 75% = 45 million TL exceeds the call's ceiling of 40 million TL
+> per project. The support is **40 million TL**, and the remaining 20 million TL is the organization's share. This share is
+> one third of the expenses and meets the co-financing of at least 25% that the call requires. [1] [2]
+
+> [UdhamSupportCalculator] A tool that takes the expenditure amount on which the support is based, the support rate and the call's ceiling per project, and calculates UDHAM's support amount and the organization's share. It can be used on the live page.
+
+### Limits by type of expense
+
+The Regulation supports materials, tools, machinery, equipment, software and hardware, the wages of the project manager
+and personnel, laboratory test and analysis expenses, and purchases of consultancy and training services. The Procedures
+and Principles add items such as service purchases, travel and accommodation to this list. [1] [5]
+
+> **Regulation on Supporting Research and Development Projects, Article 17/2** [1]
+>
+> “Proje bütçesinde yer alan “danışmanlık ve eğitim hizmeti alım giderleri” kalemi proje bütçesinin %10’undan fazla olamaz.”
+>
+> Our translation: “The item “expenses for the purchase of consultancy and training services” in the project budget cannot be more than 10% of the project budget.”
+
+The limit is stated as a percentage “of the project budget”. On the same base, the Procedures and Principles limit the
+expenses for tools, machinery, equipment, software and hardware to 50%, and set a limit of 20% on service purchases
+without stating its base. The call RS-2025-01, however, stated all three limits as a percentage “of the project support
+amount”. [1] [2] [5]
+
+| Type of expense                                    | Procedures and Principles         | Call RS-2025-01                           | Source      |
+| -------------------------------------------------- | --------------------------------- | ----------------------------------------- | ----------- |
+| Tools, machinery, equipment, software and hardware | At most 50% of the project budget | At most 50% of the project support amount | [2] [5]     |
+| Service purchases                                  | At most 20%, base not stated      | At most 20% of the project support amount | [2] [5]     |
+| Consultancy and training                           | At most 10% of the project budget | At most 10% of the project support amount | [1] [2] [5] |
+
+> **The base of the limits**
+>
+> The Regulation states the consultancy and training limit, and the Procedures and Principles state this limit together
+> with the limit on tools and equipment, as a share of the project budget. The Procedures and Principles do not state the
+> base of the limit on service purchases. The call RS-2025-01, however, states all three limits as a share of the project
+> support amount. The project in the example calculation has a budget of 60 million TL and support of 40 million TL. In
+> this project, the 50% limit for tools and equipment comes to 30 million TL on the basis of the budget, and to 20 million
+> TL on the basis of the support amount. The call text of EH-2024-01 contains no separate limit by type of
+> expense. [1] [2] [3] [5]
+
+### Personnel wages
+
+The Procedures and Principles set a ceiling on the wages of project personnel as multiples of the gross minimum wage in
+force in the relevant period. According to UDHAM's explanation, wages are written as gross amounts in the application
+budget. [5] [7]
+
+| Personnel                                                                                           | Wage ceiling                    | Source |
+| --------------------------------------------------------------------------------------------------- | ------------------------------- | ------ |
+| Holding a doctorate in one of the areas of expertise of the project subject                         | 10 times the gross minimum wage | [5]    |
+| Holding a master's degree in one of the areas of expertise of the project subject                   | 8 times the gross minimum wage  | [5]    |
+| At least a bachelor's degree, more than 48 months from the bachelor's graduation to the application | 6 times the gross minimum wage  | [5]    |
+| At least a bachelor's degree, less than 48 months from the bachelor's graduation to the application | 4 times the gross minimum wage  | [5]    |
+| Associate degree graduate                                                                           | 3 times the gross minimum wage  | [5]    |
+| High school education or below                                                                      | 2 times the gross minimum wage  | [5]    |
+
+### Expenses that are not supported
+
+The Procedures and Principles separately list the expenses for which no payment is made. VAT is not supported, except
+for organizations that have no right to deduct it. Overtime, premium payments and bonuses, depreciation, and
+distribution, marketing and advertising expenses are also on the list. Office, warehouse and stand rent, and energy and
+communication expenses are not supported. Consultancy and services obtained from the organization's partners who are
+natural persons, its board members, its managers and its employees are not supported either. Consultancy obtained to
+have the project proposal prepared is also on this list. Net wages that are not paid through a bank are not covered. An
+expense that is not listed among the items that can be supported cannot be claimed from the
+Ministry. [5]
+
+---
+
+## Application and evaluation
+
+The application dates, the application method and the application file are announced on the Ministry's website. The
+application is made with the required documents to the Ministry's Incoming Documents Unit by 16:00 on the last day at the
+latest. If applications are to be received electronically, this is announced separately. The call RS-2025-01 asked for
+the documents to be delivered by hand, wet-signed, stamped and initialed, and for two USB copies of the same documents. [5] [6]
+
+The application file consists of the documents listed in the Procedures and Principles. They include a petition, the
+information and project application forms, and a letter of undertaking. The trade registry gazette, the signature
+circular, and the balance sheet and income statement for the previous accounting period are also required. The social
+security (SGK) documents for the last 12 months and the CVs of the personnel also go into the file. Documents showing
+that there is no tax or SGK debt and no ban on participating in tenders are also required. Every page of the documents
+must bear the company stamp and initials, and the last page the signature of an authorized person. An application made
+with missing documents is rejected without being evaluated. [5]
+
+Applications with complete documents go to the pre-evaluation. At this stage, it is examined whether the project has been
+supported by another institution, and whether it conforms to the definition of R\&D, to the call announced and to the
+Ministry's strategy and policies. For a project found “Eligible” on all the criteria, three principal experts and one
+substitute expert are appointed. During the evaluation, the Ministry can carry out an on-site inspection at the
+organization, and it rejects the project of an organization whose R\&D facilities and capability are not found
+sufficient. [5]
+
+The experts give each project a score out of 60. Project owners whose average is at least 35 are invited to the Ministry
+for a presentation. The Administration Evaluation gives a score out of 40, also taking into account the expert scores and
+the presentation. [5]
+
+> **Procedures and Principles for Project Application and Evaluation, Article 12/1** [5]
+>
+> “Uzmanların proje değerlendirme puanlarının aritmetik ortalaması ile İdare Değerlendirmesi sonucu verilen puanın toplamının 100 puan üzerinden en az 75 puan ve üzerinde olan projeler için destek tavsiye listesi oluşturulur.”
+>
+> Our translation: “A support recommendation list is drawn up for the projects for which the sum of the arithmetic mean of the experts' project evaluation scores and the score given as a result of the Administration Evaluation is at least 75 points or more, out of 100 points.”
+
+The threshold of “at least 75 points” applies to the sum of the expert average and the Administration score. For example,
+a project with an expert average of 45 must receive at least 30 points from the Administration Evaluation to enter the
+list. For the projects on the list, the support decision is made on the basis of the project score and “within the
+framework of the available budget”. [1] [5]
+
+---
+
+## Contract and reporting
+
+1. **Contract.** For a project found eligible for support, a standard contract is signed between the Ministry and the
+   project owner. The support amount and the payment conditions are stated in the contract. The contract expenses are
+   borne by the project owner. [1]
+2. **Monitoring periods.** The monitoring periods are set in the contract and last 3 to 6 months, depending on the
+   duration of the project. At the end of each period, the project owner submits the implementation report and the
+   financial report attached to it to the Ministry and the monitor. Except for public institutions and organizations,
+   the financial report is approved by a sworn-in certified public accountant. [1]
+3. **Final report.** The final project report is submitted to the Ministry and the monitor within one month at the
+   latest after the project is completed. The remaining support payments of a project whose final report is rejected are
+   not made. [1]
+
+According to UDHAM's explanation, payments are made by applying the support rate to the expenditures in the
+implementation reports submitted at the end of the monitoring periods. No payment is made until the deficiencies in the
+report are remedied. No advance is paid, and the first payment cannot exceed 20% of the total support. At least 20% of
+the total support is left for the final payment, which is made after the final report is approved. [1] [5] [7]
+
+Expenditure documents must be issued within the support period. Requests for changes in scope, duration and
+administrative matters take effect after the Ministry's approval. The documents of the project are kept for 5 years after
+the support process is completed. [1]
+
+Matters relating to intellectual and industrial property rights are regulated by the contract. Under the Procedures and
+Principles, unless the contract provides otherwise, the rights to the intellectual products created in the project belong
+to the project owner, without prejudice to the rights of the Ministry and provided that they are exploited within the
+country. [1] [5]
+
+> **Ban on support after cancellation**
+>
+> The Regulation states that a project owner whose support is cancelled is not given any other support or incentive by the
+> Ministry “for five years”. The Procedures and Principles, however, separately regulate a project that is terminated or
+> cancelled due to the negligence and fault of the project-executing organization. In this case, no duty or support of any
+> kind is given to the executor and the researchers at fault “for up to five (5) years”. The two texts state differently to
+> whom the ban applies and how long it lasts. [1] [5]
+
+[Project Consultancy](/services/consultancy/project)
+
+---
+
+## Frequently asked questions
+
+### When and where is the application made?
+
+> **Procedures and Principles for Project Application and Evaluation, Article 6/2** [5]
+>
+> “Başvurular, istenilen belgeler ile en geç başvuru tarihinin son günü saat 16.00’a kadar Bakanlık Gelen Evrak Birimine yapılır. Vaktinde yapılmayan başvurular kabul edilmez.”
+>
+> Our translation: “Applications are made, with the documents requested, to the Ministry's Incoming Documents Unit by 16:00 on the last day of the application period at the latest. Applications that are not made on time are not accepted.”
+
+The application is made to the Ministry's Incoming Documents Unit “by 16:00” on the last day of the period announced. The time limit ends at 16:00, not at the end of that day. The sentence “Applications that are not made on time are not accepted” shows that a file arriving after this time will not be received. For example, in RS-2025-01 the last day was October 31, 2025, and the closing time was 16:00.
+
+### Does the rate change in a project carried out with a public institution or a university?
+
+> **Regulation on Supporting Research and Development Projects, Article 12/2** [1]
+>
+> “Kamu kurum/ kuruluşları ve üniversiteler ile yürütülen projelerde bu oran %100’e kadar uygulanabilir.”
+>
+> Our translation: “In projects carried out with public institutions/organizations and universities, this rate can be applied up to 100%.”
+
+The general maximum rate is 75%. In projects carried out with public institutions and organizations, and with universities, the rate “can be applied up to 100%”. This provision was added in 2023 and sets an upper limit, without making a rate of 100% mandatory. The last two calls, however, stated the rate as 75% at most, without distinguishing between applicants.
+
+### Is an advance paid?
+
+> **Regulation on Supporting Research and Development Projects, Article 19/3** [1]
+>
+> “Proje sahibine avans ödemesi yapılmaz ve ilk ödeme tutarı toplam destek tutarının %20’sinden fazla olamaz.”
+>
+> Our translation: “No advance payment is made to the project owner, and the amount of the first payment cannot be more than 20% of the total support amount.”
+
+No. Under the Regulation, “no advance payment is made”, and the first payment “cannot be more than 20%” of the total support. At least 20% of the total support is also left for the final payment, which is made after the final report is approved. For example, with support of 40 million TL, the first payment is at most 8 million TL, and at least 8 million TL remains for the final payment.
+
+### Can support be received from another institution for the same project?
+
+> **Regulation on Supporting Research and Development Projects, Article 17/3** [1]
+>
+> “Bakanlıkça desteklenen projeye başka bir kurum veya kuruluştan destek alınamaz. Ancak birden fazla projeyi içinde barındıran entegre projeler açısından başvuru esnasında bildirilmesi kaydı ile bir bölümü başka kurum veya kuruluşlarca desteklenen projelerin destek kapsamında olmayan diğer kısımlarına ilişkin projeler için Ar-Ge desteği başvurusunda bulunulabilir.”
+>
+> Our translation: “Support cannot be received from another institution or organization for a project supported by the Ministry. However, for integrated projects that contain more than one project, provided that this is declared at the time of application, an application for R&D support can be made for projects relating to the other parts, not covered by the support, of projects one part of which is supported by other institutions or organizations.”
+
+For a project supported by the Ministry, “support cannot be received from another institution or organization”. If it is established that support has been received from another institution, the project is cancelled unilaterally by the Ministry even if the contract has been signed, and the payments made are collected by the tax offices. The exception is for “integrated projects”. Provided that this is declared in the application, an application can be made for the parts, not covered by the support, of a project one part of which is supported by another institution.
+
+### Can the support be reclaimed?
+
+> **Regulation on Supporting Research and Development Projects, Article 24/4** [1]
+>
+> “Proje sahibinin kusur veya ihmalleri nedeniyle olumsuzluk saptanan ve yürütülemeyeceği anlaşılan projeler ile 31 inci maddede belirtilen etik kurallarına uyma yükümlülüğüne aykırı davranıldığı tespit edilen projelere ilişkin destek, Bakanlık onayı ile iptal edilir. Desteği iptal edilen proje sahibine beş yıl boyunca Bakanlığımızca başka bir destek ve teşvik verilmez. Proje sahibinden daha önce verilmiş olan destekleri bir aylık süre zarfında iade etmesi istenir.”
+>
+> Our translation: “The support for projects in which an adverse situation is found due to the faults or negligence of the project owner and which are understood to be impossible to carry out, and for projects in which it is established that the obligation to comply with the ethical rules set out in Article 31 has been breached, is cancelled with the approval of the Ministry. The project owner whose support is cancelled is not given any other support or incentive by our Ministry for five years. The project owner is asked to return the support given earlier within a period of one month.”
+
+The support is cancelled if it is understood that a project cannot be carried out because of the “faults or negligence” of the project owner, or if the ethical rules are breached. In this case, the project owner is asked to return the support already given “within a period of one month”, and is not given any other support or incentive by the Ministry for five years. If the Ministry establishes that the project will not achieve its purpose and stops the support, repayment of the payments made up to that date is not requested.
+
+---
+
+## Related topics
+
+- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- International Programs: Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
+
+---
+
+## Official sources
+
+- [1] Legislation Information System · [Regulation on Supporting Research and Development Projects, Official Gazette of February 27, 2015, with the amendment of November 22, 2023, Art. 1, 3, 6, 10–15, 17, 19, 23–24, 28 and 30. Application conditions, rate, duration, monitoring, payments and cancellation](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=20560&MevzuatTertip=5&MevzuatTur=7)
+- [2] UDHAM · [UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration and rate](https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf)
+- [3] UDHAM · [UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and ceiling](https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf)
+- [4] UDHAM · [Corporate, Duties, page read on December 22, 2026. Preparation and implementation of research and development programs](https://udham.uab.gov.tr/kurumsal/gorevler/)
+- [5] UDHAM · [Procedures and Principles for Project Application and Evaluation, text published with the call RS-2025-01, Art. 3, 5–10, 12–13, 15–16 and 19. Sector, application, scoring, expenses, cancellation and intellectual property rights](https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf)
+- [6] UDHAM · [R&D Support, Closed Calls, page read on December 22, 2026. Application dates and method of application of EH-2024-01 and RS-2025-01](https://udham.uab.gov.tr/ar-ge-destekleri/kapali-cagrilar/)
+- [7] UDHAM · [R&D Support, Frequently Asked Questions, page read on December 22, 2026. Personnel wages and payment schedule](https://udham.uab.gov.tr/ar-ge-destekleri/sik-sorulan-sorular/)
+- [8] UDHAM · [Announcements, list read on December 22, 2026. Announcements of calls and competitions](https://udham.uab.gov.tr/duyurular/)
+- [9] Ministry of Transport and Infrastructure · [R&D projects application system, entry page read on December 22, 2026. Status of applications](https://arge.uab.gov.tr/basvuru/index.xhtml)

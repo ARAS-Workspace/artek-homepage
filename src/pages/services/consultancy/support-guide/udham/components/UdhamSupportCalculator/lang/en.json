@@ -1,0 +1,14 @@
+{
+  "title": "Calculate your support amount",
+  "cost": "Expenditure amount on which the support is based (TL)",
+  "rate": "Support rate (%)",
+  "ceiling": "The call's ceiling per project (TL)",
+  "tooHigh": "The support rate cannot exceed 100%.",
+  "result": "Support amount",
+  "tl": "{value} TL",
+  "capped": "The {value} calculated at the rate of {rate}% exceeds the ceiling, so the support stays at the ceiling.",
+  "noCeiling": "No ceiling was entered, so only the rate was applied.",
+  "own": "The organization's share is {value} ({share}%).",
+  "above": "A rate above {rate}% can be applied only in projects carried out with public institutions and organizations, and with universities.",
+  "caution": "The tool calculates the support amount and the organization's share. It does not check the limits by type of expense, the ceilings on personnel wages or the expenses that are not supported (such as VAT). The evaluation sets the rate. The last two calls stated the rate as 75% at most, without distinguishing between applicants. The ceiling field is prefilled with the 40 million TL ceiling of the call RS-2025-01."
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Başvuru ne zaman ve nereye yapılır?",
+    "provision": "udham-deadline",
+    "answer": "Başvuru, ilan edilen dönemin son günü “saat 16.00’a kadar” Bakanlık Gelen Evrak Birimine yapılır. Süre o günün sonunda değil saat 16.00’da biter. “Vaktinde yapılmayan başvurular kabul edilmez” cümlesi, bu saatten sonra gelen dosyanın alınmayacağını gösterir. Örneğin RS-2025-01’de son gün 31 Ekim 2025, son saat 16.00’ydı."
+  },
+  {
+    "question": "Kamu kurumu veya üniversiteyle yürütülen projede oran değişir mi?",
+    "provision": "udham-public-rate",
+    "answer": "Genel üst oran %75’tir. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde oran “%100’e kadar uygulanabilir”. Bu hüküm 2023’te eklenmiştir ve bir üst sınır koyar, %100 oranını zorunlu kılmaz. Son iki çağrı ise oranı başvuru sahibini ayırmadan en fazla %75 olarak yazmıştır."
+  },
+  {
+    "question": "Avans ödenir mi?",
+    "provision": "udham-advance",
+    "answer": "Hayır. Yönetmeliğe göre “avans ödemesi yapılmaz” ve ilk ödeme toplam desteğin “%20’sinden fazla olamaz”. Toplam desteğin en az %20’si de sonuç raporu onaylandıktan sonra yapılan nihai ödemeye bırakılır. Örneğin 40 milyon TL’lik destekte ilk ödeme en çok 8 milyon TL olur ve en az 8 milyon TL nihai ödemeye kalır."
+  },
+  {
+    "question": "Aynı projeye başka bir kurumdan destek alınabilir mi?",
+    "provision": "udham-double-funding",
+    "answer": "Bakanlığın desteklediği projeye “başka bir kurum veya kuruluştan destek alınamaz”. Başka bir kurumdan destek alındığı tespit edilirse proje, sözleşme imzalanmış olsa bile Bakanlıkça tek taraflı iptal edilir ve yapılan ödemeler vergi dairelerince tahsil edilir. İstisna “entegre projeler” içindir. Başvuruda bildirilmesi kaydıyla, bir bölümü başka bir kurumca desteklenen projenin destek kapsamı dışında kalan kısımları için başvuru yapılabilir."
+  },
+  {
+    "question": "Destek geri istenebilir mi?",
+    "provision": "udham-cancellation",
+    "answer": "Destek, proje sahibinin “kusur veya ihmalleri” nedeniyle yürütülemeyeceği anlaşılan projede veya etik kurallara aykırı davranıldığında iptal edilir. Bu durumda verilmiş destekler “bir aylık süre zarfında” geri istenir ve proje sahibine beş yıl boyunca Bakanlıkça başka destek ve teşvik verilmez. Bakanlık projenin amacına ulaşmayacağını tespit edip desteği keserse o tarihe kadar yapılan ödemelerin iadesi istenmez."
+  }
+]

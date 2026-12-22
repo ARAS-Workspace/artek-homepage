@@ -1,0 +1,263 @@
+import { Link } from "react-router-dom";
+import { Button } from "@carbon/react";
+
+import { Cite, Sources } from "../_shared/components/Citations";
+import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
+import { Note } from "../_shared/components/Note";
+import { Provision } from "../_shared/components/Provision";
+import { Questions } from "../_shared/components/Questions";
+import { RelatedTopics } from "../_shared/components/RelatedTopics";
+import { TopicTrail } from "../_shared/components/TopicTrail";
+import { UdhamSupportCalculator } from "./components/UdhamSupportCalculator";
+
+<TopicTrail />
+
+# UDHAM Support
+
+The Transport, Maritime Affairs and Communications Research Center (UDHAM) is the unit that prepares and implements the
+research and development programs of the Ministry of Transport and Infrastructure. Through calls, it supports R&D projects
+of organizations aimed at domestic design and production in transport and communications technologies. The conditions of
+the support are set by the Regulation on Supporting Research and Development Projects and by the Procedures and Principles
+for Project Application and Evaluation based on it. The topics to be supported, the budget of the call, the ceiling per
+project and the conditions specific to the call are announced in the call texts. <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-eh-call-2024-01 udham-duties udham-rd-procedures" />
+
+<KeyFacts>
+    <KeyFact label="Maximum support rate" value="75%" note="Up to 100% in projects carried out with public institutions and organizations, and with universities" of="regulation-udham-rd" />
+    <KeyFact label="Maximum support period" value="36 months" note="Without an additional budget, the Ministry can grant additional time of up to one third of the project's support period" of="regulation-udham-rd" />
+    <KeyFact label="Minimum period of activity" value="1 year" note="For applicants other than public institutions and organizations" of="regulation-udham-rd" />
+    <KeyFact label="Minimum co-financing" value="25%" note="In the calls UDHAM-RS-2025-01 and UDHAM-EH-2024-01" of="udham-rs-call-2025-01 udham-eh-call-2024-01" />
+</KeyFacts>
+
+---
+
+## Organization and project team
+
+Applications are made by organizations. The Regulation defines organizations as legal persons under private or public law
+established under the laws of the Republic of Türkiye, and companies registered in the Turkish Trade Registry. The subject
+of the project must be related to the field of activity of the organization. Applicants other than public institutions
+and organizations must have been active for at least one year on the date of application. <Cite of="regulation-udham-rd" />
+
+<Provision of="udham-staff" />
+
+The words “of the number of personnel taking part in the project” show that the number is calculated on the basis of the
+personnel taking part in the project, not of all the employees of the organization. For example, if 9 people take part
+in the project, the number of personnel that the organization has employed for at least one year must be at least 3. In
+joint applications, the partner organizations can meet this condition together. <Cite of="regulation-udham-rd" />
+
+UDHAM's last two project calls whose application period has closed are the Rail System Technologies (UDHAM-RS-2025-01)
+and Barrier-Free Transport for All (UDHAM-EH-2024-01) calls. In addition, both calls made it mandatory to obtain
+consultancy from at least one academic throughout the project, and for at least one student to take part as a project
+scholarship holder. In RS-2025-01 the scholarship holder is an undergraduate student, and the scholarship amounts to one
+third of the minimum wage. In EH-2024-01 a scholarship equal to 2 minimum wages was provided for a master's student, and
+equal to 1 minimum wage for an undergraduate student. <Cite of="udham-rs-call-2025-01 udham-eh-call-2024-01 udham-closed-calls" />
+
+In one application period, organizations can submit only one project application for each sector, alone or jointly. The
+work of the R&D project is carried out in Türkiye. <Cite of="regulation-udham-rd" />
+
+<Note kind="warning" title="Two definitions of the sector">
+
+The Regulation limits its purpose and its definition of the sector to electronic communications, aviation and space
+technologies. The Procedures and Principles published with the call RS-2025-01, however, add transport, rail system and
+maritime technologies to the definition of the sector. The rule of one project per sector is in the Regulation and is
+repeated in the call texts. Since the rule counts applications per sector, the two definitions can give different
+results. <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-eh-call-2024-01 udham-rd-procedures" />
+
+</Note>
+
+---
+
+## Call budget and support per project
+
+The support rate is at most 75%. In projects carried out with public institutions and organizations, and with
+universities, the rate can be applied up to 100%. The support period is at most 36 months. If necessary, the Ministry can
+grant additional time of up to one third of the project's support period, without an additional budget. <Cite of="regulation-udham-rd" />
+
+The last two calls announced the total support budget, the ceiling per project and the duration in their own texts. In
+these calls the rate was stated as 75% at most, and co-financing as 25% at least. The application period of both calls
+has closed. <Cite of="udham-rs-call-2025-01 udham-eh-call-2024-01 udham-closed-calls" />
+
+| Call | Application closing date | Total support budget | Ceiling per project | Maximum duration | Source |
+| --- | --- | --- | --- | --- | --- |
+| UDHAM-RS-2025-01 Rail System Technologies | October 31, 2025 | 500 million TL | 40 million TL | 36 months | <Cite of="udham-rs-call-2025-01 udham-closed-calls" /> |
+| UDHAM-EH-2024-01 Barrier-Free Transport for All | October 31, 2024 | 100 million TL | 15 million TL | 24 months | <Cite of="udham-eh-call-2024-01 udham-closed-calls" /> |
+
+<Note kind="info" title="Current calls">
+
+On the date of this page, the Ministry's R&D application system states that “applications for R&D projects have not been
+opened yet”. UDHAM's announcements contain no project call published after RS-2025-01. <Cite of="udham-announcements udham-application-system" />
+
+</Note>
+
+### How is the support amount calculated?
+
+<Provision of="udham-rate-base" />
+
+The “expenditure amount on which the support is based” in the definition is the total of the expenses accepted in the
+project recommended for support. The rate is also set by the evaluation. The support amount is the product of these two
+values and cannot exceed the call's ceiling per project. <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-eh-call-2024-01" />
+
+<Note kind="example" title="Example calculation">
+
+Suppose that in the call RS-2025-01 the whole of 60 million TL of expenses is accepted as the basis of the support, and
+that the rate is set at 75%. The result of 60 million TL × 75% = 45 million TL exceeds the call's ceiling of 40 million TL
+per project. The support is **40 million TL**, and the remaining 20 million TL is the organization's share. This share is
+one third of the expenses and meets the co-financing of at least 25% that the call requires. <Cite of="regulation-udham-rd udham-rs-call-2025-01" />
+
+</Note>
+
+<UdhamSupportCalculator />
+
+### Limits by type of expense
+
+The Regulation supports materials, tools, machinery, equipment, software and hardware, the wages of the project manager
+and personnel, laboratory test and analysis expenses, and purchases of consultancy and training services. The Procedures
+and Principles add items such as service purchases, travel and accommodation to this list. <Cite of="regulation-udham-rd udham-rd-procedures" />
+
+<Provision of="udham-consultancy-limit" />
+
+The limit is stated as a percentage “of the project budget”. On the same base, the Procedures and Principles limit the
+expenses for tools, machinery, equipment, software and hardware to 50%, and set a limit of 20% on service purchases
+without stating its base. The call RS-2025-01, however, stated all three limits as a percentage “of the project support
+amount”. <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-rd-procedures" />
+
+| Type of expense | Procedures and Principles | Call RS-2025-01 | Source |
+| --- | --- | --- | --- |
+| Tools, machinery, equipment, software and hardware | At most 50% of the project budget | At most 50% of the project support amount | <Cite of="udham-rs-call-2025-01 udham-rd-procedures" /> |
+| Service purchases | At most 20%, base not stated | At most 20% of the project support amount | <Cite of="udham-rs-call-2025-01 udham-rd-procedures" /> |
+| Consultancy and training | At most 10% of the project budget | At most 10% of the project support amount | <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-rd-procedures" /> |
+
+<Note kind="warning" title="The base of the limits">
+
+The Regulation states the consultancy and training limit, and the Procedures and Principles state this limit together
+with the limit on tools and equipment, as a share of the project budget. The Procedures and Principles do not state the
+base of the limit on service purchases. The call RS-2025-01, however, states all three limits as a share of the project
+support amount. The project in the example calculation has a budget of 60 million TL and support of 40 million TL. In
+this project, the 50% limit for tools and equipment comes to 30 million TL on the basis of the budget, and to 20 million
+TL on the basis of the support amount. The call text of EH-2024-01 contains no separate limit by type of
+expense. <Cite of="regulation-udham-rd udham-rs-call-2025-01 udham-eh-call-2024-01 udham-rd-procedures" />
+
+</Note>
+
+### Personnel wages
+
+The Procedures and Principles set a ceiling on the wages of project personnel as multiples of the gross minimum wage in
+force in the relevant period. According to UDHAM's explanation, wages are written as gross amounts in the application
+budget. <Cite of="udham-rd-procedures udham-faq" />
+
+| Personnel | Wage ceiling | Source |
+| --- | --- | --- |
+| Holding a doctorate in one of the areas of expertise of the project subject | 10 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+| Holding a master's degree in one of the areas of expertise of the project subject | 8 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+| At least a bachelor's degree, more than 48 months from the bachelor's graduation to the application | 6 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+| At least a bachelor's degree, less than 48 months from the bachelor's graduation to the application | 4 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+| Associate degree graduate | 3 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+| High school education or below | 2 times the gross minimum wage | <Cite of="udham-rd-procedures" /> |
+
+### Expenses that are not supported
+
+The Procedures and Principles separately list the expenses for which no payment is made. VAT is not supported, except
+for organizations that have no right to deduct it. Overtime, premium payments and bonuses, depreciation, and
+distribution, marketing and advertising expenses are also on the list. Office, warehouse and stand rent, and energy and
+communication expenses are not supported. Consultancy and services obtained from the organization's partners who are
+natural persons, its board members, its managers and its employees are not supported either. Consultancy obtained to
+have the project proposal prepared is also on this list. Net wages that are not paid through a bank are not covered. An
+expense that is not listed among the items that can be supported cannot be claimed from the
+Ministry. <Cite of="udham-rd-procedures" />
+
+---
+
+## Application and evaluation
+
+The application dates, the application method and the application file are announced on the Ministry's website. The
+application is made with the required documents to the Ministry's Incoming Documents Unit by 16:00 on the last day at the
+latest. If applications are to be received electronically, this is announced separately. The call RS-2025-01 asked for
+the documents to be delivered by hand, wet-signed, stamped and initialed, and for two USB copies of the same documents. <Cite of="udham-rd-procedures udham-closed-calls" />
+
+The application file consists of the documents listed in the Procedures and Principles. They include a petition, the
+information and project application forms, and a letter of undertaking. The trade registry gazette, the signature
+circular, and the balance sheet and income statement for the previous accounting period are also required. The social
+security (SGK) documents for the last 12 months and the CVs of the personnel also go into the file. Documents showing
+that there is no tax or SGK debt and no ban on participating in tenders are also required. Every page of the documents
+must bear the company stamp and initials, and the last page the signature of an authorized person. An application made
+with missing documents is rejected without being evaluated. <Cite of="udham-rd-procedures" />
+
+Applications with complete documents go to the pre-evaluation. At this stage, it is examined whether the project has been
+supported by another institution, and whether it conforms to the definition of R&D, to the call announced and to the
+Ministry's strategy and policies. For a project found “Eligible” on all the criteria, three principal experts and one
+substitute expert are appointed. During the evaluation, the Ministry can carry out an on-site inspection at the
+organization, and it rejects the project of an organization whose R&D facilities and capability are not found
+sufficient. <Cite of="udham-rd-procedures" />
+
+The experts give each project a score out of 60. Project owners whose average is at least 35 are invited to the Ministry
+for a presentation. The Administration Evaluation gives a score out of 40, also taking into account the expert scores and
+the presentation. <Cite of="udham-rd-procedures" />
+
+<Provision of="udham-score" />
+
+The threshold of “at least 75 points” applies to the sum of the expert average and the Administration score. For example,
+a project with an expert average of 45 must receive at least 30 points from the Administration Evaluation to enter the
+list. For the projects on the list, the support decision is made on the basis of the project score and “within the
+framework of the available budget”. <Cite of="regulation-udham-rd udham-rd-procedures" />
+
+---
+
+## Contract and reporting
+
+1. **Contract.** For a project found eligible for support, a standard contract is signed between the Ministry and the
+   project owner. The support amount and the payment conditions are stated in the contract. The contract expenses are
+   borne by the project owner. <Cite of="regulation-udham-rd" />
+2. **Monitoring periods.** The monitoring periods are set in the contract and last 3 to 6 months, depending on the
+   duration of the project. At the end of each period, the project owner submits the implementation report and the
+   financial report attached to it to the Ministry and the monitor. Except for public institutions and organizations,
+   the financial report is approved by a sworn-in certified public accountant. <Cite of="regulation-udham-rd" />
+3. **Final report.** The final project report is submitted to the Ministry and the monitor within one month at the
+   latest after the project is completed. The remaining support payments of a project whose final report is rejected are
+   not made. <Cite of="regulation-udham-rd" />
+
+According to UDHAM's explanation, payments are made by applying the support rate to the expenditures in the
+implementation reports submitted at the end of the monitoring periods. No payment is made until the deficiencies in the
+report are remedied. No advance is paid, and the first payment cannot exceed 20% of the total support. At least 20% of
+the total support is left for the final payment, which is made after the final report is approved. <Cite of="regulation-udham-rd udham-rd-procedures udham-faq" />
+
+Expenditure documents must be issued within the support period. Requests for changes in scope, duration and
+administrative matters take effect after the Ministry's approval. The documents of the project are kept for 5 years after
+the support process is completed. <Cite of="regulation-udham-rd" />
+
+Matters relating to intellectual and industrial property rights are regulated by the contract. Under the Procedures and
+Principles, unless the contract provides otherwise, the rights to the intellectual products created in the project belong
+to the project owner, without prejudice to the rights of the Ministry and provided that they are exploited within the
+country. <Cite of="regulation-udham-rd udham-rd-procedures" />
+
+<Note kind="warning" title="Ban on support after cancellation">
+
+The Regulation states that a project owner whose support is cancelled is not given any other support or incentive by the
+Ministry “for five years”. The Procedures and Principles, however, separately regulate a project that is terminated or
+cancelled due to the negligence and fault of the project-executing organization. In this case, no duty or support of any
+kind is given to the executor and the researchers at fault “for up to five (5) years”. The two texts state differently to
+whom the ban applies and how long it lasts. <Cite of="regulation-udham-rd udham-rd-procedures" />
+
+</Note>
+
+<div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+    <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }} onClick={() => window.scrollTo(0, 0)}>
+        <Button size="xl" kind="primary">Project Consultancy</Button>
+    </Link>
+</div>
+
+---
+
+## Frequently asked questions
+
+<Questions />
+
+---
+
+## Related topics
+
+<RelatedTopics of="tubitak international-programs tuseb" />
+
+---
+
+## Official sources
+
+<Sources />

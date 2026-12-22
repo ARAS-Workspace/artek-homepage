@@ -198,6 +198,18 @@
       "title": { "tr": "22.10.2020, sayı 31282, Türkiye Sağlık Enstitüleri Başkanlığı Proje Destek Programlarına İlişkin Yönetmelik, m. 2 ve 8. Kapsam ve kabul edilmeyen giderler", "en": "October 22, 2020, No. 31282, Regulation on the Project Support Programs of the Health Institutes of Türkiye, Art. 2 and 8. Scope and expenses not accepted" },
       "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=34948&MevzuatTertip=5&MevzuatTur=7"
     },
+    "regulation-udham-rd": {
+      "group": "legislation",
+      "publisher": { "tr": "Mevzuat Bilgi Sistemi", "en": "Legislation Information System" },
+      "title": { "tr": "Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik, Resmî Gazete 27.02.2015, 22.11.2023 değişikliğiyle, m. 1, 3, 6, 10–15, 17, 19, 23–24, 28 ve 30. Başvuru şartları, oran, süre, izleme, ödemeler ve iptal", "en": "Regulation on Supporting Research and Development Projects, Official Gazette of February 27, 2015, with the amendment of November 22, 2023, Art. 1, 3, 6, 10–15, 17, 19, 23–24, 28 and 30. Application conditions, rate, duration, monitoring, payments and cancellation" },
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=20560&MevzuatTertip=5&MevzuatTur=7"
+    },
+    "udham-rd-procedures": {
+      "group": "legislation",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "Proje Başvuru ve Değerlendirme Usul ve Esasları, RS-2025-01 çağrısıyla yayımlanan metin, m. 3, 5–10, 12–13, 15–16 ve 19. Sektör, başvuru, puanlama, giderler, iptal ve fikri haklar", "en": "Procedures and Principles for Project Application and Evaluation, text published with the call RS-2025-01, Art. 3, 5–10, 12–13, 15–16 and 19. Sector, application, scoring, expenses, cancellation and intellectual property rights" },
+      "url": "https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf"
+    },
     "tubitak-1505": {
       "group": "programs",
       "publisher": { "tr": "TÜBİTAK", "en": "TÜBİTAK" },
@@ -353,6 +365,18 @@
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
       "title": { "tr": "İstihdamı Koruma Destek Programı, program sayfası. 2026 dönemlerinin başvuru tarihleri, 2026-2 dönemi koşulları ve mevzuat listesi", "en": "Employment Protection Support Program, program page. Application dates of the 2026 periods, conditions of the 2026-2 period and list of legislation" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi"
+    },
+    "udham-duties": {
+      "group": "programs",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "Kurumsal, Görevler, 22.12.2026 tarihinde okunan sayfa. Araştırma ve geliştirme programlarının hazırlanması ve uygulanması", "en": "Corporate, Duties, page read on December 22, 2026. Preparation and implementation of research and development programs" },
+      "url": "https://udham.uab.gov.tr/kurumsal/gorevler/"
+    },
+    "udham-faq": {
+      "group": "programs",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "Ar-Ge Destekleri, Sık Sorulan Sorular, 22.12.2026 tarihinde okunan sayfa. Personel ücretleri ve ödeme takvimi", "en": "R&D Support, Frequently Asked Questions, page read on December 22, 2026. Personnel wages and payment schedule" },
+      "url": "https://udham.uab.gov.tr/ar-ge-destekleri/sik-sorulan-sorular/"
     },
     "ipard-call-11": {
       "group": "calls",
@@ -593,6 +617,36 @@
       "publisher": { "tr": "TÜSEB", "en": "TÜSEB" },
       "title": { "tr": "2026-B2 B Grubu Proje Destek Programı çağrı metni, II. dönem, s. 1–4, 7 ve 8. Takvim, alanlar, bütçe, süre, THS ve yürütücü kuruluş", "en": "Call text of the 2026-B2 Group B Project Support Program, second period, pp. 1–4, 7 and 8. Calendar, areas, budget, duration, TRL and executing organization" },
       "url": "https://files.tuseb.gov.tr/tuseb/files/tbys/2026-b2-cagri-metni.pdf"
+    },
+    "udham-rs-call-2025-01": {
+      "group": "calls",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "UDHAM-RS-2025-01 Raylı Sistem Teknolojileri çağrı metni, Temmuz 2025, PDF s. 4–7. Bütçe, başvuru şartları, gider sınırları, burs, süre ve oran", "en": "UDHAM-RS-2025-01 Rail System Technologies call text, July 2025, PDF pp. 4–7. Budget, application conditions, expense limits, scholarship, duration and rate" },
+      "url": "https://udham.uab.gov.tr/media/udham/luggdupe/rayli-sistem-teknolojileri-c-ag-ri-metni-68cd553b05d5d.pdf"
+    },
+    "udham-eh-call-2024-01": {
+      "group": "calls",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "UDHAM-EH-2024-01 Herkes İçin Engelsiz Ulaşım çağrı metni, Eylül 2024, PDF s. 4–6. Bütçe, başvuru şartları, burs, süre, oran ve üst sınır", "en": "UDHAM-EH-2024-01 Barrier-Free Transport for All call text, September 2024, PDF pp. 4–6. Budget, application conditions, scholarship, duration, rate and ceiling" },
+      "url": "https://udham.uab.gov.tr/media/udham/mm1l1puv/erisilebilirlik-cagri-metni-udham-sdb.pdf"
+    },
+    "udham-closed-calls": {
+      "group": "calls",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "Ar-Ge Destekleri, Kapalı Çağrılar, 22.12.2026 tarihinde okunan sayfa. EH-2024-01 ve RS-2025-01 başvuru tarihleri ve başvuru şekli", "en": "R&D Support, Closed Calls, page read on December 22, 2026. Application dates and method of application of EH-2024-01 and RS-2025-01" },
+      "url": "https://udham.uab.gov.tr/ar-ge-destekleri/kapali-cagrilar/"
+    },
+    "udham-announcements": {
+      "group": "calls",
+      "publisher": { "tr": "UDHAM", "en": "UDHAM" },
+      "title": { "tr": "Duyurular, 22.12.2026 tarihinde okunan liste. Çağrı ve yarışma duyuruları", "en": "Announcements, list read on December 22, 2026. Announcements of calls and competitions" },
+      "url": "https://udham.uab.gov.tr/duyurular/"
+    },
+    "udham-application-system": {
+      "group": "calls",
+      "publisher": { "tr": "Ulaştırma ve Altyapı Bakanlığı", "en": "Ministry of Transport and Infrastructure" },
+      "title": { "tr": "Ar-Ge projeleri başvuru sistemi, 22.12.2026 tarihinde okunan giriş sayfası. Başvuruların durumu", "en": "R&D projects application system, entry page read on December 22, 2026. Status of applications" },
+      "url": "https://arge.uab.gov.tr/basvuru/index.xhtml"
     },
     "rd-centers-bulletin": {
       "group": "figures",
@@ -878,6 +932,17 @@
       "tuseb-strategic-rd-rules",
       "tuseb-news-ab-results-2026",
       "regulation-tuseb-projects"
+    ],
+    "udham": [
+      "regulation-udham-rd",
+      "udham-rs-call-2025-01",
+      "udham-eh-call-2024-01",
+      "udham-duties",
+      "udham-rd-procedures",
+      "udham-closed-calls",
+      "udham-faq",
+      "udham-announcements",
+      "udham-application-system"
     ]
   }
 }
