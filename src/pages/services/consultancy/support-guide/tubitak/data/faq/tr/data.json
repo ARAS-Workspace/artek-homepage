@@ -5,9 +5,9 @@
     "answer": "1501’de destek “geri ödemesiz (hibe)” olarak verilir. Oran her dönemin kabul edilen harcamasına uygulanır ve ödeme dönem dönem yapılır. Ancak kuruluşun kastı nedeniyle yürürlükten kaldırılan projelerde yapılan tüm ödemeler gecikme faiziyle geri alınır. 1832 ve 1833 yeşil dönüşüm çağrılarında ise destek geri ödemelidir ve bir kısmı proje sonunda hibeye dönüşür."
   },
   {
-    "question": "TÜBİTAK desteği Ar-Ge indirimiyle birlikte kullanılabilir mi?",
+    "question": "Ar-Ge indirimi 1501 desteğini azaltır mı?",
     "provision": "tubitak-1501-rd-deduction",
-    "answer": "1501’de aynı harcamalar için ulusal kamu kaynaklarından alınan geri ödemesiz destekler TÜBİTAK’a beyan edilen giderden düşülür. Karttaki fıkraya göre 5746 sayılı Kanun’daki “Ar-Ge ve Tasarım İndirimi” bu “madde kapsamında değerlendirilmez”, yani giderden düşülmez. Kredi şeklindeki geri ödemeli destekler de düşülmez. 1505’te aynı proje için hibe şeklindeki başka bir kamu desteği alınamaz, ancak Ar-Ge ve tasarım indirimi bu kurala girmez."
+    "answer": "1501’de aynı harcamalar için ulusal kamu kaynaklarından alınan geri ödemesiz destekler TÜBİTAK’a beyan edilen giderden düşülür. Karttaki fıkraya göre 5746 sayılı Kanun’daki “Ar-Ge ve Tasarım İndirimi” bu “madde kapsamında değerlendirilmez”, yani giderden düşülmez. Kredi şeklindeki geri ödemeli destekler de düşülmez. Aynı Kanun’daki gelir vergisi stopajı teşviki ve sigorta primi desteği ise proje personel maliyetine dâhil edilmez, TÜBİTAK’a beyan edilmez ve desteklenmez."
   },
   {
     "question": "1505 projesi en erken ne zaman başlar?",

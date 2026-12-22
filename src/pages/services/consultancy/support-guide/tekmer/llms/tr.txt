@@ -14,11 +14,11 @@
 
 # Teknoloji Merkezleri (TEKMER)
 
-Teknoloji merkezi (TEKMER), KOSGEB’in TEKMER adını kullanma hakkı tanıdığı merkezdir. Merkez, teknoloji veya yenilik
-odaklı iş fikri ya da proje sahibi girişimcilere ve işletmelere kuluçka (inkübasyon) ve iş geliştirme hizmetleri sunar.
-Ar-Ge ve inovasyon projesiyle merkeze kabul edilen işletme, proje süresince 5746 sayılı Kanun’daki teşviklerden
-yararlanır. Merkezi işleten anonim şirket (işletici kuruluş) ise KOSGEB’in Teknoloji Merkezi Destek Programı’ndan destek
-alabilir. [1] [2]
+Teknoloji merkezi (TEKMER), Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığının (KOSGEB)
+TEKMER adını kullanma hakkı tanıdığı merkezdir. Merkez, teknoloji veya yenilik odaklı iş fikri ya da proje sahibi
+girişimcilere ve işletmelere kuluçka (inkübasyon) ve iş geliştirme hizmetleri sunar. Ar-Ge ve inovasyon projesiyle
+merkeze kabul edilen işletme, proje süresince 5746 sayılı Kanun’daki teşviklerden yararlanır. Merkezi işleten anonim
+şirket (işletici kuruluş) ise KOSGEB’in Teknoloji Merkezi Destek Programı’ndan destek alabilir. [1] [2]
 
 - **Stopaj teşviki:** %80–95. Merkezdeki işletmenin personelinde oran eğitim durumuna göre değişir. [2]
 - **Uygulama süresinin sonu:** 31.12.2028. 5746 sayılı Kanun’un uygulama süresi. [2] [5]
@@ -58,9 +58,9 @@ Yönetmeliği de teşviklerin projenin onaylandığı tarihten itibaren ve proje
 >
 > “Yıllık raporunu her yılın mayıs ayı sonuna kadar elektronik ortamda işletici kuruluşa iletmesi gerekir. Bu süre içinde raporunu göndermeyen işletmelere işletici kuruluş tarafından 3 ay ek süre verilir. Ek süre sonunda raporun sunulmaması halinde, işletmelere muafiyet belgesi verilmez. Kasım ayı sonuna kadar raporun sunulmaması halinde, işletme TEKMER’den çıkarılması amacıyla Proje Değerlendirme Kurulu’na sunulur.”
 
-Rapor KOSGEB’e değil işletici kuruluşa iletilir ve süre iki aşamalıdır. Mayıs ayının sonunu kaçıran işletmeye “3 ay
-ek süre” verilir. Rapor bu sürede de gelmezse işletmeye “muafiyet belgesi verilmez”. Kasım ayının sonuna kadar da
-raporunu sunmayan işletme, merkezden çıkarılması için Proje Değerlendirme Kurulu’na sunulur. [1]
+Rapor KOSGEB’e değil işletici kuruluşa iletilir. Mayıs ayının sonunu kaçıran işletmeye “3 ay ek süre” verilir. Rapor bu
+sürede de gelmezse işletmeye “muafiyet belgesi verilmez”. Kasım ayının sonuna kadar da raporunu sunmayan işletme,
+merkezden çıkarılması için Proje Değerlendirme Kurulu’na sunulur. [1]
 
 İşletme, mevzuatın istediği aylık ve yıllık bilgileri süresi içinde işletici kuruluşa iletir. Kullandığı muafiyet ve
 istisnalara ilişkin bilgi ve belgeleri de işletici kuruluşa sunar. Teşviklerin takibi işletici kuruluşa aittir, ancak
@@ -97,18 +97,19 @@ yararlananlar 4691 sayılı Kanun’un geçici 2. maddesindeki teşviklerden ayr
 
 > **Örnek hesap**
 >
-> SGK’nın 2026 brüt asgari ücretine göre verdiği örnekte, imalat dışı bir sektörde prime esas kazancın alt sınırı üzerinden
-> hesaplanan teşviksiz prim tutarı 12.799,13 TL’dir. Önce 2 puanlık prim indirimi, sonra kalan işveren payının yarısı
-> uygulanır. Teşvik tutarı 3.922,31 TL, teşvik sonrası tutar **8.876,81 TL** olur. [5]
+> Sosyal Güvenlik Kurumu (SGK), 2026 brüt asgari ücretine göre bir örnek verir. Bu örnekte imalat dışı bir sektörde prime
+> esas kazancın alt sınırı üzerinden hesaplanan teşviksiz prim tutarı 12.799,13 TL’dir. Önce 2 puanlık prim indirimi,
+> sonra kalan işveren payının yarısı uygulanır. Teşvik tutarı 3.922,31 TL, teşvik sonrası tutar **8.876,81 TL** olur. [5]
 
 ---
 
 ## TEKMER işletici kuruluşuna yönelik destekler
 
 Teknoloji Merkezi Destek Programı’ndan TEKMER işletici kuruluşu ve teknoloji geliştirme bölgesi (TGB) yönetici şirketi
-yararlanabilir. İşletici kuruluş, TEKMER Adı Kullanım Hakkı Sözleşmesi imzalanan anonim şirkettir. TGB yönetici şirketi
-Kuruluş ve Performans Desteğine bölge dışında açtığı kuluçka merkezi için başvurabilir. Program 10 yıl sürer ve her
-desteğin oranı %100’dür. [1] [4]
+yararlanabilir. İşletici kuruluş, TEKMER Adı Kullanım Hakkı Sözleşmesi imzalanan anonim şirkettir. TGB yönetici şirketi,
+açtığı bölge dışı kuluçka merkezi için Kuruluş ve Performans Desteğine başvurabilir. Bölge dışı kuluçka merkezi, Sanayi
+ve Teknoloji Bakanlığının onayladığı ve teknoloji geliştirme bölgesi dışında faaliyet gösteren kuluçka merkezidir.
+Program 10 yıl sürer ve her desteğin oranı %100’dür. [1] [4]
 
 | Destek (2026)       | Yıllık üst limit | Azami süre | Geri ödeme | Kaynak       |
 | ------------------- | ---------------- | ---------- | ---------- | ------------ |
@@ -119,7 +120,8 @@ desteğin oranı %100’dür. [1] [4]
 Kuruluş ve Performans Desteğinde yazılım, personel, eğitim, danışmanlık, organizasyon ve tanıtım giderleri desteklenir.
 Hızlandırma Desteğinde personel gideri desteklenmez. Personel giderinde aylık üst limit yönetici için brüt asgari ücretin
 6 katı, diğer personel için 4 katıdır. Vergi, sosyal güvenlik primi ve benzeri yasal yükümlülükler dışında aynı gider
-için farklı kurum ve kuruluşlardan destek alınamaz. Kuruluş Desteğinden yalnızca bir kez yararlanılabilir. [1] [4]
+için farklı kurum ve kuruluşlardan destek alınamaz. Her yararlanıcı Kuruluş Desteğinden yalnızca bir kez faydalanabilir.
+Kurucular birden fazla TEKMER işletici kuruluşu kurmak için Kuruluş Desteğine başvurabilir. [1] [4]
 
 ### Yıllık üst limit nasıl güncellenir?
 
@@ -275,7 +277,7 @@ Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin �
 
 ## Resmî kaynaklar
 
-- [1] KOSGEB · [Teknoloji Merkezi Destek Programı Yönergesi, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [1] KOSGEB · [Teknoloji Merkezi Destek Programı Yönergesi, Rev. 5, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
 - [2] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
 - [3] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15, 19–21 ve 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
 - [4] KOSGEB · [Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)

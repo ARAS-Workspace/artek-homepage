@@ -14,11 +14,12 @@
 
 # Technology Centers (TEKMER)
 
-A technology center (TEKMER) is a center to which KOSGEB has granted the right to use the TEKMER name. The center offers
-incubation and business development services to entrepreneurs and companies with a technology- or innovation-focused
-business idea or project. A company admitted to the center with an R\&D and innovation project benefits from the
-incentives in Law No. 5746 for the duration of the project. The joint-stock company that runs the center (the operator),
-for its part, can receive support from KOSGEB's Technology Center Support Program. [1] [2]
+A technology center (TEKMER) is a center to which the Small and Medium Enterprises Development Organization (KOSGEB) has
+granted the right to use the TEKMER name. The center offers incubation and business development services to
+entrepreneurs and companies with a technology- or innovation-focused business idea or project. A company admitted to the
+center with an R\&D and innovation project benefits from the incentives in Law No. 5746 for the duration of the project.
+The joint-stock company that runs the center (the operator), for its part, can receive support from KOSGEB's Technology
+Center Support Program. [1] [2]
 
 - **Withholding incentive:** 80–95%. The rate depends on the education level of the personnel of the company in the center. [2]
 - **End of the implementation period:** Dec 31, 2028. Implementation period of Law No. 5746. [2] [5]
@@ -64,10 +65,10 @@ the project is approved and for the duration of the project. [1] [3]
 >
 > Our translation: “The company is required to send its annual report electronically to the operator by the end of May of each year. Companies that do not send their report within this period are given 3 months of additional time by the operator. If the report is not submitted at the end of the additional time, no exemption certificate is issued to the companies. If the report is not submitted by the end of November, the company is referred to the Project Evaluation Board for its removal from the TEKMER.”
 
-The report is sent to the operator, not to KOSGEB, and the time limit has two stages. A company that misses the end of
-May is given “3 months of additional time”. If the report does not arrive within this time either, “no exemption
-certificate is issued” to the company. A company that has still not submitted its report by the end of November is
-referred to the Project Evaluation Board for removal from the center. [1]
+The report is sent to the operator, not to KOSGEB. A company that misses the end of May is given “3 months of additional
+time”. If the report does not arrive within this time either, “no exemption certificate is issued” to the company. A
+company that has still not submitted its report by the end of November is referred to the Project Evaluation Board for
+removal from the center. [1]
 
 The company sends the monthly and annual information required by the legislation to the operator within the time limit.
 It also submits to the operator the information and documents on the exemptions it uses. Monitoring the
@@ -107,10 +108,10 @@ Law No. 4691. Law No. 5746 applies until December 31, 2028. [2] [5]
 
 > **Example calculation**
 >
-> In SGK's example based on the 2026 gross minimum wage, the premium amount without incentives, calculated on the minimum
-> earnings subject to premium in a non-manufacturing sector, is 12,799.13 TL. First the 2-point premium reduction is
-> applied, then half of the remaining employer's share. The incentive amount is 3,922.31 TL, and the amount after the
-> incentive is **8,876.81 TL**. [5]
+> The Social Security Institution (SGK) gives an example based on the 2026 gross minimum wage. In this example, the
+> premium amount without incentives, calculated on the minimum earnings subject to premium in a non-manufacturing sector,
+> is 12,799.13 TL. First the 2-point premium reduction is applied, then half of the remaining employer's share. The
+> incentive amount is 3,922.31 TL, and the amount after the incentive is **8,876.81 TL**. [5]
 
 ---
 
@@ -118,8 +119,10 @@ Law No. 4691. Law No. 5746 applies until December 31, 2028. [2] [5]
 
 The TEKMER operator and the technology development zone (TDZ) management company can benefit from the Technology Center
 Support Program. The operator is the joint-stock company with which the Agreement on the Right to Use the TEKMER Name has
-been signed. The TDZ management company can apply for the Establishment and Performance Supports for an incubation center
-it has opened outside the zone. The program lasts 10 years, and the rate of each support is 100%. [1] [4]
+been signed. The TDZ management company can apply for the Establishment and Performance Supports for an off-zone
+incubation center it has opened. An off-zone incubation center is an incubation center approved by the Ministry of
+Industry and Technology that operates outside a technology development zone. The program lasts 10 years, and the rate of
+each support is 100%. [1] [4]
 
 | Support (2026)        | Annual upper limit | Maximum duration | Repayment | Source       |
 | --------------------- | ------------------ | ---------------- | --------- | ------------ |
@@ -131,7 +134,8 @@ Under the Establishment and Performance Supports, software, personnel, training,
 expenses are supported. Under the Acceleration Support, personnel expenses are not supported. For personnel expenses, the
 monthly upper limit is 6 times the gross minimum wage for a manager and 4 times for other personnel. Apart from tax,
 social security premium and similar legal obligations, support cannot be received from different institutions and
-organizations for the same expense. The Establishment Support can be used only once. [1] [4]
+organizations for the same expense. Each beneficiary can use the Establishment Support only once. Founders can apply for
+the Establishment Support to set up more than one TEKMER operator. [1] [4]
 
 ### How is the annual upper limit updated?
 
@@ -309,7 +313,7 @@ Yes, but the full-time equivalent of the support staff “cannot exceed ten perc
 
 ## Official sources
 
-- [1] KOSGEB · [Technology Center Support Program Directive, December 18, 2026, Art. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 and Provisional Art. 1–3. Supports, admission, obligations and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
+- [1] KOSGEB · [Technology Center Support Program Directive, Rev. 5, December 18, 2026, Art. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 and Provisional Art. 1–3. Supports, admission, obligations and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
 - [2] Legislation Information System · [Law No. 5746, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
 - [3] Legislation Information System · [Implementation and Audit Regulation on Supporting R&D and Design Activities, Art. 7–15, 19–21 and 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
 - [4] KOSGEB · [Technology Center Support Program, support elements and application tables, upper limit for 2026 and frequently asked questions](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)

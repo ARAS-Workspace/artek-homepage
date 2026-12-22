@@ -64,12 +64,13 @@ falls below the limit regains the status with the data of a single period. The m
 company, on the other hand, is determined by the data of the last accounting period. [1]
 
 KOSGEB programs require the company to be registered and active in the KOSGEB database, and its company declaration to
-be up to date. SME status is assessed according to the up-to-date company declaration on the date on which the
-application form is first approved in the system. The sector condition of the programs is determined by the economic
-activity code (NACE code). For example, the Business Development Support and the Capacity Development Support Program
-are open to companies in manufacturing (Section C). Companies in the divisions of telecommunications (61), computer
-programming and consultancy (62), computing infrastructure and data processing (63) and scientific research and
-development (72) can also apply to these two programs. [3] [5] [13]
+be up to date. In the directives of the Entrepreneur Support, Capacity Development, SME Digital Transformation, Global
+Competitiveness and YÖNDE programs, SME status is assessed according to the up-to-date company declaration on the date
+on which the application form is first approved in the system. The sector condition of the programs is determined by the
+economic activity code (NACE code). For example, the Business Development Support and the Capacity Development Support
+Program are open to companies in manufacturing (Section C). Companies in the divisions of telecommunications (61),
+computer programming and consultancy (62), computing infrastructure and data processing (63) and scientific research and
+development (72) can also apply to these two programs. [3] [5] [22] [27] [26] [13]
 
 ---
 
@@ -79,26 +80,32 @@ Companies in the sectors that KOSGEB supports can apply for the Business Start-u
 Program within one year from their date of establishment. Companies established on or after December 16, 2024 can apply
 until December 31, 2026 without the one-year condition, if they meet the other conditions. The Business Start-up Support
 can be applied for at any time. Except for companies that fit the definition of a digital company, the entrepreneur must
-complete the traditional entrepreneurship training before applying. The support is non-repayable at a rate of 100%, and
-its duration is 24 months. [3] [10]
+complete the traditional entrepreneurship training before applying. The entrepreneur must also hold a share of at least
+50% in the company and be authorized to represent it alone. From three years before the establishment of the company up
+to the application, the entrepreneur must not have had another sole proprietorship or a share of 25% or more in another
+company. For companies that fit the definition of a digital company, these three conditions do not apply, and for
+companies that hold a Technology Startup Badge, the share and representation conditions do not apply. The support is
+non-repayable at a rate of 100%, and its duration is 24 months. [3] [10]
 
 The support has two elements. Companies set up in line with the Ministry of Industry and Technology's definition of a
 digital company receive non-repayable support equal to the platform registration fee set by the Ministry.
 Companies whose entrepreneur is young, a woman, a person with a disability, a veteran or a first-degree relative of a
 martyr can receive performance support of up to 8 gross minimum wages in total. This support is paid in eight
 three-month periods, as one gross minimum wage for each period. For payment, the sales in the period must be at least one
-gross minimum wage, and the total premium days of those employed under a contract of service at least 90. [3]
+gross minimum wage, and the total premium days of those employed under a contract of service at least 90. If the
+entrepreneur's Bağ-Kur (4B) registration started for the first time in this company, the entrepreneur's own premium days
+are also added to this total. [3]
 
 The amendment of October 5, 2026 removed the establishment support, paid as 10,000 TL to a sole proprietorship and as
 20,000 TL to a capital company, and the personnel expense support within the scope of business start-up. The same
 amendment reduced the duration of the Business Start-up Support from 36 months to 24 months. [3]
 
 Companies in manufacturing and in the divisions coded 61, 62, 63 and 72 can apply for the Business Development Support
-within three years from their date of establishment. For companies that hold a Technology Startup Badge, the year
-condition does not apply. The personnel, machinery-equipment and molds, software and service procurement expenses of the
-project are supported at a rate of 80% and on a repayable basis. The project duration is 24 months. Applications are
-made in the periods announced in the calendar form, and the advanced entrepreneurship training must be completed
-beforehand. [3] [10]
+within three years from their date of establishment. The share and representation conditions apply to this support too.
+For companies that hold a Technology Startup Badge, the year condition and the share and representation conditions do
+not apply. The personnel, machinery-equipment and molds, software and service procurement expenses of the project are
+supported at a rate of 80% and on a repayable basis. The project duration is 24 months. Applications are made in the
+periods announced in the calendar form, and the advanced entrepreneurship training must be completed beforehand. [3] [10]
 
 > **Entrepreneur Support Program Directive, Article 8/5** [3]
 >
@@ -129,7 +136,7 @@ is at most 24 months. [15] [25]
 
 | Support                        | Rate and type of payment | Upper limit   | Source |
 | ------------------------------ | ------------------------ | ------------- | ------ |
-| Independent assessment support | 100%, non-repayable      | 50,000 TL     | [25]   |
+| Independent evaluation support | 100%, non-repayable      | 50,000 TL     | [25]   |
 | Personnel expense support      | 80%, repayable           | 10,000,000 TL | [25]   |
 
 The personnel support is given for personnel who did not work in the company in the last 4 months before the
@@ -152,11 +159,11 @@ rate of 70% and on a repayable basis, up to 7,000,000 TL. Repayment is made in 4
 periods, after the 12-month grace period following the end of the project. The supported projects start on April
 1, 2027. [7]
 
-This rate and upper limit belong to the 2026-01 call. The Directive fixes the type of support as repayable, and leaves
-the rate and the upper limit in TL to be announced in each call. For sub-component 1.1, on the decarbonization of energy
-systems, the rate in the Directive is 60% and the upper limit is the equivalent of 500,000 US dollars. For
-sub-component 1.2, on resource efficiency and the reduction of the carbon footprint, the rate is 70% and the upper limit
-is the equivalent of 150,000 US dollars. [21]
+This rate and upper limit belong to the 2026-01 call. The Directive fixes the type of support as repayable. The rate and
+the upper limit in TL are announced in each call, within the rates and upper limits the Directive sets for the
+sub-components. For sub-component 1.1, on the decarbonization of energy systems, the rate in the Directive is 60% and
+the upper limit is the equivalent of 500,000 US dollars. For sub-component 1.2, on resource efficiency and the reduction
+of the carbon footprint, the rate is 70% and the upper limit is the equivalent of 150,000 US dollars. [21]
 
 ---
 
@@ -170,7 +177,7 @@ in the divisions coded 61, 62, 63 and 72 can benefit from the program. Micro ent
 manufacturing must hold a valid Industrial Registry Certificate on the date it first approves the application form, and
 must have had a Lean Maturity Assessment Analysis (YODA) carried out. For projects aimed at digital transformation
 investment, a digital transformation or digital maturity
-assessment. [5] [13]
+assessment is also required. [5] [13]
 
 > **Capacity Development Support Program Directive, Article 13/8** [5]
 >
@@ -181,8 +188,8 @@ assessment. [5] [13]
 The words “on or before the announced last application date” require the report to be dated no later than the last day
 of the application period. The words “within the last year”, for their part, limit the time to one year back from the
 date on which the application form is first approved. For example, a YODA report obtained 13 months before the form is
-first approved does not meet this condition. the digital transformation or digital maturity assessment
-report [5]
+first approved does not meet this condition. The same two conditions apply to the digital transformation or digital
+maturity assessment report. [5]
 
 The program is open to fast-growing companies. A fast-growing company must have at least 10 employees (3,600 premium
 days) in the starting year on which the calculation is based. Its employment or net sales must also have increased by an
@@ -214,10 +221,11 @@ approval are not taken into account. [5] [13]
 ### Global Competitiveness
 
 The Global Competitiveness Support Program also provides non-repayable support for the interest or profit share expense
-of the loan. The loan minimum is 30,000,000 TL, and the upper limit is 75,000,000 TL. The project duration is 24 months,
-and it can be extended to at most 30 months at the request of the company. The loan term of each loan is at most
-36 months. Companies for which a support decision has been taken are enabled to benefit from the surety of the Credit
-Guarantee Fund or of Katılım Finans Kefalet. [18] [27]
+of the loan. The loan minimum is 30,000,000 TL, and the upper limit is 75,000,000 TL. The project duration is 24 months.
+If the company requests it, additional time of 3 or 6 months can be granted by a decision of the board, and the total
+duration cannot exceed 30 months. The loan term of each loan is at most 36 months. Companies for which a support
+decision has been taken are enabled to benefit from the surety of the Credit Guarantee Fund or of Katılım Finans
+Kefalet. [18] [27]
 
 According to the Directive, the interest support points are at most 20 and are set by an approval of the President of
 KOSGEB. KOSGEB announced the first application period of 2026 as September 7–30, 2026, and declared 20 points for this
@@ -264,7 +272,7 @@ consultancy and assessment services. The upper limit of the program is 700,000 T
 | Digital transformation assessment analysis and roadmap | 20,000 TL               | 40,000 TL                    | [26]   |
 | Sustainability reporting                               | 100,000 TL              | 200,000 TL                   | [26]   |
 | YODA                                                   | 20,000 TL               | 40,000 TL                    | [26]   |
-| Independent assessment report                          | 150,000 TL              | 450,000 TL                   | [26]   |
+| Independent evaluation report                          | 150,000 TL              | 450,000 TL                   | [26]   |
 
 The upper limits of the services over the program add up to 730,000 TL. The support paid, however, cannot exceed the
 program's upper limit of 700,000 TL. The digital transformation service and sustainability reporting can each be used at
@@ -280,11 +288,17 @@ an independent audit firm. [26]
 
 The words “small and medium-sized enterprises in the NACE code Section C – Manufacturing sector” limit the three
 services to small and medium-sized enterprises in manufacturing. Micro enterprises cannot benefit from these three
-services. Micro, small and medium-sized enterprises, on the other hand, can benefit from the independent assessment
-service. This service covers the independent assessment reports of applications to the Technology-Focused Industry
+services. Micro, small and medium-sized enterprises, on the other hand, can benefit from the independent evaluation
+service. This service covers the independent evaluation reports of applications to the Technology-Focused Industry
 Initiative Program. The Strategic Product Support Program also supports these reports with up to 50,000 TL, but support
 cannot be received from two KOSGEB programs for the same
 expense. [25] [26]
+
+> **Application conditions on the YÖNDE program page**
+>
+> The YÖNDE program page states no sector or size condition in its application conditions or in its frequently asked
+> questions. The Directive, however, limits the digital transformation, sustainability reporting and YODA services to
+> small and medium-sized enterprises in manufacturing. [16] [26]
 
 ### Artificial Intelligence Loan
 
@@ -376,7 +390,7 @@ the loan, and no interest or commission is applied. [3] [4] [5] [7] [25]
 | --------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------- | -------------- |
 | Business Start-up Support                                                   | Non-repayable                                                     | 100%                                                                         | [3]            |
 | Business Development Support                                                | Repayable                                                         | 80%, at most 2,250,000 TL (2,500,000 TL for certain groups of entrepreneurs) | [3]            |
-| Strategic Product                                                           | Repayable for personnel, non-repayable for independent assessment | 80% and 10,000,000 TL, 100% and 50,000 TL                                    | [25]           |
+| Strategic Product                                                           | Repayable for personnel, non-repayable for independent evaluation | 80% and 10,000,000 TL, 100% and 50,000 TL                                    | [25]           |
 | Green Industry, 2026-01 call                                                | Repayable                                                         | 70%, at most 7,000,000 TL                                                    | [7]            |
 | Capacity Development, SME Digital Transformation and Global Competitiveness | Non-repayable support for loan interest                           | 20 points                                                                    | [11] [13] [18] |
 | Artificial Intelligence Loan                                                | Interest-free and commission-free loan                            | At most 5,000,000 TL                                                         | [4]            |
@@ -463,7 +477,7 @@ In the text in force, the loan is transferred to the GO Dijital Wallet account a
 
 ## Official sources
 
-- [1] Legislation Information System · [Regulation on Small and Medium-Sized Enterprises, Art. 4–6 and 8–12. Classes, SME status, types of enterprise and number of employees](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=7297&MevzuatTertip=5&MevzuatTur=21)
+- [1] Legislation Information System · [Regulation on Small and Medium-Sized Enterprises, Official Gazette of May 25, 2023, with the amendment of August 7, 2025, Art. 4–6 and 8–12. Classes, SME status, types of enterprise and number of employees](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=7297&MevzuatTertip=5&MevzuatTur=21)
 - [2] KOSGEB · [Employment Protection Support Program Directive, Rev. 5, May 1, 2026, 2026-1 period, Art. 10–11 and 18. Performance support, financing support and payment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2026/2026.05.01/%C4%B0stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Y%C3%B6nergesi_.pdf)
 - [3] KOSGEB · [Entrepreneur Support Program Directive, Rev. 16, November 6, 2026, Art. 4–8, 16–17, 37–38, Provisional Art. 4 and the amendment footnotes. Support elements, eligibility conditions and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.06/GDP_Yo%CC%88nergesi_%2816%29_%281%29.pdf)
 - [4] KOSGEB · [Artificial Intelligence Loan Directive, Rev. 02, October 20, 2026, Art. 4–6, 8–9, 13 and the amendment footnotes. Execution, upper limit, guarantee, block and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/2026.09.28/Yapay_Zeka_Kredi_Yo%CC%88nergesi_Rev.02.pdf)
@@ -478,13 +492,13 @@ In the text in force, the loan is transferred to the GO Dijital Wallet account a
 - [13] KOSGEB · [Capacity Development Support Program, application conditions, table of support elements and the EYDEP note](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi)
 - [14] KOSGEB · [SME Technological Product Investment (TEKNOYATIRIM) Support Program, program page. Its place among the repealed supports and the date it closed to applications](https://kosgeb.gov.tr/site/tr/genel/destekdetay/6443/kobi-teknolojik-urun-yatirim-teknoyatirim-destek-programi)
 - [15] KOSGEB · [Strategic Product Support Program, application conditions and table of support elements](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
-- [16] KOSGEB · [YÖNDE - Mentoring and Assessment Support Program, scope of the program and support limits per service](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
+- [16] KOSGEB · [YÖNDE - Mentoring and Assessment Support Program, application conditions, table of support elements and frequently asked questions](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
 - [17] KOSGEB · [Artificial Intelligence Loan Program from KOSGEB for Technology Startups, announcement of July 9, 2026. Application period, loan amount, repayment and services](https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi)
 - [18] KOSGEB · [Global Competitiveness Support Program, application conditions and table of support elements](https://kosgeb.gov.tr/site/tr/genel/destekdetay/9206)
 - [19] KOSGEB · [Announcement of the 1st application period of 2026 of the Global Competitiveness Support Program, September 7, 2026. Application dates, application paths and interest support points](https://www.kosgeb.gov.tr/site/tr/genel/detay/9476/kobilerin-kuresel-rekabet-gucunu-artiracak-destek-programina-basvurular-basladi)
 - [20] KOSGEB · [Employment Protection Support Program, program page. Application dates of the 2026 periods, conditions of the 2026-2 period and list of legislation](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi)
 - [21] KOSGEB · [Green Industry Support Program Directive, Rev. 01, December 9, 2026, Art. 4 and 7. Sub-components, support rates and upper limits](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Yes%CC%A7il_Sanayi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
-- [22] KOSGEB · [SME Digital Transformation Support Program Directive, Rev. 06, October 9, 2026, Art. 5–7, 17 and 18. Scope, loan limits, loan term, eligibility conditions, support payment and relation to other support](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)
+- [22] KOSGEB · [SME Digital Transformation Support Program Directive, Rev. 06, October 9, 2026, Art. 5–7 and 16–18. Scope, loan limits, loan term, eligibility conditions, monitoring, support payment and relation to other support](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)
 - [23] KOSGEB · [SEGEM Support Program Directive, Rev. 02, October 13, 2026, Art. 4–6, 13 and 31. Operator, annual upper limit, periods and entry into force](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/2026/2026.10.14/SEGEM_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
 - [24] KOSGEB · [List of Repealed Supports, version read on December 22, 2026. The date TEKNOYATIRIM closed to applications](https://www.kosgeb.gov.tr/site/tr/genel/destekler/6530/yururlukten-kaldirilan-destekler)
 - [25] KOSGEB · [Strategic Product Support Program Directive, Rev. 04, May 6, 2026, Art. 5–7 and 23. Application, duration, rates, upper limits and repayment](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/2026.05.06/Stratejik_%C3%9Cr%C3%BCn_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf)
