@@ -21,8 +21,8 @@ whose investment plan it has approved. The Small and Medium Enterprises Developm
 contributes to the interest on the bank loan used by small and medium-sized enterprises (SMEs) in manufacturing that
 meet the conditions. [1] [2] [3]
 
-- **Priority investment threshold:** 15,100,000 TL. The 2026 amount in regions 1 and 2, 7,500,000 TL in the other regions. [2] [4] [8]
-- **Strategic Initiative threshold:** 62,700,000 TL. The 2026 amount for digital transformation investments that can be supported without the evaluation process. [2] [4]
+- **Operating period requirement:** 5 years. A capital company applying to the Ministry's program must have been in operation for at least this period on the date of application. [1]
+- **End of the application period:** Dec 31, 2030. Under Decision No. 9903, applications for an incentive certificate made until this date are assessed. [2]
 - **KOSGEB loan upper limit:** 20,000,000 TL. Minimum 1,000,000 TL, loan term at most 36 months. [3] [9]
 - **KOSGEB interest support points:** 20 points. Non-repayable support for loan interest, the points on the program page. [3]
 
@@ -343,12 +343,12 @@ The machinery, equipment, software and hardware bought with the support are owne
 ## Official sources
 
 - [1] Official Gazette · [July 26, 2024, No. 32613, Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 3–13. Definitions, scope, application, review, monitoring and completion](https://www.resmigazete.gov.tr/eskiler/2024/07/20240726-16.htm)
-- [2] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 4–8 and 34, and the transitional provisions](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
-- [3] KOSGEB · [SME Digital Transformation, conditions, financial institutions, loan term and interest support points](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [2] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 2–6, 8–9, 11, 15–20, 22, 29 and 33–35, Provisional Art. 1–2, and Annexes 2, 3 and 5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [3] KOSGEB · [SME Digital Transformation Support Program, application conditions, table of support elements, financial institutions party to the protocol and frequently asked questions. Version read on December 22, 2026](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 and 16/2-b as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] Ministry of Industry and Technology · [Investment Incentive System presentation, V11, pp. 21 and 44. The Strategic Initiative Program and digital and green transformation investments](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YatirimTesvikSistemiSunumuV11.pdf)
 - [6] Ministry of Industry and Technology · [Investment Incentive System note, file dated March 9, 2026, pp. 7–8. Implementation concerning the Strategic Initiative Program and green and digital transformation](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
-- [7] KOSGEB · [YÖNDE - Mentoring and Assessment Support Program, application conditions, table of support elements and frequently asked questions](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
+- [7] KOSGEB · [YÖNDE - Mentoring and Assessment Support Program, application conditions, table of support elements and frequently asked questions. Version read on December 22, 2026](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
 - [8] Official Gazette · [July 12, 2025, No. 32954, Communiqué Amending the Communiqué on the Implementation Principles of the Digital Transformation Support Program, Art. 1, 5 and 6. New name, incentive system and minimum fixed investment amount](https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm)
 - [9] KOSGEB · [SME Digital Transformation Support Program Directive, Rev. 06, October 9, 2026, Art. 5–7 and 16–18. Scope, loan limits, loan term, eligibility conditions, monitoring, support payment and relation to other support](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)
 - [10] KOSGEB · [SME Digital Transformation Support Program Support Calculation Table, Annex 15 to the Directive, Rev. 01, May 11, 2026. Example: 20,000,000 TL loan, 36-month loan term and 20 interest support points](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Destek_Hesaplama_Tablosu.xlsx)

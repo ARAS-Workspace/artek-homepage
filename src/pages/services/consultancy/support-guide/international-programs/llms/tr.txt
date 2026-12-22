@@ -19,8 +19,8 @@ destekler. Böyle bir projede önce uluslararası ortaklık koşullarına, ardı
 ve destek oranına bakılır. Örneğin Eurostars’ta konsorsiyumun uygunluğunu uluslararası çağrı, Türk tarafının bütçesini
 Türkiye Bilimsel ve Teknolojik Araştırma Kurumu’nun (TÜBİTAK) ulusal çağrısı belirler. [3] [6] [7] [9]
 
-- **Eurostars-3 12. çağrısının kapanışı:** 04.03.2027. Uluslararası başvurular Brüksel saatiyle 14.00’e kadar alınır. [17]
-- **2026/2 Eurostars çağrısında Türk ortakların bütçe üst sınırı:** 600.000 avro. Türk kuruluşların ortak başvurusunda en fazla 850.000 avro. [3]
+- **Yurt dışı danışmanlık ve hizmet alımı üst sınırı:** %20. Projenin kabul edilen harcamaları içindeki pay, 1709 ve 1719’da çağrıda belirtilmişse proje bazında %50’ye kadar artırılabilir. [2] [15]
+- **Ön ödeme üst sınırı:** %30. 1509, 1709 ve 1719’da ilk dönemde destek kapsamına alınan, sonraki dönemlerde artırılmış kalan proje bütçesine oranla. [2] [15]
 - **1509 destek oranı üst sınırı:** %60–75. Büyük ölçekli kuruluşlarda %60, KOBİ’lerde %75. [2]
 - **Ufuk Avrupa fonlama oranı:** %100. Araştırma ve inovasyon eyleminde en yüksek oran, inovasyon eyleminde %70. [1] [5]
 
@@ -241,8 +241,8 @@ olarak verilir. 2026/2 çağrısında başvuru KOBİ tanımına uyan kuruluşlar
 başvuruları 27 Temmuz 2026’da kapandı. [8] [16]
 
 2026/2 çağrısında üst limitler, uzman kişi veya kuruluş Türkiye’deyse her iki destekte 150.000 TL, yurt dışındaysa
-5.000 avrodur. Eğitime yönelik seyahat giderleri en fazla 1.500 avro desteklenir. TEYDEB limit tablosu eğitim ve
-yazdırma desteği için aynı tutarları gösterir. [8] [13]
+5.000 avroydu. Eğitime yönelik seyahat giderlerinde üst sınır 1.500 avroydu. TEYDEB limit tablosu eğitim ve yazdırma
+desteği için aynı tutarları gösterir. [8] [13]
 
 Koordinatör adayı eğitim desteğinden yalnızca bir kez yararlanır. Proje yazdırma desteğinden de aynı konu ve
 kapsamdaki proje için yalnızca bir kez yararlanılır. Ödeme için harcama belgeleri, hizmet alındıktan sonra 1709 ön
@@ -258,21 +258,21 @@ da Ufuk Avrupa’ya asosiye ülkedir. Amaç piyasaya sürülebilecek ürün, sü
 süresi her çağrının kendi duyurusunda belirlenir. [4] [12]
 
 2026 Afetlere Dayanıklılık, Müdahale ve İyileştirme çağrısının ulusal başvuruları 16 Aralık 2026’da kapandı. Çağrıda
-ulusal bütçe 2.500.000 avro, Türk ortakların proje bütçesi en fazla 500.000 avro, proje süresi en fazla 36 aydır.
-Sermaye şirketi dışındaki kurumların payı toplam proje bütçesinin en fazla %30’udur. Ulusal başvurular kuruluş bazlı ön
-kayıttan sonra PRODİS üzerinden **tek aşamada** alınır. [4]
+ulusal bütçe 2.500.000 avro, Türk ortakların proje bütçesi en fazla 500.000 avro, proje süresi en fazla 36 aydı.
+Sermaye şirketi dışındaki kurumların payı toplam proje bütçesinin en fazla %30’uydu. Ulusal başvurular kuruluş bazlı ön
+kayıttan sonra PRODİS üzerinden **tek aşamada** alındı. [4]
 
 Çağrıda yazılı oranlar KOBİ için %75, büyük ölçekli kuruluş için %60, sayılan kamu kurumları ve vakıf üniversiteleri
-için %100’dür. Projelerin teknoloji hazırlık seviyesi (TRL) 5 veya üzerinden başlaması ve sonuçlarının proje bitiminden
-sonraki 24 ay içinde uygulanabilirlik veya ticarileşme potansiyeli taşıması öngörülür. [4]
+için %100’dü. Projelerin teknoloji hazırlık seviyesi (THS) 5 veya üzerinden başlaması ve sonuçlarının proje bitiminden
+sonraki 24 ay içinde uygulanabilirlik veya ticarileşme potansiyeli taşıması öngörüldü. [4]
 
 > **Destek oranları**
 >
 > Bu çağrı da oranları sabit sayılar olarak yazar. Yönerge’nin 19. maddesi ise aynı oranları üst sınır olarak koyar. [4] [15]
 
-Hakem değerlendirmesi ziyaretli yapılır. Kurul değerlendirmesinde eşik değer 100 üzerinden 55’tir. Dönem raporları
-ocak–haziran ve temmuz–aralık dönemleri için verilir. Her rapor dönemin bitişini izleyen ikinci ayın sonuna kadar
-sunulur. Örneğin ocak–haziran döneminin raporu en geç 31 Ağustos’ta verilir. [4]
+Bu çağrıda hakem değerlendirmesi ziyaretli yapılır. Kurul değerlendirmesinde eşik değer 100 üzerinden 55’tir. Dönem
+raporları ocak–haziran ve temmuz–aralık dönemleri için verilir. Her rapor dönemin bitişini izleyen ikinci ayın sonuna
+kadar sunulur. Örneğin ocak–haziran döneminin raporu en geç 31 Ağustos’ta verilir. [4]
 
 [Proje Danışmanlığı](/services/consultancy/project)
 
@@ -318,7 +318,7 @@ Teminat mektubu, kefalet mektubu veya kefalet senedi “proje destek bitiş tari
 >
 > “Proje yazma - sunma eğitimi desteğinden faydalanan koordinatör adayı, Proje Yazdırma Desteğinden faydalanamaz.”
 
-Eğitim desteğinden yararlanan koordinatör adayı “Proje Yazdırma Desteğinden faydalanamaz”. 2026/2 çağrısı da aynı proje için tek başvuruda iki desteğin birlikte istenemeyeceğini yazar. Koordinatör adayı aynı proje için koordinatörlük desteğinden ikinci kez de yararlanamaz.
+Eğitim desteğinden yararlanan koordinatör adayı “Proje Yazdırma Desteğinden faydalanamaz”. 27 Temmuz 2026’da kapanan 2026/2 çağrısı da aynı proje için tek başvuruda iki desteğin birlikte istenemeyeceğini belirtti. Koordinatör adayı aynı proje için koordinatörlük desteğinden ikinci kez de yararlanamaz.
 
 ---
 
@@ -340,12 +340,12 @@ Eğitim desteğinden yararlanan koordinatör adayı “Proje Yazdırma Desteğin
 - [6] Eureka · [Eurostars-3 11. çağrı sayfası, Eureka proje platformu. 9 Temmuz–10 Eylül 2026, yedi uygunluk ölçütü, Eurostars ülkeleri ve süre uzatımı](https://myeurekaproject.org/competition/29/overview)
 - [7] TÜBİTAK · [1709-EUREKA-EUROSTARS 2026 yılı 2. çağrısı duyurusu, 20.07.2026. Türkiye’den katılım ve yabancı ortak](https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2026-yili-2-cagrisi-acildi)
 - [8] TÜBİTAK · [Eurostars Koordinatörlük Desteği Programı 2026/2 Ulusal Çağrı Duyurusu, böl. 3, 6, 8–13 ve 17. Destek türleri, üst limitler, oran ve takvim](https://tubitak.gov.tr/sites/default/files/2026-06/Eurostars_Koordinatorluk_Destegi_Programi_2026-2_Ulusal_Cagri_Duyurusu.pdf)
-- [9] TÜBİTAK · [1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Destek hakkında, kimler başvurabilir, başvuru tarihleri ve sıkça sorulan sorular](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
+- [9] TÜBİTAK · [1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı, program sayfası. Destek hakkında, kimler başvurabilir, başvuru tarihleri ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
 - [10] TÜBİTAK TEYDEB · [Mali Rapor Hazırlama Kılavuzu, sürüm 01.04, 23.03.2026, m. 44–47, 55 ve 78–79. Ön ödeme, teminat ve senet, 1505 ödemeleri, ekonomik fizibilite raporu ve yerli malı](https://tubitak.gov.tr/sites/default/files/2026-04/Mali_Rapor_Hazirlama_Kilavuzu.pdf)
-- [11] TÜBİTAK · [Ufuk Avrupa portalı, Çağrılar / Konu Başlıkları / Fonlama Çeşitleri. Eylem türleri, destek oranları ve dolaylı maliyet desteği](https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri)
-- [12] TÜBİTAK · [1719 Eureka Network Çağrıları, program sayfası. Ortaklık şartı, bütçe ve süre için çağrı duyurusu](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
+- [11] TÜBİTAK · [Ufuk Avrupa portalı, Çağrılar / Konu Başlıkları / Fonlama Çeşitleri. Eylem türleri, destek oranları ve dolaylı maliyet desteği. 22.12.2026 tarihinde okunan sürüm](https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri)
+- [12] TÜBİTAK · [1719 Eureka Network Çağrıları, program sayfası. Ortaklık şartı, bütçe ve süre için çağrı duyurusu. 22.12.2026 tarihinde okunan sürüm](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
 - [13] TÜBİTAK TEYDEB · [Destek programları ve çağrıları üst limitleri (Excel), 22.12.2026’da alınan sürüm. 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Yönerge ve EUREKA seyahat-koordinatörlük sekmeleri](https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx)
-- [14] Avrupa Komisyonu · [Ufuk Avrupa program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
+- [14] Avrupa Komisyonu · [Ufuk Avrupa program sayfası. 2021–2027 gösterge bütçesi ve 2028–2034 önerisi. 22.12.2026 tarihinde okunan sürüm](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
 - [15] TÜBİTAK · [Yenilik Destek Programı Uygulama Esasları Yönergesi, 06.03.2026 tarihli Başkanlık Olur’u ile işlenmiş metin, m. 19–20, 23, 39, 62, 82–83 ve geçici m. 9. Oran, bütçe, giderler, değerlendirme ve ön ödeme](https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf)
 - [16] TÜBİTAK · [EUREKA Programı Kapsamında Proje Konsorsiyumları Oluşturma Amaçlı Seyahat ve Koordinatörlük Desteği Uygulama Esasları, 27.09.2024, m. 5/A–5/C, 6/A, 7/A ve 8. Koordinatörlük desteği](https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf)
 - [17] Eureka · [Eurostars-3 12. çağrı sayfası, Eureka proje platformu. 17 Aralık 2026–4 Mart 2027, uygunluk ölçütleri](https://myeurekaproject.org/competition/31/overview)

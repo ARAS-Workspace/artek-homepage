@@ -22,7 +22,7 @@ merkeze kabul edilen işletme, proje süresince 5746 sayılı Kanun’daki teşv
 
 - **Stopaj teşviki:** %80–95. Merkezdeki işletmenin personelinde oran eğitim durumuna göre değişir. [2]
 - **Uygulama süresinin sonu:** 31.12.2028. 5746 sayılı Kanun’un uygulama süresi. [2] [5]
-- **Yıllık destek üst limiti:** 6.506.000 TL. 2026 için Kuruluş, Performans ve Hızlandırma Desteğinin her birinde. [1] [4]
+- **Destek oranı:** %100. Kuruluş, Performans ve Hızlandırma Desteğinin her birinde. [1]
 - **Yeni proje sunma süresi:** 3 ay. Projesi biten işletme bu sürede yeni proje sunmazsa TEKMER’den çıkarılır. [1]
 
 ---
@@ -38,9 +38,9 @@ merkeze kabul edilen işletme, proje süresince 5746 sayılı Kanun’daki teşv
 3. **Teşvikler.** Kanun’daki teşvikler kurulun onayladığı proje süresiyle sınırlıdır. Merkezde proje ve süre şartı
    aranmadan yer verilen çapa firmalar bu teşviklerden yararlanamaz. [1] [3]
 
-TEKMER’ler ön inkübasyon, inkübasyon ve inkübasyon sonrası süreçlerde iş geliştirme, mali kaynaklara erişim, yönetim,
-eğitim, danışmanlık, mentörlük, çalışma alanı ve ağlara katılım gibi hizmetler sunar. Ön inkübasyon, işletmesini henüz
-kurmamış girişimcilere yöneliktir. Her TEKMER bir veya birden çok ilişkili temada hizmet verir. [1]
+TEKMER’ler ön kuluçka, kuluçka ve kuluçka sonrası süreçlerde iş geliştirme, mali kaynaklara erişim, yönetim, eğitim,
+danışmanlık, mentörlük, çalışma alanı ve ağlara katılım gibi hizmetler sunar. Ön kuluçka, işletmesini henüz kurmamış
+girişimcilere yöneliktir. Her TEKMER bir veya birden çok ilişkili temada hizmet verir. [1]
 
 ### Teşvikler hangi süre için uygulanır?
 
@@ -162,13 +162,13 @@ sunulur. [1]
 
 Her hedefin gerçekleşme oranı ayrı hesaplanır ve %100’ü aşan oran %100 sayılır. Oranların ortalaması yıllık üst limitle
 çarpılarak destek üst limiti bulunur. Örneğin üç hedefte oranlar %120, %80 ve %70 ise ortalama %83,33 olur. Yıllık üst
-limiti 6.506.000 TL olan bir dönemde bu oran yaklaşık **5.421.667 TL**’lik üst limit verir. Ödeme için oranın bir alt
-sınırı yoktur. [1] [4]
+limitin 2026 tutarı olan 6.506.000 TL ile bu oran yaklaşık **5.421.667 TL**’lik üst limit verir. Ödeme için oranın bir
+alt sınırı yoktur. [1] [4]
 
 ### Hızlandırma Desteği
 
 Hızlandırma Desteği yalnızca KOSGEB’in ilan ettiği çağrılarla verilir. Programa konu ürünün en az sistem veya alt sistem
-modelinin ya da prototipinin uygun çevresel ortamda gösterilmiş olması gerekir. Bu düzey Teknoloji Hazırlık Seviyesi
+modelinin ya da prototipinin uygun çevresel ortamda gösterilmiş olması gerekir. Bu düzey teknoloji hazırlık seviyesi
 (THS) 6’dır. Yararlanıcı bir fon, melek yatırımcı ağı veya potansiyel müşteriyle iş birliği içinde başvurur. [1]
 
 Hızlandırma programı en az 4, en fazla 14 hafta sürer ve başlangıcından itibaren en geç 6 ay içinde tamamlanır. Programa
@@ -184,15 +184,16 @@ anlatır. Sonra 3 ayda bir olmak üzere 4 eşit taksit ödenir. Örneğin 6.506.
 teminat alınır. [1]
 
 Hızlandırma Desteğinin üst limiti her çağrıda ayrıca belirlenir. Program sayfasında yer alan 2026-01 COP31 Hızlandırma
-Çağrısı’nda bu limit 6.506.000 TL’dir. Çağrı takviminde başvuru süreci 9–30 Ağustos 2026, nihai kurul kararlarının
-kaydı için son tarih 30 Eylül 2026’dır. Bu çağrının başvuru süreci sona ermiştir. Çağrı, programın yurt içinde
-düzenlenmesini ve Antalya’daki COP31 etkinliğinde en az bir faaliyet yapılmasını şart koşar. [1] [4] [19]
+Çağrısı’nın 9–30 Ağustos 2026 arasındaki başvuru süreci sona ermiştir. Nihai kurul kararlarının kaydı için son tarih
+30 Eylül 2026’ydı. Bu çağrıda destek üst limiti 6.506.000 TL olarak belirlenmişti. Çağrı, programın yurt içinde
+düzenlenmesini ve Antalya’daki COP31 etkinliğinde en az bir faaliyet yapılmasını şart koşuyordu. [1] [4] [19]
 
 ### Önceki programdan geçiş
 
 Yönergenin yürürlüğe girdiği 7 Ekim 2025’te önceki TEKMER Destek Programı’nda üç yılını doldurmamış TEKMER’ler bu
 programın üç desteğine de başvurabilir. Programa doğrudan Hızlandırma Desteğiyle de başlayabilirler. Kuruluş Desteğine
-31 Aralık 2026’ya kadar başvurabilirler. Bu süre içinde başvurmayanlar, önceki programın üçüncü yılını tamamlamışlarsa
+31 Aralık 2026’ya kadar başvurabilirler. Erken ödeme almış olanlar, mahsuplaşmayı ya da tamamlanmayan kısmın iadesini
+başvurudan önce tamamlamış olmalıdır. Bu süre içinde başvurmayanlar, önceki programın üçüncü yılını tamamlamışlarsa
 Performans Desteğine başvurabilir. Üç yılını doldurmuş TEKMER’ler Performans ve Hızlandırma Desteğine başvurabilir.
 Önceki programda reddedilen başvurular için bu programa başvurulamaz. [1] [4]
 
@@ -278,10 +279,10 @@ Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin �
 ## Resmî kaynaklar
 
 - [1] KOSGEB · [Teknoloji Merkezi Destek Programı Yönergesi, Rev. 5, 18.12.2026, m. 4–8, 11–13, 16–18, 21, 25–30, 32, 40–42, 46 ve geçici m. 1–3. Destekler, kabul, yükümlülükler ve geri ödeme](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.12.17/Teknoloji_Merkezi_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf)
-- [2] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
-- [3] Mevzuat Bilgi Sistemi · [Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, m. 7–15, 19–21 ve 23](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
-- [4] KOSGEB · [Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)
-- [5] SGK · [Sigorta primi teşvikleri, 5746 ve 15746 kodlu destek tablosu. Süre ve işveren hissesi](https://sgk.gov.tr/Download/DownloadFile?d=de85036d-ef64-49f1-834c-916a79f1a923&f=c94c643d-2190-4d85-9b14-a8c7c5d241e8.pdf)
+- [2] Mevzuat Bilgi Sistemi · [5746 sayılı Kanun, 21.05.2026 tarihli ve 7582 sayılı Kanun değişikliği işlenmiş metin, m. 2–4 ve 6. İndirim, stopaj, prim, damga vergisi, istihdam, ithalat ve yürürlük](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
+- [3] Mevzuat Bilgi Sistemi · [Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği, Resmî Gazete 10.08.2016, 25.08.2022 değişikliği işlenmiş metin, m. 4, 7–8, 10–15, 19–21, 23 ve 30](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22741&MevzuatTertip=5&MevzuatTur=7)
+- [4] KOSGEB · [Teknoloji Merkezi Destek Programı, destek unsurları ve başvuru tabloları, 2026 yılı üst limiti ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi)
+- [5] SGK · [Sigorta Primi Teşvikleri 2026, 03.08.2026 tarihli dosya, s. 18–19. 5746 ve 15746 kodlu destek tablosu, süre ve işveren hissesi](https://www.sgk.gov.tr/Download/DownloadFile?f=bffda8a4-202a-4af5-b1c4-d645f4f69aab.pdf&d=de85036d-ef64-49f1-834c-916a79f1a923)
 - [6] KOSGEB · [Ankara TEKMER listesi, 8 Ekim 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9346/ankara)
 - [7] KOSGEB · [Antalya TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9350/antalyadaki-tekmerler)
 - [8] KOSGEB · [Bitlis TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları](https://www.kosgeb.gov.tr/site/tr/genel/detay/9348/bitlisteki-tekmerler)

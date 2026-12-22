@@ -21,8 +21,8 @@ investment. Persons and organizations such as natural persons, ordinary partners
 the branches of foreign companies in Türkiye can apply electronically for an incentive certificate. [1] [2]
 
 - **Support for the employer's share:** Up to 14 years. Varies by region, 14 years in region 6 for an investment in an organized industrial zone or an industrial zone. [1]
-- **Minimum fixed investment amount:** 7,500,000 TL. For 2026 in regions 3–6, 15,100,000 TL in regions 1 and 2. [1] [6]
-- **Minimum in the Technology Initiative call:** 40 million TL. Electronics, Machinery and Artificial Intelligence Technologies call, 15 million TL for projects aimed only at software development. [5]
+- **Feasibility report:** 1 billion TL. Required in the application for investments of this amount and above. [2]
+- **Application for the completion visa:** 3 months. After the end of the investment period or of the additional period, through E-TUYS. [1] [2]
 - **End of the application period:** Dec 31, 2030. The last day for applications for an incentive certificate under Decision No. 9903. [1]
 
 ---
@@ -114,14 +114,14 @@ are the amounts of 2025, the year in which the Decision was published. [1]
 According to the Ministry's announcement, the general minimums that apply from January 1, 2026 are given
 below. [6]
 
-| Investment region     | Minimum that applies if no specific amount has been set | Source  |
-| --------------------- | ------------------------------------------------------: | ------- |
-| Regions 1 and 2       |                                           15,100,000 TL | [1] [6] |
-| Regions 3, 4, 5 and 6 |                                            7,500,000 TL | [1] [6] |
+| Investment region     | Minimum for 2026 (if no specific amount has been set) | Source  |
+| --------------------- | ----------------------------------------------------: | ------- |
+| Regions 1 and 2       |                                         15,100,000 TL | [1] [6] |
+| Regions 3, 4, 5 and 6 |                                          7,500,000 TL | [1] [6] |
 
-For example, an investment of 10 million TL exceeds the general threshold in region 3 but stays below it in region 2.
-This comparison explains only the minimum amount. For the investment to be supported, the sector, province and program
-conditions must also be met. [1] [6]
+For example, under the minimums that apply for 2026, an investment of 10 million TL exceeds the general threshold in
+region 3 but stays below it in region 2. This comparison explains only the minimum amount. For the investment to be
+supported, the sector, province and program conditions must also be met. [1] [6]
 
 ---
 
@@ -318,14 +318,14 @@ In the Electronics, Machinery and Artificial Intelligence Technologies call, the
 
 ## Official sources
 
-- [1] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 4–8 and 34, and the transitional provisions](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [1] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 2–6, 8–9, 11, 15–20, 22, 29 and 33–35, Provisional Art. 1–2, and Annexes 2, 3 and 5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
 - [2] Official Gazette · [June 21, 2025, Communiqué No. 2025/1 on the Implementation of the Decision on State Aid in Investments, Art. 3–8, 11, 20 and 26–27. Application, documents, machinery lists, completion visa and update of the amounts](https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-14.htm)
 - [3] Official Gazette · [July 9, 2025, Communiqué Amending the Communiqué on the Implementation Procedures and Principles of the Technology-Focused Industry Initiative Program, Art. 1 and 4. New name of the Communiqué and definition of the Program](https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm)
 - [4] TÜBİTAK · [1511 Implementation Principles, text of November 27, 2026, Art. 5–7, 57 and Provisional Art. 9. Scope, duration, support rate and the earlier name of the Technology Initiative Program](https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf)
 - [5] Ministry of Industry and Technology · [Technology Initiative Program Electronics, Machinery and Artificial Intelligence Technologies Call Announcement, December 2026, Art. 1–3, 9–10, 13–15, 18 and 31. Application stages, minimum amounts, durations and independent evaluation fee](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_CagriDuyurusu2026.pdf)
-- [6] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
-- [7] TÜBİTAK · [1511 Research, Technology Development and Innovation Projects in Priority Areas Grant Program (Technology-Focused Industry Initiative Program), program page. Initiative application, support rates, support payment limits and independent evaluation report](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
-- [8] KOSGEB · [Strategic Product Support Program, application conditions and table of support elements](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
+- [6] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 and 16/2-b as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [7] TÜBİTAK · [1511 Research, Technology Development and Innovation Projects in Priority Areas Grant Program (Technology-Focused Industry Initiative Program), program page. Initiative application, support rates, support payment limits and independent evaluation report. Version read on December 22, 2026](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
+- [8] KOSGEB · [Strategic Product Support Program, application conditions and table of support elements. Version read on December 22, 2026](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
 - [9] Ministry of Industry and Technology · [Communiqué on the Implementation Procedures and Principles of the Technology Initiative Program, text incorporating the amendment of May 8, 2026, Art. 5, 10, 12 and 22. Product list, call conditions, independent evaluation report and relation to the incentive certificate](https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf)
 - [10] Ministry of Industry and Technology · [Technology Initiative Program Call Plan page, calendar of the Electronics, Machinery and Artificial Intelligence Technologies Call. Version read on December 22, 2026](https://www.hamle.gov.tr/Home/CagriPlani)
 - [11] Ministry of Industry and Technology · [Priority Product List of the Electronics, Machinery and Artificial Intelligence Technologies Call, December 2026. Products with GTİP codes and innovative technology areas](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf)

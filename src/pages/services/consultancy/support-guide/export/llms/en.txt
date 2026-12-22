@@ -22,9 +22,9 @@ Decision No. 5986. The country of the activity, the date of the expense and the 
 affect the assessment. [1] [2] [3]
 
 - **Base support rate:** 50%. Can be increased by up to 20 points for some expenses aimed at target countries. [1] [2] [3]
-- **Upper limit for a prestigious fair:** 3,698,274 TL. The most support that can be paid to a participant for one fair in 2026. [1] [8]
+- **Upper limit of the support paid:** 75%. Under Decisions Nos. 5973 and 5986, the support paid with the target country increases cannot exceed 75% of the expense. [1] [2]
 - **Limit in marketplace advertising:** 20%. The expense counts up to 20% of the sales generated through the advertising. [2] [9]
-- **Yearly limit in software promotion:** 50,000,000 TL. The 2026 amount in the Service Sectors Breakthrough Program, with a limit of 15,000,000 TL per product. [3]
+- **Duration of support:** 4 years. The longest period for trademark registration abroad, unit rent, promotion and the Brand support program. [1]
 
 ---
 
@@ -132,7 +132,7 @@ and electric smart devices. These conditions are for product brands under Decisi
 
 ---
 
-## Export of services and information technology
+## Export of services and information technology · Decision No. 10962
 
 The support for service sectors is regulated by Decision No. 10962, which was published in the Official Gazette on
 February 27, 2026. The Decision is valid from January 1, 2026, and its upper limits are updated at the start of each
@@ -200,6 +200,15 @@ Since the Circular sets no tier limits, every company is subject to the upper li
 limits for retail e-commerce sites and E-Export Consortia. For 2026, the support a company can receive in a year from
 all of the Decision's support for beneficiaries is at most 73,990,019 TL. For activities carried out from
 January 1, 2027, the yearly total support also cannot exceed half of the beneficiary's total e-export value. [2] [9] [10] [11]
+
+> **Period of the yearly upper limit**
+>
+> Under Article 13/8 of the Circular, in the digital marketplace promotion support “the period relating to the yearly
+> upper limit of support” starts on the first day of the month following the date of pre-approval. Under Article 20/1 of
+> the same Circular, as amended on November 16, 2026, on the other hand, “the calendar year is taken as the basis” in
+> calculating the periods of the yearly limits of the support for beneficiaries and of the upper limits for beneficiaries
+> set in the Decision. These limits are tracked by the date of the payment document. The two paragraphs count the period
+> of the yearly upper limit differently. [9]
 
 ### The 20% limit in marketplace promotion
 
@@ -307,7 +316,7 @@ The Decision counts receiving support for the same expenditure item under other 
 
 ## Official sources
 
-- [1] Ministry of Trade · [Decision No. 5973 on Export Support, Art. 4, 6–7, 11–12, 17 and 30](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
+- [1] Ministry of Trade · [Decision No. 5973 on Export Support, text incorporating the amendment of March 7, 2026, Art. 1–2, 4, 6–7, 11–12, 17, 29–30 and 32](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
 - [2] Ministry of Trade · [Decision No. 5986 on E-Export Support, text incorporating the amendment of January 17, 2026, Art. 1–2, 4, 6, 9–10, 16 and 20](https://ticaret.gov.tr/data/632b13e013b8767974670b91/E-ihracat%20Karar.pdf)
 - [3] Ministry of Trade · [February 27, 2026, Decision No. 10962 on the Definition and Classification of Service Exports and the Support of Service Sectors, Art. 1, 17, 33, 43–45, 47 and 50](https://ticaret.gov.tr/data/69a9d756269de18b843851b7/%C3%87er%C3%A7eve%20Karar.pdf)
 - [4] Ministry of Trade · [Circular on the Brand and TURQUALITY® Support, October 30, 2026, Art. 13–14 and 22, and Provisional Art. 1](https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/Marka%20ve%20TURQUALITY%C2%AE%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge.pdf)
@@ -315,7 +324,7 @@ The Decision counts receiving support for the same expenditure item under other 
 - [6] Ministry of Trade · [Upper support limits of Decision No. 5973, May 8, 2026. Method of the yearly update, and annexes](https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri)
 - [7] Ministry of Trade · [Support Management System (DYS), page read on December 22, 2026. Registration of beneficiaries, authorization of users and application centers](https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys)
 - [8] Ministry of Trade · [Upper limits of fair support for 2026, Decision No. 5973, Art. 7. Columns for participants in fairs abroad and for organizers](https://ticaret.gov.tr/data/5c500e9e13b87628e000a0d0/2026%20Destek%20%C3%9Cst%20Limitleri.pdf)
-- [9] Ministry of Trade · [Circular on E-Export Support, with the amendments of November 16, 2026, Art. 5, 13, 20/A, 27 and 29, and Provisional Art. 3](https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf)
+- [9] Ministry of Trade · [Circular on E-Export Support, with the amendments of November 16, 2026, Art. 5, 13, 20, 20/A, 27 and 29, and Provisional Art. 3](https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf)
 - [10] Ministry of Trade · [Upper limits of e-export support for 2026. Columns for companies, retail e-commerce sites and E-Export Consortia, and the yearly total](https://ticaret.gov.tr/data/632b145a13b8767974670b9a/2026%20Y%C4%B1l%C4%B1na%20%C4%B0li%C5%9Fkin%20E-%C4%B0hracat%20Destekleri%20%C3%9Cst%20Limitleri.xlsx)
 - [11] Ministry of Trade · [E-Export Support Guide, May 2026, Sec. 1.9.1 and 2.3. Tiering, digital marketplace promotion support and example calculation](https://ticaret.gov.tr/data/632b143413b8767974670b97/E-%C4%B0hracat%20Destekleri%20Rehberi.pdf)
 - [12] Ministry of Trade · [Upper limits of the International Competitiveness Development and Green Transformation Support, 2022–2026. Decision No. 5973, Art. 4 and 6](https://ticaret.gov.tr/data/63c0063e13b8763b44f9df24/2026%20Destek%20%C3%9Cst%20Limitleri_Ur-GE%20ve%20Ye%C5%9Fil%20D%C3%B6n%C3%BC%C5%9F%C3%BCm%20Destekleri.pdf)

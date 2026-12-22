@@ -1,5 +1,5 @@
 {
-  "overview": { "asOf": "2026-12-21" },
+  "overview": { "asOf": "2026-12-22" },
   "groups": {
     "centers": { "tr": "Merkezler ve teknoparklar", "en": "Centers and technoparks" },
     "research": { "tr": "Ar-Ge ve yenilik", "en": "R&D and innovation" },
@@ -10,21 +10,21 @@
     "rd-centers": {
       "group": "centers",
       "goals": ["establish"],
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "name": { "tr": "Ar-Ge Merkezleri", "en": "R&D Centers" },
       "covers": { "tr": "İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları", "en": "Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures" }
     },
     "design-centers": {
       "group": "centers",
       "goals": ["establish"],
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "name": { "tr": "Tasarım Merkezleri", "en": "Design Centers" },
       "covers": { "tr": "Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler", "en": "Setting up the design unit, the working time of the design team and the expenses" }
     },
     "technology-development-zones": {
       "group": "centers",
       "goals": ["establish"],
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "name": { "tr": "Teknoloji Geliştirme Bölgeleri", "en": "Technology Development Zones" },
       "covers": { "tr": "Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri", "en": "Software income, personnel wages and product deliveries in a technopark" }
     },
@@ -33,7 +33,7 @@
       "goals": ["develop", "establish"],
       "asOf": "2026-12-22",
       "name": { "tr": "Teknoloji Merkezleri (TEKMER)", "en": "Technology Centers (TEKMER)" },
-      "covers": { "tr": "Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler", "en": "Admission to incubation, project monitoring and the support given to the operator of the center" }
+      "covers": { "tr": "Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler", "en": "Admission to incubation, project monitoring and the support given to the operator of the center" }
     },
     "tubitak": {
       "group": "research",

@@ -24,7 +24,7 @@ metinleriyle ilan edilir. [1] [2] [3] [4] [5]
 - **Destek oranı üst sınırı:** %75. Kamu kurum ve kuruluşları ve üniversitelerle yürütülen projelerde %100’e kadar. [1]
 - **Azami destek süresi:** 36 ay. Bakanlık ek bütçe vermeden projenin destek süresinin üçte birine kadar ilave süre verebilir. [1]
 - **Faaliyet süresi alt sınırı:** 1 yıl. Kamu kurum ve kuruluşları dışındaki başvuru sahiplerinde. [1]
-- **Eş finansman alt sınırı:** %25. UDHAM-RS-2025-01 ve UDHAM-EH-2024-01 çağrılarında. [2] [3]
+- **İlk ödeme üst sınırı:** %20. Avans ödenmez ve toplam desteğin en az %20’si nihai ödemeye kalır. [1]
 
 ---
 
@@ -44,11 +44,12 @@ göre hesaplandığını gösterir. Örneğin projede 9 kişi görev alıyorsa k
 personel sayısının en az 3 olması gerekir. Projede görev alan gerçek kişi ortaklar bu sayıya “kuruluşun bünyesinde
 çalışan olarak” girer. Ortak başvurularda bu koşulu kuruluşlar birlikte sağlayabilir. [1]
 
-UDHAM’ın başvuru süresi kapanmış son iki proje çağrısı Raylı Sistem Teknolojileri (UDHAM-RS-2025-01) ve Herkes İçin
-Engelsiz Ulaşım (UDHAM-EH-2024-01) çağrılarıdır. İki çağrı da ayrıca proje süresince en az bir akademisyenden
-danışmanlık alınmasını ve en az bir öğrencinin proje bursiyeri olarak yer almasını zorunlu tutmuştur. RS-2025-01’de
-bursiyer bir lisans öğrencisidir ve bursu asgari ücretin üçte biri tutarındadır. EH-2024-01’de yüksek lisans öğrencisine
-2, lisans öğrencisine 1 asgari ücret tutarında burs öngörülmüştür. [2] [3] [6]
+22 Aralık 2026 itibarıyla UDHAM’ın başvuru süresi kapanmış son iki proje çağrısı Raylı Sistem Teknolojileri
+(UDHAM-RS-2025-01) ve Herkes İçin Engelsiz Ulaşım (UDHAM-EH-2024-01) çağrılarıdır. Başvuru süresi RS-2025-01’de
+31 Ekim 2025’te, EH-2024-01’de 31 Ekim 2024’te sona ermiştir. İki çağrı da ayrıca proje süresince en az bir
+akademisyenden danışmanlık alınmasını ve en az bir öğrencinin proje bursiyeri olarak yer almasını zorunlu tutmuştur.
+RS-2025-01’de bursiyerin bir lisans öğrencisi olması ve bursun asgari ücretin üçte biri tutarında olması öngörülmüştür.
+EH-2024-01’de yüksek lisans öğrencisine 2, lisans öğrencisine 1 asgari ücret tutarında burs öngörülmüştür. [2] [3] [6]
 
 Kuruluşlar bir başvuru döneminde her sektör için tek başına veya ortak olarak yalnızca bir proje başvurusu yapabilir.
 Ar-Ge projesine ait çalışmalar Türkiye’de yürütülür. [1]
@@ -57,8 +58,8 @@ Ar-Ge projesine ait çalışmalar Türkiye’de yürütülür. [1]
 >
 > Yönetmelik amacını ve sektör tanımını elektronik haberleşme, havacılık ve uzay teknolojileriyle sınırlar. RS-2025-01
 > çağrısıyla yayımlanan Usul ve Esaslar ise sektör tanımına ulaştırma, raylı sistem ve denizcilik teknolojilerini de ekler.
-> Sektör başına tek proje kuralı Yönetmelikte yer alır ve çağrı metinlerinde tekrarlanır. Kural sektöre göre sayıldığı
-> için iki tanım farklı sonuç verebilir. [1] [2] [3] [5]
+> Sektör başına tek proje kuralı Yönetmelikte yer alır ve RS-2025-01 ile EH-2024-01 çağrı metinlerinde de tekrarlanmıştır.
+> Kural sektöre göre sayıldığı için iki tanım farklı sonuç verebilir. [1] [2] [3] [5]
 
 ---
 
@@ -68,8 +69,9 @@ Destek oranı en fazla %75’tir. Kamu kurum ve kuruluşları ve üniversitelerl
 uygulanabilir. Destek süresi en fazla 36 aydır. Bakanlık gerekirse ek bütçe vermeden projenin destek süresinin üçte
 birine kadar ilave süre verebilir. [1]
 
-Son iki çağrı toplam destek bütçesini, proje başına üst sınırı ve süreyi kendi metninde ilan etmiştir. Bu çağrılarda
-oran en fazla %75, eş finansman en az %25 olarak yazılmıştır. İki çağrının da başvuru süresi kapanmıştır. [2] [3] [6]
+RS-2025-01 ve EH-2024-01 çağrıları toplam destek bütçesini, proje başına üst sınırı ve süreyi kendi metninde ilan
+etmiştir. Bu çağrılarda oran en fazla %75, eş finansman en az %25 olarak yazılmıştır. İki çağrının da başvuru süresi
+kapanmıştır. [2] [3] [6]
 
 | Çağrı                                        | Başvuru kapanışı | Toplam destek bütçesi | Proje başına üst sınır | Azami süre | Kaynak  |
 | -------------------------------------------- | ---------------- | --------------------- | ---------------------- | ---------- | ------- |
@@ -123,9 +125,9 @@ Sınır “proje bütçesinin” yüzdesi olarak yazılmıştır. Yönetmeliğe 
 >
 > Yönetmelik danışmanlık ve eğitim sınırını, Usul ve Esaslar bu sınırla birlikte alet ve ekipman sınırını proje bütçesine
 > göre yazar. Usul ve Esaslar hizmet alımı sınırının tabanını yazmaz. RS-2025-01 çağrısı ise üç sınırı da proje destek
-> miktarına göre yazar. Örnek hesaptaki proje 60 milyon TL bütçeli ve 40 milyon TL desteklidir. Bu projede alet ve ekipman
-> için %50 sınırı bütçeye göre 30 milyon TL, destek miktarına göre 20 milyon TL eder. EH-2024-01 çağrı metninde gider
-> türüne göre ayrı bir sınır yer almaz. [1] [2] [3] [5]
+> miktarına göre yazmıştır. Örnek hesaptaki proje 60 milyon TL bütçeli ve 40 milyon TL desteklidir. Bu projede alet ve
+> ekipman için %50 sınırı bütçeye göre 30 milyon TL, destek miktarına göre 20 milyon TL eder. EH-2024-01 çağrı metninde
+> gider türüne göre ayrı bir sınır yer almamıştır. [1] [2] [3] [5]
 
 ### Personel ücretleri
 

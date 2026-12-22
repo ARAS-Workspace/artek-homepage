@@ -10,7 +10,7 @@
 
 **path:** /services/consultancy/support-guide · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/llms.txt?locale=en
 
-2026-12-21 tarihi itibarıyladır.
+2026-12-22 tarihi itibarıyladır.
 
 # Destek Rehberi
 
@@ -30,7 +30,7 @@ gösterir. [1] [2] [3] [5]
 - [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
 - [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
 - [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve merkez işletmecisine verilen destekler
+- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
 
 ### Ar-Ge ve yenilik
 
@@ -69,10 +69,10 @@ duyuruları ve başvuru takvimi birlikte kontrol edilir. Metindeki numaralar res
 
 ## Resmî kaynaklar
 
-- [1] TÜBİTAK · [1505 Üniversite-Sanayi İşbirliği, ortak başvuru ve başvuru takvimi](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
-- [2] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 4–8, 34 ve geçici hükümler](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
-- [3] Ticaret Bakanlığı · [5973 sayılı İhracat Destekleri Hakkında Karar, m. 4, 6–7, 11–12, 17 ve 30](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
-- [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2 ve 8/8](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
-- [5] TÜBİTAK · [1505 Uygulama Esasları, Mart 2026, m. 5–6. Süre, müşteri ve TÜBİTAK katkıları](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
-- [6] KOSGEB · [KOBİ Dijital Dönüşüm, koşullar, finansal kuruluşlar, vade ve destek puanı](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [7] TKDK · [11. çağrı, 2 Haziran 2026, Batı Akdeniz İhracatçılar Birliği nüshası. M3 sektörleri, destek oranı, çağrı bütçesi ve yararlanıcı sınırı](https://www.baib.gov.tr/files/downloads/PageFiles/a89722b5-b764-f111-a96a-000c29511bae/Files/ek-1%20ipard%20iii%20on%20birinci%20ba%C5%9Fvuru%20%C3%A7a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf)
+- [1] TÜBİTAK · [1505 Üniversite-Sanayi İşbirliği Destek Programı, program sayfası. Destek kapsamı, önemli hususlar, kimler başvurabilir, başvuru formları ve başvuru tarihleri. 22.12.2026 tarihinde okunan sürüm](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
+- [2] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 2–6, 8–9, 11, 15–20, 22, 29, 33–35, geçici m. 1–2, ek-2, ek-3 ve ek-5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [3] Ticaret Bakanlığı · [5973 sayılı İhracat Destekleri Hakkında Karar, 07.03.2026 değişikliği işlenmiş metin, m. 1–2, 4, 6–7, 11–12, 17, 29–30 ve 32](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
+- [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 ve 16/2-b](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [5] TÜBİTAK · [1505 Uygulama Esasları, Mart 2026, m. 4–8, 10–11, 15–16 ve 26. Tanımlar, süre, müşteri ve TÜBİTAK katkıları, diğer kamu destekleri, prototip üretimi, proje teşvik ikramiyesi ve kurum hissesi, başvuru, başlangıç tarihi ve proje özel hesabı](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
+- [6] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı, başvuru şartları, destek unsurları tablosu, protokole taraf finansal kuruluşlar ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [7] TKDK · [IPARD III 11. başvuru çağrı ilanı, 2 Haziran 2026. M3 sektörleri, destek oranı, bütçe, tarihler, yararlanıcı sınırı, sıralama kriteri ve dipnot](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)

@@ -21,8 +21,8 @@ sermaye şirketleri, kooperatifler ve yabancı şirketlerin Türkiye’deki şub
 müracaat edebilir. [1] [2]
 
 - **İşveren hissesi desteği:** 14 yıla kadar. Bölgeye göre değişir, 6. bölgede organize sanayi veya endüstri bölgesindeki yatırımda 14 yıldır. [1]
-- **Asgari sabit yatırım tutarı:** 7.500.000 TL. 2026 için 3–6. bölgelerde, 1. ve 2. bölgelerde 15.100.000 TL. [1] [6]
-- **Teknoloji Hamlesi çağrısında alt sınır:** 40 milyon TL. Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısı, yalnız yazılım geliştirme projelerinde 15 milyon TL. [5]
+- **Fizibilite raporu:** 1 milyar TL. Bu tutar ve üzerindeki yatırımların müracaatında aranır. [2]
+- **Tamamlama vizesi müracaatı:** 3 ay. Yatırım süresi veya ek süre bittikten sonra, E-TUYS üzerinden. [1] [2]
 - **Müracaat süresinin sonu:** 31.12.2030. 9903 sayılı Karar kapsamındaki teşvik belgesi müracaatlarının son günü. [1]
 
 ---
@@ -102,14 +102,14 @@ tutarlarını arar. Karar’ın metnindeki “12 milyon TL” ve “6 milyon TL�
 
 Bakanlığın ilanına göre 1 Ocak 2026’dan geçerli genel alt sınırlar aşağıdadır. [6]
 
-| Yatırım bölgesi        | Özel bir tutar belirlenmemişse geçerli alt sınır | Kaynak  |
-| ---------------------- | -----------------------------------------------: | ------- |
-| 1. ve 2. bölgeler      |                                    15.100.000 TL | [1] [6] |
-| 3, 4, 5 ve 6. bölgeler |                                     7.500.000 TL | [1] [6] |
+| Yatırım bölgesi        | 2026 için alt sınır (özel bir tutar belirlenmemişse) | Kaynak  |
+| ---------------------- | ---------------------------------------------------: | ------- |
+| 1. ve 2. bölgeler      |                                        15.100.000 TL | [1] [6] |
+| 3, 4, 5 ve 6. bölgeler |                                         7.500.000 TL | [1] [6] |
 
-Örneğin 10 milyon TL tutarında bir yatırım 3. bölgede genel eşiği aşar, 2. bölgede ise genel eşiğin altında kalır. Bu
-karşılaştırma yalnızca asgari tutarı açıklar. Yatırımın desteklenebilmesi için sektör, il ve program koşullarının da
-sağlanması gerekir. [1] [6]
+Örneğin 2026 için geçerli alt sınırlara göre 10 milyon TL tutarında bir yatırım 3. bölgede genel eşiği aşar, 2. bölgede
+ise genel eşiğin altında kalır. Bu karşılaştırma yalnızca asgari tutarı açıklar. Yatırımın desteklenebilmesi için
+sektör, il ve program koşullarının da sağlanması gerekir. [1] [6]
 
 ---
 
@@ -278,14 +278,14 @@ Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında yatırımcının 
 
 ## Resmî kaynaklar
 
-- [1] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 4–8, 34 ve geçici hükümler](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [1] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 2–6, 8–9, 11, 15–20, 22, 29, 33–35, geçici m. 1–2, ek-2, ek-3 ve ek-5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
 - [2] Resmî Gazete · [21.06.2025, 2025/1 sayılı Yatırımlarda Devlet Yardımları Hakkında Kararın Uygulanmasına İlişkin Tebliğ, m. 3–8, 11, 20 ve 26–27. Müracaat, belgeler, makine listeleri, tamamlama vizesi ve tutarların güncellenmesi](https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-14.htm)
 - [3] Resmî Gazete · [09.07.2025, Teknoloji Odaklı Sanayi Hamlesi Programı Uygulama Usul ve Esasları Tebliğinde Değişiklik Yapılmasına Dair Tebliğ, m. 1 ve 4. Tebliğin yeni adı ve Program tanımı](https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm)
 - [4] TÜBİTAK · [1511 Uygulama Esasları, 27.11.2026 tarihli metin, m. 5–7, 57 ve geçici m. 9. Kapsam, süre, destek oranı ve Teknoloji Hamlesi Programı’nın önceki adı](https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf)
 - [5] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Duyurusu, Aralık 2026, m. 1–3, 9–10, 13–15, 18 ve 31. Başvuru aşamaları, asgari tutarlar, süreler ve bağımsız değerlendirme bedeli](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_CagriDuyurusu2026.pdf)
-- [6] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2 ve 8/8](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
-- [7] TÜBİTAK · [1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı (Teknoloji Odaklı Sanayi Hamlesi Programı), program sayfası. Hamle başvurusu, destek oranları, destek ödemesi sınırları ve bağımsız değerlendirme raporu](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
-- [8] KOSGEB · [Stratejik Ürün Destek Programı, başvuru şartları ve destek unsurları tablosu](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
+- [6] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 ve 16/2-b](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [7] TÜBİTAK · [1511 Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik Projeleri Destekleme Programı (Teknoloji Odaklı Sanayi Hamlesi Programı), program sayfası. Hamle başvurusu, destek oranları, destek ödemesi sınırları ve bağımsız değerlendirme raporu. 22.12.2026 tarihinde okunan sürüm](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi)
+- [8] KOSGEB · [Stratejik Ürün Destek Programı, başvuru şartları ve destek unsurları tablosu. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492)
 - [9] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği, 08.05.2026 değişikliği işlenmiş metin, m. 5, 10, 12 ve 22. Ürün listesi, çağrı koşulları, bağımsız değerlendirme raporu ve teşvik belgesiyle ilişki](https://hamle.sanayi.gov.tr/Files/dokumanlar/Teknoloji%20Hamlesi%20Program%C4%B1%20Uygulama%20Usul%20ve%20Esaslar%C4%B1%20Tebli%C4%9Fi_2026.pdf)
 - [10] Sanayi ve Teknoloji Bakanlığı · [Teknoloji Hamlesi Programı Çağrı Planı sayfası, Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı takvimi. 22.12.2026 tarihinde okunan sürüm](https://www.hamle.gov.tr/Home/CagriPlani)
 - [11] Sanayi ve Teknoloji Bakanlığı · [Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı Kapsamındaki Öncelikli Ürün Listesi, Aralık 2026. GTİP kodlu ürünler ve yenilikçi teknoloji alanları](https://hamle.sanayi.gov.tr/Files/dokumanlar/EMYZ_OncelikliUrunListesi2026.pdf)

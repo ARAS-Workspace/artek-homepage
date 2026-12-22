@@ -20,8 +20,8 @@ Bakanlık, yatırım planını onayladığı yatırımı 9903 sayılı Karar’d
 Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB) ise koşulları sağlayan imalatçı küçük ve
 orta büyüklükteki işletmelerin (KOBİ) kullandığı banka kredisinin faizine katkı sağlar. [1] [2] [3]
 
-- **Öncelikli yatırım eşiği:** 15.100.000 TL. 1. ve 2. bölgelerde 2026 tutarı, diğer bölgelerde 7.500.000 TL. [2] [4] [8]
-- **Stratejik Hamle eşiği:** 62.700.000 TL. Değerlendirme süreci olmaksızın desteklenebilen dijital dönüşüm yatırımları için 2026 tutarı. [2] [4]
+- **Faaliyet süresi şartı:** 5 yıl. Bakanlık programına başvuran sermaye şirketinin başvuru tarihinde en az bu süredir faaliyette olması aranır. [1]
+- **Müracaat süresinin sonu:** 31.12.2030. 9903 sayılı Karar kapsamında bu tarihe kadar yapılan teşvik belgesi müracaatları değerlendirilir. [2]
 - **KOSGEB kredi üst limiti:** 20.000.000 TL. Alt limit 1.000.000 TL, vade en fazla 36 ay. [3] [9]
 - **KOSGEB destek puanı:** 20 puan. Kredi faizine geri ödemesiz destek, program sayfasındaki puan. [3]
 
@@ -301,12 +301,12 @@ Destekle alınan makine, teçhizat, yazılım ve donanım işletmenin mülkiyeti
 ## Resmî kaynaklar
 
 - [1] Resmî Gazete · [26.07.2024, sayı 32613, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğ, m. 3–13. Tanımlar, kapsam, başvuru, inceleme, izleme ve tamamlama](https://www.resmigazete.gov.tr/eskiler/2024/07/20240726-16.htm)
-- [2] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 4–8, 34 ve geçici hükümler](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
-- [3] KOSGEB · [KOBİ Dijital Dönüşüm, koşullar, finansal kuruluşlar, vade ve destek puanı](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2 ve 8/8](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [2] Resmî Gazete · [30.05.2025, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar, m. 2–6, 8–9, 11, 15–20, 22, 29, 33–35, geçici m. 1–2, ek-2, ek-3 ve ek-5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [3] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı, başvuru şartları, destek unsurları tablosu, protokole taraf finansal kuruluşlar ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 ve 16/2-b](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] Sanayi ve Teknoloji Bakanlığı · [Yatırım Teşvik Sistemi sunumu, V11, s. 21 ve 44. Stratejik Hamle Programı ile dijital ve yeşil dönüşüm yatırımları](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YatirimTesvikSistemiSunumuV11.pdf)
 - [6] Sanayi ve Teknoloji Bakanlığı · [Yatırım Teşvik Sistemi notu, 09.03.2026 tarihli dosya, s. 7–8. Stratejik Hamle Programı ile yeşil ve dijital dönüşüme ilişkin uygulamalar](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/TesvikSistemiNotu6.pdf)
-- [7] KOSGEB · [YÖNDE - Yönderlik ve Değerlendirme Destek Programı, başvuru şartları, destek unsurları tablosu ve sıkça sorulan sorular](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
+- [7] KOSGEB · [YÖNDE - Yönderlik ve Değerlendirme Destek Programı, başvuru şartları, destek unsurları tablosu ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi)
 - [8] Resmî Gazete · [12.07.2025, sayı 32954, Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ, m. 1, 5 ve 6. Yeni ad, teşvik sistemi ve asgari sabit yatırım tutarı](https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm)
 - [9] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı Yönergesi, Rev. 06, 09.10.2026, m. 5–7 ve 16–18. Kapsam, kredi limitleri, vade, yararlanma koşulları, izleme, destek ödemesi ve diğer desteklerle ilişki](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.10.09/KOBI%CC%87DijitalDo%CC%88nu%CC%88s%CC%A7u%CC%88mDestekProgram%C4%B1Yo%CC%88nergesi.pdf)
 - [10] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı Destek Hesaplama Tablosu, Yönerge Ek-15, Rev. 01, 11.05.2026. Örnek: 20.000.000 TL kredi, 36 ay vade ve 20 destek puanı](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Destek_Hesaplama_Tablosu.xlsx)

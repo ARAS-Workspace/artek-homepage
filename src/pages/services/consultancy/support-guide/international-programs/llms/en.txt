@@ -20,8 +20,8 @@ and the support rate of the participant in Türkiye. In Eurostars, for example, 
 eligibility of the consortium, and the national call of the Scientific and Technological Research Council of Türkiye
 (TÜBİTAK) determines the budget of the Turkish side. [3] [6] [7] [9]
 
-- **Closing of Eurostars-3 Call 12:** March 4, 2027. International applications are accepted until 14:00 Brussels time. [17]
-- **Budget upper limit for Turkish partners in the 2026/2 Eurostars call:** 600,000 euros. At most 850,000 euros for a joint application by Turkish organizations. [3]
+- **Upper limit of consultancy and services procured from abroad:** 20%. The share in the accepted expenditures of the project, which in 1709 and 1719 can be raised per project to up to 50% if the call provides for it. [2] [15]
+- **Upper limit of the advance payment:** 30%. In 1509, 1709 and 1719, in relation to the project budget included in the scope of support in the first period, and to the increased remaining project budget in later periods. [2] [15]
 - **Upper limit of the 1509 support rate:** 60–75%. 60% in large-scale organizations, 75% in SMEs. [2]
 - **Horizon Europe funding rate:** 100%. The highest rate in a research and innovation action, 70% in an innovation action. [1] [5]
 
@@ -265,10 +265,9 @@ projects to be submitted to Eurostars. The support is given as project writing a
 commissioned project writing support. In the 2026/2 call, applications were open to organizations that met the SME
 definition, and the support rate was 100%. The applications of this call closed on July 27, 2026. [8] [16]
 
-In the 2026/2 call, the upper limits for both types of support are 150,000 TL if the expert or the expert organization
-is in Türkiye, and 5,000 euros if abroad. Travel costs for the training are supported up to 1,500 euros. The TEYDEB
-limit table shows the same amounts for the training support and the commissioned writing
-support. [8] [13]
+In the 2026/2 call, the upper limits for both types of support were 150,000 TL if the expert or the expert
+organization was in Türkiye, and 5,000 euros if abroad. For travel costs of the training, the upper limit was 1,500
+euros. The TEYDEB limit table shows the same amounts for the training support and the commissioned writing support. [8] [13]
 
 A coordinator candidate benefits from the training support only once. The commissioned project writing support can
 also be used only once for a project of the same subject and scope. For payment, the expenditure documents are sent to
@@ -285,25 +284,25 @@ processes or services that can be placed on the market. The project budget and d
 announcement. [4] [12]
 
 The national applications of the 2026 Disaster Resilience, Response and Recovery call closed on December 16, 2026. In
-this call, the national budget is 2,500,000 euros, the project budget of the Turkish partners is at most 500,000 euros
-and the project duration is at most 36 months. The share of institutions other than capital companies is at most 30%
-of the total project budget. National applications are accepted **in a single stage** through PRODİS, after the
-pre-registration of each organization. [4]
+this call, the national budget was 2,500,000 euros, the project budget of the Turkish partners was at most 500,000
+euros and the project duration was at most 36 months. The share of institutions other than capital companies was at
+most 30% of the total project budget. National applications were accepted **in a single stage** through PRODİS, after
+the pre-registration of each organization. [4]
 
-The rates stated in the call are 75% for SMEs, 60% for large-scale organizations, and 100% for the public institutions
-listed and foundation universities. The projects are expected to start at technology readiness level (TRL) 5 or higher,
-and their results to have potential for implementation or commercialization within 24 months after the end of the
-project. [4]
+The rates stated in the call were 75% for SMEs, 60% for large-scale organizations, and 100% for the public institutions
+listed and foundation universities. The projects were expected to start at technology readiness level (TRL) 5 or
+higher, and their results to have potential for implementation or commercialization within 24 months after the end of
+the project. [4]
 
 > **Support rates**
 >
 > This call also states the rates as fixed numbers. Article 19 of the Directive, however, sets the same rates as upper
 > limits. [4] [15]
 
-The referee evaluation is carried out with a visit. In the evaluation by the committee, the threshold is 55 out of 100.
-Period reports are submitted for the January–June and July–December periods. Each report is submitted by the end of the
-second month after the end of the period. For example, the report for the January–June period is submitted by August 31
-at the latest. [4]
+In this call, the referee evaluation is carried out with a visit. In the evaluation by the committee, the threshold
+is 55 out of 100. Period reports are submitted for the January–June and July–December periods. Each report is
+submitted by the end of the second month after the end of the period. For example, the report for the January–June
+period is submitted by August 31 at the latest. [4]
 
 [Project Consultancy](/services/consultancy/project)
 
@@ -359,7 +358,7 @@ The letter of guarantee, the letter of surety or the surety bond covers “a per
 >
 > Our translation: “A coordinator candidate who benefits from the project writing and presentation training support cannot benefit from the Commissioned Project Writing Support.”
 
-A coordinator candidate who benefits from the training support “cannot benefit from the Commissioned Project Writing Support”. The 2026/2 call also states that the two types of support cannot be requested together in a single application for the same project. Nor can a coordinator candidate benefit from coordination support a second time for the same project.
+A coordinator candidate who benefits from the training support “cannot benefit from the Commissioned Project Writing Support”. The 2026/2 call, which closed on July 27, 2026, also stated that the two types of support could not be requested together in a single application for the same project. Nor can a coordinator candidate benefit from coordination support a second time for the same project.
 
 ---
 
@@ -381,12 +380,12 @@ A coordinator candidate who benefits from the training support “cannot benefit
 - [6] Eureka · [Eurostars-3 Call 11 page, Eureka project platform. July 9–September 10, 2026, seven eligibility criteria, Eurostars countries and extension of duration](https://myeurekaproject.org/competition/29/overview)
 - [7] TÜBİTAK · [1709-EUREKA-EUROSTARS, announcement of the 2nd call of 2026, July 20, 2026. Participation from Türkiye and the foreign partner](https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2026-yili-2-cagrisi-acildi)
 - [8] TÜBİTAK · [Eurostars Coordination Support Program 2026/2 National Call Announcement, Sec. 3, 6, 8–13 and 17. Types of support, upper limits, rate and calendar](https://tubitak.gov.tr/sites/default/files/2026-06/Eurostars_Koordinatorluk_Destegi_Programi_2026-2_Ulusal_Cagri_Duyurusu.pdf)
-- [9] TÜBİTAK · [1509 International Industrial R&D Projects Grant Program, program page. About the support, who can apply, application dates and frequently asked questions](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
+- [9] TÜBİTAK · [1509 International Industrial R&D Projects Grant Program, program page. About the support, who can apply, application dates and frequently asked questions. Version read on December 22, 2026](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi)
 - [10] TÜBİTAK TEYDEB · [Financial Report Preparation Guide, version 01.04, March 23, 2026, Art. 44–47, 55 and 78–79. Advance payment, guarantee and promissory note, 1505 payments, economic feasibility report and domestic goods](https://tubitak.gov.tr/sites/default/files/2026-04/Mali_Rapor_Hazirlama_Kilavuzu.pdf)
-- [11] TÜBİTAK · [Horizon Europe portal, Calls / Topics / Funding Types. Types of action, support rates and indirect cost support](https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri)
-- [12] TÜBİTAK · [1719 Eureka Network Calls, program page. Partnership requirement, and the call announcement for budget and duration](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
+- [11] TÜBİTAK · [Horizon Europe portal, Calls / Topics / Funding Types. Types of action, support rates and indirect cost support. Version read on December 22, 2026](https://ufukavrupa.org.tr/tr/basvuru-ve-degerlendirme-sureci/cagrilar-konu-basliklari-fonlama-cesitleri)
+- [12] TÜBİTAK · [1719 Eureka Network Calls, program page. Partnership requirement, and the call announcement for budget and duration. Version read on December 22, 2026](https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari)
 - [13] TÜBİTAK TEYDEB · [Upper limits of the support programs and calls (Excel), version taken on December 22, 2026. The 1501, 1505, 1507, 1509, 1511, 1515, 1707, 1709, 1711, Directive and EUREKA travel-coordination sheets](https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx)
-- [14] European Commission · [Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
+- [14] European Commission · [Horizon Europe program page. Indicative budget for 2021–2027 and the proposal for 2028–2034. Version read on December 22, 2026](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
 - [15] TÜBİTAK · [Innovation Support Program Implementation Principles Directive, text consolidated with the Presidency's Approval of March 6, 2026, Art. 19–20, 23, 39, 62, 82–83 and Provisional Art. 9. Rate, budget, expenses, evaluation and advance payment](https://tubitak.gov.tr/sites/default/files/2026-03/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_77_YK_Baskanlik_Olur_u_islenmis_hali_0.pdf)
 - [16] TÜBİTAK · [Implementation Principles of the Travel and Coordination Support for Forming Project Consortia under the EUREKA Program, September 27, 2024, Art. 5/A–5/C, 6/A, 7/A and 8. Coordination support](https://tubitak.gov.tr/sites/default/files/2024-11/TEYDEB_EUREKA_Esaslari_69_YK_islenmis_hali.pdf)
 - [17] Eureka · [Eurostars-3 Call 12 page, Eureka project platform. December 17, 2026–March 4, 2027, eligibility criteria](https://myeurekaproject.org/competition/31/overview)

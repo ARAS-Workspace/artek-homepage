@@ -10,7 +10,7 @@
 
 **path:** /services/consultancy/support-guide · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/llms.txt?locale=tr
 
-As of 2026-12-21.
+As of 2026-12-22.
 
 # Support Guide
 
@@ -70,10 +70,10 @@ in the text lead to the official publications.
 
 ## Official sources
 
-- [1] TÜBİTAK · [1505 University-Industry Collaboration, joint application and application calendar](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
-- [2] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 4–8 and 34, and the transitional provisions](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
-- [3] Ministry of Trade · [Decision No. 5973 on Export Support, Art. 4, 6–7, 11–12, 17 and 30](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
-- [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2 and 8/8 as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
-- [5] TÜBİTAK · [1505 Implementation Principles, March 2026, Art. 5–6. Duration, customer and TÜBİTAK contributions](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
-- [6] KOSGEB · [SME Digital Transformation, conditions, financial institutions, loan term and interest support points](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [7] TKDK · [11th call, June 2, 2026, copy from the West Mediterranean Exporters' Association. M3 sectors, support rate, call budget and limit per beneficiary](https://www.baib.gov.tr/files/downloads/PageFiles/a89722b5-b764-f111-a96a-000c29511bae/Files/ek-1%20ipard%20iii%20on%20birinci%20ba%C5%9Fvuru%20%C3%A7a%C4%9Fr%C4%B1%20%C4%B0lan%C4%B1.pdf)
+- [1] TÜBİTAK · [1505 University-Industry Collaboration Support Program, program page. Scope of support, important points, who can apply, application forms and application dates. Version read on December 22, 2026](https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi)
+- [2] Official Gazette · [May 30, 2025, Decision No. 9903 on State Aid in Investments, Art. 2–6, 8–9, 11, 15–20, 22, 29 and 33–35, Provisional Art. 1–2, and Annexes 2, 3 and 5](https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf)
+- [3] Ministry of Trade · [Decision No. 5973 on Export Support, text incorporating the amendment of March 7, 2026, Art. 1–2, 4, 6–7, 11–12, 17, 29–30 and 32](https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf)
+- [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 and 16/2-b as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
+- [5] TÜBİTAK · [1505 Implementation Principles, March 2026, Art. 4–8, 10–11, 15–16 and 26. Definitions, duration, customer and TÜBİTAK contributions, other public support, prototype production, project incentive bonus and institution share, application, start date and special project account](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
+- [6] KOSGEB · [SME Digital Transformation Support Program, application conditions, table of support elements, financial institutions party to the protocol and frequently asked questions. Version read on December 22, 2026](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
+- [7] TKDK · [IPARD III 11th application call announcement, June 2, 2026. M3 sectors, support rate, budget, dates, limit per beneficiary, ranking criterion and footnote](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
