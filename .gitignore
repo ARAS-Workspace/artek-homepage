@@ -1,0 +1,32 @@
+#  █████╗ ██████╗  █████╗ ███████╗
+# ██╔══██╗██╔══██╗██╔══██╗██╔════╝
+# ███████║██████╔╝███████║███████╗
+# ██╔══██║██╔══██╗██╔══██║╚════██║
+# ██║  ██║██║  ██║██║  ██║███████║
+# ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
+
+# Dependencies
+node_modules/
+
+# Wrangler local state (dev D1, KV, caches) and build output
+.wrangler/
+dist/
+
+# Runtime secrets for `wrangler dev` — never commit (see .dev.vars.example)
+.dev.vars
+
+# Cloudflare API credentials used by `wrangler deploy`
+.env
+.env.cf
+
+# Test output
+coverage/
+
+# IDE
+.idea/
+*.iml
+.claude/
+
+# Logs / OS
+*.log
+.DS_Store

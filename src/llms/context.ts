@@ -1,0 +1,81 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+/*
+ * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
+ *
+ * This file is part of emrearas.com.
+ *
+ * emrearas.com is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or (at your
+ * option) any later version. See <https://www.gnu.org/licenses/>.
+ */
+
+import { CONFIG } from '../config';
+import { logWarn } from '../utils/logging';
+import type { Locale } from '../translations';
+import type { Env } from '../types';
+
+/**
+ * llms-full context source.
+ *
+ * Fetched fresh per message with `cache: 'no-store'` (the site also serves
+ * these files with `cache-control: no-cache`), so a deploy is reflected in
+ * the very next answer — including mid-session. One retry absorbs a
+ * transient failure; a hard failure surfaces to the caller rather than
+ * answering from a stale snapshot. There is no bundled copy on purpose:
+ * the chat page is served by the same origin, so an unreachable site means
+ * the user could not be chatting in the first place.
+ */
+
+class LlmsContextError extends Error {}
+
+/**
+ * How long one attempt at the site context may take. `getLlmsContext` retries
+ * once, so the ceiling a caller actually waits is twice this before the turn is
+ * refused.
+ */
+const FETCH_TIMEOUT_MS = 5_000;
+
+async function fetchOnce(url: string): Promise<string> {
+	// Bounded on purpose: this runs before the response has started, so a fetch
+	// that hangs holds the whole request open with nothing on screen. Failing
+	// fast turns that into the 503 the caller already handles.
+	const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+	if (!response.ok) {
+		throw new LlmsContextError(`llms fetch failed: ${response.status}`);
+	}
+	const text = await response.text();
+	if (text.trim().length === 0) {
+		throw new LlmsContextError('llms fetch returned an empty body');
+	}
+	return text;
+}
+
+/**
+ * Where the context for one locale is read from.
+ *
+ * LLMS_FULL_BASE_URL, when set, takes the place of the site's address: the
+ * file is then `<base>/<locale>.txt`, the layout the site serves under
+ * /llms-full. It lets the worker run against something other than the live
+ * site — a preview deployment, or the fixture its contract suite serves. It
+ * is unset in production, where the addresses in CONFIG stand. Blank counts
+ * as unset, like the gateway settings.
+ */
+function contextUrl(env: Env, locale: Locale): string {
+	const base = (env.LLMS_FULL_BASE_URL ?? '').replace(/\/+$/, '');
+	return base === '' ? CONFIG.llms.urls[locale] : `${base}/${locale}.txt`;
+}
+
+/**
+ * @example const context = await getLlmsContext(env, locale);
+ */
+export async function getLlmsContext(env: Env, locale: Locale): Promise<string> {
+	const url = contextUrl(env, locale);
+
+	try {
+		return await fetchOnce(url);
+	} catch (error) {
+		logWarn('llms_fetch_retry', { locale, message: error instanceof Error ? error.message : String(error) });
+		return fetchOnce(url);
+	}
+}

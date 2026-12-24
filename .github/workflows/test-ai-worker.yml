@@ -1,0 +1,76 @@
+name: Test ai-worker
+
+# Every push proves the worker still type-checks, still bundles, that its D1
+# migrations still apply to an empty database, and that it still answers as
+# its suites describe. Deploy ai-worker calls this same workflow
+# (workflow_call) ahead of its deploy job, so the steps exist once.
+on:
+  push:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Typecheck, bundle, migrations and tests
+    # No deploy credentials are read here, so a GitHub-hosted runner is enough.
+    runs-on: ubuntu-26.04
+    # A newer push to the same ref supersedes the run before it. A run that a
+    # deploy called is left to finish: github.workflow is the caller's name
+    # there, so the two kinds never share a group.
+    concurrency:
+      group: ${{ github.workflow }}-ai-worker-${{ github.ref }}
+      cancel-in-progress: ${{ github.event_name == 'push' }}
+
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        # The deploy itself does not typecheck, so a type error would ship.
+        # The second pass is the tests and their configuration, checked
+        # against the worker's own types.
+        run: |
+          npx tsc --noEmit
+          npx tsc --noEmit -p test
+
+      - name: Bundle the worker
+        # The bundling a deploy does, ended before the upload: no credentials
+        # are read and the bundle stays on the runner.
+        run: npx wrangler deploy --dry-run --outdir "$RUNNER_TEMP/ai-worker-bundle"
+
+      - name: Apply the D1 migrations to a local database
+        # A local database that starts empty: every migration has to apply
+        # from scratch, in order.
+        run: npx wrangler d1 migrations apply emrearas-ai-logs --local
+
+      - name: Prove the schema
+        # Fails when the table the worker writes to is missing after the
+        # migrations.
+        run: npx wrangler d1 execute emrearas-ai-logs --local --command "SELECT count(*) AS blocks FROM conversation_logs"
+
+      - name: Test the worker
+        # The worker's handler, called inside the Workers runtime by Vitest,
+        # with bindings the configuration pins and a database for each suite.
+        # No server is started and no credentials are read. The gateway, the
+        # site and Turnstile's siteverify are answered inside the suites, and
+        # a call to anything else fails the run.
+        run: npm test

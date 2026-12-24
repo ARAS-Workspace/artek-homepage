@@ -1,0 +1,87 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+/*
+ * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
+ *
+ * This file is part of emrearas.com.
+ *
+ * emrearas.com is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or (at your
+ * option) any later version. See <https://www.gnu.org/licenses/>.
+ */
+
+import { randomBytes } from 'node:crypto';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { cloudflareTest, readD1Migrations } from '@cloudflare/vitest-plugin';
+import { defineConfig } from 'vitest/config';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+
+/**
+ * The worker's tests run inside the Workers runtime, through
+ * @cloudflare/vitest-plugin. No server is started and no credentials are read.
+ *
+ * The plugin takes the worker from wrangler.jsonc: its entry point, its
+ * compatibility settings, its D1 binding, the rule that makes the system
+ * prompt a text module. It also loads a developer's .dev.vars when there is
+ * one, which is why every variable the worker reads is pinned below: a name
+ * given here wins over that file. Blank counts as unset in the worker.
+ *
+ * The plugin pins miniflare to one exact version, and so does wrangler. The
+ * two are upgraded together, to releases that name the same miniflare, or a
+ * second runtime is installed beside the first.
+ *
+ * The suites are listed by name. test/harness.mts is what they share and is
+ * not one of them.
+ *
+ * The tree reporter lists every section and every test. On GitHub the second
+ * reporter turns a failure into an annotation on the run.
+ */
+export default defineConfig({
+	plugins: [
+		cloudflareTest(async () => ({
+			wrangler: { configPath: './wrangler.jsonc' },
+			// D1 is the worker's only binding and it is simulated locally.
+			remoteBindings: false,
+			miniflare: {
+				bindings: {
+					// Applied by the suite to the database it is given.
+					TEST_MIGRATIONS: await readD1Migrations(path.join(here, 'migrations')),
+					// Generated for the run: the suite signs its session tokens with it.
+					SESSION_SIGNING_KEY: randomBytes(32).toString('hex'),
+					// Generated for the run as well, and another one: a conversation key
+					// is signed with it.
+					CONVERSATION_SIGNING_KEY: randomBytes(32).toString('hex'),
+					// A placeholder. The only siteverify it is sent to is the one
+					// the suites answer themselves.
+					TURNSTILE_SECRET_KEY: 'suite-turnstile-placeholder',
+					ENVIRONMENT: 'production',
+					// No gateway: a worker with no token refuses every turn. The
+					// address is a name that resolves nowhere, in place of the one
+					// wrangler.jsonc carries.
+					CF_AIG_TOKEN: '',
+					ANTHROPIC_BASE_URL: 'https://no-gateway.test/anthropic',
+					CF_AIG_KEY_ALIAS: 'default',
+					LLMS_FULL_BASE_URL: '',
+				},
+			},
+		})),
+	],
+	test: {
+		include: [
+			'test/contract.mts',
+			'test/session-opening.mts',
+			'test/context-address.mts',
+			'test/visitor-leaving.mts',
+			'test/faults-inside.mts',
+			'test/environment-variants.mts',
+			'test/visitor-origin.mts',
+			'test/site-addresses.mts',
+			'test/conversation-key.mts',
+			'test/answer-incomplete.mts',
+		],
+		reporters: process.env.GITHUB_ACTIONS ? ['tree', 'github-actions'] : ['tree'],
+	},
+});

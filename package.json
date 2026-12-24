@@ -1,0 +1,26 @@
+{
+	"name": "emrearas-ai-worker",
+	"description": "emrearas.com AI Worker - Claude-backed site agent with llms-full context injection",
+	"author": "Rıza Emre ARAS",
+	"license": "AGPL-3.0-or-later",
+	"private": true,
+	"scripts": {
+		"typecheck": "tsc --noEmit && tsc --noEmit -p test",
+		"test": "vitest run",
+		"deploy": "dotenv -- wrangler deploy",
+		"dev": "dotenv -- wrangler dev --port 8791",
+		"start": "dotenv -- wrangler dev --port 8791"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "0.115.0"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-plugin": "1.11.1",
+		"@cloudflare/workers-types": "5.20260726.1",
+		"@types/node": "24.19.5",
+		"dotenv-cli": "11.0.0",
+		"typescript": "7.0.2",
+		"vitest": "5.1.2",
+		"wrangler": "4.172.1"
+	}
+}
