@@ -81,6 +81,7 @@ export default defineConfig({
 			'test/site-addresses.mts',
 			'test/conversation-key.mts',
 			'test/answer-incomplete.mts',
+			'test/model-and-prompt.mts',
 		],
 		reporters: process.env.GITHUB_ACTIONS ? ['tree', 'github-actions'] : ['tree'],
 	},

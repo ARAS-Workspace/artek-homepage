@@ -228,8 +228,8 @@ describe("0. Ground — the suite's own bindings, the contract's own values", ()
     same(CONFIG.session.expectedHostnames.join(), hostnames.join(), 'session.expectedHostnames');
     same(MAX_BODY_BYTES, 262144, 'validation.maxRequestBodySize');
     same(MAX_MESSAGE_BYTES, 4096, 'validation.maxMessageLength');
-    same(MODEL, 'claude-haiku-4-5', 'claude.model');
-    same(MAX_TOKENS, 2048, 'claude.maxTokens');
+    same(MODEL, 'claude-sonnet-5-6', 'claude.model');
+    same(MAX_TOKENS, 8192, 'claude.maxTokens');
   });
 });
 
@@ -619,7 +619,8 @@ describe("10. A turn — the site's context in, a stream out", () => {
   test("the model is sent the conversation, the site's context and the worker's limits", async () => {
     const { body } = sent;
     same(body.stream, true, 'stream');
-    same(JSON.stringify(body.messages), JSON.stringify(story.opening), 'messages');
+    same(JSON.stringify(body.messages.slice(0, -1)), JSON.stringify(story.opening), 'messages');
+    same(body.messages.at(-1)?.role, 'system', 'the date message after the conversation');
     same(body.system.length, 2, 'system blocks');
     expect(body.system[0].text.length > 0, 'the system prompt is empty');
     same(body.system[1].text, `<site_content>\n${CONTEXT.tr}\n</site_content>`, 'site content');

@@ -20,28 +20,43 @@ export const CONFIG = {
 	 */
 	claude: {
 		/**
-		 * Claude model to use
+		 * Claude model to use (decision K7: Claude Sonnet 5.6, chosen over Claude
+		 * Haiku 5.5 on 46 questions read blind against the site text).
 		 * @example model: CONFIG.claude.model
 		 */
-		model: 'claude-haiku-4-5',
+		model: 'claude-sonnet-5-6',
 
 		/**
-		 * Maximum tokens per completion (server-fixed; not client-controllable).
+		 * Effort (decision K7): medium. At high the same 46 answers read no
+		 * better and the first token came about three seconds later.
+		 * @example output_config: { effort: CONFIG.claude.effort }
+		 */
+		effort: 'medium',
+
+		/**
+		 * Maximum tokens per completion (server-fixed; not client-controllable;
+		 * decision K8).
 		 *
-		 * This is the only thing bounding an assistant message, and it trades
-		 * directly against conversation length: the answer is replayed on every
-		 * later turn, so it is the growth rate of the body that
-		 * `maxRequestBodySize` ends the conversation on. Measured here, a token of
-		 * answer runs about 5 bytes in English and 2.8 in Turkish, which puts this
-		 * value at roughly 10 KB an answer and a 256 KB conversation at around 18
-		 * exchanges.
+		 * Claude Sonnet 5.6 always thinks, and its thinking counts toward this
+		 * limit. The thinking is neither shown nor sent back on later turns, so only
+		 * the answer's text grows the conversation: it is replayed on every later
+		 * turn, and the body it grows is what `maxRequestBodySize` ends the
+		 * conversation on. A token of answer runs about 5 bytes in English and 2.8
+		 * in Turkish.
 		 *
-		 * Reaching it truncates the answer with nothing said, so it wants to sit
-		 * above what the agent actually needs: real answers have measured 450
-		 * tokens, and only a request for maximum detail approached 1024.
+		 * An answer that reaches the limit ends in `incomplete` and is not
+		 * recorded. In the K7 runs (92 answers at medium and high) the longest
+		 * output, thinking included, was 3,321 tokens.
 		 * @example max_tokens: CONFIG.claude.maxTokens
 		 */
-		maxTokens: 2048,
+		maxTokens: 8192,
+
+		/**
+		 * The time zone of the date the model is told (decision K16): today in
+		 * Türkiye, in a system message after the conversation (claude/date.ts).
+		 * @example timeZone: CONFIG.claude.timeZone
+		 */
+		timeZone: 'Europe/Istanbul',
 	},
 
 	/**

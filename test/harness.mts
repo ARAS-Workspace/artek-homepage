@@ -113,9 +113,14 @@ export interface ModelRequest {
     stream: boolean;
     model: string;
     max_tokens: number;
+    output_config?: { effort?: string };
+    thinking?: unknown;
     temperature?: number;
+    top_p?: number;
+    top_k?: number;
     system: { type: string; text: string; cache_control?: { type: string } }[];
-    messages: Message[];
+    /** The conversation, then today's date in a message of the system role. */
+    messages: { role: 'user' | 'assistant' | 'system'; content: string }[];
   };
   messageId: string;
 }
@@ -306,7 +311,8 @@ const eventOf = (data: Record<string, unknown> & { type: string }) =>
   encoder.encode(`event: ${data.type}\ndata: ${JSON.stringify(data)}\n\n`);
 
 function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Response {
-  const question = record.body.messages.at(-1)?.content ?? '';
+  // The visitor's last message: the worker sends today's date after it.
+  const question = [...record.body.messages].reverse().find((message) => message.role === 'user')?.content ?? '';
   const directive = question.match(/^\[(\w+)]/)?.[1] ?? '';
 
   if (UPSTREAM_ERRORS[directive]) {

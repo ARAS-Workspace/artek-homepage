@@ -13,6 +13,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 
 import systemPrompt from './prompts/system-prompt.md';
+import { dateMessage } from './date';
 import { CONFIG } from '../config';
 import type { ChatMessage } from '../types';
 
@@ -24,16 +25,18 @@ import type { ChatMessage } from '../types';
  * chain is unaffected by site updates mid-session.
  *
  * `cache_control` on the last system block caches both blocks together. The
- * model's floor is 4096 tokens and a prefix below it is not cached at all —
- * no error, no signal — so the margin is worth recording. Measured against the
- * gateway's billing, the prefix clears the floor by 62% in Turkish and 33% in
- * English; English is the tighter side because it packs more characters into
- * each token, so trimming its llms-full file would take it under silently.
+ * model's floor is 512 tokens; the prefix is about 321,000 tokens in Turkish
+ * and 263,000 in English (counted 2026-12-24 on the site text of artek main
+ * 1328767), far above it.
  *
  * The window is five minutes, so turns inside one conversation read the cache
  * while the first turn of each writes it.
  *
- * No tools, no thinking; parameters are server-fixed from CONFIG.
+ * No tools. No thinking setting is sent: the model thinks as it does, its
+ * thinking is not shown and is not sent back on later turns. The model, the
+ * effort, the limit and the instructions are server-fixed from CONFIG and
+ * the prompt file. Today's date goes last, in a system message after the
+ * conversation (claude/date.ts).
  */
 
 export interface StreamCallbacks {
@@ -119,6 +122,7 @@ export async function streamChatCompletion(
 		{
 			model: CONFIG.claude.model,
 			max_tokens: CONFIG.claude.maxTokens,
+			output_config: { effort: CONFIG.claude.effort },
 			system: [
 				{ type: 'text', text: systemPrompt },
 				{
@@ -127,7 +131,10 @@ export async function streamChatCompletion(
 					cache_control: { type: 'ephemeral' },
 				},
 			],
-			messages: messages.map((message) => ({ role: message.role, content: message.content })),
+			messages: [
+				...messages.map((message) => ({ role: message.role, content: message.content })),
+				{ role: 'system' as const, content: dateMessage() },
+			],
 		},
 		{ signal },
 	);
