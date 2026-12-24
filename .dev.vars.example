@@ -1,4 +1,4 @@
-# emrearas.com AI Worker - Development Environment Variables
+# artek.tc AI Worker - Development Environment Variables
 # Copy to .dev.vars and fill in. TURNSTILE dummy secret always passes;
 # use 3x0000000000000000000000000000000AA to test the already-spent path.
 

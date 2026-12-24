@@ -2,9 +2,9 @@
 /*
  * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * This file is part of emrearas.com.
+ * This file is part of artek.tc.
  *
- * emrearas.com is free software: you can redistribute it and/or modify it
+ * artek.tc is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or (at your
  * option) any later version. See <https://www.gnu.org/licenses/>.
@@ -14,16 +14,18 @@
 /**
  * The addresses of the site.
  *
- * The site answers at three addresses: its own name, and the two names its
- * Pages project carries, one for production and one for the preview branch.
- * The worker lets a page at each of them call it, and accepts a challenge
- * solved at each of them, by the whole name and by nothing less. This file
- * calls the worker from every one of the three, and then from names that
- * only resemble them: another scheme, a port, a name under one of them, a
- * name that begins or ends as one of them does.
+ * The site is let in from four addresses: its own name, its bare name (the
+ * zone sends a visit there on to the first), and the two names its Pages
+ * project carries, one for production and one for the preview branch. The
+ * worker lets a page at each of them call it, and accepts a challenge solved
+ * at each of them, by the whole name and by nothing less. This file calls the
+ * worker from every one of the four, and then from names that only resemble
+ * them: another scheme, a port, a name under one of them, a name that begins
+ * or ends as one of them does.
  *
- * The two Pages names are written out here, as the site's own name is in the
- * first section of contract.mts: this is the suite that says they are let in.
+ * The bare name and the two Pages names are written out here, as the site's
+ * own name is in the first section of contract.mts: this is the suite that
+ * says they are let in.
  *
  * It runs the way every suite here does (see harness.mts).
  *
@@ -51,18 +53,17 @@ import {
 } from './harness.mts';
 import type { Called } from './harness.mts';
 
-/** The Pages project's own address, and the address of its preview branch. */
-const PAGES_HOSTNAME = 'emrearascom-www.pages.dev';
+/** The site's bare name, the Pages project's own address, and the address of its preview branch. */
+const BARE_HOSTNAME = 'artek.tc';
+const PAGES_HOSTNAME = 'artek.pages.dev';
 const PREVIEW_HOSTNAME = `preview.${PAGES_HOSTNAME}`;
+const BARE_ORIGIN = `https://${BARE_HOSTNAME}`;
 const PAGES_ORIGIN = `https://${PAGES_HOSTNAME}`;
 const PREVIEW_ORIGIN = `https://${PREVIEW_HOSTNAME}`;
 
-/** Every address the site answers at. */
-const ORIGINS = [ALLOWED_ORIGIN, PAGES_ORIGIN, PREVIEW_ORIGIN];
-const HOSTNAMES = [SITE_HOSTNAME, PAGES_HOSTNAME, PREVIEW_HOSTNAME];
-
-/** The site's name without its first label. */
-const BARE_SITE = SITE_HOSTNAME.replace(/^www\./, '');
+/** Every address the site is let in from. */
+const ORIGINS = [ALLOWED_ORIGIN, BARE_ORIGIN, PAGES_ORIGIN, PREVIEW_ORIGIN];
+const HOSTNAMES = [SITE_HOSTNAME, BARE_HOSTNAME, PAGES_HOSTNAME, PREVIEW_HOSTNAME];
 
 /** Names that resemble an address of the site and are none of them. */
 const RESEMBLING_HOSTNAMES = [
@@ -71,7 +72,8 @@ const RESEMBLING_HOSTNAMES = [
   `${PAGES_HOSTNAME}.example.com`,
   `fake-${PAGES_HOSTNAME}`,
   'pages.dev',
-  BARE_SITE,
+  `sub.${BARE_HOSTNAME}`,
+  `${BARE_HOSTNAME}.example.com`,
   `sub.${SITE_HOSTNAME}`,
 ];
 

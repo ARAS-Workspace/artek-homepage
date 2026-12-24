@@ -1,10 +1,10 @@
 /**
- * emrearas.com AI Worker Configuration
+ * artek.tc AI Worker Configuration
  * For more details: https://developers.cloudflare.com/workers/wrangler/configuration/
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "emrearas-ai-worker",
+	"name": "artek-ai-worker",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-12-07",
 	/** Required by @anthropic-ai/sdk (imports Node built-ins). */
@@ -15,7 +15,7 @@
 		"enabled": true
 	},
 	/**
-	 * The custom domain (ai-worker.emrearas.com) is attached in the Cloudflare
+	 * The custom domain (ai.artek.tc) is attached in the Cloudflare
 	 * dashboard, not here — same as the other workers in this account. A
 	 * `routes` entry would try to own the domain on every deploy and fight the
 	 * dashboard binding. The site reaches the worker through
@@ -40,7 +40,7 @@
 	 * which stored key the gateway should reach for. CF_AIG_TOKEN is the secret.
 	 */
 	"vars": {
-		"ANTHROPIC_BASE_URL": "https://gateway.ai.cloudflare.com/v1/87828472d0ce84b59c0d336a53783d84/emrearascom-site/anthropic",
+		"ANTHROPIC_BASE_URL": "https://gateway.ai.cloudflare.com/v1/87828472d0ce84b59c0d336a53783d84/artektc-site/anthropic",
 		"CF_AIG_KEY_ALIAS": "default"
 	},
 	/**
@@ -52,25 +52,29 @@
 	 * locally.
 	 *
 	 * Create database:
-	 *   npx wrangler d1 create emrearas-ai-logs
+	 *   npx wrangler d1 create artek-ai-logs
 	 *
 	 * Apply the schema (local):
-	 *   npx wrangler d1 migrations apply emrearas-ai-logs --local
+	 *   npx wrangler d1 migrations apply artek-ai-logs --local
 	 *
 	 * Apply the schema (remote/production):
-	 *   npx wrangler d1 migrations apply emrearas-ai-logs --remote
+	 *   npx wrangler d1 migrations apply artek-ai-logs --remote
 	 *
 	 * Query (local):
-	 *   npx wrangler d1 execute emrearas-ai-logs --local --command="SELECT * FROM conversation_logs"
+	 *   npx wrangler d1 execute artek-ai-logs --local --command="SELECT * FROM conversation_logs"
 	 *
 	 * Reset local database (migrations have to be re-applied afterwards):
 	 *   rm -rf .wrangler/state
+	 *
+	 * The database_id below is a placeholder of zeros until the database is
+	 * created with the command above; its id goes there before the first
+	 * deploy.
 	 */
 	"d1_databases": [
 		{
 			"binding": "AI_LOGS_DB",
-			"database_name": "emrearas-ai-logs",
-			"database_id": "bf7039c2-e56f-44ce-92a1-3477d39cb836"
+			"database_name": "artek-ai-logs",
+			"database_id": "00000000-0000-0000-0000-000000000000"
 		}
 	]
 	/**

@@ -2,9 +2,9 @@
 /*
  * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * This file is part of emrearas.com.
+ * This file is part of artek.tc.
  *
- * emrearas.com is free software: you can redistribute it and/or modify it
+ * artek.tc is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or (at your
  * option) any later version. See <https://www.gnu.org/licenses/>.
@@ -220,12 +220,8 @@ describe("0. Ground — the suite's own bindings, the contract's own values", ()
   // reads them from src/config.ts; this is the one place that says what they
   // are, so that changing one is something done on purpose.
   test('the configuration holds the values this contract names', () => {
-    const origins = [
-      'https://www.emrearas.com',
-      'https://emrearascom-www.pages.dev',
-      'https://preview.emrearascom-www.pages.dev',
-    ];
-    const hostnames = ['www.emrearas.com', 'emrearascom-www.pages.dev', 'preview.emrearascom-www.pages.dev'];
+    const origins = ['https://www.artek.tc', 'https://artek.tc', 'https://artek.pages.dev', 'https://preview.artek.pages.dev'];
+    const hostnames = ['www.artek.tc', 'artek.tc', 'artek.pages.dev', 'preview.artek.pages.dev'];
     same(CHAT, '/api/v1/chat', 'endpoints.chat');
     same(SESSION, '/api/v1/session', 'endpoints.session');
     same(CONFIG.cors.allowedOrigins.join(), origins.join(), 'cors.allowedOrigins');

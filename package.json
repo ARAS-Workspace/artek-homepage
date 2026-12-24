@@ -1,6 +1,6 @@
 {
-	"name": "emrearas-ai-worker",
-	"description": "emrearas.com AI Worker - Claude-backed site agent with llms-full context injection",
+	"name": "artek-ai-worker",
+	"description": "artek.tc AI Worker - Claude-backed site agent with llms-full context injection",
 	"author": "Rıza Emre ARAS",
 	"license": "AGPL-3.0-or-later",
 	"private": true,
@@ -8,8 +8,8 @@
 		"typecheck": "tsc --noEmit && tsc --noEmit -p test",
 		"test": "vitest run",
 		"deploy": "dotenv -- wrangler deploy",
-		"dev": "dotenv -- wrangler dev --port 8791",
-		"start": "dotenv -- wrangler dev --port 8791"
+		"dev": "dotenv -- wrangler dev --port 8789",
+		"start": "dotenv -- wrangler dev --port 8789"
 	},
 	"dependencies": {
 		"@anthropic-ai/sdk": "0.115.0"

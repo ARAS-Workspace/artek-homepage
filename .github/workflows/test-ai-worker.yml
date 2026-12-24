@@ -60,12 +60,12 @@ jobs:
       - name: Apply the D1 migrations to a local database
         # A local database that starts empty: every migration has to apply
         # from scratch, in order.
-        run: npx wrangler d1 migrations apply emrearas-ai-logs --local
+        run: npx wrangler d1 migrations apply artek-ai-logs --local
 
       - name: Prove the schema
         # Fails when the table the worker writes to is missing after the
         # migrations.
-        run: npx wrangler d1 execute emrearas-ai-logs --local --command "SELECT count(*) AS blocks FROM conversation_logs"
+        run: npx wrangler d1 execute artek-ai-logs --local --command "SELECT count(*) AS blocks FROM conversation_logs"
 
       - name: Test the worker
         # The worker's handler, called inside the Workers runtime by Vitest,

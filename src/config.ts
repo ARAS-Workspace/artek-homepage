@@ -2,16 +2,16 @@
 /*
  * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * This file is part of emrearas.com.
+ * This file is part of artek.tc.
  *
- * emrearas.com is free software: you can redistribute it and/or modify it
+ * artek.tc is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or (at your
  * option) any later version. See <https://www.gnu.org/licenses/>.
  */
 
 /**
- * emrearas.com AI Worker Configuration
+ * artek.tc AI Worker Configuration
  */
 
 export const CONFIG = {
@@ -72,22 +72,24 @@ export const CONFIG = {
 	 */
 	cors: {
 		/**
-		 * Origins allowed in every environment: the site, and the two addresses
-		 * of its Pages project (production and the preview branch). Each is
-		 * named whole; no other name under pages.dev is let in.
+		 * Origins allowed in every environment: the site under its name and its
+		 * bare name, and the two addresses of its Pages project (production and
+		 * the preview branch). Each is named whole; no other name under
+		 * pages.dev is let in.
 		 * @example if (CONFIG.cors.allowedOrigins.includes(origin))
 		 */
 		allowedOrigins: [
-			'https://www.emrearas.com',
-			'https://emrearascom-www.pages.dev',
-			'https://preview.emrearascom-www.pages.dev',
+			'https://www.artek.tc',
+			'https://artek.tc',
+			'https://artek.pages.dev',
+			'https://preview.artek.pages.dev',
 		],
 
 		/**
 		 * Extra origins allowed only when ENVIRONMENT === 'development'
 		 * @example [...CONFIG.cors.allowedOrigins, ...CONFIG.cors.devOrigins]
 		 */
-		devOrigins: ['https://localhost:5174', 'https://localhost:5173', 'http://localhost:5173', 'http://localhost:8791'],
+		devOrigins: ['https://localhost:5173', 'http://localhost:5173', 'http://localhost:8789'],
 
 		/**
 		 * Preflight cache lifetime in seconds
@@ -163,9 +165,10 @@ export const CONFIG = {
 		 * @example if (!CONFIG.session.expectedHostnames.includes(data.hostname))
 		 */
 		expectedHostnames: [
-			'www.emrearas.com',
-			'emrearascom-www.pages.dev',
-			'preview.emrearascom-www.pages.dev',
+			'www.artek.tc',
+			'artek.tc',
+			'artek.pages.dev',
+			'preview.artek.pages.dev',
 		],
 	},
 
@@ -184,8 +187,8 @@ export const CONFIG = {
 		 * @example CONFIG.llms.urls[locale]
 		 */
 		urls: {
-			tr: 'https://www.emrearas.com/llms-full/tr.txt',
-			en: 'https://www.emrearas.com/llms-full/en.txt',
+			tr: 'https://www.artek.tc/llms-full/tr.txt',
+			en: 'https://www.artek.tc/llms-full/en.txt',
 		},
 	},
 

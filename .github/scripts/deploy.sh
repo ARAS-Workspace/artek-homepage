@@ -4,7 +4,7 @@
 # Usage: .github/scripts/deploy.sh
 set -euo pipefail
 
-REPO="ARAS-Workspace/emrearascom-www"
+REPO="ARAS-Workspace/artek-homepage"
 WORKFLOW="deploy-ai-worker.yml"
 REF="workers/ai-worker"
 

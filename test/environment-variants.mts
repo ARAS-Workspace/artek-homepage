@@ -2,9 +2,9 @@
 /*
  * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * This file is part of emrearas.com.
+ * This file is part of artek.tc.
  *
- * emrearas.com is free software: you can redistribute it and/or modify it
+ * artek.tc is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or (at your
  * option) any later version. See <https://www.gnu.org/licenses/>.
@@ -101,13 +101,8 @@ describe('2. Development — the local origins are let in', () => {
     }
   });
 
-  test('the development origins are the four local addresses, and no other is let in', async () => {
-    const named = [
-      'https://localhost:5174',
-      'https://localhost:5173',
-      'http://localhost:5173',
-      'http://localhost:8791',
-    ];
+  test('the development origins are the three local addresses, and no other is let in', async () => {
+    const named = ['https://localhost:5173', 'http://localhost:5173', 'http://localhost:8789'];
     same(CONFIG.cors.devOrigins.join(' '), named.join(' '), 'development origins');
     const development: Env = { ...env, ENVIRONMENT: 'development' };
     const r = await call(CHAT, { method: 'OPTIONS', origin: 'http://localhost:3000', bindings: development });

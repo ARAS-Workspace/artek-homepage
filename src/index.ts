@@ -4,16 +4,16 @@
 /*
  * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
  *
- * This file is part of emrearas.com.
+ * This file is part of artek.tc.
  *
- * emrearas.com is free software: you can redistribute it and/or modify it
+ * artek.tc is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or (at your
  * option) any later version. See <https://www.gnu.org/licenses/>.
  */
 
 /**
- * emrearas.com AI Worker — Claude-backed site agent (ai-worker.emrearas.com)
+ * artek.tc AI Worker — Claude-backed site agent (ai.artek.tc)
  *
  * Endpoints: POST /api/v1/session (Turnstile → session token), POST
  * /api/v1/conversation (session → conversation key) and POST /api/v1/chat.
