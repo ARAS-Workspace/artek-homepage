@@ -89,6 +89,26 @@ export const CONFIG = {
 	},
 
 	/**
+	 * The record (conversation_logs in D1)
+	 */
+	records: {
+		/**
+		 * Days a turn is kept from when it was written. The daily run deletes
+		 * the turns older than this, each by its own age (records/retention.ts).
+		 * @example now - CONFIG.records.keepDays * DAY_MS
+		 */
+		keepDays: 90,
+
+		/**
+		 * When the daily run starts: 03:00 UTC, 06:00 in Türkiye. wrangler.jsonc
+		 * gives Cloudflare the same expression, and the suite holds the two
+		 * against each other.
+		 * @example if (controller.cron === CONFIG.records.retentionCron)
+		 */
+		retentionCron: '0 3 * * *',
+	},
+
+	/**
 	 * API Endpoints
 	 */
 	endpoints: {

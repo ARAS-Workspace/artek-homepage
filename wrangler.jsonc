@@ -65,6 +65,14 @@
 		}
 	],
 	/**
+	 * The daily run (src/records/retention.ts): at 03:00 UTC the turns older
+	 * than ninety days are deleted from the record. The expression is
+	 * CONFIG.records.retentionCron; the suite holds the two against each other.
+	 */
+	"triggers": {
+		"crons": ["0 3 * * *"]
+	},
+	/**
 	 * D1 Database — the conversation record and integrity chain
 	 * (conversation_logs), the one table this worker has. It is required at
 	 * runtime and created by the single schema migration. Nothing here records

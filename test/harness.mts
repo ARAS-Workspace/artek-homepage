@@ -27,6 +27,7 @@
 
 import { createHmac, randomUUID } from 'node:crypto';
 
+import { createScheduledController } from 'cloudflare:test';
 import { env } from 'cloudflare:workers';
 import { vi } from 'vitest';
 
@@ -215,7 +216,8 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // keeps every request it receives, and the first word of the visitor's last
 // message can ask it to misbehave: `[429]`, `[401]`, `[403]`, `[500]`,
 // `[empty]`, `[cut]`, `[stall]`, and as the gateway itself `[rate]` (its rate
-// limit) and `[spend]` (its budget used up). It stops short of a whole answer on
+// limit) and `[spend]` (its budget used up). `[slow]` pauses for SLOW_MS after
+// the first piece of the answer. It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
 // the worker does not expect).
@@ -236,6 +238,8 @@ export const CONTEXT: Record<string, string> = {
 export const FAKE_MODEL = 'suite-model';
 export const FAKE_USAGE = { input_tokens: 25, cache_creation_input_tokens: 4000, cache_read_input_tokens: 300 };
 export const FAKE_OUTPUT_TOKENS = 17;
+/** How long `[slow]` pauses after the first piece of the answer, in milliseconds. */
+export const SLOW_MS = 250;
 const UPSTREAM_ERRORS: Record<string, string> = {
   429: 'rate_limit_error',
   401: 'authentication_error',
@@ -395,7 +399,7 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
             return;
           }
           send({ type: 'content_block_delta', index: 0, delta: { type: 'text_delta', text } });
-          await sleep(5);
+          await sleep(directive === 'slow' && index === 0 ? SLOW_MS : 5);
         }
         send({ type: 'content_block_stop', index: 0 });
       }
@@ -659,6 +663,24 @@ export async function onTheSiteItself<T>(request: () => Promise<T>): Promise<T> 
     return await request();
   } finally {
     upstream.siteItself = false;
+  }
+}
+
+// ── Scheduled runs ───────────────────────────────────────────────────────────
+
+/**
+ * One scheduled run of the worker, as Cloudflare starts it: the handler is
+ * called with a controller for `cron` at `scheduledTime`, and with the
+ * bindings in use or the ones given, while this file answers what the worker
+ * calls. It is called with the two arguments it takes.
+ */
+export async function scheduled(cron: string, scheduledTime: number, given: Env = bindings): Promise<void> {
+  const controller = createScheduledController({ cron, scheduledTime });
+  const outbound = vi.spyOn(globalThis, 'fetch').mockImplementation(answerOutbound);
+  try {
+    await worker.scheduled(controller, given);
+  } finally {
+    outbound.mockRestore();
   }
 }
 

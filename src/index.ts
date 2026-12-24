@@ -18,6 +18,9 @@
  * Endpoints: POST /api/v1/session (Turnstile → session token), POST
  * /api/v1/conversation (session → conversation key) and POST /api/v1/chat.
  *
+ * Scheduled: once a day (CONFIG.records.retentionCron) the turns older than
+ * ninety days are deleted from the record (records/retention.ts).
+ *
  * Chat pipeline (order is load-bearing):
  *   CORS/preflight → path/method → session HMAC verify (401) → the session's
  *   own counter (429) → declared-length fast path + size-bounded body read
@@ -59,6 +62,7 @@ import {
 	verifyHistory,
 } from './integrity/chain';
 import { getLlmsContext } from './llms/context';
+import { deleteExpiredTurns, expiryCutoff } from './records/retention';
 import { issueConversationKey, verifyConversationKey } from './session/conversation';
 import { withinSessionRate } from './session/rate';
 import { issueSessionToken, verifySessionToken } from './session/token';
@@ -107,6 +111,28 @@ export default {
 			logError('unhandled_error', error);
 			const t = getTranslations(CONFIG.localization.defaultLocale);
 			return errorResponse(request, env, 'API_ERROR', t.errors.apiError, 500);
+		}
+	},
+
+	/**
+	 * The daily run: the turns older than the record keeps them are deleted
+	 * (records/retention.ts). It runs on the one cron wrangler.jsonc gives,
+	 * CONFIG.records.retentionCron, and is timed by when it was scheduled. A
+	 * run under another cron deletes nothing and logs the cron. A deletion
+	 * that fails is logged and thrown, and the next day's run deletes what
+	 * this one left.
+	 */
+	async scheduled(controller, env): Promise<void> {
+		if (controller.cron !== CONFIG.records.retentionCron) {
+			logWarn('scheduled_unknown_cron', { cron: controller.cron });
+			return;
+		}
+		try {
+			const deleted = await deleteExpiredTurns(env, controller.scheduledTime);
+			logInfo('records_expired', { deleted, before: new Date(expiryCutoff(controller.scheduledTime)).toISOString() });
+		} catch (error) {
+			logError('records_expiry_failed', error);
+			throw error;
 		}
 	},
 } satisfies ExportedHandler<Env>;
@@ -412,6 +438,11 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 
 	const pump = async (): Promise<void> => {
 		let streamedText = '';
+		// When the answer's first piece of text arrived: the wait a visitor sees
+		// before anything appears, from the call to the model. It goes to the
+		// log, not to the record.
+		let firstTokenAt: number | null = null;
+		const firstTokenMs = () => (firstTokenAt === null ? null : firstTokenAt - startedAt);
 		try {
 			const result = await streamChatCompletion(
 				upstream,
@@ -419,6 +450,7 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 				llmsContext,
 				{
 					onDelta: async (text) => {
+						firstTokenAt ??= Date.now();
 						streamedText += text;
 						await write(sseEvent('delta', { text }));
 					},
@@ -447,6 +479,7 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 					stop_reason: result.stopReason,
 					category: result.refusalCategory,
 					streamed: streamedText.length,
+					first_token_ms: firstTokenMs(),
 				});
 				await write(
 					sseEvent('incomplete', {
@@ -515,6 +548,7 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 				chain: chainId.slice(0, 12),
 				block: blockIndex,
 				tokens: result.usage.input_tokens + result.usage.output_tokens,
+				first_token_ms: firstTokenMs(),
 			});
 		} catch (error) {
 			const refusal = upstreamRefusal(error);

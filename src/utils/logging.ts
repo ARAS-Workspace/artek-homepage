@@ -13,7 +13,9 @@
 /**
  * Structured console logging — picked up by Workers observability.
  * Never log message contents or raw IPs here. Aggregate token counts are
- * logged — see the `chat_completed` event.
+ * logged — see the `chat_completed` event — and so is the time to the
+ * answer's first token (`first_token_ms`, in `chat_completed` and
+ * `chat_incomplete`).
  */
 
 export function logInfo(event: string, data: Record<string, unknown> = {}): void {

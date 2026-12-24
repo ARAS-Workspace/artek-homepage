@@ -20,6 +20,9 @@ import { experimental_readRawConfig } from 'wrangler';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 
+/** wrangler.jsonc as wrangler itself reads it. */
+const declared = experimental_readRawConfig({ config: path.join(here, 'wrangler.jsonc') }).rawConfig;
+
 /**
  * The worker's tests run inside the Workers runtime, through
  * @cloudflare/vitest-plugin. No server is started and no credentials are read.
@@ -55,9 +58,10 @@ export default defineConfig({
 					// The rate limiters wrangler.jsonc declares, as wrangler reads
 					// them, for limits.mts to hold against the eight requests a
 					// minute the worker is built for.
-					TEST_WRANGLER_RATELIMITS: JSON.stringify(
-						experimental_readRawConfig({ config: path.join(here, 'wrangler.jsonc') }).rawConfig.ratelimits ?? [],
-					),
+					TEST_WRANGLER_RATELIMITS: JSON.stringify(declared.ratelimits ?? []),
+					// The crons wrangler.jsonc gives Cloudflare, for
+					// record-and-log.mts to hold against CONFIG.records.retentionCron.
+					TEST_WRANGLER_CRONS: JSON.stringify(declared.triggers?.crons ?? []),
 					// Generated for the run: the suite signs its session tokens with it.
 					SESSION_SIGNING_KEY: randomBytes(32).toString('hex'),
 					// Generated for the run as well, and another one: a conversation key
@@ -93,6 +97,7 @@ export default defineConfig({
 			'test/model-and-prompt.mts',
 			'test/prompt-cache.mts',
 			'test/limits.mts',
+			'test/record-and-log.mts',
 		],
 		reporters: process.env.GITHUB_ACTIONS ? ['tree', 'github-actions'] : ['tree'],
 	},
