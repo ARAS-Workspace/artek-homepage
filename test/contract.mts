@@ -609,9 +609,11 @@ describe("10. A turn — the site's context in, a stream out", () => {
     expect(Number.isInteger(took) && took >= 0, `duration_ms ${took}`);
   });
 
-  test('the gateway is called with its token and its key alias, and with no provider key', async () => {
+  test('the gateway is called with its token and its key alias, with no provider key, no paid fallback and no bodies in its log', async () => {
     same(sent.headers['cf-aig-authorization'], `Bearer ${GATEWAY_TOKEN}`, 'cf-aig-authorization');
     same(sent.headers['cf-aig-byok-alias'], 'default', 'cf-aig-byok-alias');
+    same(sent.headers['cf-aig-no-wholesale'], 'true', 'cf-aig-no-wholesale');
+    same(sent.headers['cf-aig-collect-log-payload'], 'false', 'cf-aig-collect-log-payload');
     same(sent.headers['x-api-key'], undefined, 'x-api-key');
     same(sent.headers.authorization, undefined, 'authorization');
   });

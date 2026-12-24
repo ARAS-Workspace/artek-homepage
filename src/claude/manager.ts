@@ -111,6 +111,15 @@ export async function streamChatCompletion(
 			'x-api-key': null,
 			'cf-aig-authorization': `Bearer ${upstream.token}`,
 			'cf-aig-byok-alias': upstream.keyAlias,
+			// A stored key the gateway cannot find is refused (400) rather than
+			// paid for from Cloudflare's credits, outside the Anthropic
+			// workspace's limit. The gateway's own setting ("Require provider
+			// credentials") says the same; the request does not depend on it.
+			'cf-aig-no-wholesale': 'true',
+			// The gateway's log keeps the request's metadata and not its bodies:
+			// the conversation and the site's text stay out of it. The
+			// conversation is in D1.
+			'cf-aig-collect-log-payload': 'false',
 			// The price the gateway's spending caps are to count (CONFIG.cache.customCost).
 			'cf-aig-custom-cost': CONFIG.cache.customCost,
 		},
