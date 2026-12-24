@@ -118,7 +118,9 @@ export interface ModelRequest {
     temperature?: number;
     top_p?: number;
     top_k?: number;
-    system: { type: string; text: string; cache_control?: { type: string } }[];
+    /** The breakpoint of the whole request, which caches the conversation. */
+    cache_control?: { type: string; ttl?: string };
+    system: { type: string; text: string; cache_control?: { type: string; ttl?: string } }[];
     /** The conversation, then today's date in a message of the system role. */
     messages: { role: 'user' | 'assistant' | 'system'; content: string }[];
   };

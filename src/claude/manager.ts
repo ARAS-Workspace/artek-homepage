@@ -29,8 +29,11 @@ import type { ChatMessage } from '../types';
  * and 263,000 in English (counted 2026-12-24 on the site text of artek main
  * 1328767), far above it.
  *
- * The window is five minutes, so turns inside one conversation read the cache
- * while the first turn of each writes it.
+ * The site block is cached for an hour (CONFIG.cache.siteTtl) and every read
+ * renews it: the first turn after an hour of quiet writes it, and the turns
+ * within the hour read it. The request's top-level breakpoint caches the
+ * conversation so far for five minutes, so the next turn of a conversation
+ * reads its history too.
  *
  * No tools. No thinking setting is sent: the model thinks as it does, its
  * thinking is not shown and is not sent back on later turns. The model, the
@@ -108,6 +111,8 @@ export async function streamChatCompletion(
 			'x-api-key': null,
 			'cf-aig-authorization': `Bearer ${upstream.token}`,
 			'cf-aig-byok-alias': upstream.keyAlias,
+			// The price the gateway's spending caps are to count (CONFIG.cache.customCost).
+			'cf-aig-custom-cost': CONFIG.cache.customCost,
 		},
 		// No retries at all, not just none for 429. The SDK would otherwise retry
 		// 429 and 5xx twice with backoff. Behind the gateway a 429 is the spend or
@@ -123,12 +128,13 @@ export async function streamChatCompletion(
 			model: CONFIG.claude.model,
 			max_tokens: CONFIG.claude.maxTokens,
 			output_config: { effort: CONFIG.claude.effort },
+			cache_control: { type: 'ephemeral' },
 			system: [
 				{ type: 'text', text: systemPrompt },
 				{
 					type: 'text',
 					text: `<site_content>\n${llmsContext}\n</site_content>`,
-					cache_control: { type: 'ephemeral' },
+					cache_control: { type: 'ephemeral', ttl: CONFIG.cache.siteTtl },
 				},
 			],
 			messages: [

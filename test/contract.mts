@@ -624,7 +624,7 @@ describe("10. A turn — the site's context in, a stream out", () => {
     same(body.system.length, 2, 'system blocks');
     expect(body.system[0].text.length > 0, 'the system prompt is empty');
     same(body.system[1].text, `<site_content>\n${CONTEXT.tr}\n</site_content>`, 'site content');
-    same(JSON.stringify(body.system[1].cache_control), '{"type":"ephemeral"}', 'cache_control');
+    same(JSON.stringify(body.system[1].cache_control), '{"type":"ephemeral","ttl":"1h"}', 'cache_control');
     same(body.model, MODEL, 'model');
     same(body.max_tokens, MAX_TOKENS, 'max_tokens');
   });

@@ -61,6 +61,34 @@ export const CONFIG = {
 	},
 
 	/**
+	 * The prompt cache.
+	 */
+	cache: {
+		/**
+		 * Lifetime of the cached site block: an hour, every read renewing it. The
+		 * first turn after an hour of quiet writes it, and the turns within the
+		 * hour, the same visitor's and the next ones', read it. The site is not
+		 * warmed in advance: the page is used now and then, and most warmings would
+		 * be paid for nothing. The conversation after the site block is cached for
+		 * the default five minutes by the request's top-level breakpoint.
+		 * @example cache_control: { type: 'ephemeral', ttl: CONFIG.cache.siteTtl }
+		 */
+		siteTtl: '1h',
+
+		/**
+		 * The price of a request as the gateway is to count it, in USD per token,
+		 * sent in `cf-aig-custom-cost`: Claude Sonnet 5.6's rates with the one-hour
+		 * write at 4 USD per million. The gateway's catalog knows only the
+		 * five-minute write (2.50), and the gateway's daily and monthly spending
+		 * caps count what the gateway counts. The string is the one sent when the
+		 * gateway's count was checked.
+		 * @example 'cf-aig-custom-cost': CONFIG.cache.customCost
+		 */
+		customCost:
+			'{"per_token_in":0.000002,"per_token_out":0.00001,"per_cache_read_token":0.0000001,"per_cache_write_token":0.000004}',
+	},
+
+	/**
 	 * API Endpoints
 	 */
 	endpoints: {
