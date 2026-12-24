@@ -11,12 +11,13 @@
  */
 
 /**
- * Today's date, as the model is told it (decision K16).
+ * Today's date, as the model is told it.
  *
  * The site's pages give dates, deadlines and call periods "as of" a day, and
  * the agent says whether such a date has passed, is near or is ahead. For that
  * it is told today: the date in Türkiye (CONFIG.claude.timeZone), written as
- * the K7 measurement sent it, "Today's date is 24 December 2026 (2026-12-24).".
+ * the prompt was measured with: "Today's date is 24 December 2026
+ * (2026-12-24).".
  * It goes in a system message after the conversation, not in the
  * instructions, so the cached prefix is the same all day.
  */

@@ -20,22 +20,22 @@ export const CONFIG = {
 	 */
 	claude: {
 		/**
-		 * Claude model to use (decision K7: Claude Sonnet 5.6, chosen over Claude
-		 * Haiku 5.5 on 46 questions read blind against the site text).
+		 * Claude model to use: Claude Sonnet 5.6. Asked 46 questions about the
+		 * site and read blind against its text, its answers were wrong in one or
+		 * two, Claude Haiku 5.5's in 13 to 19 at each effort.
 		 * @example model: CONFIG.claude.model
 		 */
 		model: 'claude-sonnet-5-6',
 
 		/**
-		 * Effort (decision K7): medium. At high the same 46 answers read no
-		 * better and the first token came about three seconds later.
+		 * Effort: medium. At high the same 46 answers read no better, and the
+		 * first token came about three seconds later.
 		 * @example output_config: { effort: CONFIG.claude.effort }
 		 */
 		effort: 'medium',
 
 		/**
-		 * Maximum tokens per completion (server-fixed; not client-controllable;
-		 * decision K8).
+		 * Maximum tokens per completion (server-fixed; not client-controllable).
 		 *
 		 * Claude Sonnet 5.6 always thinks, and its thinking counts toward this
 		 * limit. The thinking is neither shown nor sent back on later turns, so only
@@ -45,14 +45,15 @@ export const CONFIG = {
 		 * in Turkish.
 		 *
 		 * An answer that reaches the limit ends in `incomplete` and is not
-		 * recorded. In the K7 runs (92 answers at medium and high) the longest
-		 * output, thinking included, was 3,321 tokens.
+		 * recorded. Measured on 92 answers to questions about the site, at effort
+		 * medium and high, the longest output, thinking included, was 3,321
+		 * tokens.
 		 * @example max_tokens: CONFIG.claude.maxTokens
 		 */
 		maxTokens: 8192,
 
 		/**
-		 * The time zone of the date the model is told (decision K16): today in
+		 * The time zone of the date the model is told: today in
 		 * Türkiye, in a system message after the conversation (claude/date.ts).
 		 * @example timeZone: CONFIG.claude.timeZone
 		 */

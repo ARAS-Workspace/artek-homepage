@@ -91,7 +91,7 @@ describe('1. The model and its limits', () => {
 });
 
 describe("2. The instructions — the artek.tc site agent's, the same all day", () => {
-  test('the first system block is the instructions decision K16 accepted', async () => {
+  test('the first system block is the instructions of the artek.tc site agent', async () => {
     const r = await answering([user(ask('İstem'))]);
     expect(ANSWERED.test(r.names), seen(r));
     const [instructions] = sentLast().body.system;
