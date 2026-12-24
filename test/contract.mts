@@ -683,8 +683,8 @@ describe('12. After the stream has opened — a refusal arrives as an event', ()
   const failing = (directive: string, options?: TurnOptions) =>
     turn([user(ask(`[${directive}] soru`))], options);
 
-  test("the gateway's 429 ends the turn: the agent is unavailable", async () => {
-    const r = await failing('429', { locale: 'en' });
+  test("the gateway's used-up budget ends the turn: the agent is unavailable", async () => {
+    const r = await failing('spend', { locale: 'en' });
     same(r.status, 200, 'status');
     same(r.names, 'error', 'events');
     same(r.failure.error.type, 'AGENT_UNAVAILABLE', 'error.type');

@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 
 import { cloudflareTest, readD1Migrations } from '@cloudflare/vitest-plugin';
 import { defineConfig } from 'vitest/config';
+import { experimental_readRawConfig } from 'wrangler';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 
@@ -24,8 +25,9 @@ const here = path.dirname(fileURLToPath(import.meta.url));
  * @cloudflare/vitest-plugin. No server is started and no credentials are read.
  *
  * The plugin takes the worker from wrangler.jsonc: its entry point, its
- * compatibility settings, its D1 binding, the rule that makes the system
- * prompt a text module. It also loads a developer's .dev.vars when there is
+ * compatibility settings, its D1 binding and its session counter, the rule
+ * that makes the system prompt a text module. It also loads a developer's
+ * .dev.vars when there is
  * one, which is why every variable the worker reads is pinned below: a name
  * given here wins over that file. Blank counts as unset in the worker.
  *
@@ -43,12 +45,19 @@ export default defineConfig({
 	plugins: [
 		cloudflareTest(async () => ({
 			wrangler: { configPath: './wrangler.jsonc' },
-			// D1 is the worker's only binding and it is simulated locally.
+			// D1 and the session counter are the worker's bindings, and both are
+			// simulated locally.
 			remoteBindings: false,
 			miniflare: {
 				bindings: {
 					// Applied by the suite to the database it is given.
 					TEST_MIGRATIONS: await readD1Migrations(path.join(here, 'migrations')),
+					// The rate limiters wrangler.jsonc declares, as wrangler reads
+					// them, for limits.mts to hold against the eight requests a
+					// minute the worker is built for.
+					TEST_WRANGLER_RATELIMITS: JSON.stringify(
+						experimental_readRawConfig({ config: path.join(here, 'wrangler.jsonc') }).rawConfig.ratelimits ?? [],
+					),
 					// Generated for the run: the suite signs its session tokens with it.
 					SESSION_SIGNING_KEY: randomBytes(32).toString('hex'),
 					// Generated for the run as well, and another one: a conversation key
@@ -83,6 +92,7 @@ export default defineConfig({
 			'test/answer-incomplete.mts',
 			'test/model-and-prompt.mts',
 			'test/prompt-cache.mts',
+			'test/limits.mts',
 		],
 		reporters: process.env.GITHUB_ACTIONS ? ['tree', 'github-actions'] : ['tree'],
 	},

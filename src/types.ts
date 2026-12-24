@@ -19,6 +19,11 @@ import type { Locale } from './translations';
 export interface Env {
 	// Bindings
 	AI_LOGS_DB: D1Database;
+	/**
+	 * The session's own counter: eight chat requests in sixty seconds for each
+	 * session token (wrangler.jsonc, see session/rate.ts).
+	 */
+	SESSION_RATE_LIMITER: RateLimit;
 
 	// Secrets
 	TURNSTILE_SECRET_KEY: string;
@@ -116,6 +121,7 @@ export type ErrorType =
 	| 'SESSION_INVALID'
 	| 'CONVERSATION_FULL'
 	| 'AGENT_UNAVAILABLE'
+	| 'RATE_LIMITED'
 	| 'INTEGRITY_VIOLATION'
 	| 'API_ERROR';
 

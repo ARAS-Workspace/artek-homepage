@@ -38,6 +38,8 @@ export interface Translations {
 		sessionInvalid: string;
 		conversationFull: string;
 		agentUnavailable: string;
+		agentBusy: string;
+		tooManyMessages: string;
 		integrityViolation: string;
 		conversationMissing: string;
 		conversationKeyInvalid: string;
@@ -67,6 +69,8 @@ const tr: Translations = {
 		sessionInvalid: 'Oturum doğrulanamadı. Lütfen tekrar deneyin.',
 		conversationFull: 'Bu konuşma uzunluk sınırına ulaştı. Yeni bir konuşma başlatarak devam edebilirsiniz.',
 		agentUnavailable: 'Ajan şu anda yanıt veremiyor. Daha sonra yeni bir konuşma başlatarak tekrar deneyebilirsiniz.',
+		agentBusy: 'Ajan şu anda çok sayıda istek alıyor. Lütfen biraz sonra yeniden deneyin.',
+		tooManyMessages: 'Kısa sürede çok sayıda mesaj gönderildi. Lütfen biraz sonra yeniden deneyin.',
 		integrityViolation: 'Sohbet geçmişi doğrulanamadı. Lütfen yeni bir sohbet başlatın.',
 		conversationMissing: 'conversation alanı bir konuşma anahtarı taşımalıdır.',
 		conversationKeyInvalid: 'Sohbetin anahtarı doğrulanamadı. Lütfen yeni bir sohbet başlatın.',
@@ -96,6 +100,8 @@ const en: Translations = {
 		sessionInvalid: 'Session could not be verified. Please try again.',
 		conversationFull: 'This conversation has reached its length limit. Start a new conversation to carry on.',
 		agentUnavailable: 'The agent cannot answer right now. You can start a new conversation and try again later.',
+		agentBusy: 'The agent is receiving a lot of requests right now. Please try again in a moment.',
+		tooManyMessages: 'Too many messages were sent in a short time. Please try again in a moment.',
 		integrityViolation: 'The conversation history could not be verified. Please start a new chat.',
 		conversationMissing: 'The conversation field must carry a conversation key.',
 		conversationKeyInvalid: 'The key of the conversation could not be verified. Please start a new chat.',

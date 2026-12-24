@@ -16,13 +16,15 @@ import type { Env as WorkerEnv } from '../src/types';
 
 /**
  * `env` from "cloudflare:workers", as the tests see it: the worker's own
- * bindings, and the migrations vitest.config.mts hands over for the suite to
- * apply.
+ * bindings, the migrations vitest.config.mts hands over for the suite to
+ * apply, and the rate limiters wrangler.jsonc declares.
  */
 declare global {
 	namespace Cloudflare {
 		interface Env extends WorkerEnv {
 			TEST_MIGRATIONS: D1Migration[];
+			/** wrangler.jsonc's `ratelimits`, as JSON (vitest.config.mts). */
+			TEST_WRANGLER_RATELIMITS: string;
 		}
 	}
 }

@@ -1,0 +1,253 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+/*
+ * Copyright (C) 2026 Rıza Emre ARAS <r.emrearas@proton.me>
+ *
+ * This file is part of artek.tc.
+ *
+ * artek.tc is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or (at your
+ * option) any later version. See <https://www.gnu.org/licenses/>.
+ */
+
+/**
+ * The limits a turn can meet.
+ *
+ * Two are the gateway's, and they arrive inside the stream, after the
+ * response has opened: its budget for the period and its rate limit for the
+ * whole site. They are told apart because a visitor is asked to do different
+ * things. A used-up budget ends the conversation (AGENT_UNAVAILABLE); a rate
+ * passes in a moment, and the visitor is asked to try again (RATE_LIMITED).
+ * Only the budget is named by what the gateway says. Every other 429 is a
+ * rate: the gateway's own (code 2003) and the model's.
+ *
+ * The third is the worker's own. Each session token may send eight chat
+ * requests in sixty seconds, counted by the Rate Limiting binding
+ * wrangler.jsonc declares and keyed by the token's SHA-256; one more is
+ * answered 429 RATE_LIMITED before its body is read. The other suites are
+ * called with a counter that lets everything through (harness.mts). This one
+ * calls the worker with the declared counter where it says so, and with
+ * counters of its own where what the worker asks of a counter is the point.
+ *
+ * It runs the way every suite here does (see harness.mts).
+ *
+ * Usage:
+ *   npm test -- test/limits.mts
+ */
+
+import { createHash, randomUUID } from 'node:crypto';
+
+import { applyD1Migrations } from 'cloudflare:test';
+import { env } from 'cloudflare:workers';
+import { afterAll, beforeAll, describe, test } from 'vitest';
+
+import { getTranslations } from '../src/translations';
+import type { Env } from '../src/types';
+import {
+  ALLOWED_ORIGIN,
+  ANSWERED,
+  CHAT,
+  CONVERSATION,
+  DATABASE,
+  WITH_GATEWAY,
+  allowOrigin,
+  ask,
+  call,
+  chatBody,
+  countBlocks,
+  english,
+  expect,
+  header,
+  hello,
+  message,
+  mintToken,
+  refused,
+  same,
+  seen,
+  sleep,
+  turkish,
+  turn,
+  upstream,
+  user,
+} from './harness.mts';
+import type { Called } from './harness.mts';
+
+const TR = getTranslations('tr').errors;
+const EN = getTranslations('en').errors;
+
+/** The worker with the suite's gateway and the session counter wrangler.jsonc declares. */
+const COUNTED: Env = { ...WITH_GATEWAY, SESSION_RATE_LIMITER: env.SESSION_RATE_LIMITER };
+
+/** A counter of the suite's own: it answers what `allow` says and keeps every key it is asked about. */
+function counter(allow: boolean): { keys: string[]; bindings: Env } {
+  const keys: string[] = [];
+  const limiter: RateLimit = {
+    limit: async ({ key }) => {
+      keys.push(key);
+      return { success: allow };
+    },
+  };
+  return { keys, bindings: { ...WITH_GATEWAY, SESSION_RATE_LIMITER: limiter } };
+}
+
+/** A session token no other request has used, so that its count is this test's alone. */
+const ownToken = () => mintToken({ suite: randomUUID() });
+
+/** A chat request of the session holding `token`, with a question asked once. */
+const asking = (token: string, bindings: Env, body = chatBody([user(ask('Sayaç'))])) =>
+  call(CHAT, { token, body, bindings });
+
+const answered = (r: Called) => r.status === 200 && r.text.includes('event: done');
+
+/** What the worker read, asked and wrote so far: context reads, model calls and blocks. */
+async function sofar(): Promise<string> {
+  return `${upstream.contextRequests.length} ${upstream.modelRequests.length} ${await countBlocks()}`;
+}
+
+/**
+ * The declared counter's minutes are aligned to the clock. A test that fills
+ * one takes a few seconds at most; when the minute is about to turn, it waits
+ * for the next one, and it is given the time for that (FILLING).
+ */
+async function aFreshMinute(): Promise<void> {
+  const into = Date.now() % 60_000;
+  if (into > 55_000) await sleep(60_000 - into + 250);
+}
+
+/** How long a test that fills the declared counter may take, its wait for a fresh minute included. */
+const FILLING = 15_000;
+
+beforeAll(async () => {
+  await applyD1Migrations(DATABASE, env.TEST_MIGRATIONS);
+});
+
+// A call to an address the harness does not answer was refused where it was
+// made. Here it also fails the run, whatever the tests made of it.
+afterAll(() => {
+  expect(upstream.strays.length === 0, `the worker called out: ${upstream.strays.join(', ')}`);
+});
+
+describe("1. The gateway's 429 — a used-up budget ends the conversation, a rate passes", () => {
+  const failing = (directive: string, locale?: string) =>
+    turn([user(ask(`[${directive}] soru`))], { locale, bindings: WITH_GATEWAY });
+
+  test("the gateway's rate limit asks for another try in a moment, in the visitor's language", async () => {
+    const tr = await failing('rate');
+    same(tr.status, 200, 'status');
+    same(tr.names, 'error', 'events');
+    same(tr.failure.error.type, 'RATE_LIMITED', 'error.type');
+    same(tr.failure.status, 429, 'status in the event');
+    same(tr.failure.error.message, TR.agentBusy, 'error.message');
+    turkish(tr.failure.error.message);
+
+    const en = await failing('rate', 'en');
+    same(en.failure.error.type, 'RATE_LIMITED', 'error.type (en)');
+    same(en.failure.error.message, EN.agentBusy, 'error.message (en)');
+    english(en.failure.error.message);
+  });
+
+  test('a turn the gateway limited is not recorded, and the next one is answered', async () => {
+    const before = await countBlocks();
+    const limited = await failing('rate');
+    same(limited.failure.error.type, 'RATE_LIMITED', 'error.type');
+    same(await countBlocks(), before, 'blocks after the limited turn');
+    const next = await turn([user(ask('Sonraki'))], { bindings: WITH_GATEWAY });
+    expect(ANSWERED.test(next.names), seen(next));
+    same(await countBlocks(), before + 1, 'blocks after the next turn');
+  });
+
+  test("a 429 the gateway does not explain is a rate as well: the model's own", async () => {
+    const r = await failing('429');
+    same(r.names, 'error', 'events');
+    same(r.failure.error.type, 'RATE_LIMITED', 'error.type');
+    same(r.failure.status, 429, 'status in the event');
+    same(r.failure.error.message, TR.agentBusy, 'error.message');
+  });
+
+  test('a used-up budget ends the conversation: the agent is unavailable', async () => {
+    const r = await failing('spend');
+    same(r.names, 'error', 'events');
+    same(r.failure.error.type, 'AGENT_UNAVAILABLE', 'error.type');
+    same(r.failure.status, 503, 'status in the event');
+    same(r.failure.error.message, TR.agentUnavailable, 'error.message');
+  });
+});
+
+describe("2. The session's own counter — eight chat requests in sixty seconds", () => {
+  test('wrangler.jsonc declares one counter, eight requests in sixty seconds, under the name the worker reads', () => {
+    const declared = JSON.parse(env.TEST_WRANGLER_RATELIMITS) as {
+      name: string;
+      namespace_id: string;
+      simple: { limit: number; period: number };
+    }[];
+    same(declared.length, 1, 'counters');
+    const [declaredCounter] = declared;
+    same(declaredCounter.name, 'SESSION_RATE_LIMITER', 'name');
+    same(declaredCounter.simple.limit, 8, 'limit');
+    same(declaredCounter.simple.period, 60, 'period');
+    expect(/^[1-9][0-9]*$/.test(declaredCounter.namespace_id), `namespace_id ${declaredCounter.namespace_id}`);
+  });
+
+  test('the ninth request of a session inside a minute is refused, and nothing of it is read, asked or written', async () => {
+    await aFreshMinute();
+    const token = ownToken();
+    for (let n = 1; n <= 8; n += 1) {
+      const r = await asking(token, COUNTED);
+      expect(answered(r), `request ${n}: status ${r.status} ${r.text.slice(0, 120)}`);
+    }
+    const before = await sofar();
+    const ninth = await asking(token, COUNTED);
+    refused(ninth, 429, 'RATE_LIMITED');
+    same(message(ninth), TR.tooManyMessages, 'error.message');
+    turkish(message(ninth));
+    same(await sofar(), before, 'context reads, model requests and blocks');
+  }, FILLING);
+
+  test('a request is counted before its body is read, and every session has a count of its own', async () => {
+    await aFreshMinute();
+    const token = ownToken();
+    for (let n = 1; n <= 8; n += 1) {
+      refused(await asking(token, COUNTED, '{'), 400, 'VALIDATION_ERROR');
+    }
+    refused(await asking(token, COUNTED, '{'), 429, 'RATE_LIMITED');
+    const another = await asking(ownToken(), COUNTED);
+    expect(answered(another), `another session: status ${another.status} ${another.text.slice(0, 120)}`);
+  }, FILLING);
+
+  test("the counter is asked once a request, with the token's SHA-256 and never the token", async () => {
+    const { keys, bindings } = counter(true);
+    const token = ownToken();
+    const r = await asking(token, bindings);
+    expect(answered(r), `status ${r.status} ${r.text.slice(0, 120)}`);
+    same(keys.join(), createHash('sha256').update(token).digest('hex'), 'the keys asked about');
+    expect(!keys.includes(token), 'the token itself was handed to the counter');
+  });
+
+  test('a request without a valid session is answered 401 and not counted', async () => {
+    const { keys, bindings } = counter(true);
+    refused(await call(CHAT, { body: hello, bindings }), 401, 'SESSION_INVALID');
+    const lapsed = mintToken({ exp: Math.floor(Date.now() / 1000) - 1 });
+    refused(await call(CHAT, { token: lapsed, body: hello, bindings }), 401, 'SESSION_INVALID');
+    same(keys.length, 0, 'the counter was asked');
+  });
+
+  test('a refusal is a 429 in the envelope, in the language of the query string, with no retry time', async () => {
+    const { keys, bindings } = counter(false);
+    const before = await sofar();
+    const r = await call(`${CHAT}?locale=en`, { token: ownToken(), body: hello, origin: ALLOWED_ORIGIN, bindings });
+    refused(r, 429, 'RATE_LIMITED');
+    same(message(r), EN.tooManyMessages, 'error.message');
+    english(message(r));
+    same(allowOrigin(r), ALLOWED_ORIGIN, 'Allow-Origin');
+    same(header(r, 'retry-after'), '', 'Retry-After');
+    same(keys.length, 1, 'the counter was asked');
+    same(await sofar(), before, 'context reads, model requests and blocks');
+  });
+
+  test('only the chat endpoint is counted: a session the counter refuses is still given a conversation key', async () => {
+    const { keys, bindings } = counter(false);
+    const r = await call(CONVERSATION, { token: ownToken(), bindings });
+    same(r.status, 200, 'status');
+    same(keys.length, 0, 'the counter was asked');
+  });
+});

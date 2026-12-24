@@ -19,8 +19,9 @@
  * /api/v1/conversation (session → conversation key) and POST /api/v1/chat.
  *
  * Chat pipeline (order is load-bearing):
- *   CORS/preflight → path/method → session HMAC verify (401) → declared-length
- *   fast path + size-bounded body read (409 when the conversation is full) →
+ *   CORS/preflight → path/method → session HMAC verify (401) → the session's
+ *   own counter (429) → declared-length fast path + size-bounded body read
+ *   (409 when the conversation is full) →
  *   validation, the conversation key's presence included (400) → conversation
  *   key signature (409) → integrity verify, the chain started from the key
  *   (409) → gateway configuration (503 when it is missing) → llms-full fetch
@@ -33,11 +34,18 @@
  * started is full — and its body is never read either way.
  *
  * Nothing here meters spend. The model is reached only through AI Gateway,
- * which holds the budget, the rate limit and the key that pays for the call, so
- * the ceiling is enforced where the cost is actually known. When the gateway
- * refuses, it does so with a 429 that arrives mid-stream — after the SSE
- * response has already been opened — so it is reported as an `error` event
- * carrying `AGENT_UNAVAILABLE` rather than as a status.
+ * which holds the budget, the rate limit for the whole site and the key that
+ * pays for the call, so the ceiling is enforced where the cost is actually
+ * known. When the gateway refuses, its answer arrives mid-stream — after the
+ * SSE response has already been opened — so it is reported as an `error`
+ * event rather than as a status: `AGENT_UNAVAILABLE`, which ends the
+ * conversation, when the budget is used up or the credential is refused, and
+ * `RATE_LIMITED`, which asks for another try, for every other 429.
+ *
+ * What the worker counts itself is requests. Each session token may send
+ * eight chat requests in sixty seconds (SESSION_RATE_LIMITER in
+ * wrangler.jsonc, see session/rate.ts); one more is answered 429
+ * `RATE_LIMITED` before anything of it is read.
  */
 
 import { streamChatCompletion } from './claude/manager';
@@ -52,6 +60,7 @@ import {
 } from './integrity/chain';
 import { getLlmsContext } from './llms/context';
 import { issueConversationKey, verifyConversationKey } from './session/conversation';
+import { withinSessionRate } from './session/rate';
 import { issueSessionToken, verifySessionToken } from './session/token';
 import { validateChatRequest } from './validation/request';
 import { verifyTurnstileToken } from './session/turnstile';
@@ -61,7 +70,7 @@ import { errorResponse } from './utils/errors';
 import { logError, logInfo, logWarn } from './utils/logging';
 import { sseEvent, sseHeaders } from './utils/sse';
 import { readOrigin } from './visitor/origin';
-import type { ConversationBlock, ConversationResponse, Env, SessionResponse } from './types';
+import type { ConversationBlock, ConversationResponse, Env, ErrorType, SessionResponse } from './types';
 
 export default {
 	async fetch(request, env): Promise<Response> {
@@ -147,13 +156,19 @@ function readUpstream(env: Env): Upstream | null {
 }
 
 /**
- * Whether a thrown upstream error is the gateway turning the request away for a
- * reason that retrying will not change.
+ * How a thrown upstream error is reported when it is the gateway turning the
+ * request away rather than a fault: `AGENT_UNAVAILABLE`, which ends the
+ * conversation, or `RATE_LIMITED`, which asks for another try. Null for
+ * anything else.
  *
- * 429 is a limit: the spend budget for the window is used up, or the request
- * rate is. Which of the two cannot be told apart here, and it does not need to
- * be — both mean the agent cannot answer now, and reporting them the same way
- * is what keeps the client from promising a retry time this worker cannot know.
+ * 429 is a limit, and the gateway gives it for two reasons a visitor has to be
+ * told apart. A budget that is used up stays used up until its period turns
+ * over, so the conversation ends. A rate that is too high passes in a moment,
+ * so the visitor is asked to try again. The gateway names the budget in what
+ * it says ("Spending limit exceeded"; no code is documented for it), and only
+ * that 429 ends the conversation. The gateway's own rate limit (code 2003,
+ * "Rate limited") and a 429 of the model's are rates. None of them carries a
+ * retry time, and none is promised.
  *
  * 401 and 403 are the credential: a wrong or revoked CF_AIG_TOKEN, or a stored
  * provider key the gateway will not use. They are operator errors and belong
@@ -161,12 +176,39 @@ function readUpstream(env: Env): Upstream | null {
  * visitor retrying a misconfigured deployment only meets the same wall, and the
  * composer should close instead of inviting that.
  */
-function isUpstreamRefusal(error: unknown): boolean {
+function upstreamRefusal(error: unknown): ErrorType | null {
 	if (typeof error !== 'object' || error === null) {
+		return null;
+	}
+	const { status, error: body } = error as { status?: unknown; error?: unknown };
+	if (status === 401 || status === 403) {
+		return 'AGENT_UNAVAILABLE';
+	}
+	if (status === 429) {
+		return spendingCapReached(body) ? 'AGENT_UNAVAILABLE' : 'RATE_LIMITED';
+	}
+	return null;
+}
+
+/** The gateway's sentence for a used-up budget, compared without regard to case. */
+const SPENDING_CAP = 'spending limit exceeded';
+
+/**
+ * Whether the body of a 429 is the gateway saying that its budget is used up.
+ * The gateway sends its errors in one envelope (`AiGatewayError`), with the
+ * sentence at its top (`message`, `description`) and in its list
+ * (`error[].message`). Every one of them is read, so the sentence is found
+ * wherever the gateway puts it.
+ */
+function spendingCapReached(body: unknown): boolean {
+	if (typeof body !== 'object' || body === null) {
 		return false;
 	}
-	const { status } = error as { status?: unknown };
-	return status === 429 || status === 401 || status === 403;
+	const { message, description, error } = body as { message?: unknown; description?: unknown; error?: unknown };
+	const listed = Array.isArray(error) ? error.map((entry) => (entry as { message?: unknown } | null)?.message) : [];
+	return [message, description, ...listed].some(
+		(said) => typeof said === 'string' && said.toLowerCase().includes(SPENDING_CAP),
+	);
 }
 
 /**
@@ -261,6 +303,16 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 	const session = bearer === '' ? null : await verifySessionToken(bearer, env.SESSION_SIGNING_KEY);
 	if (session === null) {
 		return errorResponse(request, env, 'SESSION_INVALID', t.errors.sessionInvalid, 401);
+	}
+
+	// The session's own counter, before anything of the request is read: eight
+	// chat requests in sixty seconds for each token (the binding's limit, in
+	// wrangler.jsonc). One more is told to wait, and neither its body, nor the
+	// record, nor the model is touched. Every request with a valid session is
+	// counted, the ones refused further down included.
+	if (!(await withinSessionRate(env.SESSION_RATE_LIMITER, bearer))) {
+		logWarn('session_rate_limited');
+		return errorResponse(request, env, 'RATE_LIMITED', t.errors.tooManyMessages, 429);
 	}
 
 	// 2. Body + validation. An oversized body here is the conversation reaching
@@ -465,27 +517,33 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 				tokens: result.usage.input_tokens + result.usage.output_tokens,
 			});
 		} catch (error) {
+			const refusal = upstreamRefusal(error);
 			// Aborted by the client: leave the chain untouched.
 			if (clientGone) {
 				logInfo('chat_aborted', { streamed: streamedText.length });
-			} else if (isUpstreamRefusal(error)) {
+			} else if (refusal !== null) {
 				// The gateway's ceiling, reported mid-stream because that is when
 				// it arrives: the response has already been opened as SSE by the
 				// time the upstream call is made, so there is no status left to
-				// send. The client tells these apart by `error.type`, and this one
-				// closes the composer instead of inviting a retry that would be
-				// refused the same way.
-				// The error travels with it: this mapping keys on a status the SDK is
-				// trusted to surface, and if a future version wraps it differently
-				// the log is what shows the refusal arriving as something else.
+				// send. The client tells these apart by `error.type`. A used-up
+				// budget or a refused credential closes the composer instead of
+				// inviting a retry that would be refused the same way; a rate
+				// limit leaves it open, with a sentence that asks for another
+				// try in a moment.
+				// The error travels with it, and so does the gateway's own code:
+				// this mapping keys on a status and a body the SDK is trusted to
+				// surface, and if a future version wraps them differently the log
+				// is what shows the refusal arriving as something else.
 				logWarn('upstream_refused', {
 					status: (error as { status?: unknown }).status,
+					code: (error as { error?: { internalCode?: unknown } }).error?.internalCode,
 					message: error instanceof Error ? error.message : String(error),
 				});
+				const rateLimited = refusal === 'RATE_LIMITED';
 				await write(
 					sseEvent('error', {
-						error: { type: 'AGENT_UNAVAILABLE', message: tl.errors.agentUnavailable },
-						status: 503,
+						error: { type: refusal, message: rateLimited ? tl.errors.agentBusy : tl.errors.agentUnavailable },
+						status: rateLimited ? 429 : 503,
 					}),
 				);
 			} else {

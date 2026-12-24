@@ -169,9 +169,18 @@ export const SIGNING_KEY = env.SESSION_SIGNING_KEY;
 export const CONVERSATION_SIGNING_KEY = env.CONVERSATION_SIGNING_KEY;
 export const DATABASE = env.AI_LOGS_DB;
 
-export const WITHOUT_GATEWAY: Env = env;
+/**
+ * A session counter that lets every request through, which the suites are
+ * called with unless they name another. They send dozens of turns a second,
+ * and tokens minted in the same second are the same token, so the counter
+ * wrangler.jsonc declares would refuse them for a reason none of them is
+ * about. limits.mts calls the worker with that counter where it says so.
+ */
+export const UNCOUNTED: RateLimit = { limit: async () => ({ success: true }) };
+
+export const WITHOUT_GATEWAY: Env = { ...env, SESSION_RATE_LIMITER: UNCOUNTED };
 export const WITH_GATEWAY: Env = {
-  ...env,
+  ...WITHOUT_GATEWAY,
   CF_AIG_TOKEN: GATEWAY_TOKEN,
   ANTHROPIC_BASE_URL: `${UPSTREAM}/anthropic`,
   LLMS_FULL_BASE_URL: `${UPSTREAM}/llms-full`,
@@ -205,7 +214,8 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // @anthropic-ai/sdk reads); as the site it serves the two context files. It
 // keeps every request it receives, and the first word of the visitor's last
 // message can ask it to misbehave: `[429]`, `[401]`, `[403]`, `[500]`,
-// `[empty]`, `[cut]`, `[stall]`. It stops short of a whole answer on
+// `[empty]`, `[cut]`, `[stall]`, and as the gateway itself `[rate]` (its rate
+// limit) and `[spend]` (its budget used up). It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
 // the worker does not expect).
@@ -231,6 +241,16 @@ const UPSTREAM_ERRORS: Record<string, string> = {
   401: 'authentication_error',
   403: 'permission_error',
   500: 'api_error',
+};
+/**
+ * The gateway's own 429s, in the envelope it sends its errors in. `rate` is
+ * its rate limit as the site's gateway sent it on 2026-12-24. `spend` is a
+ * budget used up, with the sentence Cloudflare's documentation gives for it:
+ * it has not been seen from the gateway, and no code is documented for it.
+ */
+const GATEWAY_REFUSALS: Record<string, { code?: number; message: string }> = {
+  rate: { code: 2003, message: 'Rate limited' },
+  spend: { message: 'Spending limit exceeded' },
 };
 /** How the fake stops when it is asked to stop short of a whole answer. */
 const STOP_REASONS: Record<string, string> = {
@@ -322,6 +342,24 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
     const headers = { 'content-type': 'application/json', 'request-id': record.messageId };
     const body = JSON.stringify({ type: 'error', error, request_id: record.messageId });
     return new Response(body, { status: Number(directive), headers });
+  }
+
+  const refusal = GATEWAY_REFUSALS[directive];
+  if (refusal) {
+    const { code, message } = refusal;
+    const coded = code === undefined ? {} : { code };
+    const body = JSON.stringify({
+      success: false,
+      result: [],
+      messages: [],
+      error: [{ ...coded, message }],
+      name: 'AiGatewayError',
+      httpCode: 429,
+      ...(code === undefined ? {} : { internalCode: code }),
+      message,
+      description: message,
+    });
+    return new Response(body, { status: 429, headers: { 'content-type': 'application/json' } });
   }
 
   const usage = { ...FAKE_USAGE, output_tokens: 1 };

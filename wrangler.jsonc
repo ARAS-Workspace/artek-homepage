@@ -44,6 +44,27 @@
 		"CF_AIG_KEY_ALIAS": "default"
 	},
 	/**
+	 * The session's own counter (src/session/rate.ts): eight chat requests in
+	 * sixty seconds for each session token, keyed by the token's SHA-256. The
+	 * gateway's rate limit is one for the whole site; this one keeps a single
+	 * session from using it up. One more request inside the window is answered
+	 * 429 RATE_LIMITED before its body is read. Cloudflare counts in each of
+	 * its locations, and a burst can let more through than the limit.
+	 *
+	 * The namespace id names the counter in the account: a worker that gives
+	 * the same id shares its counts.
+	 */
+	"ratelimits": [
+		{
+			"name": "SESSION_RATE_LIMITER",
+			"namespace_id": "1001",
+			"simple": {
+				"limit": 8,
+				"period": 60
+			}
+		}
+	],
+	/**
 	 * D1 Database — the conversation record and integrity chain
 	 * (conversation_logs), the one table this worker has. It is required at
 	 * runtime and created by the single schema migration. Nothing here records
