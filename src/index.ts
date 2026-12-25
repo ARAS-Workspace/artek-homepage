@@ -19,7 +19,8 @@
  * /api/v1/conversation (session → conversation key) and POST /api/v1/chat.
  *
  * Scheduled: once a day (CONFIG.records.retentionCron) the turns older than
- * ninety days are deleted from the record (records/retention.ts).
+ * ninety days are deleted from the record (records/retention.ts), unless the
+ * deletion is turned off (CONFIG.records.isEnabled).
  *
  * Chat pipeline (order is load-bearing):
  *   CORS/preflight → path/method → session HMAC verify (401) → the session's
@@ -120,9 +121,14 @@ export default {
 	 * CONFIG.records.retentionCron, and is timed by when it was scheduled. A
 	 * run under another cron deletes nothing and logs the cron. A deletion
 	 * that fails is logged and thrown, and the next day's run deletes what
-	 * this one left.
+	 * this one left. With the deletion turned off (CONFIG.records.isEnabled),
+	 * a run deletes nothing and logs that it is off.
 	 */
 	async scheduled(controller, env): Promise<void> {
+		if (!CONFIG.records.isEnabled) {
+			logInfo('records_retention_disabled');
+			return;
+		}
 		if (controller.cron !== CONFIG.records.retentionCron) {
 			logWarn('scheduled_unknown_cron', { cron: controller.cron });
 			return;

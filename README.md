@@ -240,7 +240,7 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 
 - Tamamlanan her tur `conversation_logs` tablosuna bir satır olarak yazılır: soru, cevap, dil, model, token sayıları, süre, zaman, zincir değerleri ve turun geldiği yer (IP adresi, Cloudflare'in istek kimliği, veri merkezi, ağ ve konum bilgileri). Satır `done` olayından önce yazılır.
 - Konuşmanın ilk mesajı yeni bir zincir açar. Sonraki her mesajda worker, son ziyaretçi mesajından önceki geçmişin özetini konuşma anahtarının kimliğinden başlayarak hesaplar ve D1'de bu özeti taşıyan turu arar. Bulamazsa istek `INTEGRITY_VIOLATION` alır. Konuşma anahtarı saklanmaz.
-- Her gün 03:00 UTC'de 90 günden eski turlar silinir, her tur kendi yaşına göre. İlk turları silinen bir konuşma son kayıtlı turundan sürer. Son turu da silinen konuşma sürdürülemez, ziyaretçi yeni bir konuşma açar.
+- Her gün 03:00 UTC'de 90 günden eski turlar silinir, her tur kendi yaşına göre. İlk turları silinen bir konuşma son kayıtlı turundan sürer. Son turu da silinen konuşma sürdürülemez, ziyaretçi yeni bir konuşma açar. Silme `CONFIG.records.isEnabled` ile kapatılabilir: kapalıyken görev hiçbir şey silmez ve bunu günlüğe yazar.
 - Şema `migrations/0001_initial_schema.sql` dosyasıdır.
 
 ### Günlükler
@@ -253,7 +253,7 @@ Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Mesajların i
 - `chat_aborted`: ziyaretçi cevap bitmeden ayrıldı
 - `upstream_refused`: gateway'in reddi, durum ve gateway'in kodu
 - `session_rate_limited`
-- `records_expired`, `records_expiry_failed`
+- `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
 `first_token_ms`, modele yapılan çağrıdan cevabın ilk metin parçasına kadar geçen süredir (milisaniye).
 
@@ -313,7 +313,7 @@ npx wrangler d1 migrations apply artek-ai-logs --remote
 export const CONFIG = {
   claude: { model, effort, maxTokens, timeZone },          // model ve tarih
   cache: { siteTtl, customCost },                         // prompt cache ve fiyat
-  records: { keepDays, retentionCron },                   // 90 gün, 03:00 UTC
+  records: { isEnabled, keepDays, retentionCron },        // açık, 90 gün, 03:00 UTC
   endpoints: { session, chat, conversation },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },    // köken listesi
   validation: { maxMessageLength, maxRequestBodySize },   // 4.096 bayt, 256 KiB

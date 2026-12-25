@@ -93,6 +93,14 @@ export const CONFIG = {
 	 */
 	records: {
 		/**
+		 * Whether the daily run deletes the expired turns. It can be turned off:
+		 * a run then deletes nothing and logs that it is off, and the record
+		 * keeps every turn, which the privacy notice has to say.
+		 * @example if (!CONFIG.records.isEnabled) return;
+		 */
+		isEnabled: true as boolean,
+
+		/**
 		 * Days a turn is kept from when it was written. The daily run deletes
 		 * the turns older than this, each by its own age (records/retention.ts).
 		 * @example now - CONFIG.records.keepDays * DAY_MS

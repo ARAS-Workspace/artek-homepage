@@ -18,7 +18,8 @@
  * worker deletes the turns older than that. Each turn goes by its own age, so
  * a conversation loses its oldest turns first: it goes on from its last turn
  * on record, and once that one has gone as well its history is refused as one
- * the worker cannot vouch for.
+ * the worker cannot vouch for. The deletion can be turned off
+ * (CONFIG.records.isEnabled), and then a run deletes nothing and says so.
  *
  * The log of an answered turn, and of an answer that did not finish, carries
  * the time from the call to the model to the first piece of the answer
@@ -120,10 +121,11 @@ afterAll(() => {
 });
 
 describe("1. The record's ninety days — deleted once a day, each turn by its own age", () => {
-  test('wrangler.jsonc gives Cloudflare one cron, the daily run at 03:00 UTC, and a turn is kept ninety days', () => {
+  test('wrangler.jsonc gives Cloudflare one cron, the daily run at 03:00 UTC, a turn is kept ninety days, and the deletion is on', () => {
     same(env.TEST_WRANGLER_CRONS, JSON.stringify([RUN]), 'wrangler.jsonc triggers.crons');
     same(RUN, '0 3 * * *', 'CONFIG.records.retentionCron');
     same(CONFIG.records.keepDays, 90, 'CONFIG.records.keepDays');
+    same(CONFIG.records.isEnabled, true, 'CONFIG.records.isEnabled');
   });
 
   test('the run deletes the turns older than ninety days and keeps the one written ninety days before it', async () => {
@@ -181,6 +183,27 @@ describe("1. The record's ninety days — deleted once a day, each turn by its o
 
     await scheduled(RUN, Date.now());
     same(await onRecord(old.id), false, 'the old turn is on record after the daily run');
+  });
+
+  test('with the deletion turned off, the daily run deletes nothing and says so', async () => {
+    const old = await opening('Kapalı silme');
+    await writtenAt(old.id, Date.now() - 91 * DAY);
+    // The switch is read where the worker reads it, so the suite turns it off
+    // for this run alone and back on whatever the run does.
+    const records = CONFIG.records as { isEnabled: boolean };
+    records.isEnabled = false;
+    let events: Logged[] = [];
+    try {
+      ({ events } = await logged(() => scheduled(RUN, Date.now())));
+    } finally {
+      records.isEnabled = true;
+    }
+    same(await onRecord(old.id), true, 'the old turn is on record');
+    expect(events.some((event) => event.event === 'records_retention_disabled'), 'the run did not say it is off');
+    expect(!events.some((event) => event.event === 'records_expired'), 'the run deleted while turned off');
+
+    await scheduled(RUN, Date.now());
+    same(await onRecord(old.id), false, 'the old turn is on record once the deletion is on again');
   });
 
   test('a deletion that fails is logged, and the run fails with it', async () => {

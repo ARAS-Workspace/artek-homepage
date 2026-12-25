@@ -240,7 +240,7 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 
 - Every finished turn is written as a row of the `conversation_logs` table: the question, the answer, the language, the model, the token counts, the duration, the time, the chain values and where the turn came from (the IP address, Cloudflare's request id, the data centre, the network and location). The row is written before the `done` event.
 - The first message of a conversation opens a new chain. On every later message the worker computes the digest of the history before the last visitor message, starting from the conversation key's id, and looks for the turn in D1 that carries it. If there is none, the request gets `INTEGRITY_VIOLATION`. The conversation key is not stored.
-- Every day at 03:00 UTC the turns older than 90 days are deleted, each by its own age. A conversation whose first turns are deleted goes on from its last turn on record. A conversation whose last turn is deleted as well cannot be continued, and the visitor starts a new one.
+- Every day at 03:00 UTC the turns older than 90 days are deleted, each by its own age. A conversation whose first turns are deleted goes on from its last turn on record. A conversation whose last turn is deleted as well cannot be continued, and the visitor starts a new one. The deletion can be turned off with `CONFIG.records.isEnabled`: while it is off, the task deletes nothing and writes that to the log.
 - The schema is the file `migrations/0001_initial_schema.sql`.
 
 ### Logs
@@ -253,7 +253,7 @@ The logs are structured JSON and go to Workers Logs. Message contents and raw IP
 - `chat_aborted`: the visitor left before the answer finished
 - `upstream_refused`: the gateway's refusal, its status and the gateway's code
 - `session_rate_limited`
-- `records_expired`, `records_expiry_failed`
+- `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
 `first_token_ms` is the time from the call to the model to the answer's first piece of text (milliseconds).
 
@@ -313,7 +313,7 @@ The id `d1 create` gives goes in place of `database_id` in `wrangler.jsonc`.
 export const CONFIG = {
   claude: { model, effort, maxTokens, timeZone },          // the model and the date
   cache: { siteTtl, customCost },                         // the prompt cache and the price
-  records: { keepDays, retentionCron },                   // 90 days, 03:00 UTC
+  records: { isEnabled, keepDays, retentionCron },        // on, 90 days, 03:00 UTC
   endpoints: { session, chat, conversation },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },    // origin allowlist
   validation: { maxMessageLength, maxRequestBodySize },   // 4,096 bytes, 256 KiB
