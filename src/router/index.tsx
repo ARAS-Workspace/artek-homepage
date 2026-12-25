@@ -42,6 +42,7 @@ import { NotFoundPage } from '@shared/errors/NotFoundPage';
 // ─────────────────────────────────────────────────────────────
 import { MainLayout } from '@local/layout/MainLayout';
 import { ConsultancyLayout } from '@local/layout/ConsultancyLayout';
+import { AILayout } from '@local/layout/AILayout';
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Main Layout
@@ -54,6 +55,11 @@ const Company = lazy(() => import('@pages/company'));
 // Pages - Legal
 // ─────────────────────────────────────────────────────────────
 const KVKK = lazy(() => import('@pages/kvkk'));
+
+// ─────────────────────────────────────────────────────────────
+// Pages - AI Layout
+// ─────────────────────────────────────────────────────────────
+const AIPage = lazy(() => import('@pages/ai'));
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Consultancy Layout
@@ -236,6 +242,17 @@ export const routes: RouteObject[] = [
       {
         path: 'statistics/design-centers',
         element: <CentersStatisticsDesignCenters />,
+      },
+    ],
+  },
+  {
+    path: '/ai',
+    element: <AILayout />,
+    errorElement: <ErrorPage />,
+    children: [
+      {
+        index: true,
+        element: <AIPage />,
       },
     ],
   },

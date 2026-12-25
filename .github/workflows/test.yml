@@ -79,11 +79,10 @@ jobs:
         run: npm run statistics -- --check
 
       - name: Create .env.production
-        # Vite inlines these at build time. Both are public client-side config
-        # (the mail worker's URL and the Turnstile *site* key, not its
-        # secret), so they are repository variables rather than secrets. The
-        # dev values are deliberately absent: a production build never reads
-        # them.
+        # Vite inlines these at build time. All are public client-side config
+        # (the workers' URLs and the Turnstile *site* keys, not their secrets),
+        # so they are repository variables rather than secrets. The dev values
+        # are deliberately absent: a production build never reads them.
         #
         # An unset variable would expand to an empty string and still build,
         # so the values are checked rather than trusted. Cloudflare's test site
@@ -92,23 +91,29 @@ jobs:
         env:
           MAIL_WORKER_ENDPOINT: ${{ vars.MAIL_WORKER_ENDPOINT }}
           TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+          VITE_AI_WORKER_PRODUCTION_ENDPOINT: ${{ vars.VITE_AI_WORKER_PRODUCTION_ENDPOINT }}
+          VITE_AI_WORKER_TURNSTILE_SITE_KEY: ${{ vars.VITE_AI_WORKER_TURNSTILE_SITE_KEY }}
         run: |
-          for name in MAIL_WORKER_ENDPOINT TURNSTILE_SITE_KEY; do
+          for name in MAIL_WORKER_ENDPOINT TURNSTILE_SITE_KEY VITE_AI_WORKER_PRODUCTION_ENDPOINT VITE_AI_WORKER_TURNSTILE_SITE_KEY; do
             if [ -z "${!name}" ]; then
               echo "::error::Repository variable $name is not set — the site would deploy unconfigured."
               exit 1
             fi
           done
-          case "$TURNSTILE_SITE_KEY" in
-            [123]x00000000000000000000*)
-              echo "::error::TURNSTILE_SITE_KEY is a Cloudflare test key — set the real site key of the site."
-              exit 1
-              ;;
-          esac
+          for name in TURNSTILE_SITE_KEY VITE_AI_WORKER_TURNSTILE_SITE_KEY; do
+            case "${!name}" in
+              [123]x00000000000000000000*)
+                echo "::error::$name is a Cloudflare test key — set the real site key of the site."
+                exit 1
+                ;;
+            esac
+          done
           cat > .env.production << EOF
           VITE_MAIL_WORKER_MODE=prod
           VITE_MAIL_WORKER_ENDPOINT=$MAIL_WORKER_ENDPOINT
           VITE_TURNSTILE_SITE_KEY=$TURNSTILE_SITE_KEY
+          VITE_AI_WORKER_PRODUCTION_ENDPOINT=$VITE_AI_WORKER_PRODUCTION_ENDPOINT
+          VITE_AI_WORKER_TURNSTILE_SITE_KEY=$VITE_AI_WORKER_TURNSTILE_SITE_KEY
           EOF
 
       - name: Install dependencies
@@ -158,9 +163,15 @@ jobs:
         # silent about it, in a visitor's browser and in the suite alike. So
         # the same chain is run under NODE_ENV=development too, and the suite
         # on what it builds.
+        #
+        # A development build reads the chat's worker address under its dev
+        # name (src/shared/ai-chat/config.ts). It is given the production
+        # address there, so its AI page draws the chat the production build
+        # draws and not the "agent unavailable" notice.
         if: matrix.build == 'development'
         env:
           NODE_ENV: development
+          VITE_AI_WORKER_DEV_ENDPOINT: ${{ vars.VITE_AI_WORKER_PRODUCTION_ENDPOINT }}
         run: npm run prod
 
       - name: Test the worker contract

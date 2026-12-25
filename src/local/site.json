@@ -19,7 +19,7 @@
   },
   "contentSecurityPolicy": {
     "img-src": ["blob:"],
-    "connect-src": ["https://tiles.openfreemap.org", "%VITE_MAIL_WORKER_ENDPOINT%"],
+    "connect-src": ["https://tiles.openfreemap.org", "%VITE_MAIL_WORKER_ENDPOINT%", "%VITE_AI_WORKER_PRODUCTION_ENDPOINT%"],
     "frame-src": ["https://challenges.cloudflare.com"],
     "worker-src": ["'self'"]
   }

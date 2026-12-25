@@ -44,6 +44,7 @@ const HEADER: MenuEntry<HeaderKey>[] = [
   { label: 'software', href: '/under-construction' },
   { label: 'company', href: '/company' },
   { label: 'contact', href: '/contact' },
+  { label: 'ai', href: '/ai' },
 ];
 
 const header = (t: typeof tr): NavbarContent => ({

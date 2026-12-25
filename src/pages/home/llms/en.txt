@@ -33,6 +33,7 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — from specialized s
 
 - [Corporate Information](https://www.artek.tc/company/llms.txt?locale=en): trade name, tax/MERSİS details, address, and team.
 - [Contact](https://www.artek.tc/contact/llms.txt?locale=en): phone, e-mail, address, and the contact form.
+- [AI Assistant](https://www.artek.tc/ai/llms.txt?locale=en): the Claude-based assistant that works from this site's content.
 - [KVKK](https://www.artek.tc/kvkk/llms.txt?locale=en): personal-data protection disclosure (Turkish DPA).
 - [Consultancy Services](https://www.artek.tc/services/consultancy/llms.txt?locale=en): consultancy home — overview of service areas.
 - [Project Consultancy](https://www.artek.tc/services/consultancy/project/llms.txt?locale=en): funding programs, proposal writing/application, management and reporting.

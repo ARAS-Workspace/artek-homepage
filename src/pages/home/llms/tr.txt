@@ -33,6 +33,7 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışm
 
 - [Kurumsal Bilgiler](https://www.artek.tc/company/llms.txt): ticaret unvanı, vergi/MERSİS bilgileri, adres ve ekip.
 - [İletişim](https://www.artek.tc/contact/llms.txt): telefon, e-posta, adres ve iletişim formu.
+- [AI Asistan](https://www.artek.tc/ai/llms.txt): site içeriğiyle çalışan Claude tabanlı asistan.
 - [KVKK](https://www.artek.tc/kvkk/llms.txt): kişisel verilerin korunması aydınlatma metni.
 - [Danışmanlık Hizmetleri](https://www.artek.tc/services/consultancy/llms.txt): danışmanlık ana sayfası — hizmet alanlarına genel bakış.
 - [Proje Danışmanlığı](https://www.artek.tc/services/consultancy/project/llms.txt): destek programları, proje yazımı/başvurusu, yönetim ve raporlama.

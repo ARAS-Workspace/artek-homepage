@@ -9,7 +9,8 @@
       "consultancy": "Consultancy",
       "software": "Software Development",
       "company": "Company",
-      "contact": "Contact"
+      "contact": "Contact",
+      "ai": "AI"
     },
     "theme": {
       "toggleLabels": {
