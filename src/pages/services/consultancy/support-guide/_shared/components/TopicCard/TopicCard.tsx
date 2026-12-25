@@ -56,7 +56,7 @@ const TopicCard: React.FC<{ topic: TopicId }> = ({ topic }) => {
       <Icon size={24} className="topic-card__icon" aria-hidden="true" />
       <p className="topic-card__name">
         {asOf ? (
-          <Link to={pathOf(topic)} onClick={() => window.scrollTo(0, 0)}>
+          <Link to={pathOf(topic)}>
             {textIn(name, locale)}
           </Link>
         ) : (

@@ -33,6 +33,7 @@ import { Grid, Column, Button } from '@carbon/react';
 
 // Internal modules
 import { useIsClient } from '@shared/lib/useIsClient';
+import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
 
 // Local components/data
 import HeroVideoPlaceholder from './HeroVideoPlaceholder';
@@ -88,6 +89,7 @@ export interface HeroProps {
  */
 const Hero: React.FC<HeroProps> = ({ content }) => {
   const isClient = useIsClient();
+  const go = useLinkNavigation();
 
   const renderTitle = () => {
     const parts = content.title.split(content.highlight);
@@ -129,13 +131,19 @@ const Hero: React.FC<HeroProps> = ({ content }) => {
             <h1 className="hero-title">{renderTitle()}</h1>
             <p className="hero-description">{content.description}</p>
             <div className="hero-actions">
-              <Button size="lg" kind={content.primaryButton.type} href={content.primaryButton.href}>
+              <Button
+                size="lg"
+                kind={content.primaryButton.type}
+                href={content.primaryButton.href}
+                onClick={(event: React.MouseEvent<HTMLElement>) => go(event, content.primaryButton.href)}
+              >
                 {content.primaryButton.text}
               </Button>
               <Button
                 size="lg"
                 kind={content.secondaryButton.type}
                 href={content.secondaryButton.href}
+                onClick={(event: React.MouseEvent<HTMLElement>) => go(event, content.secondaryButton.href)}
               >
                 {content.secondaryButton.text}
               </Button>

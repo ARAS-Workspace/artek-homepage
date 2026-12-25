@@ -35,6 +35,7 @@ import { Grid, Column } from '@carbon/react';
 import FooterLogo from './FooterLogo';
 import { useLocale } from '@shared/i18n';
 import type { Locale } from '@shared/i18n';
+import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
 
 // Local components/data
 import footerContentTr from './lang/tr.json';
@@ -57,6 +58,7 @@ const LINKS: { label: keyof typeof footerContentTr.nav; href: string }[] = [
 const Footer: React.FC = () => {
   const { locale } = useLocale();
   const content = lang[locale];
+  const go = useLinkNavigation();
 
   return (
     <footer className="footer">
@@ -72,7 +74,11 @@ const Footer: React.FC = () => {
             <ul className="footer-nav-list">
               {LINKS.map((link, index) => (
                 <li key={index} className="footer-nav-item">
-                  <a href={link.href} className="footer-nav-link">
+                  <a
+                    href={link.href}
+                    className="footer-nav-link"
+                    onClick={(event) => go(event, link.href)}
+                  >
                     {content.nav[link.label]}
                   </a>
                 </li>

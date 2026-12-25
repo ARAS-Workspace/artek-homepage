@@ -19,7 +19,7 @@ const TopicTrail: React.FC = () => {
     <div className="topic-trail">
       {page !== 'home' && (
         <nav aria-label={t.label} className="topic-trail__steps">
-          <Link to={pathOf('home')} onClick={() => window.scrollTo(0, 0)}>
+          <Link to={pathOf('home')}>
             {t.guide}
           </Link>
           <span aria-hidden="true">/</span>

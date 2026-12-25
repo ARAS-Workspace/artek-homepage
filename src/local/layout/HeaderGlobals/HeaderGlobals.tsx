@@ -43,6 +43,7 @@ import { Light, Asleep, RotateClockwise } from '@carbon/icons-react';
 import { plainPath } from '@local/nav';
 import { FlagIcon, useLocale } from '@shared/i18n';
 import { isLightTheme, type AppTheme } from '@shared/theme';
+import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -161,6 +162,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
 }) => {
   const location = useLocation();
   const pathname = plainPath(path ?? location.pathname);
+  const go = useLinkNavigation();
 
   const isMenuItemActive = (href: string): boolean => {
     // Exact match for root
@@ -180,6 +182,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
               <HeaderMenuItem
                 key={child.href}
                 href={child.href}
+                onClick={(event) => go(event, child.href)}
                 isActive={
                   disableActiveStates ? false : child.href ? isMenuItemActive(child.href) : false
                 }
@@ -192,6 +195,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
           <HeaderMenuItem
             key={item.href}
             href={item.href}
+            onClick={(event) => go(event, item.href)}
             isActive={disableActiveStates ? false : item.href ? isMenuItemActive(item.href) : false}
           >
             {item.label}

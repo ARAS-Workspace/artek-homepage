@@ -45,6 +45,7 @@ import { ImproveRelevance } from '@carbon/icons-react';
 
 // Internal modules
 import type { AppTheme } from '@shared/theme';
+import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
 import {
   NavbarContent,
   HeaderContainerRenderProps,
@@ -74,6 +75,13 @@ const AppHeader: React.FC<AppHeaderProps> = ({
   const isMenuItemActive = (href: string): boolean => {
     return path === href;
   };
+  const go = useLinkNavigation();
+  // A link of the menus moves in place. A menu open over the page on a narrow
+  // screen folds once a link of it is followed.
+  const follow = (event: React.MouseEvent<HTMLElement>, href: string | undefined, fold: (() => void) | false) => {
+    go(event, href);
+    if (fold) fold();
+  };
 
   return (
     <HeaderContainer
@@ -92,7 +100,11 @@ const AppHeader: React.FC<AppHeaderProps> = ({
               isActive={isSideNavExpanded}
             />
 
-            <HeaderName href={navContent.brand.homeLink} prefix="">
+            <HeaderName
+              href={navContent.brand.homeLink}
+              prefix=""
+              onClick={(event) => follow(event, navContent.brand.homeLink, false)}
+            >
               <ImproveRelevance
                 size={20}
                 style={{ marginRight: '0.5rem', verticalAlign: 'middle' }}
@@ -129,7 +141,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
                             key={`sidenav-${child.href}`}
                             href={child.href}
                             isActive={child.href ? isMenuItemActive(child.href) : false}
-                            onClick={onClickSideNavExpand}
+                            onClick={(event) => follow(event, child.href, onClickSideNavExpand)}
                           >
                             {child.label}
                           </HeaderMenuItem>
@@ -140,7 +152,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
                         key={`sidenav-${item.href}`}
                         href={item.href}
                         isActive={item.href ? isMenuItemActive(item.href) : false}
-                        onClick={onClickSideNavExpand}
+                        onClick={(event) => follow(event, item.href, onClickSideNavExpand)}
                       >
                         {item.label}
                       </HeaderMenuItem>

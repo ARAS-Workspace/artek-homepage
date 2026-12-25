@@ -30,6 +30,7 @@ import React from 'react';
 
 // External libraries - Carbon React
 import { Grid, Column, Tile, Button } from '@carbon/react';
+import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
 
 // External libraries - Carbon Icons
 import {
@@ -78,6 +79,7 @@ const iconMap: { [key: string]: React.ComponentType<any> } = {
 };
 
 const Services: React.FC<ServicesProps> = ({ content }) => {
+  const go = useLinkNavigation();
   const getIcon = (iconName: string) => {
     const IconComponent = iconMap[iconName] || Rocket;
     return <IconComponent size={32} />;
@@ -112,7 +114,12 @@ const Services: React.FC<ServicesProps> = ({ content }) => {
               </ul>
 
               <div className="service-button-wrapper">
-                <Button kind="tertiary" size="md" href={service.link.href}>
+                <Button
+                  kind="tertiary"
+                  size="md"
+                  href={service.link.href}
+                  onClick={(event: React.MouseEvent<HTMLElement>) => go(event, service.link.href)}
+                >
                   {service.link.text}
                 </Button>
               </div>
