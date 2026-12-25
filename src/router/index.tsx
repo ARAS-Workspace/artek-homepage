@@ -42,7 +42,6 @@ import { NotFoundPage } from '@shared/errors/NotFoundPage';
 // ─────────────────────────────────────────────────────────────
 import { MainLayout } from '@local/layout/MainLayout';
 import { ConsultancyLayout } from '@local/layout/ConsultancyLayout';
-import { AILayout } from '@local/layout/AILayout';
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Main Layout
@@ -50,16 +49,12 @@ import { AILayout } from '@local/layout/AILayout';
 const HomePage = lazy(() => import('@pages/home'));
 const Contact = lazy(() => import('@pages/contact'));
 const Company = lazy(() => import('@pages/company'));
+const AIPage = lazy(() => import('@pages/ai'));
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Legal
 // ─────────────────────────────────────────────────────────────
 const KVKK = lazy(() => import('@pages/kvkk'));
-
-// ─────────────────────────────────────────────────────────────
-// Pages - AI Layout
-// ─────────────────────────────────────────────────────────────
-const AIPage = lazy(() => import('@pages/ai'));
 
 // ─────────────────────────────────────────────────────────────
 // Pages - Consultancy Layout
@@ -140,6 +135,10 @@ export const routes: RouteObject[] = [
       {
         path: '/contact',
         element: <Contact />,
+      },
+      {
+        path: '/ai',
+        element: <AIPage />,
       },
       {
         // Every other address. The not-found page is a page like the rest: it
@@ -242,17 +241,6 @@ export const routes: RouteObject[] = [
       {
         path: 'statistics/design-centers',
         element: <CentersStatisticsDesignCenters />,
-      },
-    ],
-  },
-  {
-    path: '/ai',
-    element: <AILayout />,
-    errorElement: <ErrorPage />,
-    children: [
-      {
-        index: true,
-        element: <AIPage />,
       },
     ],
   },
