@@ -1,0 +1,85 @@
+name: Deploy ai-worker
+
+# Manual only. A push runs Test ai-worker and goes no further; a deploy is
+# asked for here. The run tests the chosen ref with that same workflow and
+# deploys when it is green. The worker and the site are independent
+# deployables that happen to share a repository: each has its own test and its
+# own deploy.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: write
+
+# A second run while a deploy is in flight waits for it instead of racing it —
+# the in-flight deploy always finishes (cancel-in-progress: false).
+concurrency:
+  group: deploy-ai-worker
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    name: Check the request
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Report the request
+        run: echo "Deploy of ${GITHUB_SHA} (${GITHUB_REF_NAME}) requested"
+
+      - name: Refuse a deploy from a ref other than workers/ai-worker
+        # The worker has one target and it is production.
+        if: github.ref != 'refs/heads/workers/ai-worker'
+        run: |
+          echo "::error::The worker is deployed from workers/ai-worker only; this run is on ${GITHUB_REF_NAME}."
+          exit 1
+
+  test:
+    name: Test
+    needs: preflight
+    uses: ./.github/workflows/test-ai-worker.yml
+
+  deploy:
+    name: Deploy to Cloudflare Workers
+    needs: test
+    # The Cloudflare token is accepted from this runner only.
+    runs-on: [self-hosted, Linux, X64, deploy-ec2]
+
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
+
+      - name: Create .env
+        # `npm run deploy` is `dotenv -- wrangler deploy`, which reads .env.
+        # Only Wrangler's own credentials belong here; the worker's runtime
+        # secrets live in Cloudflare (wrangler secret put), never in CI.
+        run: |
+          cat > .env << EOF
+          CLOUDFLARE_API_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EOF
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Deploy to Cloudflare Workers
+        run: npm run deploy
+
+      - name: Cleanup
+        # The runner is self-hosted, so its disk outlives the job: the deploy
+        # credentials must not stay behind between runs.
+        if: always()
+        run: rm -f .env
