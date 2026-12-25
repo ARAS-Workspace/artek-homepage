@@ -39,7 +39,10 @@ const lang = { en, tr } satisfies Record<Locale, unknown>;
  * named by its key in the texts. A page joins the menu with a line here and its
  * label in both languages.
  */
-const MENU: MenuEntry<keyof typeof tr>[] = [{ label: 'assistant', href: '/ai' }];
+const MENU: MenuEntry<keyof typeof tr>[] = [
+  { label: 'assistant', href: '/ai' },
+  { label: 'kvkk', href: '/kvkk' },
+];
 
 /** The menu in one language, for the layout of the section (AILayout). */
 export const aiSideNav = (locale: Locale): SideNavContent => ({
