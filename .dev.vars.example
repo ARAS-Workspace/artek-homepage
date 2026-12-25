@@ -21,8 +21,9 @@ CF_AIG_TOKEN=
 CF_AIG_KEY_ALIAS=default
 
 # Optional. Reads the site context from somewhere other than the live site:
-# the worker then fetches <value>/tr.txt and <value>/en.txt. Unset, it uses
-# the addresses in src/config.ts.
+# the worker then fetches <value>/tr.txt and <value>/en.txt. Unset here, the
+# value in wrangler.jsonc stands, and without one the addresses in
+# src/config.ts.
 # LLMS_FULL_BASE_URL=https://<preview-host>/llms-full
 
 TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA

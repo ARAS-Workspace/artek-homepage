@@ -57,9 +57,9 @@ async function fetchOnce(url: string): Promise<string> {
  * LLMS_FULL_BASE_URL, when set, takes the place of the site's address: the
  * file is then `<base>/<locale>.txt`, the layout the site serves under
  * /llms-full. It lets the worker run against something other than the live
- * site — a preview deployment, or the fixture its contract suite serves. It
- * is unset in production, where the addresses in CONFIG stand. Blank counts
- * as unset, like the gateway settings.
+ * site — a preview deployment, or the fixture its contract suite serves.
+ * Unset, the addresses in CONFIG stand. Blank counts as unset, like the
+ * gateway settings.
  */
 function contextUrl(env: Env, locale: Locale): string {
 	const base = (env.LLMS_FULL_BASE_URL ?? '').replace(/\/+$/, '');

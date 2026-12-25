@@ -41,7 +41,16 @@
 	 */
 	"vars": {
 		"ANTHROPIC_BASE_URL": "https://gateway.ai.cloudflare.com/v1/87828472d0ce84b59c0d336a53783d84/artektc-site/anthropic",
-		"CF_AIG_KEY_ALIAS": "default"
+		"CF_AIG_KEY_ALIAS": "default",
+		/**
+		 * The site text is read from the preview deployment for now:
+		 * www.artek.tc still serves an older build, and its /llms-full is not
+		 * the site of today. The value is here and not in the dashboard: a
+		 * deploy replaces every var with the ones in this file. When the site
+		 * goes to production this line is taken out, and the addresses in
+		 * src/config.ts stand.
+		 */
+		"LLMS_FULL_BASE_URL": "https://preview.artek.pages.dev/llms-full"
 	},
 	/**
 	 * The session's own counter (src/session/rate.ts): eight chat requests in
@@ -94,16 +103,12 @@
 	 *
 	 * Reset local database (migrations have to be re-applied afterwards):
 	 *   rm -rf .wrangler/state
-	 *
-	 * The database_id below is a placeholder of zeros until the database is
-	 * created with the command above; its id goes there before the first
-	 * deploy.
 	 */
 	"d1_databases": [
 		{
 			"binding": "AI_LOGS_DB",
 			"database_name": "artek-ai-logs",
-			"database_id": "00000000-0000-0000-0000-000000000000"
+			"database_id": "5f0cb837-169d-46ab-9709-277e4a795f86"
 		}
 	]
 	/**
