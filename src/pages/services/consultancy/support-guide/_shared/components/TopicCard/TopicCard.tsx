@@ -10,14 +10,11 @@ import {
   EarthEuropeAfrica,
   Enterprise,
   Growth,
-  HealthCross,
   MachineLearningModel,
   Map,
   Microscope,
   Rocket,
   Store,
-  Train,
-  Wheat,
   type CarbonIconType,
 } from '@carbon/icons-react';
 
@@ -33,15 +30,12 @@ const ICONS: Record<TopicId, CarbonIconType> = {
   'technology-development-zones': Enterprise,
   tekmer: Rocket,
   tubitak: Microscope,
-  tuseb: HealthCross,
-  udham: Train,
   'international-programs': EarthEuropeAfrica,
   kosgeb: Store,
   'investment-incentives': Growth,
   'digital-transformation': MachineLearningModel,
   export: Delivery,
   'development-agencies': Map,
-  ipard: Wheat,
 };
 
 /** A topic of the guide and what it covers. The whole card leads to the topic's page, once it has one. */

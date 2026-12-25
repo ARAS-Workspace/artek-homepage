@@ -306,9 +306,9 @@ An applicant can obtain consultancy from outside while preparing its project, bu
 
 ## Related topics
 
-- [IPARD Support](/services/consultancy/support-guide/ipard): Calls for applications in agricultural production, food processing and rural investment
 - [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
 - [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [Digital Transformation Support](/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
 
 ---
 

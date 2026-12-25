@@ -78,8 +78,6 @@ const SupportGuideZones = lazy(
 const SupportGuideTekmer = lazy(() => import('@pages/services/consultancy/support-guide/tekmer'));
 const SupportGuideTubitak = lazy(() => import('@pages/services/consultancy/support-guide/tubitak'));
 const SupportGuideKosgeb = lazy(() => import('@pages/services/consultancy/support-guide/kosgeb'));
-const SupportGuideTuseb = lazy(() => import('@pages/services/consultancy/support-guide/tuseb'));
-const SupportGuideUdham = lazy(() => import('@pages/services/consultancy/support-guide/udham'));
 const SupportGuideInternationalPrograms = lazy(
   () => import('@pages/services/consultancy/support-guide/international-programs')
 );
@@ -93,7 +91,6 @@ const SupportGuideExport = lazy(() => import('@pages/services/consultancy/suppor
 const SupportGuideDevelopmentAgencies = lazy(
   () => import('@pages/services/consultancy/support-guide/development-agencies')
 );
-const SupportGuideIpard = lazy(() => import('@pages/services/consultancy/support-guide/ipard'));
 const CentersStatisticsHome = lazy(() => import('@pages/services/consultancy/statistics/home'));
 const CentersStatisticsRDCenters = lazy(
   () => import('@pages/services/consultancy/statistics/rd-centers')
@@ -199,14 +196,6 @@ export const routes: RouteObject[] = [
         element: <SupportGuideKosgeb />,
       },
       {
-        path: 'support-guide/tuseb',
-        element: <SupportGuideTuseb />,
-      },
-      {
-        path: 'support-guide/udham',
-        element: <SupportGuideUdham />,
-      },
-      {
         path: 'support-guide/international-programs',
         element: <SupportGuideInternationalPrograms />,
       },
@@ -225,10 +214,6 @@ export const routes: RouteObject[] = [
       {
         path: 'support-guide/development-agencies',
         element: <SupportGuideDevelopmentAgencies />,
-      },
-      {
-        path: 'support-guide/ipard',
-        element: <SupportGuideIpard />,
       },
       {
         path: 'statistics',

@@ -35,8 +35,6 @@ gösterir. [1] [2] [3] [5]
 ### Ar-Ge ve yenilik
 
 - [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- [TÜSEB Destekleri](/services/consultancy/support-guide/tuseb): Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş
-- [UDHAM Destekleri](/services/consultancy/support-guide/udham): Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi
 - [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
 
 ### İşletme ve yatırım
@@ -49,7 +47,6 @@ gösterir. [1] [2] [3] [5]
 
 - [İhracat Destekleri](/services/consultancy/support-guide/export): Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
 - [Kalkınma Ajansları](/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
-- [IPARD Destekleri](/services/consultancy/support-guide/ipard): Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar
 
 ---
 
@@ -75,4 +72,4 @@ duyuruları ve başvuru takvimi birlikte kontrol edilir. Metindeki numaralar res
 - [4] Sanayi ve Teknoloji Bakanlığı · [9903 sayılı Karar’da TL tutarlarının güncellenmesi. 1 Ocak 2026 itibarıyla m. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 ve 16/2-b](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] TÜBİTAK · [1505 Uygulama Esasları, Mart 2026, m. 4–8, 10–11, 15–16 ve 26. Tanımlar, süre, müşteri ve TÜBİTAK katkıları, diğer kamu destekleri, prototip üretimi, proje teşvik ikramiyesi ve kurum hissesi, başvuru, başlangıç tarihi ve proje özel hesabı](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
 - [6] KOSGEB · [KOBİ Dijital Dönüşüm Destek Programı, başvuru şartları, destek unsurları tablosu, protokole taraf finansal kuruluşlar ve sıkça sorulan sorular. 22.12.2026 tarihinde okunan sürüm](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [7] TKDK · [IPARD III 11. başvuru çağrı ilanı, 2 Haziran 2026. M3 sektörleri, destek oranı, bütçe, tarihler, yararlanıcı sınırı, sıralama kriteri ve dipnot](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
+- [7] TÜBİTAK · [1709-EUREKA-EUROSTARS 2026/2, Eurostars-3 Programı Ulusal Çağrı Duyurusu, böl. 3–4 ve 8–17. Ortaklık, bütçe, süre, oran, ön ödeme, takvim ve başvuru](https://tubitak.gov.tr/sites/default/files/2026-09/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20262.pdf)

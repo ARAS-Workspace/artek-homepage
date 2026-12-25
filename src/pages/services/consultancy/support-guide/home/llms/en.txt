@@ -35,8 +35,6 @@ section when it exhibits the product at a fair abroad. [1] [2] [3] [5]
 ### R&D and innovation
 
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
-- [UDHAM Support](/services/consultancy/support-guide/udham): Transport and communications technologies, co-financing and project monitoring
 - [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 
 ### Business and investment
@@ -49,7 +47,6 @@ section when it exhibits the product at a fair abroad. [1] [2] [3] [5]
 
 - [Export Support](/services/consultancy/support-guide/export): Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export
 - [Development Agencies](/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
-- [IPARD Support](/services/consultancy/support-guide/ipard): Calls for applications in agricultural production, food processing and rural investment
 
 ---
 
@@ -76,4 +73,4 @@ in the text lead to the official publications.
 - [4] Ministry of Industry and Technology · [Update of the TL amounts in Decision No. 9903. Art. 5/2, 8/8, 15/3-b, 15/3-c, 16/1 and 16/2-b as of January 1, 2026](https://www.sanayi.gov.tr/assets/pdf/destek-tesvikler/YTSKarardaYerAlanTLCinsindekiTutarlarinGuncellenmesi.pdf)
 - [5] TÜBİTAK · [1505 Implementation Principles, March 2026, Art. 4–8, 10–11, 15–16 and 26. Definitions, duration, customer and TÜBİTAK contributions, other public support, prototype production, project incentive bonus and institution share, application, start date and special project account](https://tubitak.gov.tr/sites/default/files/2026-03/1505_uygulama_esaslari_29.12.2025_77YK_05.03.2026_907659_baskanlik_oluru_islenmis_hali.pdf)
 - [6] KOSGEB · [SME Digital Transformation Support Program, application conditions, table of support elements, financial institutions party to the protocol and frequently asked questions. Version read on December 22, 2026](https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi)
-- [7] TKDK · [IPARD III 11th application call announcement, June 2, 2026. M3 sectors, support rate, budget, dates, limit per beneficiary, ranking criterion and footnote](https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruCagriIlani/IPARDIII/IPARDIII_OnbirinciCagriIlani.pdf)
+- [7] TÜBİTAK · [1709-EUREKA-EUROSTARS 2026/2, Eurostars-3 Program National Call Announcement, Sec. 3–4 and 8–17. Partnership, budget, duration, rate, advance payment, calendar and application](https://tubitak.gov.tr/sites/default/files/2026-09/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20262.pdf)

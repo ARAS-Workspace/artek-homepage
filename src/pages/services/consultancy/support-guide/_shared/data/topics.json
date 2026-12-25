@@ -42,20 +42,6 @@
       "name": { "tr": "TÜBİTAK Destekleri", "en": "TÜBİTAK Support" },
       "covers": { "tr": "Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar", "en": "R&D projects of companies, university collaborations and scientific research" }
     },
-    "tuseb": {
-      "group": "research",
-      "goals": ["develop"],
-      "asOf": "2026-12-22",
-      "name": { "tr": "TÜSEB Destekleri", "en": "TÜSEB Support" },
-      "covers": { "tr": "Sağlık araştırmaları, prototipler ve klinik aşamaya geçiş", "en": "Health research, prototypes and the transition to the clinical stage" }
-    },
-    "udham": {
-      "group": "research",
-      "goals": ["develop"],
-      "asOf": "2026-12-22",
-      "name": { "tr": "UDHAM Destekleri", "en": "UDHAM Support" },
-      "covers": { "tr": "Ulaştırma ve haberleşme teknolojileri, eş finansman ve proje takibi", "en": "Transport and communications technologies, co-financing and project monitoring" }
-    },
     "international-programs": {
       "group": "research",
       "goals": ["develop"],
@@ -97,13 +83,6 @@
       "asOf": "2026-12-22",
       "name": { "tr": "Kalkınma Ajansları", "en": "Development Agencies" },
       "covers": { "tr": "İle göre bölge kodu, mali destek, teknik destek ve eş finansman", "en": "Region code by province, financial support, technical support and co-financing" }
-    },
-    "ipard": {
-      "group": "export",
-      "goals": ["invest"],
-      "asOf": "2026-12-22",
-      "name": { "tr": "IPARD Destekleri", "en": "IPARD Support" },
-      "covers": { "tr": "Tarımsal üretim, gıda işleme ve kırsal yatırımlara ilişkin çağrılar", "en": "Calls for applications in agricultural production, food processing and rural investment" }
     }
   }
 }

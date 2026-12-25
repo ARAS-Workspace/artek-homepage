@@ -365,8 +365,8 @@ A coordinator candidate who benefits from the training support “cannot benefit
 ## Related topics
 
 - [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- [TÜSEB Support](/services/consultancy/support-guide/tuseb): Health research, prototypes and the transition to the clinical stage
-- [UDHAM Support](/services/consultancy/support-guide/udham): Transport and communications technologies, co-financing and project monitoring
+- [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
+- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 
 ---
 
