@@ -31,7 +31,7 @@ import React, { useMemo } from 'react';
 
 // External libraries
 import { Content } from '@carbon/react';
-import { Outlet, ScrollRestoration } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
 
 // Internal modules
 import { Footer } from '../Footer';
@@ -71,9 +71,6 @@ const ConsultancyLayout: React.FC<ConsultancyLayoutProps> = ({ navContent: navCo
 
   return (
     <>
-      {/* A move starts at the top of the new page; going back or forward finds
-          the place the visitor left. */}
-      <ScrollRestoration />
       <AppHeaderSideNav
         theme={theme}
         toggleTheme={toggleTheme}

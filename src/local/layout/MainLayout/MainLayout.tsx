@@ -30,7 +30,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 
 // External libraries
 import { Content } from '@carbon/react';
-import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 
 // Internal modules
 import { Footer } from '../Footer';
@@ -82,9 +82,6 @@ const MainLayout: React.FC<MainLayoutProps> = ({ navContent: navContentProp }) =
 
   return (
     <>
-      {/* A move starts at the top of the new page; going back or forward finds
-          the place the visitor left. */}
-      <ScrollRestoration />
       <AppHeader
         theme={theme}
         toggleTheme={toggleTheme}

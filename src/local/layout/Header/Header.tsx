@@ -103,7 +103,7 @@ const AppHeader: React.FC<AppHeaderProps> = ({
             <HeaderName
               href={navContent.brand.homeLink}
               prefix=""
-              onClick={(event) => follow(event, navContent.brand.homeLink, false)}
+              onClick={(event) => follow(event, navContent.brand.homeLink, isSideNavExpanded && onClickSideNavExpand)}
             >
               <ImproveRelevance
                 size={20}
