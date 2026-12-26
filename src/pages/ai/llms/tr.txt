@@ -8,8 +8,8 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /ai · **locale:** tr · **en:** https://www.artek.tc/ai/llms.txt?locale=en
+**path:** /tr/ai · **locale:** tr · **en:** https://www.artek.tc/en/ai/llms.txt
 
 # AI Asistan
 
-> [AIChatAssistant] Site ajanıyla etkileşimli sohbet — sitenin içeriğiyle beslenen Claude tabanlı bir asistan. Canlı sayfada /ai adresinde kullanılabilir.
+> [AIChatAssistant] Site ajanıyla etkileşimli sohbet — sitenin içeriğiyle beslenen Claude tabanlı bir asistan. Canlı sayfada /tr/ai adresinde kullanılabilir.

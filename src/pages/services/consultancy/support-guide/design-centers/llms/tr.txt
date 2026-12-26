@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/design-centers · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/design-centers/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/design-centers · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/design-centers/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Tasarım Merkezleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Tasarım Merkezleri. 2026-12-22 tarihi itibarıyladır.
 
 # Tasarım Merkezleri
 
@@ -135,9 +135,9 @@ Denetim Komisyonu tarafından en geç üç yılda bir denetlenir. [2]
 > Tasarım merkezlerine ait Kasım 2026 bülteninin 2. sayfası personel, proje ve patent sayılarını, 3. ve 4. sayfaları sektör
 > ve il dağılımlarını verir. [7]
 
-[Merkez Kurulum Danışmanlığı](/services/consultancy/center-setup)
+[Merkez Kurulum Danışmanlığı](/tr/services/consultancy/center-setup)
 
-[Tasarım Merkezi İstatistikleri](/services/consultancy/statistics/design-centers)
+[Tasarım Merkezi İstatistikleri](/tr/services/consultancy/statistics/design-centers)
 
 ---
 
@@ -179,9 +179,9 @@ Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi may
 
 ## İlgili konular
 
-- [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
-- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
+- [Ar-Ge Merkezleri](/tr/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
+- [Teknoloji Geliştirme Bölgeleri](/tr/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- [Teknoloji Merkezleri (TEKMER)](/tr/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
 
 ---
 

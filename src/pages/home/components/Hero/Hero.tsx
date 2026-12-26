@@ -33,7 +33,7 @@ import { Grid, Column, Button } from '@carbon/react';
 
 // Internal modules
 import { useIsClient } from '@shared/lib/useIsClient';
-import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
+import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 
 // Local components/data
 import HeroVideoPlaceholder from './HeroVideoPlaceholder';
@@ -90,6 +90,8 @@ export interface HeroProps {
 const Hero: React.FC<HeroProps> = ({ content }) => {
   const isClient = useIsClient();
   const go = useLinkNavigation();
+  // A link is drawn under the language of the document. The click is still given the route.
+  const drawn = useSiteHref();
 
   const renderTitle = () => {
     const parts = content.title.split(content.highlight);
@@ -134,7 +136,7 @@ const Hero: React.FC<HeroProps> = ({ content }) => {
               <Button
                 size="lg"
                 kind={content.primaryButton.type}
-                href={content.primaryButton.href}
+                href={drawn(content.primaryButton.href)}
                 onClick={(event: React.MouseEvent<HTMLElement>) => go(event, content.primaryButton.href)}
               >
                 {content.primaryButton.text}
@@ -142,7 +144,7 @@ const Hero: React.FC<HeroProps> = ({ content }) => {
               <Button
                 size="lg"
                 kind={content.secondaryButton.type}
-                href={content.secondaryButton.href}
+                href={drawn(content.secondaryButton.href)}
                 onClick={(event: React.MouseEvent<HTMLElement>) => go(event, content.secondaryButton.href)}
               >
                 {content.secondaryButton.text}

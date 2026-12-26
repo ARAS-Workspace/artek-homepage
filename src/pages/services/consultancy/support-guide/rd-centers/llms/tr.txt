@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/rd-centers · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/rd-centers/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/rd-centers · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/rd-centers/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Ar-Ge Merkezleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Ar-Ge Merkezleri. 2026-12-22 tarihi itibarıyladır.
 
 # Ar-Ge Merkezleri
 
@@ -146,9 +146,9 @@ faaliyet raporunu izleyen yılın en geç mayıs ayında Bakanlığa sunar. [2]
 > Bakanlığın Kasım 2026 bülteninde personel, projeler ve patentler 2. sayfada, sektör ve il dağılımları 3–4.
 > sayfalardadır. Patent toplamıyla alt kalemlerin toplamı arasında bir adet fark vardır. [7]
 
-[Merkez Kurulum Danışmanlığı](/services/consultancy/center-setup)
+[Merkez Kurulum Danışmanlığı](/tr/services/consultancy/center-setup)
 
-[Ar-Ge Merkezi İstatistikleri](/services/consultancy/statistics/rd-centers)
+[Ar-Ge Merkezi İstatistikleri](/tr/services/consultancy/statistics/rd-centers)
 
 ---
 
@@ -190,9 +190,9 @@ Rapor bir takvim yılını kapsar. “En geç mayıs ayı içinde” ifadesi may
 
 ## İlgili konular
 
-- [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
-- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [Tasarım Merkezleri](/tr/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+- [Teknoloji Geliştirme Bölgeleri](/tr/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- [TÜBİTAK Destekleri](/tr/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
 
 ---
 

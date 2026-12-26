@@ -40,7 +40,7 @@ const GuidePage: React.FC<GuidePageProps> = ({ page, meta, content, questions })
       '@type': page === 'home' ? 'CollectionPage' : 'WebPage',
       name: seo.title,
       description: seo.description,
-      url: context.url(pathOf(page)),
+      url: context.page(pathOf(page)),
       isPartOf: webSiteRef(context),
       about: { '@type': 'Thing', name: steps[steps.length - 1].name[locale] },
     });

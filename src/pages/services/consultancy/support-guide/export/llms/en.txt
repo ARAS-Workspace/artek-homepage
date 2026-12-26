@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/export · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/export/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/export · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/export/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / Export Support. As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / Export Support. As of 2026-12-22.
 
 # Export Support
 
@@ -258,7 +258,7 @@ marketplace promotion support and the digital product promotion support, the app
 the latest from the date of the payment document. Missing documents must be submitted within 3 months of the
 notification. [4] [5] [9]
 
-[Project Consultancy](/services/consultancy/project)
+[Project Consultancy](/en/services/consultancy/project)
 
 ---
 
@@ -308,9 +308,9 @@ The Decision counts receiving support for the same expenditure item under other 
 
 ## Related topics
 
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
-- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
-- [Development Agencies](/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [Investment Incentive System](/en/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [Development Agencies](/en/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
 
 ---
 

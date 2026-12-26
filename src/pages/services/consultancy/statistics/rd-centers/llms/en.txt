@@ -8,7 +8,7 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/statistics/rd-centers · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt?locale=tr
+**path:** /en/services/consultancy/statistics/rd-centers · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/statistics/rd-centers/llms.txt
 
 # R\&D Centers Statistics
 

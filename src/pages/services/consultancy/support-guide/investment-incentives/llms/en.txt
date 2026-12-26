@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/investment-incentives · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/investment-incentives/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/investment-incentives · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/investment-incentives/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / Investment Incentive System. As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / Investment Incentive System. As of 2026-12-22.
 
 # Investment Incentive System
 
@@ -250,7 +250,7 @@ for each person is 2 times the total cost of the gross minimum wage to the emplo
 10,000,000 TL. The duration of the investment project is a whole multiple of 3 months and cannot exceed 24 months
 including additional periods. [8] [12]
 
-[Project Consultancy](/services/consultancy/project)
+[Project Consultancy](/en/services/consultancy/project)
 
 ---
 
@@ -310,9 +310,9 @@ In the Electronics, Machinery and Artificial Intelligence Technologies call, the
 
 ## Related topics
 
-- [Digital Transformation Support](/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
-- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [Digital Transformation Support](/en/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
+- [TÜBİTAK Support](/en/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 
 ---
 

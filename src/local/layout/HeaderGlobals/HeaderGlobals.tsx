@@ -43,7 +43,8 @@ import { Light, Asleep, RotateClockwise } from '@carbon/icons-react';
 import { plainPath } from '@local/nav';
 import { FlagIcon, useLocale } from '@shared/i18n';
 import { isLightTheme, type AppTheme } from '@shared/theme';
-import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
+import { LanguageLink } from '@shared/ui/LanguageLink';
+import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 import en from './lang/en.json';
 import tr from './lang/tr.json';
 
@@ -108,25 +109,16 @@ export const HeaderGlobalActions: React.FC<HeaderGlobalActionsProps> = ({
   navContent,
 }) => {
   const isDark = !isLightTheme(theme);
-  const { locale, changeLocale } = useLocale();
+  const { locale } = useLocale();
   const t = lang[locale];
-
-  const handleLocaleToggle = () => {
-    const newLocale = locale === 'tr' ? 'en' : 'tr';
-    changeLocale(newLocale);
-  };
 
   return (
     <HeaderGlobalBar>
-      <HeaderGlobalAction
-        aria-label={t.language.switchTo}
-        tooltipAlignment="end"
-        onClick={handleLocaleToggle}
-        className="language-switcher"
-      >
+      {/* The page that is open, in the other language: a link to its address there. */}
+      <LanguageLink to={locale === 'tr' ? 'en' : 'tr'} label={t.language.switchTo} tooltipAlignment="end" className="language-switcher">
         <span className="lang-code">{locale.toUpperCase()}</span>
         <FlagIcon locale={locale} size={16} />
-      </HeaderGlobalAction>
+      </LanguageLink>
 
       <HeaderGlobalAction
         aria-label={
@@ -163,6 +155,8 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
   const location = useLocation();
   const pathname = plainPath(path ?? location.pathname);
   const go = useLinkNavigation();
+  // A link is drawn under the language of the document. The click is still given the route.
+  const drawn = useSiteHref();
 
   const isMenuItemActive = (href: string): boolean => {
     // Exact match for root
@@ -181,7 +175,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
             {item.children.map((child) => (
               <HeaderMenuItem
                 key={child.href}
-                href={child.href}
+                href={drawn(child.href)}
                 onClick={(event) => go(event, child.href)}
                 isActive={
                   disableActiveStates ? false : child.href ? isMenuItemActive(child.href) : false
@@ -194,7 +188,7 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
         ) : (
           <HeaderMenuItem
             key={item.href}
-            href={item.href}
+            href={drawn(item.href)}
             onClick={(event) => go(event, item.href)}
             isActive={disableActiveStates ? false : item.href ? isMenuItemActive(item.href) : false}
           >

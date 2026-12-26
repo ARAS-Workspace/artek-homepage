@@ -29,17 +29,19 @@ import { knownSite } from '@shared/site';
 import { defaultLocale, themes, timeZone, url } from './site.json';
 
 /**
- * Where this site is served, the language and the themes it starts from, and
- * the time zone its dates are written in. The values stand in site.json
- * beside this file, which the build tools read too
- * (tools/scripts/lib/site.js), and the shared modules hold them to the names
- * they know (src/shared/site). What only the tools read of the file, the
- * routes the site map leaves out, is not taken here. The address goes into
+ * Where this site is served, the language an address that names none is
+ * sent to, the themes it starts from, and the time zone its dates are
+ * written in. The values stand in site.json beside this file, which the
+ * build tools read too (tools/scripts/lib/site.js), and the shared modules
+ * hold them to the names they know (src/shared/site). What only the tools
+ * read of the file is not taken here: the routes the site map leaves out,
+ * the addresses the site sends on, and the language a file is named without
+ * (sourceLocale). The address goes into
  * the site's SEO identity (seo/config.ts), so the tags of a page name the
  * address the site map is written with. The languages the site is served in
  * are not among the values: they are the languages of the shared modules,
- * and the site names the default one. The browser entry gives the default
- * language and the themes to their providers, and whatever needs them under
- * src/shared reads them there.
+ * each served under its own name, and the site names the default one. The
+ * browser entry gives the default language and the themes to their
+ * providers, and whatever needs them under src/shared reads them there.
  */
 export const site = knownSite({ url, defaultLocale, themes, timeZone });

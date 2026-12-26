@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/tubitak · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/tubitak/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/tubitak · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/tubitak/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / TÜBİTAK Support. As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / TÜBİTAK Support. As of 2026-12-22.
 
 # TÜBİTAK Support
 
@@ -278,7 +278,7 @@ budget, rates and expenses separately. [13] [15] [26]
 > budget is “at or above the amount” set by TÜBİTAK. For a project whose budget is exactly 25,000,000 TL, the two texts
 > give different results. [21] [26]
 
-[Project Consultancy](/services/consultancy/project)
+[Project Consultancy](/en/services/consultancy/project)
 
 ---
 
@@ -338,9 +338,9 @@ Apart from joint applications made in 1505 with universities or with public rese
 
 ## Related topics
 
-- [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
-- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [International Programs](/en/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [Investment Incentive System](/en/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 
 ---
 

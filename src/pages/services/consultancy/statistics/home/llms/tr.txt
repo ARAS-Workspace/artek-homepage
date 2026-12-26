@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/statistics · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=en
+**path:** /tr/services/consultancy/statistics · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/statistics/llms.txt
 
 # Ar-Ge ve Tasarım Merkezi İstatistikleri
 
@@ -20,8 +20,8 @@ bölgesel dağılımı ile merkez listesi kendi sayfasındadır.
 
 ## Genel Bakış
 
-- [Ar-Ge Merkezleri](/services/consultancy/statistics/rd-centers): 1368 (2026-11-30 itibarıyla faaliyette olan merkez)
-- [Tasarım Merkezleri](/services/consultancy/statistics/design-centers): 348 (2026-11-30 itibarıyla faaliyette olan merkez)
+- [Ar-Ge Merkezleri](/tr/services/consultancy/statistics/rd-centers): 1368 (2026-11-30 itibarıyla faaliyette olan merkez)
+- [Tasarım Merkezleri](/tr/services/consultancy/statistics/design-centers): 348 (2026-11-30 itibarıyla faaliyette olan merkez)
 
 ---
 
@@ -99,7 +99,7 @@ En çok merkezin bulunduğu beş il ve toplam içindeki payları.
 
 Ar-Ge veya Tasarım Merkezi kurulum sürecinin teknik boyutunda danışmanlık veriyoruz.
 
-[Merkez Kurulum Danışmanlığı](/services/consultancy/center-setup)
+[Merkez Kurulum Danışmanlığı](/tr/services/consultancy/center-setup)
 
 ---
 

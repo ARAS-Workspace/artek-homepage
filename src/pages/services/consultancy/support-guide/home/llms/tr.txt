@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/llms.txt
 
 2026-12-22 tarihi itibarıyladır.
 
@@ -27,26 +27,26 @@ gösterir. [1] [2] [3] [5]
 
 ### Merkezler ve teknoparklar
 
-- [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
-- [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
-- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
+- [Ar-Ge Merkezleri](/tr/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
+- [Tasarım Merkezleri](/tr/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+- [Teknoloji Geliştirme Bölgeleri](/tr/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- [Teknoloji Merkezleri (TEKMER)](/tr/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
 
 ### Ar-Ge ve yenilik
 
-- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- [TÜBİTAK Destekleri](/tr/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [Uluslararası Programlar](/tr/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
 
 ### İşletme ve yatırım
 
-- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
-- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
-- [Dijital Dönüşüm Destekleri](/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [KOSGEB Destekleri](/tr/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [Yatırım Teşvik Sistemi](/tr/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [Dijital Dönüşüm Destekleri](/tr/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
 
 ### İhracat ve kalkınma
 
-- [İhracat Destekleri](/services/consultancy/support-guide/export): Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
-- [Kalkınma Ajansları](/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
+- [İhracat Destekleri](/tr/services/consultancy/support-guide/export): Mal, hizmet ve e-ihracatta marka, fuar, tanıtım ve pazaryeri giderleri
+- [Kalkınma Ajansları](/tr/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
 
 ---
 

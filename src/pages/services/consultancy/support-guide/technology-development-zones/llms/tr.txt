@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/technology-development-zones · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/technology-development-zones/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/technology-development-zones · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/technology-development-zones/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Teknoloji Geliştirme Bölgeleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Teknoloji Geliştirme Bölgeleri. 2026-12-22 tarihi itibarıyladır.
 
 # Teknoloji Geliştirme Bölgeleri
 
@@ -117,15 +117,15 @@ Gelir Vergisi Kanunu ve 5746 sayılı Kanun’daki vergi teşviklerinden ayrıca
 > Bakanlığın Kasım 2026 bülteninde kurulan ve faaliyete geçen bölgeler 1. sayfada, firma ve personel sayıları 2. sayfada yer
 > alır. [5]
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
 ## İlgili konular
 
-- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
-- [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
-- [Tasarım Merkezleri](/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
+- [Teknoloji Merkezleri (TEKMER)](/tr/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
+- [Ar-Ge Merkezleri](/tr/services/consultancy/support-guide/rd-centers): İşletme içinde Ar-Ge birimi kurulması, personel hesabı ve araştırma harcamaları
+- [Tasarım Merkezleri](/tr/services/consultancy/support-guide/design-centers): Tasarım biriminin kurulması, tasarım ekibinin çalışma süresi ve giderler
 
 ---
 

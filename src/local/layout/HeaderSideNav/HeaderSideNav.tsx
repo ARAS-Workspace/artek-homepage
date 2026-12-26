@@ -50,7 +50,7 @@ import { ImproveRelevance } from '@carbon/icons-react';
 // Internal modules
 import { plainPath } from '@local/nav';
 import type { AppTheme } from '@shared/theme';
-import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
+import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 import {
   NavbarContent,
   HeaderContainerRenderProps,
@@ -79,6 +79,8 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
 }) => {
   const pathname = plainPath(useLocation().pathname);
   const go = useLinkNavigation();
+  // A link is drawn under the language of the document. The click is still given the route.
+  const drawn = useSiteHref();
   // A link of the menus moves in place. A menu open over the page on a narrow
   // screen folds once a link of it is followed.
   const follow = (event: React.MouseEvent<HTMLElement>, href: string | undefined, fold: (() => void) | false) => {
@@ -125,7 +127,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
             />
 
             <HeaderName
-              href={navContent.brand.homeLink}
+              href={drawn(navContent.brand.homeLink)}
               prefix=""
               onClick={(event) =>
                 follow(event, navContent.brand.homeLink, isSideNavExpanded && onClickSideNavExpand)
@@ -165,7 +167,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                         {item.children.map((child) => (
                           <HeaderMenuItem
                             key={child.href}
-                            href={child.href}
+                            href={drawn(child.href)}
                             isActive={child.href ? isMenuItemActivePrefix(child.href) : false}
                             onClick={(event) =>
                               follow(event, child.href, isSideNavExpanded && onClickSideNavExpand)
@@ -178,7 +180,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                     ) : (
                       <HeaderMenuItem
                         key={item.href}
-                        href={item.href}
+                        href={drawn(item.href)}
                         isActive={item.href ? isMenuItemActivePrefix(item.href) : false}
                         onClick={(event) =>
                           follow(event, item.href, isSideNavExpanded && onClickSideNavExpand)
@@ -214,7 +216,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                             {child.children.map((grandchild) => (
                               <SideNavMenuItem
                                 key={grandchild.href}
-                                href={grandchild.href}
+                                href={drawn(grandchild.href)}
                                 onClick={(event: React.MouseEvent<HTMLElement>) =>
                                   follow(event, grandchild.href, isSideNavExpanded && onClickSideNavExpand)
                                 }
@@ -231,7 +233,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                         ) : (
                           <SideNavMenuItem
                             key={child.href}
-                            href={child.href}
+                            href={drawn(child.href)}
                             onClick={(event: React.MouseEvent<HTMLElement>) =>
                               follow(event, child.href, isSideNavExpanded && onClickSideNavExpand)
                             }
@@ -247,7 +249,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                   ) : (
                     <SideNavLink
                       key={item.href}
-                      href={item.href}
+                      href={drawn(item.href)}
                       onClick={(event) =>
                         follow(event, item.href, isSideNavExpanded && onClickSideNavExpand)
                       }

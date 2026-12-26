@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/tekmer · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/tekmer/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/tekmer · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/tekmer/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / Technology Centers (TEKMER). As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / Technology Centers (TEKMER). As of 2026-12-22.
 
 # Technology Centers (TEKMER)
 
@@ -245,7 +245,7 @@ total. [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [20]
 | Tekirdağ  | 2                 | December 21, 2026         | [14]   |
 | Yalova    | 1                 | February 9, 2026          | [15]   |
 
-[Project Consultancy](/services/consultancy/project)
+[Project Consultancy](/en/services/consultancy/project)
 
 ---
 
@@ -305,9 +305,9 @@ Yes, but the full-time equivalent of the support staff “cannot exceed ten perc
 
 ## Related topics
 
-- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
-- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [Technology Development Zones](/en/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [TÜBİTAK Support](/en/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
 
 ---
 

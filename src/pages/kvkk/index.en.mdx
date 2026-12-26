@@ -44,7 +44,7 @@ This section is about the data processed when you visit our website, even if you
 | Personal Data Category                                                   | Purposes of Processing                                            | Legal Ground                                                                                                                                            |
 |--------------------------------------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Transaction Security (IP address, browser information, the page requested) | Serving the website, securing the infrastructure                | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f)                |
-| Preferences (language and theme choice)                                  | Serving the page in the language and theme you chose              | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                   |
+| Preference (theme choice)                                                | Serving the page in the theme you chose                           | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                   |
 | Transaction Security (IP address and browser information, for the map on the contact page) | Showing the map on the contact page             | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                   |
 
 ### Contact Form
@@ -108,7 +108,7 @@ The personal data our Company processes is grouped in the table below.
 | Contact Information           | Email address, phone number                                                                                                                           | Contact Form                              |
 | Customer Transaction Information | Company, subject, message content, the questions you write to the AI agent and the answers you receive                                             | Contact Form, AI Agent                    |
 | Transaction Security Information | IP address, browser information and the browser signals Turnstile processes, network and location information reported by Cloudflare, Cloudflare request ID | Website, Contact Form, AI Agent      |
-| Preference Information        | Language preference (Turkish/English), theme preference (light/dark)                                                                                  | Website                                   |
+| Preference Information        | Theme preference (light/dark)                                                                                                                         | Website                                   |
 | System Data                   | The AI model used, token counts, response time, time of record, the digest values of the conversation chain                                           | AI Agent                                  |
 
 ### Special Categories of Personal Data
@@ -128,7 +128,7 @@ As Artek, we collect your personal data electronically, by automated or partly a
 
 - Your IP address and the network and location information Cloudflare adds to the request are determined on every request by the Cloudflare infrastructure that hosts our website and servers
 - On the contact form and the AI agent, Cloudflare Turnstile collects signals from your browser for bot verification (such as the IP address, the TLS fingerprint and the browser's user agent)
-- Your language and theme preference is written to your browser as a cookie only when you press the language or theme button on the site
+- Your theme preference is written to your browser as a cookie only when you press the theme button on the site
 - The model, tokens, duration and time of the AI agent are recorded automatically with every answer
 - The map on the contact page is loaded from OpenFreeMap's servers. These requests pass your IP address and browser information to OpenFreeMap
 
@@ -174,7 +174,7 @@ Personal data is kept for the legal retention periods that apply or for as long 
 
 | Data                                     | Storage Method            | Retention Period    | Explanation                                                                                              |
 |------------------------------------------|---------------------------|---------------------|----------------------------------------------------------------------------------------------------------|
-| Language and theme preference            | Cookie in your browser    | 1 year              | Written only when you press the language or theme button. You can delete it from your browser at any time. |
+| Theme preference                         | Cookie in your browser    | 1 year              | Written only when you press the theme button. You can delete it from your browser at any time.             |
 | Map requests (IP, browser information)   | OpenFreeMap               | 7 days              | Our Company does not see or store these requests. OpenFreeMap's access logs hold no IP address, its error logs may. In a security incident logs are kept for at most 30 days.                                                        |
 
 ### Contact Form Data
@@ -353,12 +353,13 @@ A cookie is a small piece of text saved on your computer or mobile device throug
 
 ### Cookies Used on Our Website
 
-Our website uses no tracking or advertising cookies. The only cookies the site itself writes are the two below.
+Our website uses no tracking or advertising cookies. The only cookie the site itself writes is the one below.
 
 | Cookie             | Type                       | Duration | Purpose                                                                                                                           |
 |--------------------|----------------------------|----------|-----------------------------------------------------------------------------------------------------------------------------------|
-| `preferred_locale` | Functionality (preference) | 1 year   | Remembers the language you chose (Turkish/English). Written only when you press the language button. The server reads it to send the page in that language. |
 | `preferred_theme`  | Functionality (preference) | 1 year   | Remembers the theme you chose (light/dark). Written only when you press the theme button. The server reads it to send the page in that theme. |
+
+The language of a page is read from the start of its address (`/tr` or `/en`). No cookie is written to your browser for the language. If you pressed the language button on an earlier visit, a cookie named `preferred_locale` may still be in your browser. The site no longer reads it, and your browser deletes it by itself within a year at the latest.
 
 Cloudflare Turnstile produces a single-use token for each verification. Turnstile's pre-clearance feature is off by default, and while it is off Turnstile writes no verification cookie (`cf_clearance`). Pre-clearance is off on the site's two Turnstile widgets (the contact form and the AI agent). Cloudflare's bot management cookie (`__cf_bm`) is not set on the site.
 
@@ -384,7 +385,7 @@ The AI agent and some functions of the site use your browser's local storage:
 
 You can delete the cookies and local storage data already on your computer from your browser settings, and you can block cookies from being saved.
 
-**Warning:** If you block the preference cookies, the site will not remember your language and theme. If you block local storage, the AI agent cannot keep your conversation across pages.
+**Warning:** If you block the preference cookie, the site will not remember your theme. If you block local storage, the AI agent cannot keep your conversation across pages.
 
 ---
 
@@ -439,5 +440,7 @@ Merkez - Kütahya / Türkiye
 ## Changes
 
 This Notice may be updated from time to time to comply with legislation or to reflect changes in our services. Updates take effect when published on this page.
+
+26 December 2026: The language of a page is now read from its address (`/tr/…`, `/en/…`). The language preference cookie (`preferred_locale`) is no longer written or read.
 
 25 December 2026: The text was rewritten to match how the AI agent works today. The IP address is now stored without being digested, with the network and location information Cloudflare reports beside it. Conversation records are kept for 90 days and deleted every day. The session and the conversation key, the company field of the contact form, the map on the contact page (OpenFreeMap), the preference cookies and local storage were added in detail. The English text is now a full translation.

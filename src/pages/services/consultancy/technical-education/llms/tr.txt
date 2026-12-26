@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/technical-education · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/technical-education/llms.txt?locale=en
+**path:** /tr/services/consultancy/technical-education · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/technical-education/llms.txt
 
 # Teknik Eğitim
 
@@ -139,7 +139,7 @@ Eğitim sonrasında kazanımları değerlendiriyor, gerekirse ek oturumlar planl
 
 Teknik eğitim ihtiyaçlarınızı konuşmak ve size uygun bir program tasarlamak için bizimle iletişime geçin.
 
-[İletişime Geçin](/contact)
+[İletişime Geçin](/tr/contact)
 
 ---
 

@@ -4,7 +4,7 @@
 >
 > **TR:** İletişim sayfasının makine-okunur özeti. Sayfadaki iletişim formu interaktiftir; ajanlar için kanallar aşağıda düz metin olarak verilmiştir.
 
-**path:** /contact · **locale:** en · **tr:** https://www.artek.tc/contact/llms.txt?locale=tr
+**path:** /en/contact · **locale:** en · **tr:** https://www.artek.tc/tr/contact/llms.txt
 
 # Contact
 
@@ -28,4 +28,4 @@ Get in touch to learn more about our services. The initial consultation is free.
 
 > [ContactForm] interactive form — available on the live page with name, e-mail, phone, company, subject, and message fields; protected by Cloudflare Turnstile. Equivalent channel for agents: e-mail info@artek.tc.
 
-Personal-data processing disclosure: [KVKK](https://www.artek.tc/kvkk/llms.txt?locale=en)
+Personal-data processing disclosure: [KVKK](https://www.artek.tc/en/kvkk/llms.txt)

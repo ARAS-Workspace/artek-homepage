@@ -29,8 +29,11 @@
 import React from 'react';
 
 // External libraries
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+
+// Internal modules
+import { MDXLink } from '@shared/mdx/MDXPageRenderer';
 
 interface MDXContentProps {
   content: string;
@@ -51,10 +54,19 @@ interface MDXContentProps {
  *   className="my-markdown"
  * />
  */
+// A link of the text is drawn as a link of a page's text is: an address of
+// this site under the language of the document, taken over in place. The
+// renderer hands a component the node it read as well, which is no attribute
+// of a link.
+const LINKS: Components = {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  a: ({ node, ...link }) => <MDXLink {...link} />,
+};
+
 const MDXContent: React.FC<MDXContentProps> = ({ content, className = '' }) => {
   return (
     <div className={className}>
-      <ReactMarkdown remarkPlugins={[remarkGfm]}>
+      <ReactMarkdown remarkPlugins={[remarkGfm]} components={LINKS}>
         {content}
       </ReactMarkdown>
     </div>

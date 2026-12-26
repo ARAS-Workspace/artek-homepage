@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/tekmer · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/tekmer/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/tekmer · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/tekmer/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Teknoloji Merkezleri (TEKMER). 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Teknoloji Merkezleri (TEKMER). 2026-12-22 tarihi itibarıyladır.
 
 # Teknoloji Merkezleri (TEKMER)
 
@@ -220,7 +220,7 @@ sayfasındaki harita 13 ilin listesine bağlantı verir. Aşağıdaki 13 listede
 | Tekirdağ  | 2             | 21 Aralık 2026               | [14]   |
 | Yalova    | 1             | 9 Şubat 2026                 | [15]   |
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
@@ -270,9 +270,9 @@ Yararlanır, ancak destek personelinin tam zaman eşdeğeri Ar-Ge personelinin �
 
 ## İlgili konular
 
-- [Teknoloji Geliştirme Bölgeleri](/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
-- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
-- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [Teknoloji Geliştirme Bölgeleri](/tr/services/consultancy/support-guide/technology-development-zones): Teknoparkta yazılım gelirleri, personel ücretleri ve ürün teslimleri
+- [KOSGEB Destekleri](/tr/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [TÜBİTAK Destekleri](/tr/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
 
 ---
 

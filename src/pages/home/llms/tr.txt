@@ -1,16 +1,16 @@
 > **ARTEK — makine-okunur sayfa içeriği.**
 >
-> **TR:** Kök site indeksi (llms.txt) — LLM ajanları için ARTEK web sitesinin makine-okunur haritası. Her giriş ilgili sayfanın `llms.txt`'sine bağlanır. Varsayılan dil Türkçe (parametresiz URL veya `?locale=tr`); İngilizce için `?locale=en` ekleyin.
+> **TR:** Kök site indeksi (llms.txt) — LLM ajanları için ARTEK web sitesinin makine-okunur haritası. Her giriş ilgili sayfanın `llms.txt`'sine bağlanır. Her sayfa dilinin altında durur: Türkçe `/tr/…`, İngilizce `/en/…`.
 >
-> **EN:** Root site index (llms.txt) — a machine-readable map of the ARTEK website for LLM agents. Each entry links to that page's `llms.txt`. Turkish is the default (the bare URL, or `?locale=tr`); append `?locale=en` for English.
+> **EN:** Root site index (llms.txt) — a machine-readable map of the ARTEK website for LLM agents. Each entry links to that page's `llms.txt`. Every page stands under its language: `/en/…` in English, `/tr/…` in Turkish.
 
-**path:** / · **locale:** tr · **en:** https://www.artek.tc/llms.txt?locale=en
+**path:** /tr · **locale:** tr · **en:** https://www.artek.tc/en/llms.txt
 
 # ARTEK İnovasyon
 
 ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışmanlık hizmetlerinden özel yazılım geliştirme çözümlerine, işletmelerin dijital dönüşüm ve inovasyon yolculuğunda mühendislik vizyonuyla bütünsel çözümler sunar. Merkez: Kütahya / Türkiye.
 
-**Tek dosyada her şey:** [llms-full.txt](https://www.artek.tc/llms-full.txt) — aşağıda listelenen tüm sayfalar tek belgede birleştirilmiş (İngilizce için `?locale=en` ekleyin).
+**Tek dosyada her şey:** [llms-full.txt](https://www.artek.tc/tr/llms-full.txt) — aşağıda listelenen tüm sayfalar tek belgede birleştirilmiş.
 
 ## Hizmetler
 
@@ -31,14 +31,14 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışm
 
 ## Site Haritası
 
-- [Kurumsal Bilgiler](https://www.artek.tc/company/llms.txt): ticaret unvanı, vergi/MERSİS bilgileri, adres ve ekip.
-- [İletişim](https://www.artek.tc/contact/llms.txt): telefon, e-posta, adres ve iletişim formu.
-- [AI Asistan](https://www.artek.tc/ai/llms.txt): site içeriğiyle çalışan Claude tabanlı asistan.
-- [KVKK](https://www.artek.tc/kvkk/llms.txt): kişisel verilerin korunması aydınlatma metni.
-- [Danışmanlık Hizmetleri](https://www.artek.tc/services/consultancy/llms.txt): danışmanlık ana sayfası — hizmet alanlarına genel bakış.
-- [Proje Danışmanlığı](https://www.artek.tc/services/consultancy/project/llms.txt): destek programları, proje yazımı/başvurusu, yönetim ve raporlama.
-- [Teknik Eğitim](https://www.artek.tc/services/consultancy/technical-education/llms.txt): yetkinlik haritalaması ve kurumsal teknik eğitim programları.
-- [Merkez Kurulumu](https://www.artek.tc/services/consultancy/center-setup/llms.txt): Ar-Ge/Tasarım Merkezi kuruluş süreci, akış ve öz-değerlendirme anketleri.
-- [Merkez İstatistikleri](https://www.artek.tc/services/consultancy/statistics/llms.txt): Ar-Ge ve tasarım merkezlerinin sayılarına genel bakış ve karşılaştırma.
-- [Ar-Ge Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt): Türkiye Ar-Ge merkezlerinin bölgesel/sektörel dağılım verileri.
-- [Tasarım Merkezleri İstatistikleri](https://www.artek.tc/services/consultancy/statistics/design-centers/llms.txt): Türkiye tasarım merkezlerinin bölgesel/sektörel dağılım verileri.
+- [Kurumsal Bilgiler](https://www.artek.tc/tr/company/llms.txt): ticaret unvanı, vergi/MERSİS bilgileri, adres ve ekip.
+- [İletişim](https://www.artek.tc/tr/contact/llms.txt): telefon, e-posta, adres ve iletişim formu.
+- [AI Asistan](https://www.artek.tc/tr/ai/llms.txt): site içeriğiyle çalışan Claude tabanlı asistan.
+- [KVKK](https://www.artek.tc/tr/kvkk/llms.txt): kişisel verilerin korunması aydınlatma metni.
+- [Danışmanlık Hizmetleri](https://www.artek.tc/tr/services/consultancy/llms.txt): danışmanlık ana sayfası — hizmet alanlarına genel bakış.
+- [Proje Danışmanlığı](https://www.artek.tc/tr/services/consultancy/project/llms.txt): destek programları, proje yazımı/başvurusu, yönetim ve raporlama.
+- [Teknik Eğitim](https://www.artek.tc/tr/services/consultancy/technical-education/llms.txt): yetkinlik haritalaması ve kurumsal teknik eğitim programları.
+- [Merkez Kurulumu](https://www.artek.tc/tr/services/consultancy/center-setup/llms.txt): Ar-Ge/Tasarım Merkezi kuruluş süreci, akış ve öz-değerlendirme anketleri.
+- [Merkez İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/llms.txt): Ar-Ge ve tasarım merkezlerinin sayılarına genel bakış ve karşılaştırma.
+- [Ar-Ge Merkezleri İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/rd-centers/llms.txt): Türkiye Ar-Ge merkezlerinin bölgesel/sektörel dağılım verileri.
+- [Tasarım Merkezleri İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/design-centers/llms.txt): Türkiye tasarım merkezlerinin bölgesel/sektörel dağılım verileri.

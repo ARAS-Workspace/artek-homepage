@@ -82,7 +82,7 @@ export const createProfessionalServiceSchema =
     '@id': context.id('professionalservice'),
     name: site.title,
     description: site.description,
-    url: context.url('/services/consultancy'),
+    url: context.page('/services/consultancy'),
     logo: context.url(site.logo),
     image: context.url(site.defaultImage),
     telephone: facts.localBusiness.telephone,

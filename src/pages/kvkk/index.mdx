@@ -42,7 +42,7 @@ Bu bölüm web sitemizi ziyaret ettiğinizde, bir form doldurmasanız da işlene
 | Kişisel Veri Kategorisi                                                  | İşlenme Amaçları                                                                                                          | Hukuka Uygunluk Sebebi                                                                                                                              |
 |--------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | İşlem Güvenliği (IP adresi, tarayıcı bilgisi, istenen sayfa)             | Web sitesinin sunulması, altyapı güvenliğinin sağlanması                                                                  | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) |
-| Tercihler (dil ve tema seçimi)                                           | Sayfanın seçtiğiniz dilde ve temada sunulması                                                                             | Meşru menfaat (KVKK m.5/2-f)                                                                                                                        |
+| Tercih (tema seçimi)                                                     | Sayfanın seçtiğiniz temada sunulması                                                                                      | Meşru menfaat (KVKK m.5/2-f)                                                                                                                        |
 | İşlem Güvenliği (iletişim sayfasındaki harita için IP adresi, tarayıcı bilgisi) | İletişim sayfasındaki haritanın gösterilmesi                                                                           | Meşru menfaat (KVKK m.5/2-f)                                                                                                                        |
 
 ### İletişim Formu Süreçleri
@@ -106,7 +106,7 @@ Bu bölüm web sitemiz üzerinden sunduğumuz yapay zeka ajanı kapsamında işl
 | İletişim Bilgileri        | E-posta adresi, Telefon numarası                                                                                                                  | İletişim Formu                            |
 | Müşteri İşlem Bilgileri   | Firma, İletişim konusu, Mesaj içeriği, Yapay zeka ajanına yazdığınız sorular ve aldığınız cevaplar                                                | İletişim Formu, Yapay Zeka Ajanı          |
 | İşlem Güvenliği Bilgileri | IP adresi, Tarayıcı bilgisi ve Turnstile'ın işlediği tarayıcı sinyalleri, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği | Web Sitesi, İletişim Formu, Yapay Zeka Ajanı |
-| Tercih Bilgileri          | Dil tercihi (Türkçe/İngilizce), Tema tercihi (açık/koyu)                                                                                           | Web Sitesi                                |
+| Tercih Bilgileri          | Tema tercihi (açık/koyu)                                                                                                                           | Web Sitesi                                |
 | Sistem Verileri           | Kullanılan yapay zeka modeli, Token sayıları, Yanıt süresi, Kayıt zamanı, Konuşma zincirinin özet değerleri                                       | Yapay Zeka Ajanı                          |
 
 ### Özel Nitelikli Kişisel Verileriniz
@@ -126,7 +126,7 @@ Artek olarak kişisel verilerinizi elektronik ortamda, otomatik veya kısmen oto
 
 - IP adresiniz ve Cloudflare'in isteğe eklediği ağ ve konum bilgileri, web sitemizi ve sunucularımızı barındıran Cloudflare altyapısı tarafından her istekte belirlenir
 - İletişim formunda ve yapay zeka ajanında Cloudflare Turnstile, bot doğrulaması için tarayıcınızdan sinyaller toplar (IP adresi, TLS parmak izi, tarayıcı kimliği gibi)
-- Dil ve tema tercihiniz, yalnızca sitedeki dil ya da tema düğmesine bastığınızda tarayıcınıza bir çerez olarak yazılır
+- Tema tercihiniz, yalnızca sitedeki tema düğmesine bastığınızda tarayıcınıza bir çerez olarak yazılır
 - Yapay zeka ajanının model, token, süre ve zaman bilgileri her cevapta otomatik olarak kaydedilir
 - İletişim sayfasındaki harita OpenFreeMap sunucularından yüklenir. Bu istekler IP adresinizi ve tarayıcı bilgisini OpenFreeMap'e iletir
 
@@ -172,7 +172,7 @@ Kişisel veriler, ilgili yasal saklama süreleri boyunca veya işleme amaçları
 
 | Veri                                  | Saklama Yöntemi                    | Saklama Süresi | Açıklama                                                                                                  |
 |---------------------------------------|------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------|
-| Dil ve tema tercihi                   | Tarayıcınızda çerez                | 1 yıl          | Yalnızca dil ya da tema düğmesine bastığınızda yazılır. Tarayıcınızdan istediğiniz zaman silebilirsiniz.  |
+| Tema tercihi                          | Tarayıcınızda çerez                | 1 yıl          | Yalnızca tema düğmesine bastığınızda yazılır. Tarayıcınızdan istediğiniz zaman silebilirsiniz.            |
 | Harita istekleri (IP, tarayıcı bilgisi) | OpenFreeMap                      | 7 gün          | Şirketimiz bu istekleri görmez ve saklamaz. OpenFreeMap'in erişim günlükleri IP adresi tutmaz, hata günlükleri tutabilir. Bir güvenlik olayında günlükler en çok 30 gün tutulur.                                                               |
 
 ### İletişim Formu Verileri
@@ -351,12 +351,13 @@ Web sitemizde kullanılan çerezler, tarayıcınızda tutulan diğer veriler ve 
 
 ### Web Sitemizde Kullanılan Çerezler
 
-Web sitemiz izleme ya da reklam çerezi kullanmaz. Sitenin kendisinin yazdığı çerezler yalnızca aşağıdaki ikisidir.
+Web sitemiz izleme ya da reklam çerezi kullanmaz. Sitenin kendisinin yazdığı tek çerez aşağıdadır.
 
 | Çerez              | Tür                   | Süre  | Kullanım Amacı                                                                                                                                 |
 |--------------------|-----------------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| `preferred_locale` | İşlevsellik (tercih)  | 1 yıl | Seçtiğiniz dili (Türkçe/İngilizce) hatırlar. Yalnızca dil düğmesine bastığınızda yazılır. Sunucu sayfayı bu dilde göndermek için okur.        |
 | `preferred_theme`  | İşlevsellik (tercih)  | 1 yıl | Seçtiğiniz temayı (açık/koyu) hatırlar. Yalnızca tema düğmesine bastığınızda yazılır. Sunucu sayfayı bu temada göndermek için okur.           |
+
+Sayfanın dili adresin başındaki bölümden okunur (`/tr` ya da `/en`). Dil için tarayıcınıza bir çerez yazılmaz. Daha önce dil düğmesine bastıysanız tarayıcınızda `preferred_locale` adlı bir çerez kalmış olabilir. Site bu çerezi artık okumaz, tarayıcınız onu en geç bir yıl içinde kendiliğinden siler.
 
 Cloudflare Turnstile doğrulaması her doğrulamada tek kullanımlık bir belirteç üretir. Turnstile'ın ön izin (pre-clearance) özelliği varsayılan olarak kapalıdır ve kapalıyken Turnstile doğrulama çerezi (`cf_clearance`) yazmaz. Sitedeki iki Turnstile widget'ında (iletişim formu ve yapay zeka ajanı) ön izin kapalıdır. Cloudflare'in bot yönetimi çerezi (`__cf_bm`) sitede yazılmaz.
 
@@ -382,7 +383,7 @@ Yapay zeka ajanı ve sitenin bazı işlevleri tarayıcınızın yerel depolamas�
 
 Bilgisayarınızda halihazırda bulunan çerezleri ve yerel depolamadaki verileri tarayıcınızın ayarlarından silebilir, çerez kaydedilmesini engelleyebilirsiniz.
 
-**Uyarı:** Tercih çerezlerini engellerseniz site dil ve tema seçiminizi hatırlamaz. Yerel depolamayı engellerseniz yapay zeka ajanı konuşmanızı sayfalar arasında sürdüremez.
+**Uyarı:** Tercih çerezini engellerseniz site tema seçiminizi hatırlamaz. Yerel depolamayı engellerseniz yapay zeka ajanı konuşmanızı sayfalar arasında sürdüremez.
 
 ---
 
@@ -437,5 +438,7 @@ Merkez - Kütahya / Türkiye
 ## Değişiklikler
 
 Bu Aydınlatma Metni, yasal düzenlemelere uyum sağlamak veya hizmetlerimizde yapılan değişiklikleri yansıtmak amacıyla zaman zaman güncellenebilir. Güncellemeler bu sayfada yayımlandığı anda yürürlüğe girer.
+
+26 Aralık 2026: Sayfanın dili artık adresten okunuyor (`/tr/…`, `/en/…`). Dil tercihi çerezi (`preferred_locale`) artık yazılmıyor ve okunmuyor.
 
 25 Aralık 2026: Metin yapay zeka ajanının bugünkü yapısına göre yeniden yazıldı. IP adresi artık özetlenmeden saklanıyor ve yanına Cloudflare'in bildirdiği ağ ve konum bilgileri yazılıyor. Konuşma kayıtları 90 gün saklanıyor ve her gün siliniyor. Oturum ve konuşma anahtarı, iletişim formunun firma alanı, iletişim sayfasındaki harita (OpenFreeMap), tercih çerezleri ve yerel depolama ayrıntılı olarak eklendi.

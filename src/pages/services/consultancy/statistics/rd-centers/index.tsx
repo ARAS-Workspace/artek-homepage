@@ -48,7 +48,7 @@ const CentersStatisticsRDCenters: React.FC = () => {
       '@type': 'WebPage',
       name: locale === 'tr' ? 'Ar-Ge Merkezleri İstatistikleri' : 'R&D Centers Statistics',
       description: seo.description,
-      url: context.url(PATH),
+      url: context.page(PATH),
       isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',

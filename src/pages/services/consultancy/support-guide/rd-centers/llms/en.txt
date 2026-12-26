@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/rd-centers · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/rd-centers/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/rd-centers · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/rd-centers/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / R&D Centers. As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / R&D Centers. As of 2026-12-22.
 
 # R\&D Centers
 
@@ -155,9 +155,9 @@ certificate submits its activity report for a calendar year to the Ministry by t
 > In the November 2026 bulletin of the Ministry, personnel, projects and patents are on page 2, and the distributions by
 > sector and province are on pages 3–4. There is a difference of one between the patent total and the sum of its items. [7]
 
-[Center Setup Consultancy](/services/consultancy/center-setup)
+[Center Setup Consultancy](/en/services/consultancy/center-setup)
 
-[R&D Center Statistics](/services/consultancy/statistics/rd-centers)
+[R&D Center Statistics](/en/services/consultancy/statistics/rd-centers)
 
 ---
 
@@ -207,9 +207,9 @@ The report covers one calendar year. The words “at the latest within the month
 
 ## Related topics
 
-- [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
-- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
-- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [Design Centers](/en/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
+- [Technology Development Zones](/en/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
+- [TÜBİTAK Support](/en/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
 
 ---
 

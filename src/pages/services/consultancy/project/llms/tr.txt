@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/project · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/project/llms.txt?locale=en
+**path:** /tr/services/consultancy/project · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/project/llms.txt
 
 # Proje Danışmanlığı
 
@@ -117,7 +117,7 @@ Bu nedenle başvuru öncesinde doğru program seçimi ve proje içeriğinin prog
 Teknik danışmanlık ihtiyaçlarınızı konuşmak ve size nasıl yardımcı
 olabileceğimizi değerlendirmek için bizimle iletişime geçin.
 
-[İletişime Geçin](/contact)
+[İletişime Geçin](/tr/contact)
 
 ---
 

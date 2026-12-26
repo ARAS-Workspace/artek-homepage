@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/tubitak · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/tubitak/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/tubitak · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/tubitak/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / TÜBİTAK Destekleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / TÜBİTAK Destekleri. 2026-12-22 tarihi itibarıyladır.
 
 # TÜBİTAK Destekleri
 
@@ -250,7 +250,7 @@ düzenleyebilir. [13] [15] [26]
 > zorunlu tutar. Mali Rapor Hazırlama Kılavuzu ise raporu, bütçesi TÜBİTAK’ın belirlediği “tutar ve üzeri” olan projelerde
 > zorunlu tutar. Bütçesi tam 25.000.000 TL olan bir proje için iki metin farklı sonuç verir. [21] [26]
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
@@ -300,9 +300,9 @@ Belirleyici olan başvuru yılı değil, “destek kararının alındığı yıl
 
 ## İlgili konular
 
-- [Uluslararası Programlar](/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
-- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
-- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [Uluslararası Programlar](/tr/services/consultancy/support-guide/international-programs): Ufuk Avrupa, Eurostars ve Eureka için ortaklık ve ulusal başvuru koşulları
+- [Yatırım Teşvik Sistemi](/tr/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [KOSGEB Destekleri](/tr/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
 
 ---
 

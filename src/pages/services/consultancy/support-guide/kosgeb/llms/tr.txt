@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/kosgeb · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/kosgeb/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/kosgeb · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/kosgeb/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / KOSGEB Destekleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / KOSGEB Destekleri. 2026-12-22 tarihi itibarıyladır.
 
 # KOSGEB Destekleri
 
@@ -358,7 +358,7 @@ karşılar. Yapay Zekâ Kredisi’nde ise krediyi GO Dijital tanımlar, faiz ve 
 İş Geliştirme Desteği’nde hangi giderin desteğe alınacağına, giderin konusuna, miktarına ve tutarına kurul karar verir.
 Kapasite Geliştirme’de de kredi kullandırımına esas proje giderlerini kurul belirler. [3] [5]
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
@@ -408,9 +408,9 @@ Yürürlükteki metinde kredi, “teminat mektubu geldikten sonra” GO Dijital 
 
 ## İlgili konular
 
-- [Dijital Dönüşüm Destekleri](/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
-- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
-- [Teknoloji Merkezleri (TEKMER)](/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
+- [Dijital Dönüşüm Destekleri](/tr/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [Yatırım Teşvik Sistemi](/tr/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [Teknoloji Merkezleri (TEKMER)](/tr/services/consultancy/support-guide/tekmer): Kuluçkaya kabul, proje takibi ve TEKMER işletici kuruluşuna verilen destekler
 
 ---
 

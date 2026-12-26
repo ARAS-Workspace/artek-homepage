@@ -35,7 +35,7 @@ import { Grid, Column } from '@carbon/react';
 import FooterLogo from './FooterLogo';
 import { useLocale } from '@shared/i18n';
 import type { Locale } from '@shared/i18n';
-import { useLinkNavigation } from '@shared/lib/useLinkNavigation';
+import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 
 // Local components/data
 import footerContentTr from './lang/tr.json';
@@ -59,6 +59,8 @@ const Footer: React.FC = () => {
   const { locale } = useLocale();
   const content = lang[locale];
   const go = useLinkNavigation();
+  // A link is drawn under the language of the document. The click is still given the route.
+  const drawn = useSiteHref();
 
   return (
     <footer className="footer">
@@ -75,7 +77,7 @@ const Footer: React.FC = () => {
               {LINKS.map((link, index) => (
                 <li key={index} className="footer-nav-item">
                   <a
-                    href={link.href}
+                    href={drawn(link.href)}
                     className="footer-nav-link"
                     onClick={(event) => go(event, link.href)}
                   >

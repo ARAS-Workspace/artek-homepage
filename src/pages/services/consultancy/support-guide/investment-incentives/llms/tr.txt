@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/investment-incentives · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/investment-incentives/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/investment-incentives · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/investment-incentives/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Yatırım Teşvik Sistemi. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Yatırım Teşvik Sistemi. 2026-12-22 tarihi itibarıyladır.
 
 # Yatırım Teşvik Sistemi
 
@@ -220,7 +220,7 @@ yeni istihdam edeceği personelin giderlerine %80 oranında ve geri ödemeli ola
 aylık üst sınır brüt asgari ücretin işverene toplam maliyetinin 2 katıdır ve toplam destek 10.000.000 TL’yi geçemez.
 Yatırım projesinin süresi 3 ayın tam katlarıdır ve ek sürelerle birlikte 24 ayı geçemez. [8] [12]
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
@@ -270,9 +270,9 @@ Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısında yatırımcının 
 
 ## İlgili konular
 
-- [Dijital Dönüşüm Destekleri](/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
-- [TÜBİTAK Destekleri](/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
-- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [Dijital Dönüşüm Destekleri](/tr/services/consultancy/support-guide/digital-transformation): Üretimde dijitalleşme, olgunluk raporu, yatırım planı ve kredi faizi
+- [TÜBİTAK Destekleri](/tr/services/consultancy/support-guide/tubitak): Şirketlerin Ar-Ge projeleri, üniversite iş birlikleri ve bilimsel araştırmalar
+- [KOSGEB Destekleri](/tr/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
 
 ---
 

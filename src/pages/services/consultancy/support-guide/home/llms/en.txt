@@ -8,7 +8,7 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/llms.txt
 
 As of 2026-12-22.
 
@@ -27,26 +27,26 @@ section when it exhibits the product at a fair abroad. [1] [2] [3] [5]
 
 ### Centers and technoparks
 
-- [R&D Centers](/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
-- [Design Centers](/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
-- [Technology Development Zones](/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
-- [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
+- [R&D Centers](/en/services/consultancy/support-guide/rd-centers): Setting up an R&D unit within the company, the full-time equivalent calculation for personnel, and research expenditures
+- [Design Centers](/en/services/consultancy/support-guide/design-centers): Setting up the design unit, the working time of the design team and the expenses
+- [Technology Development Zones](/en/services/consultancy/support-guide/technology-development-zones): Software income, personnel wages and product deliveries in a technopark
+- [Technology Centers (TEKMER)](/en/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
 
 ### R&D and innovation
 
-- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- [International Programs](/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
+- [TÜBİTAK Support](/en/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [International Programs](/en/services/consultancy/support-guide/international-programs): Partnership and national application conditions for Horizon Europe, Eurostars and Eureka
 
 ### Business and investment
 
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
-- [Investment Incentive System](/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
-- [Digital Transformation Support](/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [Investment Incentive System](/en/services/consultancy/support-guide/investment-incentives): Investment location, minimum fixed investment, incentive certificate and the Technology Initiative
+- [Digital Transformation Support](/en/services/consultancy/support-guide/digital-transformation): Digitalization in production, the digital maturity report, the investment plan and loan interest
 
 ### Export and development
 
-- [Export Support](/services/consultancy/support-guide/export): Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export
-- [Development Agencies](/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
+- [Export Support](/en/services/consultancy/support-guide/export): Brand, fair, promotion and marketplace expenses in the export of goods and services and in e-export
+- [Development Agencies](/en/services/consultancy/support-guide/development-agencies): Region code by province, financial support, technical support and co-financing
 
 ---
 

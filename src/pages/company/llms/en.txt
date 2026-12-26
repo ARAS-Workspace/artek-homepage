@@ -8,7 +8,7 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /company · **locale:** en · **tr:** https://www.artek.tc/company/llms.txt?locale=tr
+**path:** /en/company · **locale:** en · **tr:** https://www.artek.tc/tr/company/llms.txt
 
 # Company Information
 
@@ -52,4 +52,4 @@
 
 Contact us to discuss your projects and collaboration opportunities.
 
-[Contact Us](/contact)
+[Contact Us](/en/contact)

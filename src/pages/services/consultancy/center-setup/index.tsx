@@ -78,7 +78,7 @@ const CentersSetup: React.FC = () => {
           ? 'Ar-Ge ve Tasarım Merkezi Kurulum Danışmanlığı'
           : 'R&D and Design Center Setup Consultancy',
       description: seo.description,
-      url: context.url(PATH),
+      url: context.page(PATH),
       isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',

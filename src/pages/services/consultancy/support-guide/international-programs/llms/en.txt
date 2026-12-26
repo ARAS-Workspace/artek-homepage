@@ -8,9 +8,9 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/support-guide/international-programs · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/support-guide/international-programs/llms.txt?locale=tr
+**path:** /en/services/consultancy/support-guide/international-programs · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/support-guide/international-programs/llms.txt
 
-[Support Guide](/services/consultancy/support-guide) / International Programs. As of 2026-12-22.
+[Support Guide](/en/services/consultancy/support-guide) / International Programs. As of 2026-12-22.
 
 # International Programs
 
@@ -304,7 +304,7 @@ is 55 out of 100. Period reports are submitted for the January–June and July�
 submitted by the end of the second month after the end of the period. For example, the report for the January–June
 period is submitted by August 31 at the latest. [4]
 
-[Project Consultancy](/services/consultancy/project)
+[Project Consultancy](/en/services/consultancy/project)
 
 ---
 
@@ -364,9 +364,9 @@ A coordinator candidate who benefits from the training support “cannot benefit
 
 ## Related topics
 
-- [TÜBİTAK Support](/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
-- [Technology Centers (TEKMER)](/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
-- [KOSGEB Support](/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
+- [TÜBİTAK Support](/en/services/consultancy/support-guide/tubitak): R&D projects of companies, university collaborations and scientific research
+- [Technology Centers (TEKMER)](/en/services/consultancy/support-guide/tekmer): Admission to incubation, project monitoring and the support given to the operator of the center
+- [KOSGEB Support](/en/services/consultancy/support-guide/kosgeb): Starting a business, serial production, capacity increase and business finance
 
 ---
 

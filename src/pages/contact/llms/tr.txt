@@ -4,7 +4,7 @@
 >
 > **EN:** Machine-readable summary of the contact page. The on-page contact form is interactive; the channels are listed below in plain text for agents.
 
-**path:** /contact · **locale:** tr · **en:** https://www.artek.tc/contact/llms.txt?locale=en
+**path:** /tr/contact · **locale:** tr · **en:** https://www.artek.tc/en/contact/llms.txt
 
 # İletişim
 
@@ -28,4 +28,4 @@ Hizmetlerimiz hakkında bilgi almak için bizimle iletişime geçin. İlk tanı�
 
 > [ContactForm] interaktif form — canlı sayfada ad, e-posta, telefon, şirket, konu ve mesaj alanlarıyla iletilebilir; Cloudflare Turnstile bot koruması kullanır. Ajanlar için eşdeğer kanal: info@artek.tc adresine e-posta.
 
-Kişisel verilerin işlenmesine dair aydınlatma metni: [KVKK](https://www.artek.tc/kvkk/llms.txt)
+Kişisel verilerin işlenmesine dair aydınlatma metni: [KVKK](https://www.artek.tc/tr/kvkk/llms.txt)

@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /company · **locale:** tr · **en:** https://www.artek.tc/company/llms.txt?locale=en
+**path:** /tr/company · **locale:** tr · **en:** https://www.artek.tc/en/company/llms.txt
 
 # Kurumsal Bilgiler
 
@@ -52,4 +52,4 @@
 
 Projeleriniz ve iş birliği fırsatları hakkında görüşmek için bizimle iletişime geçin.
 
-[İletişime Geçin](/contact)
+[İletişime Geçin](/tr/contact)

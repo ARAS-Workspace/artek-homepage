@@ -37,7 +37,7 @@ const KVKK: React.FC = () => {
       '@type': 'WebPage',
       name: seo.title,
       description: seo.description,
-      url: context.url(PATH),
+      url: context.page(PATH),
       isPartOf: webSiteRef(context),
       about: {
         '@type': 'Thing',

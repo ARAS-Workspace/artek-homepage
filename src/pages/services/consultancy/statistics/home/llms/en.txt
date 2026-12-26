@@ -8,7 +8,7 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/statistics · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=tr
+**path:** /en/services/consultancy/statistics · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/statistics/llms.txt
 
 # R\&D and Design Center Statistics
 
@@ -20,8 +20,8 @@ regional distribution of each kind of center, and the list of its centers, are o
 
 ## Overview
 
-- [R&D Centers](/services/consultancy/statistics/rd-centers): 1368 (active centers as of 2026-11-30)
-- [Design Centers](/services/consultancy/statistics/design-centers): 348 (active centers as of 2026-11-30)
+- [R&D Centers](/en/services/consultancy/statistics/rd-centers): 1368 (active centers as of 2026-11-30)
+- [Design Centers](/en/services/consultancy/statistics/design-centers): 348 (active centers as of 2026-11-30)
 
 ---
 
@@ -99,7 +99,7 @@ The five provinces with the most centers, and their share of the total.
 
 We provide consultancy on the technical side of establishing an R\&D or Design Center.
 
-[Center Setup Consultancy](/services/consultancy/center-setup)
+[Center Setup Consultancy](/en/services/consultancy/center-setup)
 
 ---
 

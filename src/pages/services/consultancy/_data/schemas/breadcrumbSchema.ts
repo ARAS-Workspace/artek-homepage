@@ -36,7 +36,7 @@ export const createBreadcrumbSchema =
         '@type': 'ListItem',
         position: index + 1,
         name: item.name[context.locale],
-        item: context.url(item.path),
+        item: context.page(item.path),
       })),
     };
   };

@@ -29,7 +29,7 @@ const CentersStatisticsHome: React.FC = () => {
       '@type': 'CollectionPage',
       name: seo.title,
       description: seo.description,
-      url: context.url(STATISTICS_STEP.path),
+      url: context.page(STATISTICS_STEP.path),
       isPartOf: webSiteRef(context),
       about: { '@type': 'Thing', name: STATISTICS_STEP.name[locale] },
     });

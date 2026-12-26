@@ -1,16 +1,16 @@
 > **ARTEK — machine-readable page content.**
 >
-> **EN:** Root site index (llms.txt) — a machine-readable map of the ARTEK website for LLM agents. Each entry links to that page's `llms.txt`. Turkish is the default (the bare URL, or `?locale=tr`); append `?locale=en` for English.
+> **EN:** Root site index (llms.txt) — a machine-readable map of the ARTEK website for LLM agents. Each entry links to that page's `llms.txt`. Every page stands under its language: `/en/…` in English, `/tr/…` in Turkish.
 >
-> **TR:** Kök site indeksi (llms.txt) — LLM ajanları için ARTEK web sitesinin makine-okunur haritası. Her giriş ilgili sayfanın `llms.txt`'sine bağlanır. Varsayılan dil Türkçe (parametresiz URL veya `?locale=tr`); İngilizce için `?locale=en` ekleyin.
+> **TR:** Kök site indeksi (llms.txt) — LLM ajanları için ARTEK web sitesinin makine-okunur haritası. Her giriş ilgili sayfanın `llms.txt`'sine bağlanır. Her sayfa dilinin altında durur: Türkçe `/tr/…`, İngilizce `/en/…`.
 
-**path:** / · **locale:** en · **tr:** https://www.artek.tc/llms.txt?locale=tr
+**path:** /en · **locale:** en · **tr:** https://www.artek.tc/tr/llms.txt
 
 # ARTEK Innovation
 
 ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — from specialized sectoral consultancy to custom software development, ARTEK delivers comprehensive solutions with an engineering vision throughout enterprises' digital transformation and innovation journey. Based in Kütahya, Türkiye.
 
-**Everything in one file:** [llms-full.txt](https://www.artek.tc/llms-full.txt?locale=en) — every page listed below, concatenated into a single document (Turkish is the bare URL).
+**Everything in one file:** [llms-full.txt](https://www.artek.tc/en/llms-full.txt) — every page listed below, concatenated into a single document.
 
 ## Services
 
@@ -31,14 +31,14 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — from specialized s
 
 ## Site Map
 
-- [Corporate Information](https://www.artek.tc/company/llms.txt?locale=en): trade name, tax/MERSİS details, address, and team.
-- [Contact](https://www.artek.tc/contact/llms.txt?locale=en): phone, e-mail, address, and the contact form.
-- [AI Assistant](https://www.artek.tc/ai/llms.txt?locale=en): the Claude-based assistant that works from this site's content.
-- [KVKK](https://www.artek.tc/kvkk/llms.txt?locale=en): personal-data protection disclosure (Turkish DPA).
-- [Consultancy Services](https://www.artek.tc/services/consultancy/llms.txt?locale=en): consultancy home — overview of service areas.
-- [Project Consultancy](https://www.artek.tc/services/consultancy/project/llms.txt?locale=en): funding programs, proposal writing/application, management and reporting.
-- [Technical Training](https://www.artek.tc/services/consultancy/technical-education/llms.txt?locale=en): competency mapping and corporate technical training programs.
-- [Center Establishment](https://www.artek.tc/services/consultancy/center-setup/llms.txt?locale=en): R&D/Design Center establishment process, flow, and self-assessment surveys.
-- [Center Statistics](https://www.artek.tc/services/consultancy/statistics/llms.txt?locale=en): overview and comparison of R&D and design center figures.
-- [R&D Center Statistics](https://www.artek.tc/services/consultancy/statistics/rd-centers/llms.txt?locale=en): regional/sectoral distribution data of R&D centers in Türkiye.
-- [Design Center Statistics](https://www.artek.tc/services/consultancy/statistics/design-centers/llms.txt?locale=en): regional/sectoral distribution data of design centers in Türkiye.
+- [Corporate Information](https://www.artek.tc/en/company/llms.txt): trade name, tax/MERSİS details, address, and team.
+- [Contact](https://www.artek.tc/en/contact/llms.txt): phone, e-mail, address, and the contact form.
+- [AI Assistant](https://www.artek.tc/en/ai/llms.txt): the Claude-based assistant that works from this site's content.
+- [KVKK](https://www.artek.tc/en/kvkk/llms.txt): personal-data protection disclosure (Turkish DPA).
+- [Consultancy Services](https://www.artek.tc/en/services/consultancy/llms.txt): consultancy home — overview of service areas.
+- [Project Consultancy](https://www.artek.tc/en/services/consultancy/project/llms.txt): funding programs, proposal writing/application, management and reporting.
+- [Technical Training](https://www.artek.tc/en/services/consultancy/technical-education/llms.txt): competency mapping and corporate technical training programs.
+- [Center Establishment](https://www.artek.tc/en/services/consultancy/center-setup/llms.txt): R&D/Design Center establishment process, flow, and self-assessment surveys.
+- [Center Statistics](https://www.artek.tc/en/services/consultancy/statistics/llms.txt): overview and comparison of R&D and design center figures.
+- [R&D Center Statistics](https://www.artek.tc/en/services/consultancy/statistics/rd-centers/llms.txt): regional/sectoral distribution data of R&D centers in Türkiye.
+- [Design Center Statistics](https://www.artek.tc/en/services/consultancy/statistics/design-centers/llms.txt): regional/sectoral distribution data of design centers in Türkiye.

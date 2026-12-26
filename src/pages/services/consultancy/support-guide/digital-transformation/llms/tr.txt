@@ -8,9 +8,9 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/support-guide/digital-transformation · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/support-guide/digital-transformation/llms.txt?locale=en
+**path:** /tr/services/consultancy/support-guide/digital-transformation · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/support-guide/digital-transformation/llms.txt
 
-[Destek Rehberi](/services/consultancy/support-guide) / Dijital Dönüşüm Destekleri. 2026-12-22 tarihi itibarıyladır.
+[Destek Rehberi](/tr/services/consultancy/support-guide) / Dijital Dönüşüm Destekleri. 2026-12-22 tarihi itibarıyladır.
 
 # Dijital Dönüşüm Destekleri
 
@@ -242,7 +242,7 @@ muafiyeti, KDV istisnası ve vergi indirimi gibi diğer destek unsurlarından ya
 > “faiz ve kâr payı desteği dışındaki” destek unsurlarından yararlanabilir. 2012/3305 sayılı Karar, 9903 sayılı Karar’la
 > yürürlükten kaldırılmıştır. 9903 sayılı Karar ise aynı krediye makine desteği sağlanmamasını da şart koşar. [2] [9]
 
-[Proje Danışmanlığı](/services/consultancy/project)
+[Proje Danışmanlığı](/tr/services/consultancy/project)
 
 ---
 
@@ -292,9 +292,9 @@ Destekle alınan makine, teçhizat, yazılım ve donanım işletmenin mülkiyeti
 
 ## İlgili konular
 
-- [Yatırım Teşvik Sistemi](/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
-- [KOSGEB Destekleri](/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
-- [Kalkınma Ajansları](/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
+- [Yatırım Teşvik Sistemi](/tr/services/consultancy/support-guide/investment-incentives): Yatırım yeri, asgari sabit yatırım, teşvik belgesi ve Teknoloji Hamlesi
+- [KOSGEB Destekleri](/tr/services/consultancy/support-guide/kosgeb): İş kurma, ürünün seri üretimi, kapasite artışı ve işletme finansmanı
+- [Kalkınma Ajansları](/tr/services/consultancy/support-guide/development-agencies): İle göre bölge kodu, mali destek, teknik destek ve eş finansman
 
 ---
 

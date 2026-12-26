@@ -8,7 +8,7 @@
 > kaynak verisiyle veya kısa bir direktifle değiştirildi — eksik içerik değil,
 > veri işaretçisi olarak okuyun.
 
-**path:** /services/consultancy/technical-education · **locale:** en · **tr:** https://www.artek.tc/services/consultancy/technical-education/llms.txt?locale=tr
+**path:** /en/services/consultancy/technical-education · **locale:** en · **tr:** https://www.artek.tc/tr/services/consultancy/technical-education/llms.txt
 
 # Technical Training
 
@@ -139,7 +139,7 @@ After training, we evaluate the outcomes and plan additional sessions if necessa
 
 To discuss your technical training needs and design a program suitable for you, please contact us.
 
-[Contact Us](/contact)
+[Contact Us](/en/contact)
 
 ---
 

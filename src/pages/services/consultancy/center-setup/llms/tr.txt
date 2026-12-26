@@ -8,7 +8,7 @@
 > are replaced by their source data or a short directive — read those as data
 > pointers, not missing content.
 
-**path:** /services/consultancy/center-setup · **locale:** tr · **en:** https://www.artek.tc/services/consultancy/center-setup/llms.txt?locale=en
+**path:** /tr/services/consultancy/center-setup · **locale:** tr · **en:** https://www.artek.tc/en/services/consultancy/center-setup/llms.txt
 
 # Merkez Kurulum Danışmanlığı
 
@@ -51,9 +51,9 @@ T.C. Sanayi ve Teknoloji Bakanlığı'nın resmi raporlarına dayanan kapsamlı 
 Ar-Ge ve Tasarım merkezlerinin güncel istatistiklerini keşfedin. İl bazlı coğrafi dağılım, sektörel yoğunluk
 analizleri ve detaylı grafik gösterimler ile sektörünüzde öne çıkabileceğiniz bölgeleri ve fırsatları belirleyin.
 
-[Ar-Ge Merkezleri](/services/consultancy/statistics/rd-centers)
+[Ar-Ge Merkezleri](/tr/services/consultancy/statistics/rd-centers)
 
-[Tasarım Merkezleri](/services/consultancy/statistics/design-centers)
+[Tasarım Merkezleri](/tr/services/consultancy/statistics/design-centers)
 
 ---
 
@@ -77,7 +77,7 @@ Bakanlığı** tarafından hazırlanmış 6 sorudan oluşan kısa anket ile değ
 Teknik danışmanlık ihtiyaçlarınızı konuşmak ve size nasıl yardımcı
 olabileceğimizi değerlendirmek için bizimle iletişime geçin.
 
-[İletişime Geçin](/contact)
+[İletişime Geçin](/tr/contact)
 
 ---
 
