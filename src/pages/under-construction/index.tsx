@@ -32,21 +32,18 @@ import { Button } from '@carbon/react';
 import { ArrowLeft, Construction } from '@carbon/icons-react';
 
 import { SEO } from '@shared/seo';
-import { useLocale, type Locale } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import { useLocale } from '@shared/i18n';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 import { DinoGame } from '@shared/games/DinoGame';
 
-import metaEn from './meta/en.json';
-import metaTr from './meta/tr.json';
+import meta from './meta.json';
 
 import './styles/main.scss';
 
 // The texts, one file for each language.
 const lang = { en, tr };
-
-const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 
 /**
  * Under Construction Page
@@ -57,7 +54,7 @@ const UnderConstructionPage: React.FC = () => {
   const { locale } = useLocale();
   const t = lang[locale];
 
-  const { seo } = META_MAP[locale];
+  const seo = meta.seo[locale];
 
   // noIndex page: structured data would never be consumed, so none is emitted.
   return (

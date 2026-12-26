@@ -7,8 +7,8 @@ import { useLang, useLocale } from '@shared/i18n';
 import { useGuide } from '../../context';
 import { provisionOf, textIn } from '../../data';
 import { Cite } from '../Citations';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './Provision.scss';
 
 /** How long the button says that the text was copied. */

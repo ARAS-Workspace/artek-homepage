@@ -3,8 +3,8 @@ import React from 'react';
 
 import { fill, useLang } from '@shared/i18n';
 import { useGuide } from '../../context';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './Citations.scss';
 
 interface CiteProps {

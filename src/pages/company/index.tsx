@@ -7,8 +7,7 @@ import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
-import metaEn from './meta/en.json';
-import metaTr from './meta/tr.json';
+import meta from './meta.json';
 
 
 import { useLocale, type Locale } from '@shared/i18n';
@@ -17,12 +16,11 @@ import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 // The page's own address: the structured data names it.
 const PATH = '/company';
 
-const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 // The body in each language, loaded when the page is drawn in it. One entry
 // for each language (Locale): a language without its entry does not pass
 // the type check.
 const CONTENT_MAP = {
-  tr: lazy(() => import('./index.mdx')),
+  tr: lazy(() => import('./index.tr.mdx')),
   en: lazy(() => import('./index.en.mdx')),
 } as const satisfies Record<Locale, unknown>;
 const Company: React.FC = () => {
@@ -30,7 +28,7 @@ const Company: React.FC = () => {
 
   const Content = CONTENT_MAP[locale];
 
-  const { seo } = META_MAP[locale];
+  const seo = meta.seo[locale];
 
   const schemas = useMemo(() => {
     const webPageSchema: Schema = (context) => ({

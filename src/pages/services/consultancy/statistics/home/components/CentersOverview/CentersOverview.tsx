@@ -6,8 +6,8 @@ import { ArrowRight, Chemistry, ColorPalette } from '@carbon/icons-react';
 
 import { useLocale } from '@shared/i18n';
 import { asOf, summaryOf, type CenterType } from '../../../_shared/data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './CentersOverview.scss';
 
 // The texts, one file for each language.

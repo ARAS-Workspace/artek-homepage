@@ -2,8 +2,8 @@ import React, { useMemo } from 'react';
 import { DataTableWithSearch } from '../DataTableWithSearch';
 import { useLocale } from '@shared/i18n';
 import { centersOf, type CenterType } from '../../data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // The texts, one file for each language.
 const lang = { en, tr };

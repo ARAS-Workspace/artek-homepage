@@ -13,7 +13,8 @@ import { pathOf, sourcesOf, topicOf, type PageId } from '../../data';
 interface GuidePageProps {
   /** The name of the page's folder. */
   page: PageId;
-  meta: Record<Locale, { seo: { title: string; description: string } }>;
+  /** The page's meta.json: its title and its description in each language. */
+  meta: { seo: Record<Locale, { title: string; description: string }> };
   /** The body in each language, loaded when the page is drawn in it. */
   content: Record<Locale, React.ComponentType>;
   /** The questions of the page in each language, for the page that has them. */
@@ -30,7 +31,7 @@ function stepsTo(page: PageId): BreadcrumbItem[] {
 const GuidePage: React.FC<GuidePageProps> = ({ page, meta, content, questions }) => {
   const { locale } = useLocale();
   const Content = content[locale];
-  const { seo } = meta[locale];
+  const seo = meta.seo[locale];
 
   const asked = questions?.[locale];
   const guide = useMemo(() => ({ page, sources: sourcesOf(page, locale), questions: asked ?? [] }), [page, locale, asked]);

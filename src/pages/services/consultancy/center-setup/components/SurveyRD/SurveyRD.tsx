@@ -1,13 +1,13 @@
 import { SimpleSurvey } from '../SimpleSurvey';
 import { useLocale } from '@shared/i18n';
 
-import successContentTr from '../../data/survey-rd/tr/success-message.md?raw';
-import failureContentTr from '../../data/survey-rd/tr/failure-message.md?raw';
-import questionsTr from '../../data/survey-rd/tr/questions.json';
+import successContentTr from '../../data/survey-rd/success-message.tr.md?raw';
+import failureContentTr from '../../data/survey-rd/failure-message.tr.md?raw';
+import questionsTr from '../../data/survey-rd/questions.tr.json';
 
-import successContentEn from '../../data/survey-rd/en/success-message.md?raw';
-import failureContentEn from '../../data/survey-rd/en/failure-message.md?raw';
-import questionsEn from '../../data/survey-rd/en/questions.json';
+import successContentEn from '../../data/survey-rd/success-message.en.md?raw';
+import failureContentEn from '../../data/survey-rd/failure-message.en.md?raw';
+import questionsEn from '../../data/survey-rd/questions.en.json';
 
 const SUCCESS_CONTENT_MAP = {
   tr: successContentTr,

@@ -3,8 +3,8 @@ import React from 'react';
 
 import { useLocale, type Locale } from '@shared/i18n';
 import { byProvince, bySector, summaryOf, type CenterType, type Count } from '../../../_shared/data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './LeadingCounts.scss';
 
 // The texts, one file for each language.

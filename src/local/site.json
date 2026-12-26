@@ -1,7 +1,6 @@
 {
   "url": "https://www.artek.tc",
   "defaultLocale": "tr",
-  "sourceLocale": "tr",
   "timeZone": "Europe/Istanbul",
   "unlistedRoutes": ["/under-construction"],
   "redirects": {

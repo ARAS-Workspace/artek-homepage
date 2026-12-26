@@ -7,28 +7,26 @@ import { LoadingSpinner } from '@shared/ui/LoadingSpinner';
 
 import './style.scss';
 
-import metaEn from './meta/en.json';
-import metaTr from './meta/tr.json';
+import meta from './meta.json';
 
 
 import { useLocale, type Locale } from '@shared/i18n';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
 import type { SimpleFaqItem } from '@local/ui/SimpleFaq';
-import faqContentTr from './data/faq/tr/data.json';
-import faqContentEn from './data/faq/en/data.json';
+import faqContentTr from './data/faq/data.tr.json';
+import faqContentEn from './data/faq/data.en.json';
 
 import { createBreadcrumbSchema, createProfessionalServiceSchema } from '../_data/schemas';
 
 // The page's own address: the structured data names it.
 const PATH = '/services/consultancy';
 
-const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 // The body in each language, loaded when the page is drawn in it. One entry
 // for each language (Locale): a language without its entry does not pass
 // the type check.
 const CONTENT_MAP = {
-  tr: lazy(() => import('./index.mdx')),
+  tr: lazy(() => import('./index.tr.mdx')),
   en: lazy(() => import('./index.en.mdx')),
 } as const satisfies Record<Locale, unknown>;
 const FAQ_CONTENT_MAP: Record<'tr' | 'en', SimpleFaqItem[]> = {
@@ -41,7 +39,7 @@ const ConsultancyHome: React.FC = () => {
   const faqContent = useMemo(() => FAQ_CONTENT_MAP[locale], [locale]);
   const Content = CONTENT_MAP[locale];
 
-  const { seo } = META_MAP[locale];
+  const seo = meta.seo[locale];
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema();
     const professionalServiceSchema = createProfessionalServiceSchema();

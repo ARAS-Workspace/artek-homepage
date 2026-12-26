@@ -27,18 +27,18 @@
 
 import type { Locale } from '@shared/i18n';
 import type { Schema } from '@shared/seo';
-import tr from './seo.json';
-import en from './seo.en.json';
+import seo from './seo.json';
 
 // ============================================================================
 // The business
 // ----------------------------------------------------------------------------
-// The identity files hold the facts of the business beside the fields every
-// site has: the legal name, the e-mail address and the local business. The
-// schemas read them here, in the language of the page.
+// The identity file (seo.json) holds, in the block of each language, the
+// facts of the business beside the fields every site has: the legal name,
+// the e-mail address and the local business. The schemas read them here, in
+// the language of the page.
 // ============================================================================
 
-const BUSINESS = { tr, en } satisfies Record<Locale, unknown>;
+const BUSINESS = seo satisfies Record<Locale, unknown>;
 
 /** The facts of the business in a language: what a page's own schema needs of them too. */
 export const business = (locale: Locale) => BUSINESS[locale];

@@ -40,8 +40,8 @@ import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
 import { byProvince, type CenterType } from '../../data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // Local components
 import { ChartLoader } from '@local/ui/ChartLoader';

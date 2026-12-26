@@ -38,8 +38,8 @@ import type { Locale } from '@shared/i18n';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 
 // Local components/data
-import footerContentTr from './lang/tr.json';
-import footerContentEn from './lang/en.json';
+import footerContentTr from './lang.tr.json';
+import footerContentEn from './lang.en.json';
 
 // Styles
 import './Footer.scss';

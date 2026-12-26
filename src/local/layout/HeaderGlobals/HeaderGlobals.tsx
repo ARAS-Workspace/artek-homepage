@@ -45,8 +45,8 @@ import { FlagIcon, useLocale } from '@shared/i18n';
 import { isLightTheme, type AppTheme } from '@shared/theme';
 import { LanguageLink } from '@shared/ui/LanguageLink';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // The texts, one file for each language.
 const lang = { en, tr };

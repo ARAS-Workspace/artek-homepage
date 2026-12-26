@@ -2,14 +2,13 @@ import React, { lazy, Suspense, useMemo } from 'react';
 import { SEO, type Schema } from '@shared/seo';
 import { Grid, Column, SkeletonPlaceholder } from '@carbon/react';
 import { Email, Phone, Location } from '@carbon/icons-react';
-import { useLocale, type Locale } from '@shared/i18n';
+import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 
-import metaEn from './meta/en.json';
-import metaTr from './meta/tr.json';
+import meta from './meta.json';
 
 // Components
 import { ContactForm } from './components/ContactForm';
@@ -29,15 +28,13 @@ const LocationMap = lazy(() =>
 // The page's own address: the structured data names it.
 const PATH = '/contact';
 
-const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
-
 const ContactPage: React.FC = () => {
   const isClient = useIsClient(); // Pre-rendering aware hook
 
   const { locale } = useLocale();
   const t = lang[locale];
 
-  const { seo } = META_MAP[locale];
+  const seo = meta.seo[locale];
 
   const schemas = useMemo(() => {
     const webPageSchema: Schema = (context) => ({

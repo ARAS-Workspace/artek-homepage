@@ -5,8 +5,8 @@ import { Add, TrashCan } from '@carbon/icons-react';
 
 import { fill, useLang, useLocale } from '@shared/i18n';
 import { Calculator, NumberField } from '../Calculator';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './FteCalculator.scss';
 
 /** People who give the same share of their time, in percent. A field that is emptied counts as none. */

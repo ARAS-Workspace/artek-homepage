@@ -121,7 +121,7 @@ jobs:
 
       - name: Check the chat's Carbon texts
         # The chat shows Carbon's own texts in English from a copy of them
-        # (src/shared/ai-chat/lang/en.json, "carbon"). The check holds the
+        # (src/shared/ai-chat/lang.en.json, "carbon"). The check holds the
         # copy to the installed @carbon/ai-chat: a version of the package
         # that says one of them another way fails here. It reads the package,
         # so it runs once the dependencies are installed.
@@ -134,7 +134,7 @@ jobs:
         run: npm --prefix tools/scripts ci
 
       - name: Verify llms.txt is up to date
-        # The per-page llms/*.txt files are committed so the build never depends
+        # The per-page llms.*.txt files are committed so the build never depends
         # on the generator being installed. This step regenerates them and fails
         # if the result differs — i.e. if MDX changed without regenerating.
         # A text written by hand is untouched (its page has no MDX source).
@@ -142,11 +142,21 @@ jobs:
         # `git status --porcelain`, not `git diff`: a new page's llms files are
         # untracked, and `git diff` reports nothing at all for a path that was
         # never added — the check would pass while the page ships no llms.txt.
+        #
+        # The pathspec has to name the place the texts stand in: one that names
+        # another place reaches neither the committed texts nor what the
+        # generator writes, and the step would pass with nothing compared. So
+        # the step fails on a pathspec that matches no tracked file.
         if: matrix.build == 'production'
         run: |
           npm --prefix tools/agentic-data-builder ci
           node tools/scripts/generate-llms.js
-          drift="$(git status --porcelain -- ':(glob)src/pages/**/llms/*.txt')"
+          texts=':(glob)src/pages/**/llms.*.txt'
+          if [ -z "$(git ls-files -- "$texts")" ]; then
+            echo "::error::No tracked file matches $texts — the pages' llms texts are expected there, and the check would compare nothing."
+            exit 1
+          fi
+          drift="$(git status --porcelain -- "$texts")"
           if [ -n "$drift" ]; then
             echo "::error::llms.txt is out of date — run 'npm run generate-llms' and commit the result."
             echo "$drift"

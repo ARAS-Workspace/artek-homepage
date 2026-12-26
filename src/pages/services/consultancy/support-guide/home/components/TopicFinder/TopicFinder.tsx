@@ -6,8 +6,8 @@ import { Building, Catalog, Globe, Idea, Industry, type CarbonIconType } from '@
 import { fill, useLang, useLocale } from '@shared/i18n';
 import { TopicCard } from '../../../_shared/components/TopicCard';
 import { GOALS, GROUP_IDS, groupName, TOPIC_IDS, topicOf, type Goal } from '../../../_shared/data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './TopicFinder.scss';
 
 type Choice = Goal | 'all';

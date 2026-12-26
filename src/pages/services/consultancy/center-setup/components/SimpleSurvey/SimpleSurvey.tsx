@@ -40,8 +40,8 @@ import {
 
 // Internal modules
 import { useLocale } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // Local components
 import MDXContent from './MDXContent';

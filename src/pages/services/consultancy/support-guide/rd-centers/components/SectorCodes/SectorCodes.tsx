@@ -3,8 +3,8 @@ import React from 'react';
 
 import { useLang } from '@shared/i18n';
 import { Cite } from '../../../_shared/components/Citations';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './SectorCodes.scss';
 
 type Code = keyof typeof tr.codes;

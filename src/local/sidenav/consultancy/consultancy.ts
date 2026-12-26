@@ -28,8 +28,8 @@
 import type { SideNavContent } from '@local/layout/HeaderGlobals';
 import { labelled, type MenuEntry } from '@local/nav';
 import type { Locale } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // The texts of the menu, one file for each language.
 const lang = { en, tr } satisfies Record<Locale, unknown>;

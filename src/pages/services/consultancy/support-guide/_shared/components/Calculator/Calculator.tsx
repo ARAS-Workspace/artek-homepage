@@ -3,8 +3,8 @@ import React, { useId } from 'react';
 import { NumberInput } from '@carbon/react';
 
 import { useLang } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './Calculator.scss';
 
 interface NumberFieldProps {

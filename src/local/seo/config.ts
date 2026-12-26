@@ -27,17 +27,16 @@
 
 import type { SeoConfig } from '@shared/seo';
 import { site } from '../site';
-import tr from './seo.json';
-import en from './seo.en.json';
+import seo from './seo.json';
 
 /**
  * The identity of the site in each language. The address is the site's own
  * (site.json), so the tags of a page name the address the site map is
- * written with. The facts of the business the files hold beside the shared
+ * written with. The facts of the business seo.json holds beside the shared
  * fields (legal name, e-mail, the local business) are read by the site's
  * schemas (schemas.ts).
  */
 export const seoConfig: SeoConfig = {
-  tr: { ...tr, url: site.url },
-  en: { ...en, url: site.url },
+  tr: { ...seo.tr, url: site.url },
+  en: { ...seo.en, url: site.url },
 };

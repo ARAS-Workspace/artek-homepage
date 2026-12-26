@@ -27,8 +27,8 @@
 
 import type { NavbarContent } from '@local/layout/HeaderGlobals';
 import type { Locale } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import { labelled, type MenuEntry } from './menu';
 
 // The texts of the header, one file for each language. A label is named by its

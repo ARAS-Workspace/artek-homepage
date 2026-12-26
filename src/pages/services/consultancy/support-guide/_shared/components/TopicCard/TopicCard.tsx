@@ -20,8 +20,8 @@ import {
 
 import { useLang, useLocale } from '@shared/i18n';
 import { pathOf, textIn, topicOf, type TopicId } from '../../data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './TopicCard.scss';
 
 const ICONS: Record<TopicId, CarbonIconType> = {

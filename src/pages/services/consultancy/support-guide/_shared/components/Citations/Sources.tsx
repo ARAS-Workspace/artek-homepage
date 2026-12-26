@@ -5,8 +5,8 @@ import { Accordion, AccordionItem } from '@carbon/react';
 import { fill, useLang, useLocale } from '@shared/i18n';
 import { useGuide } from '../../context';
 import { groupedSources } from '../../data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './Citations.scss';
 
 /** Every source of the page under its number, folded until it is asked for. */

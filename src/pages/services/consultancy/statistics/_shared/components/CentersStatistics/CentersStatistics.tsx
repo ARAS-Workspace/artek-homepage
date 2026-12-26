@@ -2,8 +2,8 @@ import React from 'react';
 import { Tile, Grid, Column } from '@carbon/react';
 import { Education, TaskTools, DocumentTasks, type CarbonIconType } from '@carbon/icons-react';
 import { useLocale } from '@shared/i18n';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import { summaryOf, type CenterType } from '../../data';
 import './CentersStatistics.scss';
 

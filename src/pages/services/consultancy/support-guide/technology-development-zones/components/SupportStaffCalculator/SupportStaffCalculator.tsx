@@ -3,8 +3,8 @@ import React, { useState } from 'react';
 
 import { fill, useLang, useLocale } from '@shared/i18n';
 import { Calculator, NumberField } from '../../../_shared/components/Calculator';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 /**
  * The rule of Article 35 of the implementing regulation: support staff up to

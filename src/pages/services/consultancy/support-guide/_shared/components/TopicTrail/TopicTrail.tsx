@@ -5,8 +5,8 @@ import { Link } from 'react-router-dom';
 import { useLang, useLocale } from '@shared/i18n';
 import { useGuide } from '../../context';
 import { dateOf, pathOf, textIn, topicOf } from '../../data';
-import en from './lang/en.json';
-import tr from './lang/tr.json';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 import './TopicTrail.scss';
 
 /** The line above the title: the way back to the overview, and the day the page is of. */

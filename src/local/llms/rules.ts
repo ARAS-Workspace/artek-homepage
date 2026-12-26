@@ -99,7 +99,7 @@ function statisticsOf(context: RuleContext, folder = path.basename(context.sourc
   const kind: 'rd' | 'design' = folder === 'design-centers' ? 'design' : 'rd';
   const data = read<Statistics>(path.join(shared, 'data', `${folder}.json`));
   const groups = read<Sectors>(path.join(shared, 'data', 'sectors.json')).groups;
-  const texts = <Texts,>(component: string): Texts => read<Texts>(path.join(shared, 'components', component, 'lang', `${locale}.json`));
+  const texts = <Texts,>(component: string): Texts => read<Texts>(path.join(shared, 'components', component, `lang.${locale}.json`));
   const groupOf = (sector: string) => groups.find((group) => sector in group.sectors);
   const sectorName = (sector: string) => (locale === 'en' ? (groupOf(sector)?.sectors[sector] ?? sector) : sector);
   /** How many centres each name stands for, the most first. */
@@ -208,7 +208,7 @@ const SectoralDistributionTab1: RuleFn = (_props, _node, context) => {
 /** The two kinds of centre and a component's texts, for the overview: its components stand in the page's own folder. */
 function overviewOf<Texts>(context: RuleContext, component: string) {
   const kinds = [statisticsOf(context, 'rd-centers'), statisticsOf(context, 'design-centers')];
-  const t = read<Texts>(path.join(context.sourceDir ?? '', 'components', component, 'lang', `${kinds[0].locale}.json`));
+  const t = read<Texts>(path.join(context.sourceDir ?? '', 'components', component, `lang.${kinds[0].locale}.json`));
   return { kinds, t };
 }
 
@@ -385,7 +385,7 @@ const Provision: RuleFn = ({ of }, _node, context) => {
 
 /** The questions of a page of the guide, read from the folder the page takes them from: the provision first, then what it means. */
 const questionsOf = (context: RuleContext) =>
-  read<GuideQuestion[]>(path.join(context.sourceDir ?? '', 'data/faq', context.locale === 'en' ? 'en' : 'tr', 'data.json'));
+  read<GuideQuestion[]>(path.join(context.sourceDir ?? '', 'data/faq', `data.${context.locale === 'en' ? 'en' : 'tr'}.json`));
 const Questions: RuleFn = (_props, node, context) =>
   questionsOf(context)
     .map(({ question, provision, answer }) => [`### ${question}`, Provision({ of: provision }, node, context), answer].join('\n\n'))
@@ -393,7 +393,7 @@ const Questions: RuleFn = (_props, node, context) =>
 
 /** The sectors with the higher minimum of an R&D centre: each code with its name, under its division. */
 const SectorCodes: RuleFn = ({ of }, _node, context) => {
-  const file = path.join(context.sourceDir ?? '', 'components/SectorCodes/lang', `${context.locale === 'en' ? 'en' : 'tr'}.json`);
+  const file = path.join(context.sourceDir ?? '', 'components/SectorCodes', `lang.${context.locale === 'en' ? 'en' : 'tr'}.json`);
   const t = read<{ title: string; divisions: { motorVehicles: string; otherTransport: string }; codes: Record<string, string>; rest: { value: string; text: string }; note: string }>(file);
   const under = (division: string) => Object.entries(t.codes).filter(([code]) => code.startsWith(division)).map(([code, name]) => `${code.length > 5 ? '  ' : ''}- ${code}: ${name}`);
   return [`### ${t.title}`, [`**${t.divisions.motorVehicles}**`, '', ...under('29')].join('\n'), [`**${t.divisions.otherTransport}**`, '', ...under('30')].join('\n'), `**${t.rest.value}:** ${t.rest.text}.`, `${t.note} ${guideOf(context).numbers(of)}`].join('\n\n');

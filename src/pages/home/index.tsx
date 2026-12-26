@@ -7,14 +7,14 @@ import { useLocale } from '@shared/i18n';
 import { siteSchemas } from '@local/seo/schemas';
 
 // Section content - TR
-import heroContentTr from './data/sections/tr/hero.json';
-import servicesContentTr from './data/sections/tr/services.json';
-import faqContentTr from './data/sections/tr/faq.json';
+import heroContentTr from './data/sections/hero.tr.json';
+import servicesContentTr from './data/sections/services.tr.json';
+import faqContentTr from './data/sections/faq.tr.json';
 
 // Section content - EN
-import heroContentEn from './data/sections/en/hero.json';
-import servicesContentEn from './data/sections/en/services.json';
-import faqContentEn from './data/sections/en/faq.json';
+import heroContentEn from './data/sections/hero.en.json';
+import servicesContentEn from './data/sections/services.en.json';
+import faqContentEn from './data/sections/faq.en.json';
 
 // Styles
 import './styles/main.scss';

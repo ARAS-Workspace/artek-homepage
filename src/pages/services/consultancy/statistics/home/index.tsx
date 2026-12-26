@@ -6,15 +6,13 @@ import { useLocale, type Locale } from '@shared/i18n';
 import { siteSchemas, webSiteRef } from '@local/seo/schemas';
 import { createBreadcrumbSchema, STATISTICS_STEP } from '../../_data/schemas';
 
-import metaEn from './meta/en.json';
-import metaTr from './meta/tr.json';
+import meta from './meta.json';
 
-const META_MAP = { tr: metaTr, en: metaEn } satisfies Record<Locale, unknown>;
 // The body in each language, loaded when the page is drawn in it. One entry
 // for each language (Locale): a language without its entry does not pass
 // the type check.
 const CONTENT_MAP = {
-  tr: lazy(() => import('./index.mdx')),
+  tr: lazy(() => import('./index.tr.mdx')),
   en: lazy(() => import('./index.en.mdx')),
 } as const satisfies Record<Locale, unknown>;
 
@@ -22,7 +20,7 @@ const CONTENT_MAP = {
 const CentersStatisticsHome: React.FC = () => {
   const { locale } = useLocale();
   const Content = CONTENT_MAP[locale];
-  const { seo } = META_MAP[locale];
+  const seo = meta.seo[locale];
 
   const schemas = useMemo(() => {
     const webPageSchema: Schema = (context) => ({
