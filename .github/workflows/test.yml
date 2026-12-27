@@ -3,11 +3,12 @@ name: Test
 # Every push runs the whole gate a deploy depends on: the structure check,
 # the check of the statistics data, the check of the chat's Carbon texts, the
 # comparison of the llms texts, the build, the prerender, the worker contract
-# suite and the browser suite. The site is built three times, each build on a
-# runner of its own and at the same time: the production build, which a deploy
+# suite and the browser suite. The work is shared by four runners at the same
+# time, each with a build of its own: the production build, which a deploy
 # publishes; one that carries React's development build, which the browser
-# suite alone is run on; and one with another default language, which the
-# contract suite alone is run on.
+# suite alone is run on; one with another default language, which the contract
+# suite alone is run on; and the production build once more, on which the
+# links of the pages are followed.
 # The Deploy workflow calls this same one (workflow_call) and publishes the
 # dist/ uploaded here, so the steps exist once and what is deployed is what
 # was tested.
@@ -20,13 +21,13 @@ permissions:
 
 jobs:
   test:
-    name: Test the ${{ matrix.build }} build
+    name: ${{ matrix.build == 'links' && 'Follow the links of the production build' || format('Test the {0} build', matrix.build) }}
     strategy:
       # All are run to their end: what one of them says often explains
       # another. A deploy starts only when all have passed.
       fail-fast: false
       matrix:
-        build: [production, development, other-default]
+        build: [production, development, other-default, links]
     # No deploy credentials are read here, so a GitHub-hosted runner is enough.
     runs-on: ubuntu-26.04
     # A newer push to the same ref supersedes the run before it. A run that a
@@ -159,7 +160,9 @@ jobs:
           fi
 
       - name: Build and prerender
-        if: matrix.build == 'production'
+        # The links are followed on a build of the same commit with the same
+        # settings as the one that is published.
+        if: matrix.build == 'production' || matrix.build == 'links'
         run: npm run prod
 
       - name: Build and prerender with React's development build
@@ -206,7 +209,7 @@ jobs:
         # completeness: a document the suite asks for and the build lacks
         # fails its checks. Red here means the build would ship broken, so
         # nothing is uploaded for a deploy to pick up.
-        if: matrix.build != 'development'
+        if: matrix.build == 'production' || matrix.build == 'other-default'
         run: npm run test:worker
 
       - name: Install the test browsers
@@ -226,11 +229,17 @@ jobs:
         # document over (hydration): an error on the console, or a part of
         # the document that React had to draw again. Red here means a visitor
         # would see the page replaced under their eyes, so no deploy follows.
-        #
-        # On the production build it also follows every link the pages draw.
-        # Where a link leads is the same in both builds, so it is asked once.
-        if: matrix.build != 'other-default'
-        run: npm run test:browser -- ${{ matrix.build == 'development' && '--grep-invert "the links, in"' || '' }}
+        # The suite's other half has a runner of its own, below.
+        if: matrix.build == 'production' || matrix.build == 'development'
+        run: npm run test:browser -- --grep-invert "the links, in"
+
+      - name: Follow the links of the pages in a browser
+        # The same suite clicks every link a page draws to a page of the site
+        # and holds where it leads to what it says. It takes about as long as
+        # opening the pages does, so it does not wait for that. A name that
+        # matches no test ends the run with an error.
+        if: matrix.build == 'links'
+        run: npm run test:browser -- --grep "the links, in"
 
       - name: Upload dist artifact
         # The tested production build under a fixed name: the deploy job of
