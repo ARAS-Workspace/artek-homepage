@@ -105,6 +105,16 @@ npm --prefix tools/agentic-data-builder ci
 
 `./framework.sh update` her dalın en yeni commit'ini getirir. Betiğin öteki işlevleri ve ortak bir parçanın nasıl değiştirileceği www-framework'ün [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README-TR.md) dosyasında yazılıdır.
 
+### Sayfa Eklemek
+
+1. `src/pages` altında sayfanın klasörünü açın ve iki gövdeyi yazın: `index.tr.mdx` ve `index.en.mdx`. İlk başlık (`#`) sayfanın başlığıdır.
+2. `meta.json` dosyasına başlığı ve açıklamayı `seo.tr` ve `seo.en` altında yazın.
+3. `index.tsx` dosyasını yazın. Kısa bir örnek `src/pages/kvkk/index.tsx`, soru bölümü olan bir örnek `src/pages/services/consultancy/project/index.tsx` dosyasıdır. Sorular `data/faq/data.tr.json` ve `data/faq/data.en.json` dosyalarında durur.
+4. Sayfayı `src/router/index.tsx` dosyasına `lazy(() => import('@pages/...'))` ile ekleyin ve rotasını yazın. Sayfası başka bir yolla alınan rotada derleme durur.
+5. Menüdeki satırı `src/local/nav/nav.ts`, danışmanlık sayfalarının yan menüsündeki satırı `src/local/sidenav/consultancy/consultancy.ts` dosyasına ekleyin. Etiketler aynı klasörlerin `lang` dosyalarındadır.
+6. `npm run generate-llms` komutunu çalıştırın ve yazdığı `llms.*.txt` dosyalarını commit'leyin. Kök dizin (`src/pages/home/llms.tr.txt` ve `llms.en.txt`) elle yazılır. Sayfa orada da anılacaksa satırını iki dosyaya ekleyin.
+7. `npm run test:structure`, `npm run prod`, `npm run test:worker` ve `npm run test:browser` komutlarını çalıştırın.
+
 ---
 
 ## 🤝 Neden Açık Kaynak?

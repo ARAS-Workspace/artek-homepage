@@ -5,6 +5,10 @@
 #   ./framework.sh          bring the commits this site names, after a clone
 #   ./framework.sh update   bring what is newest on each branch
 #
+# Each part is put on its branch, and the branch is not taken back: after an
+# earlier commit of the site is checked out, the parts stand further on than
+# that commit names. The last lines say so.
+#
 # An update is tested and committed by hand, like any other change.
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -52,6 +56,18 @@ if [ "${1:-}" = update ]; then
   fi
 fi
 
+apart=
 for part in "${PARTS[@]}"; do
   git -C "$part" log -1 --format="$part  %h  %s"
+  # A checkout of an earlier commit of the site is one way to come here: the
+  # site is an old one then, and its parts are not.
+  named=$(git rev-parse --quiet --verify "HEAD:$part" || true)
+  if [ -n "$named" ] && [ "$named" != "$(git -C "$part" rev-parse HEAD)" ]; then
+    echo "  the site's commit names ${named:0:7}"
+    apart=yes
+  fi
 done
+if [ -n "$apart" ] && [ "${1:-}" != update ]; then
+  echo "This is not the site as it was committed. To see it as it was:"
+  echo "  git submodule update --checkout -- ${PARTS[*]}"
+fi
