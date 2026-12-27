@@ -62,6 +62,10 @@ export default defineConfig({
 					// The crons wrangler.jsonc gives Cloudflare, for
 					// record-and-log.mts to hold against CONFIG.records.retentionCron.
 					TEST_WRANGLER_CRONS: JSON.stringify(declared.triggers?.crons ?? []),
+					// The variables wrangler.jsonc gives the deployed worker, for
+					// context-address.mts to hold the site they name. The suites run
+					// with the ones pinned below.
+					TEST_WRANGLER_VARS: JSON.stringify(declared.vars ?? {}),
 					// Generated for the run: the suite signs its session tokens with it.
 					SESSION_SIGNING_KEY: randomBytes(32).toString('hex'),
 					// Generated for the run as well, and another one: a conversation key

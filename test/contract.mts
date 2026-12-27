@@ -726,32 +726,38 @@ describe('12. After the stream has opened — a refusal arrives as an event', ()
 });
 
 describe('13. Site context — no content, no turn', () => {
-  const withoutContext = async (mode: 'fail' | 'empty') => {
+  const withoutContext = async (mode: 'fail' | 'missing' | 'empty' | 'page') => {
     const before = { context: upstream.contextRequests.length, model: upstream.modelRequests.length };
     upstream.contextMode = mode;
     try {
       const r = await turn([user(ask('Bağlam'))], { locale: 'en' });
-      const context = upstream.contextRequests.length - before.context;
-      return { r, context, model: upstream.modelRequests.length - before.model };
+      const asked = upstream.contextRequests.slice(before.context).join();
+      return { r, asked, model: upstream.modelRequests.length - before.model };
     } finally {
       upstream.contextMode = 'ok';
     }
   };
 
   test('an unreadable context is a 503 after a second try, and the model is not asked', async () => {
-    const { r, context, model } = await withoutContext('fail');
+    const { r, asked, model } = await withoutContext('fail');
     refused(r, 503, 'API_ERROR');
     english(message(r));
-    same(context, 2, 'context requests');
+    same(asked, '/en/llms-full.txt,/en/llms-full.txt', 'context requests');
     same(model, 0, 'model requests');
   });
 
-  test('an empty context is refused the same way', async () => {
-    const { r, context, model } = await withoutContext('empty');
-    refused(r, 503, 'API_ERROR');
-    same(context, 2, 'context requests');
-    same(model, 0, 'model requests');
-  });
+  for (const [what, mode] of [
+    ['a site that does not serve the text yet', 'missing'],
+    ['an empty context', 'empty'],
+    ['a page in place of the text, a sign-in for one,', 'page'],
+  ] as const) {
+    test(`${what} is refused the same way`, async () => {
+      const { r, asked, model } = await withoutContext(mode);
+      refused(r, 503, 'API_ERROR');
+      same(asked, '/en/llms-full.txt,/en/llms-full.txt', 'context requests');
+      same(model, 0, 'model requests');
+    });
+  }
 });
 
 describe('14. The record — what the chain holds', () => {

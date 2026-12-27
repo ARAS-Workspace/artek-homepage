@@ -94,6 +94,16 @@ describe('1. The address — the site, unless the worker is given another', () =
     expect(ANSWERED.test(r.names), seen(r));
     same(upstream.contextRequests.slice(before).join(), '/tr/llms-full.txt', 'the path asked');
   });
+
+  test('the deployed worker reads the preview of this site', () => {
+    // The turns above are given their variables by the suite. These are the
+    // ones wrangler.jsonc deploys. When the site goes to production its
+    // LLMS_FULL_BASE_URL line is taken out, and the name and the address here
+    // with it.
+    const deployed = JSON.parse(env.TEST_WRANGLER_VARS) as Record<string, string>;
+    same(Object.keys(deployed).sort().join(), 'ANTHROPIC_BASE_URL,CF_AIG_KEY_ALIAS,LLMS_FULL_BASE_URL', 'wrangler.jsonc vars');
+    same(deployed.LLMS_FULL_BASE_URL, 'https://preview.artek.pages.dev', 'the site wrangler.jsonc names');
+  });
 });
 
 describe('2. The request — fresh, and with a limit', () => {

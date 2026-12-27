@@ -100,6 +100,7 @@ describe("2. The instructions — the artek.tc site agent's, the same all day", 
       "Keep each program's conditions with that program",
       'The title is the first `#` heading after the page\'s `path:` line.',
       'Use the site-relative path exactly as the `path:` line gives it.',
+      'The path already names the language of the page (`/tr/…`, `/en/…`): add nothing to it and take nothing from it.',
       'Every paragraph that states facts from the site carries the link to the page they come from',
       'A visitor who describes their company to ask for a figure, a rule, a deadline or where something is in the guide is asking a general question.',
       'A system message at the end of the conversation gives today\'s date.',
@@ -112,9 +113,9 @@ describe("2. The instructions — the artek.tc site agent's, the same all day", 
     const r = await answering([user(ask('Atıf'))]);
     expect(ANSWERED.test(r.names), seen(r));
     const [instructions] = sentLast().body.system;
-    const examples = [...instructions.text.matchAll(/\]\((\/[^)]*)\)/g)].map(([, address]) => address);
+    const examples = [...instructions.text.matchAll(/\]\(([^)]*)\)/g)].map(([, address]) => address);
     expect(examples.length > 0, 'the instructions show no citation');
-    for (const address of examples) expect(/^\/(tr|en)\/[^?]+$/.test(address), `the instructions cite ${address}`);
+    for (const address of examples) expect(/^\/(tr|en)(\/[^?]+)?$/.test(address), `the instructions cite ${address}`);
     expect(!instructions.text.includes('locale='), 'the instructions name the parameter the language once stood in');
   });
 

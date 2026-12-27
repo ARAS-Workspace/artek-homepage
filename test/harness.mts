@@ -297,8 +297,12 @@ export interface ContextCall {
 }
 
 export interface Upstream {
-  /** What the site does when it is asked; `silent` leaves the request unanswered. */
-  contextMode: 'ok' | 'fail' | 'empty' | 'silent';
+  /**
+   * What the site does when it is asked. `missing` is a site that does not serve
+   * the text yet, `page` one that answers with a page in its place, and
+   * `silent` leaves the request unanswered.
+   */
+  contextMode: 'ok' | 'fail' | 'missing' | 'empty' | 'page' | 'silent';
   contextRequests: string[];
   /** The same requests in full: where each went and how it was asked for. */
   contextCalls: ContextCall[];
@@ -457,8 +461,12 @@ async function answerOutbound(input: RequestInfo | URL, init?: RequestInit): Pro
     if (upstream.contextMode === 'fail' || CONTEXT[locale] === undefined) {
       return new Response('unavailable', { status: 500 });
     }
+    if (upstream.contextMode === 'missing') return new Response('Not Found', { status: 404 });
+    if (upstream.contextMode === 'page') {
+      return new Response('<!doctype html><title>Sign in</title>', { headers: { 'content-type': 'text/html; charset=utf-8' } });
+    }
     const body = upstream.contextMode === 'empty' ? ' \n' : CONTEXT[locale];
-    return new Response(body, { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    return new Response(body, { headers: { 'content-type': 'text/markdown; charset=utf-8' } });
   }
 
   if (ours && method === 'POST' && url.pathname === '/anthropic/v1/messages') {

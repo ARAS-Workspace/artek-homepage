@@ -44,6 +44,13 @@ async function fetchOnce(url: string): Promise<string> {
 	if (!response.ok) {
 		throw new LlmsContextError(`llms fetch failed: ${response.status}`);
 	}
+	// The site serves the text as markdown. A page under a 200 is something else
+	// in its place, a sign-in or a home page a redirect led to, and the model is
+	// not to answer from it.
+	const type = response.headers.get('Content-Type') ?? '';
+	if (type.toLowerCase().includes('html')) {
+		throw new LlmsContextError(`llms fetch returned a page, not the text: ${type}`);
+	}
 	const text = await response.text();
 	if (text.trim().length === 0) {
 		throw new LlmsContextError('llms fetch returned an empty body');

@@ -271,7 +271,7 @@ The logs are structured JSON and go to Workers Logs. Message contents and raw IP
 | `TURNSTILE_SECRET_KEY` | secret | The secret key of the Turnstile widget |
 | `SESSION_SIGNING_KEY` | secret | The key that signs session tokens |
 | `CONVERSATION_SIGNING_KEY` | secret | The key that signs conversation keys |
-| `LLMS_FULL_BASE_URL` | var, optional | Reads the site's text from another address (`<value>/tr/llms-full.txt`, `<value>/en/llms-full.txt`), a preview deployment for example |
+| `LLMS_FULL_BASE_URL` | var, optional | Reads the site's text from another address (`<value>/tr/llms-full.txt`, `<value>/en/llms-full.txt`), a preview deployment for example. Today `wrangler.jsonc` names the site's preview deployment (`https://preview.artek.pages.dev`), and the line is taken out when the site goes to production |
 | `ENVIRONMENT` | var, optional | `development` lets the local origins in and skips Turnstile's hostname check |
 
 If `ANTHROPIC_BASE_URL` or `CF_AIG_TOKEN` is blank, the worker refuses the turn with `AGENT_UNAVAILABLE` and does not go to Anthropic directly.
@@ -318,7 +318,7 @@ export const CONFIG = {
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },    // origin allowlist
   validation: { maxMessageLength, maxRequestBodySize },   // 4,096 bytes, 256 KiB
   session: { ttlSeconds, expectedHostnames },             // 900 seconds, Turnstile hostnames
-  llms: { urls },                                         // where the site's text is read
+  llms: { site },                                         // the site the text is read from
   localization: { defaultLocale, supportedLocales },
 } as const;
 ```
@@ -361,7 +361,7 @@ A deploy is asked for by hand only, and only from this branch:
 The script triggers the `Deploy ai-worker` workflow (`.github/workflows/deploy-ai-worker.yml`) on the `workers/ai-worker` branch. The workflow refuses a request from any other branch, runs `Test ai-worker` and, when it passes, publishes with `wrangler deploy` on the `deploy-ec2` runner.
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, deleted at the end of the job)
-- **Order:** the site is deployed before the worker. The workflow asks for the site's text in both languages before the deploy and ends with an error on a 404
+- **Order:** the site is deployed before the worker. Going back is the reverse, the worker first and then the site. The workflow asks for the site's text in both languages before the deploy. A 404, or a page in place of the text, ends it with an error. Any other answer is written as a warning and the deploy goes on, so the warnings are to be read
 - **Runtime secrets:** they live in Cloudflare, are set with `wrangler secret put` and never enter CI
 - **Domain:** `ai.artek.tc` is bound to the worker in the Cloudflare dashboard; `wrangler.jsonc` carries no route and the deploy does not touch the binding
 - **Before the first deploy:** the gateway (`artektc-site`) is set up, D1 is created and the migration applied remotely, the Turnstile widget is opened and the four secrets are set
