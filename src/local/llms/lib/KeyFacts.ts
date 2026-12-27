@@ -14,12 +14,20 @@ import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
 import { guideOf } from './_shared/guide.ts';
 
-/** The values at the head of a topic, one list item each. */
+/**
+ * The values at the head of a topic, one list item each. They stand on tags
+ * inside this one, which the generator hands over as they are: a value that is
+ * not written out stops the run here.
+ */
 export const KeyFacts: RuleFn = (_props, node, context) =>
   (node.children as { name?: string; attributes: { name: string; value: string }[] }[])
     .filter(({ name }) => name === 'KeyFact')
     .map(({ attributes }) => {
-      const { label, value, note, of } = Object.fromEntries(attributes.map((attribute) => [attribute.name, attribute.value]));
+      const given = Object.fromEntries(attributes.map((attribute) => [attribute.name, attribute.value]));
+      for (const name of ['label', 'value', 'note', 'of']) {
+        if (typeof given[name] !== 'string') throw new Error(`KeyFact: its ${name} is not a text written in the body`);
+      }
+      const { label, value, note, of } = given;
       return `- **${label}:** ${value}. ${note}. ${guideOf(context).numbers(of)}`;
     })
     .join('\n');

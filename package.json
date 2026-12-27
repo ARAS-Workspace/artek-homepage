@@ -19,7 +19,7 @@
     "dev": "vite --host",
     "build": "tsc --noEmit && vite build",
     "build:server": "vite build --config base/vite.server.config.ts",
-    "preview": "vite preview",
+    "preview": "tools/scripts/node_modules/.bin/wrangler pages dev dist",
     "cert": "node tools/scripts/generate_development_certificate.js",
     "generate-llms": "node tools/scripts/generate-llms.js",
     "prerender": "node tools/scripts/utils/prerender-utility/prerender.js",

@@ -113,7 +113,7 @@ npm --prefix tools/agentic-data-builder ci
 4. Sayfayı `src/router/index.tsx` dosyasına `lazy(() => import('@pages/...'))` ile ekleyin ve rotasını yazın. Sayfası başka bir yolla alınan rotada derleme durur.
 5. Menüdeki satırı `src/local/nav/nav.ts`, danışmanlık sayfalarının yan menüsündeki satırı `src/local/sidenav/consultancy/consultancy.ts` dosyasına ekleyin. Etiketler aynı klasörlerin `lang` dosyalarındadır.
 6. `npm run generate-llms` komutunu çalıştırın ve yazdığı `llms.*.txt` dosyalarını commit'leyin. Kök dizin (`src/pages/home/llms.tr.txt` ve `llms.en.txt`) elle yazılır. Sayfa orada da anılacaksa satırını iki dosyaya ekleyin. Gövde sitenin kendi bileşenlerinden birini çiziyorsa bileşenin kuralını `src/local/llms/lib/<Etiket>.ts` dosyasına yazın ve `src/local/llms/rules.ts` tablosuna satırını ekleyin. Komut, kuralı olmayan bileşeni çıktısında adıyla söyler.
-7. `npm run test:structure`, `npm run prod`, `npm run test:worker` ve `npm run test:browser` komutlarını çalıştırın.
+7. `npm run test:structure`, `npm run prod`, `npm run test:worker` ve `npm run test:browser` komutlarını çalıştırın. Derlenen siteye `npm run preview` ile bakılır: site, yayındaki gibi `http://localhost:8788` adresinde açılır.
 
 ---
 

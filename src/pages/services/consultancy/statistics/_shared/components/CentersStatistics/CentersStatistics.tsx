@@ -16,12 +16,15 @@ interface StatisticItemProps {
   highlighted?: boolean;
 }
 
-const StatisticItem: React.FC<StatisticItemProps> = ({ label, value, highlighted = false }) => (
-  <div className={`statistic-item ${highlighted ? 'statistic-item--highlighted' : ''}`}>
-    <div className="statistic-item__value">{value.toLocaleString('tr-TR')}</div>
-    <div className="statistic-item__label">{label}</div>
-  </div>
-);
+const StatisticItem: React.FC<StatisticItemProps> = ({ label, value, highlighted = false }) => {
+  const { locale } = useLocale();
+  return (
+    <div className={`statistic-item ${highlighted ? 'statistic-item--highlighted' : ''}`}>
+      <div className="statistic-item__value">{value.toLocaleString(locale)}</div>
+      <div className="statistic-item__label">{label}</div>
+    </div>
+  );
+};
 
 interface StatisticGroupProps {
   title: string;

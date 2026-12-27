@@ -12,11 +12,12 @@
 
 import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
-const LINK = /{\s*text:\s*['"]([^'"]+)['"]\s*,\s*url:\s*['"]([^'"]+)['"]\s*,?\s*}/g;
-
 /** One list item: the name, the title and the links. The portrait is left out. */
 export const TeamMember: RuleFn = ({ name, title, links }) => {
-  const given = typeof links === 'object' ? [...links.expression.matchAll(LINK)] : [];
+  const given = (typeof links === 'object' ? links.value : []) as { text?: unknown; url?: unknown }[] | undefined;
+  if (!Array.isArray(given) || given.some((link) => typeof link?.text !== 'string' || typeof link.url !== 'string')) {
+    throw new Error('TeamMember: its links are not a list written in the body, each with a text and a url');
+  }
   const head = [typeof name === 'string' && `**${name}**`, title].filter((part) => typeof part === 'string').join(' — ');
-  return [`- ${head}`, ...given.map(([, text, url]) => `[${text}](${url})`)].join(' · ');
+  return [`- ${head}`, ...given.map(({ text, url }) => `[${text}](${url})`)].join(' · ');
 };
