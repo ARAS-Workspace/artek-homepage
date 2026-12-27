@@ -207,7 +207,7 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 - *Claude Sonnet 5.6* (`claude-sonnet-5-6`), effort (düşünme derinliği) `medium`, en çok 8.192 token.
 - Düşünme ayarı gönderilmez. Model her zaman düşünür, düşünme gösterilmez ve 8.192 token'a sayılır.
 - Sistem istemi `src/claude/prompts/system-prompt.md` dosyasıdır.
-- Sitenin metni ikinci sistem bloğudur: konuşmanın dilinde `https://www.artek.tc/llms-full/tr.txt` ya da `en.txt`. Her mesajda yeniden okunur (`no-store`, deneme başına 5 saniye, bir kez yeniden deneme). Site deploy edildiğinde sonraki cevap yeni metni görür.
+- Sitenin metni ikinci sistem bloğudur: konuşmanın dilinde `https://www.artek.tc/tr/llms-full.txt` ya da `/en/llms-full.txt`. Her mesajda yeniden okunur (`no-store`, deneme başına 5 saniye, bir kez yeniden deneme). Site deploy edildiğinde sonraki cevap yeni metni görür.
 - Bugünün tarihi Türkiye saatiyle, konuşmadan sonra bir sistem mesajıyla verilir ("Today's date is 25 December 2026 (2026-12-25).").
 
 ### Prompt Cache
@@ -271,7 +271,7 @@ Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Mesajların i
 | `TURNSTILE_SECRET_KEY` | secret | Turnstile widget'ının gizli anahtarı |
 | `SESSION_SIGNING_KEY` | secret | Oturum belirteçlerinin imza anahtarı |
 | `CONVERSATION_SIGNING_KEY` | secret | Konuşma anahtarlarının imza anahtarı |
-| `LLMS_FULL_BASE_URL` | var, isteğe bağlı | Site metnini başka bir adresten okur (`<değer>/tr.txt`, `<değer>/en.txt`), örneğin bir preview deploy'undan |
+| `LLMS_FULL_BASE_URL` | var, isteğe bağlı | Site metnini başka bir adresten okur (`<değer>/tr/llms-full.txt`, `<değer>/en/llms-full.txt`), örneğin bir preview deploy'undan |
 | `ENVIRONMENT` | var, isteğe bağlı | `development` yerel kökenleri açar ve Turnstile'ın alan adı denetimini atlar |
 
 `ANTHROPIC_BASE_URL` ya da `CF_AIG_TOKEN` boşsa worker turu `AGENT_UNAVAILABLE` ile reddeder, Anthropic'e doğrudan gitmez.
@@ -361,6 +361,7 @@ Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
 Betik `Deploy ai-worker` iş akışını (`.github/workflows/deploy-ai-worker.yml`) `workers/ai-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder, `Test ai-worker`'ı koşar ve geçerse `deploy-ec2` runner'ında `wrangler deploy` ile yayınlar.
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
+- **Sıra:** site, worker'dan önce deploy edilir. İş akışı deploy'dan önce sitenin metnini iki dilde ister ve 404 alırsa durur
 - **Çalışma anı secret'ları:** Cloudflare'de durur, `wrangler secret put` ile konur, CI'a girmez
 - **Alan adı:** `ai.artek.tc` Cloudflare panelinde worker'a bağlıdır, `wrangler.jsonc` rota taşımaz ve deploy bu bağa dokunmaz
 - **İlk deploy'dan önce:** gateway (`artektc-site`) kurulur, D1 oluşturulup göç uzakta uygulanır, Turnstile widget'ı açılır ve dört secret konur

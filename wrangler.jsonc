@@ -44,13 +44,13 @@
 		"CF_AIG_KEY_ALIAS": "default",
 		/**
 		 * The site text is read from the preview deployment for now:
-		 * www.artek.tc still serves an older build, and its /llms-full is not
-		 * the site of today. The value is here and not in the dashboard: a
-		 * deploy replaces every var with the ones in this file. When the site
-		 * goes to production this line is taken out, and the addresses in
-		 * src/config.ts stand.
+		 * www.artek.tc still serves an older build, and its text is not the
+		 * site of today. The value is here and not in the dashboard: a deploy
+		 * replaces every var with the ones in this file. When the site goes to
+		 * production this line is taken out, and the address in src/config.ts
+		 * stands.
 		 */
-		"LLMS_FULL_BASE_URL": "https://preview.artek.pages.dev/llms-full"
+		"LLMS_FULL_BASE_URL": "https://preview.artek.pages.dev"
 	},
 	/**
 	 * The session's own counter (src/session/rate.ts): eight chat requests in

@@ -51,8 +51,8 @@ export interface Env {
 	/** Alias of the provider key stored in the gateway; unset means `default`. */
 	CF_AIG_KEY_ALIAS?: string;
 	/**
-	 * Replaces the site address the llms-full context is read from: the file is
-	 * then `<value>/<locale>.txt`. Unset in production, see `llms/context.ts`.
+	 * Replaces the site address the llms-full context is read from: the text is
+	 * then asked for at `<value>/<locale>/llms-full.txt`. See `llms/context.ts`.
 	 */
 	LLMS_FULL_BASE_URL?: string;
 }

@@ -55,6 +55,32 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Refuse a deploy the site is not ready for
+        # Every turn of the chat begins with the text of the site, read at
+        # <site>/<language>/llms-full.txt, and a turn without it is refused. So
+        # the site that serves the address is deployed first. A 404 says that
+        # it was not. Any other answer than the text is the network's, or a
+        # guard in front of the site, and is said without ending the run.
+        run: |
+          site="$(sed -nE 's/^[[:space:]]*"LLMS_FULL_BASE_URL": "([^"]+)".*/\1/p' wrangler.jsonc)"
+          [ -n "$site" ] || site="$(sed -nE "s/^[[:space:]]*site: '(https:[^']+)',$/\1/p" src/config.ts)"
+          if [ -z "$site" ]; then
+            echo "::error::Neither wrangler.jsonc nor src/config.ts names the site the text is read from."
+            exit 1
+          fi
+          for language in tr en; do
+            address="${site%/}/$language/llms-full.txt"
+            status="$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$address" || true)"
+            case "$status" in
+              200) echo "$address: 200" ;;
+              404)
+                echo "::error::$address answers 404: the site is deployed before the worker that reads this address."
+                exit 1
+                ;;
+              *) echo "::warning::$address answered $status: whether the site serves the text is not known." ;;
+            esac
+          done
+
       - name: Setup Node.js
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:

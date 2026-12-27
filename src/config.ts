@@ -254,14 +254,13 @@ export const CONFIG = {
 	 */
 	llms: {
 		/**
-		 * Per-locale source URLs. The LLMS_FULL_BASE_URL variable, when set,
-		 * takes their place (see `llms/context.ts`).
-		 * @example CONFIG.llms.urls[locale]
+		 * The site the text is read from, in the language of the conversation:
+		 * `<site>/<locale>/llms-full.txt`. The LLMS_FULL_BASE_URL variable,
+		 * when set, takes its place (see `llms/context.ts`). The deploy
+		 * workflow reads this line too: it asks the site for the text before
+		 * the worker is deployed.
 		 */
-		urls: {
-			tr: 'https://www.artek.tc/llms-full/tr.txt',
-			en: 'https://www.artek.tc/llms-full/en.txt',
-		},
+		site: 'https://www.artek.tc',
 	},
 
 	/**

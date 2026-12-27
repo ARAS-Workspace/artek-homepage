@@ -99,12 +99,23 @@ describe("2. The instructions — the artek.tc site agent's, the same all day", 
     for (const rule of [
       "Keep each program's conditions with that program",
       'The title is the first `#` heading after the page\'s `path:` line.',
+      'Use the site-relative path exactly as the `path:` line gives it.',
       'Every paragraph that states facts from the site carries the link to the page they come from',
       'A visitor who describes their company to ask for a figure, a rule, a deadline or where something is in the guide is asking a general question.',
       'A system message at the end of the conversation gives today\'s date.',
     ]) {
       expect(instructions.text.includes(rule), `the instructions lack: ${rule}`);
     }
+  });
+
+  test('a page is cited by the address its text gives: every example stands under a language, and none takes the old parameter', async () => {
+    const r = await answering([user(ask('Atıf'))]);
+    expect(ANSWERED.test(r.names), seen(r));
+    const [instructions] = sentLast().body.system;
+    const examples = [...instructions.text.matchAll(/\]\((\/[^)]*)\)/g)].map(([, address]) => address);
+    expect(examples.length > 0, 'the instructions show no citation');
+    for (const address of examples) expect(/^\/(tr|en)\/[^?]+$/.test(address), `the instructions cite ${address}`);
+    expect(!instructions.text.includes('locale='), 'the instructions name the parameter the language once stood in');
   });
 
   test('the instructions carry no date, so the cached prefix does not change with the day', async () => {

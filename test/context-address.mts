@@ -14,7 +14,7 @@
 /**
  * Where the site context is read from.
  *
- * Every turn begins with the worker reading the site's llms-full file, in the
+ * Every turn begins with the worker reading the site's llms-full text, in the
  * conversation's language, and handing it to the model. contract.mts follows
  * that read against an address of the suite's own, and says what happens when
  * the context cannot be had. This file is about the address and the request
@@ -73,26 +73,26 @@ describe('1. The address — the site, unless the worker is given another', () =
       const r = await onTheSiteItself(() => turn([user(ask('Adres'))], { bindings }));
       expect(ANSWERED.test(r.names), `${what}: ${seen(r)}`);
       const asked = upstream.contextCalls.slice(before).map((call) => call.url).join();
-      same(asked, `${ALLOWED_ORIGIN}/llms-full/tr.txt`, `the address asked when the variable is ${what}`);
+      same(asked, `${ALLOWED_ORIGIN}/tr/llms-full.txt`, `the address asked when the variable is ${what}`);
     }
   });
 
   test('the site is read in the language of the conversation', async () => {
-    // The test above asked in Turkish, the default. This one names the other file.
+    // The test above asked in Turkish, the default. This one names the other text.
     const bindings: Env = { ...WITH_GATEWAY, LLMS_FULL_BASE_URL: undefined };
     const before = upstream.contextCalls.length;
     const r = await onTheSiteItself(() => turn([user(ask('Address'))], { bindings, locale: 'en' }));
     expect(ANSWERED.test(r.names), seen(r));
     const asked = upstream.contextCalls.slice(before).map((call) => call.url).join();
-    same(asked, `${ALLOWED_ORIGIN}/llms-full/en.txt`, 'the address asked for an English conversation');
+    same(asked, `${ALLOWED_ORIGIN}/en/llms-full.txt`, 'the address asked for an English conversation');
   });
 
   test('a trailing slash on the address is not doubled', async () => {
-    const bindings: Env = { ...WITH_GATEWAY, LLMS_FULL_BASE_URL: `${UPSTREAM}/llms-full/` };
+    const bindings: Env = { ...WITH_GATEWAY, LLMS_FULL_BASE_URL: `${UPSTREAM}/` };
     const before = upstream.contextRequests.length;
     const r = await turn([user(ask('Eğik çizgi'))], { bindings });
     expect(ANSWERED.test(r.names), seen(r));
-    same(upstream.contextRequests.slice(before).join(), '/llms-full/tr.txt', 'the path asked');
+    same(upstream.contextRequests.slice(before).join(), '/tr/llms-full.txt', 'the path asked');
   });
 });
 

@@ -650,7 +650,7 @@ describe("10. A turn — the site's context in, a stream out", () => {
     const r = await turn([user(story.english)], { locale: 'en' });
     expect(ANSWERED.test(r.names), seen(r));
     story.answered.push(story.english);
-    same(upstream.contextRequests.slice(before).join(), '/llms-full/en.txt', 'context requests');
+    same(upstream.contextRequests.slice(before).join(), '/en/llms-full.txt', 'context requests');
     const { body } = upstream.modelRequests.at(-1) as ModelRequest;
     same(body.system[1].text, `<site_content>\n${CONTEXT.en}\n</site_content>`, 'site content');
   });

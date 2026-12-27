@@ -184,7 +184,7 @@ export const WITH_GATEWAY: Env = {
   ...WITHOUT_GATEWAY,
   CF_AIG_TOKEN: GATEWAY_TOKEN,
   ANTHROPIC_BASE_URL: `${UPSTREAM}/anthropic`,
-  LLMS_FULL_BASE_URL: `${UPSTREAM}/llms-full`,
+  LLMS_FULL_BASE_URL: UPSTREAM,
 };
 
 /** What the worker is called with, until a suite says otherwise. */
@@ -446,13 +446,14 @@ async function answerOutbound(input: RequestInfo | URL, init?: RequestInit): Pro
   const ours = url.origin === UPSTREAM;
   const theSite = upstream.siteItself && url.origin === ALLOWED_ORIGIN;
 
-  if ((ours || theSite) && method === 'GET' && url.pathname.startsWith('/llms-full/')) {
+  const text = /^\/([^/]+)\/llms-full\.txt$/.exec(url.pathname);
+  if ((ours || theSite) && method === 'GET' && text !== null) {
     upstream.contextRequests.push(url.pathname);
     upstream.contextCalls.push({ url: url.href, cache: init?.cache });
     if (upstream.contextMode === 'silent') {
       return unanswered('context', new Response('unavailable', { status: 500 }), init?.signal);
     }
-    const locale = url.pathname.slice('/llms-full/'.length).replace(/\.txt$/, '');
+    const [, locale] = text;
     if (upstream.contextMode === 'fail' || CONTEXT[locale] === undefined) {
       return new Response('unavailable', { status: 500 });
     }
