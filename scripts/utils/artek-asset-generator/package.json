@@ -1,6 +1,5 @@
 {
   "name": "artek-asset-generator",
-  "version": "1.0.0",
   "description": "ARTEK Asset Generator - Favicon, icons and logo generation",
   "main": "generate-assets.js",
   "scripts": {
@@ -8,7 +7,7 @@
     "clean": "rm -rf output/*"
   },
   "dependencies": {
-    "sharp": "^0.33.0",
+    "sharp": "0.35.6",
     "png-to-ico": "^2.1.8"
   }
 }
