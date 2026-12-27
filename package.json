@@ -1,6 +1,5 @@
 {
   "name": "artek-homepage",
-  "version": "1.0.0",
   "description": "Modern enterprise homepage built with React and Carbon Design System featuring automated pre-rendering system and multi-language support",
   "author": "Rıza Emre ARAS",
   "license": "AGPL-3.0-or-later",
