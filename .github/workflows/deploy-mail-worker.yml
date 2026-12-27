@@ -2,8 +2,9 @@ name: Deploy mail-worker
 
 # Manual only, asked for with .github/scripts/deploy.sh. The worker has one
 # target and it is production. The run typechecks the chosen ref and deploys
-# it; the worker has no test suite. The worker and the site are independent
-# deployables that happen to share a repository: each has its own deploy.
+# it; the worker has no test suite. The worker and the site share a repository
+# and are deployed apart. The site goes first: the English reply leads to its
+# English pages.
 on:
   workflow_dispatch:
 
@@ -47,6 +48,33 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
+
+      - name: Refuse a deploy the site is not ready for
+        # The English automatic reply leads to the English pages of the site,
+        # and a mail that was sent cannot be called back. A build of the site
+        # without such a page can answer under a 200 as well, with its Turkish
+        # document, so the language of the page is read and not the status
+        # alone. An answer that is neither is the network's, or a guard in front
+        # of the site, and is said without ending the run.
+        run: |
+          links="$(grep -oE 'https://www\.artek\.tc/[^"]+' src/templates/en/auto-reply.html | sort -u)" || true
+          if [ -z "$links" ]; then
+            echo "::error::The English reply names no English page of the site."
+            exit 1
+          fi
+          for link in $links; do
+            status="$(curl -sL -o page.html -w '%{http_code}' --max-time 20 "$link" || true)"
+            page="$(grep -oE '<html[^>]*>' page.html 2>/dev/null | head -1 || true)"
+            rm -f page.html
+            case "$status $page" in
+              200*'lang="en"'*) echo "$link: 200, in English" ;;
+              200*|404*)
+                echo "::error::$link does not open an English page ($status $page): the site is deployed before the worker that links to it."
+                exit 1
+                ;;
+              *) echo "::warning::$link answered $status: whether the page is there is not known." ;;
+            esac
+          done
 
       - name: Setup Node.js
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0

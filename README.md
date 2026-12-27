@@ -256,6 +256,7 @@ Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
 Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar ve `wrangler deploy` ile yayınlar.
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
+- **Sıra:** İngilizce otomatik yanıt sitenin İngilizce sayfasına bağlanır (`https://www.artek.tc/en`). Site bu sayfayla production'a çıkmadan worker deploy edilmez. İş akışı deploy'dan önce sayfayı ister ve İngilizce bir sayfa açılmazsa durur
 - **Çalışma anı sırları:** Cloudflare'de durur, `wrangler secret put` ile ayarlanır, CI'a girmez
 - **Alan adı:** Worker'ın alan adı Cloudflare panelinde bağlıdır, `wrangler.jsonc` rota taşımaz ve deploy bu bağa dokunmaz
 

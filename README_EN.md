@@ -256,6 +256,7 @@ A deploy is only asked for by hand, and only from this branch:
 The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck and publishes with `wrangler deploy`.
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, removed when the job ends)
+- **Order:** the English automatic reply links to the English page of the site (`https://www.artek.tc/en`). The worker is not deployed before the site is in production with that page. The workflow asks for the page before the deploy and ends with an error when no English page opens
 - **Runtime secrets:** live in Cloudflare, set with `wrangler secret put`, never in CI
 - **Hostname:** the worker's hostname is attached in the Cloudflare dashboard; `wrangler.jsonc` carries no routes and a deploy leaves that binding alone
 
