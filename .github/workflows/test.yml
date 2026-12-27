@@ -1,11 +1,13 @@
 name: Test
 
 # Every push runs the whole gate a deploy depends on: the structure check,
-# the check of the chat's Carbon texts, the build, the prerender, the worker
-# contract suite and the browser suite. The site is built twice, each build on
-# a runner of its own and at the same time: the production build, which a
-# deploy publishes, and one that carries React's development build, which the
-# browser suite alone is run on.
+# the check of the statistics data, the check of the chat's Carbon texts, the
+# comparison of the llms texts, the build, the prerender, the worker contract
+# suite and the browser suite. The site is built three times, each build on a
+# runner of its own and at the same time: the production build, which a deploy
+# publishes; one that carries React's development build, which the browser
+# suite alone is run on; and one with another default language, which the
+# contract suite alone is run on.
 # The Deploy workflow calls this same one (workflow_call) and publishes the
 # dist/ uploaded here, so the steps exist once and what is deployed is what
 # was tested.
@@ -20,17 +22,17 @@ jobs:
   test:
     name: Test the ${{ matrix.build }} build
     strategy:
-      # Both are run to their end: what one of them says often explains the
-      # other. A deploy starts only when both have passed.
+      # All are run to their end: what one of them says often explains
+      # another. A deploy starts only when all have passed.
       fail-fast: false
       matrix:
-        build: [production, development]
+        build: [production, development, other-default]
     # No deploy credentials are read here, so a GitHub-hosted runner is enough.
     runs-on: ubuntu-26.04
     # A newer push to the same ref supersedes the run before it. A run that a
     # deploy called is left to finish: github.workflow is the caller's name
-    # there, so the two kinds never share a group. Nor do the two builds of
-    # one run, which would end each other.
+    # there, so the two kinds never share a group. Nor do the builds of one
+    # run, which would end each other.
     concurrency:
       group: ${{ github.workflow }}-site-${{ github.ref }}-${{ matrix.build }}
       cancel-in-progress: ${{ github.event_name == 'push' }}
@@ -143,20 +145,13 @@ jobs:
         # untracked, and `git diff` reports nothing at all for a path that was
         # never added — the check would pass while the page ships no llms.txt.
         #
-        # The pathspec has to name the place the texts stand in: one that names
-        # another place reaches neither the committed texts nor what the
-        # generator writes, and the step would pass with nothing compared. So
-        # the step fails on a pathspec that matches no tracked file.
+        # The whole checkout is asked, and not the places the texts stand in:
+        # a generator that writes them anywhere else is seen as well.
         if: matrix.build == 'production'
         run: |
           npm --prefix tools/agentic-data-builder ci
           node tools/scripts/generate-llms.js
-          texts=':(glob)src/pages/**/llms.*.txt'
-          if [ -z "$(git ls-files -- "$texts")" ]; then
-            echo "::error::No tracked file matches $texts — the pages' llms texts are expected there, and the check would compare nothing."
-            exit 1
-          fi
-          drift="$(git status --porcelain -- "$texts")"
+          drift="$(git status --porcelain)"
           if [ -n "$drift" ]; then
             echo "::error::llms.txt is out of date — run 'npm run generate-llms' and commit the result."
             echo "$drift"
@@ -184,6 +179,25 @@ jobs:
           VITE_AI_WORKER_DEV_ENDPOINT: ${{ vars.VITE_AI_WORKER_PRODUCTION_ENDPOINT }}
         run: npm run prod
 
+      - name: Build and prerender with another default language
+        # defaultLocale (src/local/site.json) decides where an address without
+        # a language leads, and nothing else. A place that names the language
+        # instead of asking for it is right for as long as the two are the
+        # same, so the site is built once with the other one, and the contract
+        # suite, which reads the value too, is run on that build.
+        if: matrix.build == 'other-default'
+        run: |
+          node -e "
+            const fs = require('node:fs');
+            const file = 'src/local/site.json';
+            const site = JSON.parse(fs.readFileSync(file, 'utf8'));
+            const other = Object.keys(JSON.parse(fs.readFileSync('src/shared/i18n/languages.json', 'utf8'))).find((name) => name !== site.defaultLocale);
+            if (!other) throw new Error('the site has one language: this build has nothing to ask');
+            console.log('defaultLocale: ' + site.defaultLocale + ' -> ' + other);
+            fs.writeFileSync(file, JSON.stringify({ ...site, defaultLocale: other }, null, 2));
+          "
+          npm run prod
+
       - name: Test the worker contract
         # tools/scripts/test-worker.js starts `wrangler pages dev` on the dist/ that
         # was just built — fully local, no credentials — and asserts the
@@ -192,7 +206,7 @@ jobs:
         # completeness: a document the suite asks for and the build lacks
         # fails its checks. Red here means the build would ship broken, so
         # nothing is uploaded for a deploy to pick up.
-        if: matrix.build == 'production'
+        if: matrix.build != 'development'
         run: npm run test:worker
 
       - name: Install the test browsers
@@ -201,6 +215,7 @@ jobs:
         # tools/scripts names. --with-deps brings the system libraries they
         # need onto the runner. Installed here, so a build that fails earlier
         # does not wait for them.
+        if: matrix.build != 'other-default'
         working-directory: tools/scripts
         run: npx playwright install --with-deps --only-shell chromium firefox webkit
 
@@ -211,7 +226,11 @@ jobs:
         # document over (hydration): an error on the console, or a part of
         # the document that React had to draw again. Red here means a visitor
         # would see the page replaced under their eyes, so no deploy follows.
-        run: npm run test:browser
+        #
+        # On the production build it also follows every link the pages draw.
+        # Where a link leads is the same in both builds, so it is asked once.
+        if: matrix.build != 'other-default'
+        run: npm run test:browser -- ${{ matrix.build == 'development' && '--grep-invert "the links, in"' || '' }}
 
       - name: Upload dist artifact
         # The tested production build under a fixed name: the deploy job of
