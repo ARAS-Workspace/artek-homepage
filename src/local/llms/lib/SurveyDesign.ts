@@ -12,5 +12,5 @@
 
 import { survey } from './_shared/survey.ts';
 
-/** The eligibility survey of a design centre is filled in on the page: a line says what it asks. */
+/** The eligibility survey of a design centre is filled in on the page: a line says what it is for, and its statements follow. */
 export const SurveyDesign = survey('SurveyDesign');

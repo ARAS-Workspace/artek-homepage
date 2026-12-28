@@ -209,7 +209,7 @@ belgeler çeyrek dönemler hâlinde sunulur. [2] [9] [11]
 > destek **100.000 TL** olur. Ülke hedef ülkeler listesindeyse oran %70, destek 140.000 TL’dir. Örnek yıllık üst
 > sınırları hesaba katmaz. [2] [9] [11]
 
-> [MarketplaceAdCalculator] Reklam üzerinden dönen satışları ve dijital pazaryeri tanıtım giderini alıp %20 sınırı ve destek oranıyla dijital pazaryeri tanıtım desteğini hesaplayan araç. Canlı sayfada kullanılabilir.
+> [MarketplaceAdCalculator] Reklam üzerinden dönen satışları ve dijital pazaryeri tanıtım giderini alıp %20 sınırı ve destek oranıyla dijital pazaryeri tanıtım desteğini hesaplayan araç. Canlı sayfada kullanılabilir. Araç %20 sınırını tek bir tutar üzerinden uygular ve bütün ürünlerin Türk ürünü olduğunu varsayar. Resmî hesap aylık harcamalarla yapılır ve yalnız ön onay tarihini izleyen ayın ilk gününden itibaren yapılan, kapsama giren reklam giderlerini alır. Araçtaki yıllık üst sınır şirketlerin 2026 tutarıdır.
 
 ---
 

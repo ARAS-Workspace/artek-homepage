@@ -4,7 +4,7 @@ import { Hero, type HeroContent } from './components/Hero';
 import { Services, type ServicesContent } from './components/Services';
 import { Faq, type FaqContent } from './components/Faq';
 import { useLocale } from '@shared/i18n';
-import { siteSchemas } from '@local/seo/schemas';
+import { siteSchemas, webSite } from '@local/seo/schemas';
 
 // Section content - TR
 import heroContentTr from './data/sections/hero.tr.json';
@@ -72,7 +72,7 @@ const HomePage: React.FC = () => {
       })),
     });
 
-    return [...siteSchemas, videoObjectSchema, faqPageSchema];
+    return [...siteSchemas, webSite, videoObjectSchema, faqPageSchema];
   }, [heroContent, faqContent]);
 
   return (

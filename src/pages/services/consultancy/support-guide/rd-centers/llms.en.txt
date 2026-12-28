@@ -72,7 +72,7 @@ throughout the period counts as 0.5 FTE in this division. [2]
 > of theirs. This work amounts to 12 + 6 × 0.5 = **15 FTE**. The example shows only the calculation of time. If 30 FTE is
 > required for the sector, this team does not meet the personnel condition. [2] [5]
 
-> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.
+> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page. The tool shows only the calculation of time. An application for a center must also meet the other conditions.
 
 ### Other conditions required in the application
 

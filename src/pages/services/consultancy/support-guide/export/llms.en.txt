@@ -231,7 +231,7 @@ quarter. [2] [9] [11]
 > not counted. At the rate of 50%, the support is **100,000 TL**. If the country is on the list of target countries, the
 > rate is 70% and the support is 140,000 TL. The example does not take the yearly upper limits into account. [2] [9] [11]
 
-> [MarketplaceAdCalculator] A tool that takes the sales generated through the advertising and the digital marketplace promotion expense and calculates the digital marketplace promotion support with the 20% limit and the support rate. It can be used on the live page.
+> [MarketplaceAdCalculator] A tool that takes the sales generated through the advertising and the digital marketplace promotion expense and calculates the digital marketplace promotion support with the 20% limit and the support rate. It can be used on the live page. The tool applies the 20% limit to a single amount and assumes that all the products are Turkish products. The official calculation is made with monthly expenses and takes only the covered advertising expenses made from the first day of the month following the pre-approval date. The yearly upper limit in the tool is the 2026 amount for companies.
 
 ---
 

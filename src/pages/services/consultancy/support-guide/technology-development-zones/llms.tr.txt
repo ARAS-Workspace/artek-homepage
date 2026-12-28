@@ -97,7 +97,7 @@ Sınırdan fazla destek personeli çalıştıran firmada teşvikin kimlere uygul
 > Örneğin toplam 12 çalışanı olan bir bölge firmasında 10 kişi Ar-Ge ve tasarım personeliyse hesap 10 × %20 = 2 kişi
 > üzerinden yapılır. Destek personelinin diğer uygunluk koşulları da aranır. [1]
 
-> [SupportStaffCalculator] Toplam çalışan ile Ar-Ge ve tasarım personeli sayısını alıp teşvikten yararlanabilecek destek personeli sınırını hesaplayan araç. Canlı sayfada kullanılabilir.
+> [SupportStaffCalculator] Toplam çalışan ile Ar-Ge ve tasarım personeli sayısını alıp teşvikten yararlanabilecek destek personeli sınırını hesaplayan araç. Canlı sayfada kullanılabilir. Küsuratlı sonuç bir üst tam sayıya tamamlanır. Araç yalnızca sayı sınırını gösterir. Destek personelinin öteki uygunluk koşulları da aranır.
 
 ---
 

@@ -66,13 +66,27 @@ Ministry of Industry and Technology**.
 
 **Tab: R&D**
 
-> [SurveyRD] A 6-question R&D Centre eligibility self-assessment survey (Ministry of Industry and Technology criteria) — take it on the live page.
+> [SurveyRD] A 6-question R&D Centre eligibility self-assessment survey (Ministry of Industry and Technology criteria) — take it on the live page. The visitor answers yes or no to each statement:
+
+1. We employ at least 15 (30 for areas under NACE Rev.2 heading as determined by the Council of Ministers) full-time equivalent R&D personnel in our R&D Center.
+2. We conduct our R&D activities domestically.
+3. Our company has sufficient R&D management capability and capacity to manage technological assets, human resources, intellectual property rights, projects, and information resources.
+4. We have mechanisms in place to physically verify that personnel working in our R&D Center are actually working in the R&D center.
+5. We have programs and projects with defined duration, budget, and personnel requirements to be carried out in our R&D Center.
+6. Our R&D Center is organized as a separate unit and is located in a single campus or physical location.
 
 ---
 
 **Tab: Design**
 
-> [SurveyDesign] A 6-question Design Centre eligibility self-assessment survey (Ministry of Industry and Technology criteria) — take it on the live page.
+> [SurveyDesign] A 6-question Design Centre eligibility self-assessment survey (Ministry of Industry and Technology criteria) — take it on the live page. The visitor answers yes or no to each statement:
+
+1. We employ at least 10 full-time equivalent design personnel in our Design Center.
+2. We conduct our design activities domestically.
+3. Our company has sufficient design management capability and capacity to manage technological assets, human resources, intellectual property rights, projects, and information resources.
+4. We have mechanisms in place to physically verify that personnel working in our Design Center are actually working in the design center.
+5. We have programs and projects with defined duration, budget, and personnel requirements to be carried out in our Design Center.
+6. Our Design Center is organized as a separate unit and is located in a single campus or physical location.
 
 ---
 

@@ -64,13 +64,27 @@ Bakanlığı** tarafından hazırlanmış 6 sorudan oluşan kısa anket ile değ
 
 **Tab: Ar-Ge**
 
-> [SurveyRD] 6 soruluk Ar-Ge Merkezi uygunluk öz-değerlendirme anketi (Sanayi ve Teknoloji Bakanlığı kriterleri) — canlı sayfada doldurulabilir.
+> [SurveyRD] 6 soruluk Ar-Ge Merkezi uygunluk öz-değerlendirme anketi (Sanayi ve Teknoloji Bakanlığı kriterleri) — canlı sayfada doldurulabilir. Ziyaretçi her ifadeye evet ya da hayır der:
+
+1. Ar-Ge Merkezimizde en az 15 (Bakanlar Kurulu tarafından NACE Rev.2 başlığı altındaki alanlar için 30) tam zaman eşdeğer Ar-Ge personeli istihdam ediyoruz.
+2. Ar-Ge faaliyetlerimizi yurt içinde gerçekleştiriyoruz.
+3. İşletmemizde; yeterli Ar-Ge yönetimi ile teknolojik varlıkları, insan kaynakları, fikrî haklar, proje ve bilgi kaynakları yönetim yeteneğimiz ve kapasitemiz var.
+4. Ar-Ge Merkezimizde çalışan personelin, Ar-Ge merkezimizde çalıştığının fiziki kontrolünü yapacak mekanizmalarımız mevcut.
+5. Ar-Ge Merkezimizde yürütülmek üzere süresi, bütçesi ve personel ihtiyacı tanımlanmış programlarımız ve projelerimiz var.
+6. Ar-Ge Merkezimiz ayrı bir birim şeklinde örgütlenmiş olup tek bir yerleşke veya fiziki mekân içinde yer alıyor.
 
 ---
 
 **Tab: Tasarım**
 
-> [SurveyDesign] 6 soruluk Tasarım Merkezi uygunluk öz-değerlendirme anketi (Sanayi ve Teknoloji Bakanlığı kriterleri) — canlı sayfada doldurulabilir.
+> [SurveyDesign] 6 soruluk Tasarım Merkezi uygunluk öz-değerlendirme anketi (Sanayi ve Teknoloji Bakanlığı kriterleri) — canlı sayfada doldurulabilir. Ziyaretçi her ifadeye evet ya da hayır der:
+
+1. Tasarım Merkezimizde en az 10 tam zaman eşdeğer tasarım personeli istihdam ediyoruz.
+2. Tasarım faaliyetlerimizi yurt içinde gerçekleştiriyoruz.
+3. İşletmemizde; yeterli tasarım yönetimi ile teknolojik varlıkları, insan kaynakları, fikrî haklar, proje ve bilgi kaynakları yönetim yeteneğimiz ve kapasitemiz var.
+4. Tasarım Merkezimizde çalışan personelin, tasarım merkezimizde çalıştığının fiziki kontrolünü yapacak mekanizmalarımız mevcut.
+5. Tasarım Merkezimizde yürütülmek üzere süresi, bütçesi ve personel ihtiyacı tanımlanmış programlarımız ve projelerimiz var.
+6. Tasarım Merkezimiz ayrı bir birim şeklinde örgütlenmiş olup tek bir yerleşke veya fiziki mekân içinde yer alıyor.
 
 ---
 

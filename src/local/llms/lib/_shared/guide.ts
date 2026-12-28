@@ -89,6 +89,13 @@ export const inside = (nodes: object[], context: RuleContext): string =>
     })
     .join('');
 
+/**
+ * What a calculator of the guide says under its result: the bounds of what it
+ * works out. `folder` is the calculator's, from the folder of the page.
+ */
+export const cautionOf = (context: RuleContext, folder: string) =>
+  read<{ caution: string }>(path.resolve(context.sourceDir ?? '', folder, `lang.${context.locale}.json`)).caution;
+
 /** The questions of a page of the guide, read from the folder the page takes them from. */
 export const questionsOf = (context: RuleContext) =>
   read<GuideQuestion[]>(path.join(context.sourceDir ?? '', 'data/faq', `data.${context.locale}.json`));

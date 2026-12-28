@@ -17,9 +17,13 @@
  * know is named, and the run ends with 1: it is given its line in the list and
  * its source by hand, and the next read fills it.
  *
+ * Where the address KOSGEB gives leads to no page of the centre, the list has
+ * the centre's home page (MOVED). An address KOSGEB does not give any more is
+ * named at the end of a read: its line can go.
+ *
  * A check follows every read: a province the map of the site does not know, a
  * source that is missing or says another day, a centre without a name or
- * listed twice, a web address that is none.
+ * listed twice, a web address that is none or that leads to no page.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -32,6 +36,11 @@ const SOURCES = path.join(GUIDE, '_shared/data/sources.json');
 const MAP = path.join(ROOT, 'public/data/geoData.topojson');
 /** KOSGEB's page with the map that leads to the lists of the provinces, by its id in sources.json. */
 const OVERVIEW = 'kosgeb-tekmer-list';
+/** The addresses KOSGEB gives that lead to no page, and the home page of the centre. */
+const MOVED = {
+  'https://www.netzerotekmer.com.tr/tr': 'https://www.netzerotekmer.com.tr/',
+  'https://ikuantstekmer.com/tr/': 'https://www.ikuantstekmer.com/',
+};
 const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 
 const read = (file) => JSON.parse(readFileSync(file, 'utf8'));
@@ -98,6 +107,9 @@ async function take() {
   if (apart.length) throw new Error(apart.join('\n'));
 
   const now = await Promise.all(provinces.map(async ({ name, source }) => ({ name, source, ...listIn(await pageOf(sources[source].url), sources[source].url) })));
+  const given = now.flatMap(({ centers }) => centers.map(({ web }) => web));
+  for (const address of Object.keys(MOVED)) if (!given.includes(address)) console.log(`[tekmer] KOSGEB does not give ${address} any more: its line in MOVED can go`);
+  for (const { centers } of now) for (const center of centers) center.web = MOVED[center.web] ?? center.web;
   for (const { name, source, updated, centers } of now) {
     const before = provinces.find((province) => province.name === name);
     if (before.centers.length !== centers.length || before.updated !== updated) console.log(`[tekmer] ${name}: ${before.centers.length} centres of ${before.updated} → ${centers.length} of ${updated}`);
@@ -132,7 +144,10 @@ function problems() {
   const unnamed = centers.filter(({ name }) => !name).length;
   if (unnamed) found.push(`${unnamed} centres have no name`);
   for (const name of twice(centers.map((center) => center.name))) found.push(`${name} is listed twice`);
-  for (const { name, web } of centers) if (web !== null && !isAddress(web)) found.push(`${name} has no web address in ${web}`);
+  for (const { name, web } of centers) {
+    if (web !== null && !isAddress(web)) found.push(`${name} has no web address in ${web}`);
+    if (Object.hasOwn(MOVED, web)) found.push(`${name} is listed at ${web}, which leads to no page`);
+  }
   return found;
 }
 

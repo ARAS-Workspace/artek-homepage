@@ -110,14 +110,15 @@ export const HeaderGlobalActions: React.FC<HeaderGlobalActionsProps> = ({
 }) => {
   const isDark = !isLightTheme(theme);
   const { locale } = useLocale();
+  const other = locale === 'tr' ? 'en' : 'tr';
   const t = lang[locale];
 
   return (
     <HeaderGlobalBar>
-      {/* The page that is open, in the other language: a link to its address there. */}
-      <LanguageLink to={locale === 'tr' ? 'en' : 'tr'} label={t.language.switchTo} tooltipAlignment="end" className="language-switcher">
-        <span className="lang-code">{locale.toUpperCase()}</span>
-        <FlagIcon locale={locale} size={16} />
+      {/* The page that is open, in the other language: a link to its address there. It shows the language it leads to. */}
+      <LanguageLink to={other} label={t.language.switchTo} tooltipAlignment="end" className="language-switcher">
+        <span className="lang-code">{other.toUpperCase()}</span>
+        <FlagIcon locale={other} size={16} />
       </LanguageLink>
 
       <HeaderGlobalAction

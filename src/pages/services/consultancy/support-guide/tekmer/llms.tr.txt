@@ -258,7 +258,7 @@ Adres ve telefon bilgisi KOSGEB’in il sayfalarındadır. İl tablosundaki kayn
 | GBB BİLİŞİM HİZMETLERİ ANONİM ŞİRKETİ | Gaziantep | https://gamezantep.com/ |
 | GELİŞİM ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://tto.gelisim.edu.tr/Duyuru/gelisim-biotech-tekmer |
 | HALİÇ ÜNİVERSİTESİ AI TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://halicaitekmer.com/ |
-| İKÜANTS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://ikuantstekmer.com/tr/ |
+| İKÜANTS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.ikuantstekmer.com/ |
 | İPEKYOLU TEKMER GİRİŞİM EVİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Kilis | https://www.ipekyolutekmer.com/ |
 | İSTANBUL AREL ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.areltekmer.com/ |
 | İSTANBUL AYDIN ÜNİVERSİTESİ TEKMER GİRİŞİMEVİ VE OFİS HİZMETLERİ ANONİM ŞİRKETİ | İstanbul | https://tekmer.aydin.edu.tr/ |
@@ -274,7 +274,7 @@ Adres ve telefon bilgisi KOSGEB’in il sayfalarındadır. İl tablosundaki kayn
 | MEF ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://meftek.mef.edu.tr/ |
 | METROPOLCARD TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://metropoltekmer.com |
 | NEON TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İzmir | https://neontekmer.com |
-| NETZERO TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.netzerotekmer.com.tr/tr |
+| NETZERO TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.netzerotekmer.com.tr/ |
 | ORİON ANKARA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://oriontekmer.com.tr |
 | PROPLACES KARTAL GİRİŞİMCİLİK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://proplacestekmer.com/ |
 | SAĞLIK BİLİMLERİ ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.sbutekmer.com/ |

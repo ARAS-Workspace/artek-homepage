@@ -12,11 +12,12 @@
 
 import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
+import { cautionOf } from './_shared/guide.ts';
 import { inLanguage } from './_shared/language.ts';
 
-/** The calculator is filled in on the page: a line says what it works out. */
+/** The calculator is filled in on the page: a line says what it works out, with the page's own word on its bounds. */
 export const TubitakShareCalculator: RuleFn = (_props, _node, context) =>
-  inLanguage({
+  `${inLanguage({
     tr: '> [TubitakShareCalculator] 1505 projesinde destek kapsamındaki bütçeyi ve müşteri kuruluşun ölçeğini alıp TÜBİTAK katkısını ve müşteri kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.',
     en: '> [TubitakShareCalculator] A tool that takes the budget within the scope of support of a 1505 project and the size of the customer organization, and calculates the TÜBİTAK contribution and the share of the customer organization. It can be used on the live page.',
-  }, context);
+  }, context)} ${cautionOf(context, 'components/TubitakShareCalculator')}`;

@@ -12,11 +12,12 @@
 
 import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
+import { cautionOf } from './_shared/guide.ts';
 import { inLanguage } from './_shared/language.ts';
 
-/** The calculator is filled in on the page: a line says what it works out. */
+/** The calculator is filled in on the page: a line says what it works out, with the page's own word on its bounds. */
 export const SupportStaffCalculator: RuleFn = (_props, _node, context) =>
-  inLanguage({
+  `${inLanguage({
     tr: '> [SupportStaffCalculator] Toplam çalışan ile Ar-Ge ve tasarım personeli sayısını alıp teşvikten yararlanabilecek destek personeli sınırını hesaplayan araç. Canlı sayfada kullanılabilir.',
     en: '> [SupportStaffCalculator] A tool that takes the total number of employees and the number of R&D and design personnel and calculates the limit on support staff who can benefit from the incentive. It can be used on the live page.',
-  }, context);
+  }, context)} ${cautionOf(context, 'components/SupportStaffCalculator')}`;

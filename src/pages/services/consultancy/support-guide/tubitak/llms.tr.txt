@@ -125,7 +125,7 @@ paylaşıma girmez ve TÜBİTAK tarafından ayrıca proje özel hesabına aktar�
 > Üst sınır KOBİ’lerde yaklaşık 3.066.667 TL’yi, büyük ölçekli müşterilerde yaklaşık 3.833.333 TL’yi aşan bütçelerde
 > devreye girer. [2] [26]
 
-> [TubitakShareCalculator] 1505 projesinde destek kapsamındaki bütçeyi ve müşteri kuruluşun ölçeğini alıp TÜBİTAK katkısını ve müşteri kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir.
+> [TubitakShareCalculator] 1505 projesinde destek kapsamındaki bütçeyi ve müşteri kuruluşun ölçeğini alıp TÜBİTAK katkısını ve müşteri kuruluşun payını hesaplayan araç. Canlı sayfada kullanılabilir. Bütçe proje teşvik ikramiyesi ve kurum hissesi hariç yazılır. Bu iki kalem paylaşıma girmez ve TÜBİTAK tarafından ayrıca aktarılır. Üst sınır, TEYDEB limit tablosunun 22 Aralık 2026’da okunan sürümündeki tutardır. Projeye destek kararının alındığı yılın sınırı uygulanır.
 
 Proje özel hesabını yürütücü kuruluş açar. Müşteri kuruluş ilk dönemin payını hesabın açılmasından sonraki 10 gün içinde,
 sonraki dönemlerin payını her dönemin başlangıcından itibaren 30 gün içinde bu hesaba yatırır. TÜBİTAK’ın payı teminat

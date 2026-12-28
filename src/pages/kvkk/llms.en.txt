@@ -36,7 +36,7 @@ You can find information about our Company, acting as Data Controller, below.
 | **Address**                | Çalca Osb Mah. 1 Cad. No:1/3 İç Kapı:218 Merkez - Kütahya / Türkiye |
 | **Email**                  | [info@artek.tc](mailto:info@artek.tc)                               |
 | **Phone**                  | +90 274 606 0457                                                    |
-| **Website**                | [https://www.artek.tc](https://www.artek.tc)                        |
+| **Website**                | [https://www.artek.tc](/en)                                           |
 | **Registered email (KEP)** | [artekinovasyon@hs01.kep.tr](mailto:artekinovasyon@hs01.kep.tr)     |
 | **Mersis No**              | 0085140824800001                                                    |
 | **Tax Office/No**          | ÇİNİLİ VERGİ DAİRESİ / 0851408248                                   |
@@ -477,7 +477,7 @@ Merkez - Kütahya / Türkiye
 
 **Phone:** +90 274 606 0457
 
-**Web:** [https://www.artek.tc](https://www.artek.tc) , [https://www.artekarge.com](https://www.artekarge.com)
+**Web:** [https://www.artek.tc](/en) , [https://www.artekarge.com](https://www.artekarge.com)
 
 **KEP:** [artekinovasyon@hs01.kep.tr](mailto:artekinovasyon@hs01.kep.tr)
 

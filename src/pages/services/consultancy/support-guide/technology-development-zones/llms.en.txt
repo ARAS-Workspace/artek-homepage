@@ -105,7 +105,7 @@ order starts from the support staff member “with the lowest gross wage”. [6]
 > For example, in a zone company with 12 employees in total, 10 of whom are R&D and design personnel, the calculation is
 > 10 × 20% = 2 people. Support staff must also meet the other eligibility conditions. [1]
 
-> [SupportStaffCalculator] A tool that takes the total number of employees and the number of R&D and design personnel and calculates the limit on support staff who can benefit from the incentive. It can be used on the live page.
+> [SupportStaffCalculator] A tool that takes the total number of employees and the number of R&D and design personnel and calculates the limit on support staff who can benefit from the incentive. It can be used on the live page. A fractional result is rounded up to the next whole number. The tool shows only the numerical limit. Support staff must also meet the other eligibility conditions.
 
 ---
 

@@ -12,11 +12,12 @@
 
 import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
+import { cautionOf } from './_shared/guide.ts';
 import { inLanguage } from './_shared/language.ts';
 
-/** The calculator is filled in on the page: a line says what it works out. */
+/** The calculator is filled in on the page: a line says what it works out, with the page's own word on its bounds. */
 export const MarketplaceAdCalculator: RuleFn = (_props, _node, context) =>
-  inLanguage({
+  `${inLanguage({
     tr: '> [MarketplaceAdCalculator] Reklam üzerinden dönen satışları ve dijital pazaryeri tanıtım giderini alıp %20 sınırı ve destek oranıyla dijital pazaryeri tanıtım desteğini hesaplayan araç. Canlı sayfada kullanılabilir.',
     en: '> [MarketplaceAdCalculator] A tool that takes the sales generated through the advertising and the digital marketplace promotion expense and calculates the digital marketplace promotion support with the 20% limit and the support rate. It can be used on the live page.',
-  }, context);
+  }, context)} ${cautionOf(context, 'components/MarketplaceAdCalculator')}`;

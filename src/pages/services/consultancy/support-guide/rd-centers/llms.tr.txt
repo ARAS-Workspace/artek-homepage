@@ -69,7 +69,7 @@ bu bölmede 0,5 TZE eder. [2]
 > Bu çalışmanın karşılığı 12 + 6 × 0,5 = **15 TZE** olur. Örnek yalnızca süre hesabını gösterir. Sektör için 30 TZE
 > aranıyorsa bu ekip personel koşulunu karşılamaz. [2] [5]
 
-> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.
+> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir. Araç yalnızca süre hesabını gösterir. Merkez başvurusunda öteki koşullar da aranır.
 
 ### Başvuruda aranan diğer şartlar
 

@@ -12,11 +12,12 @@
 
 import type { RuleFn } from '@tools/agentic-data-builder/lib/types.js';
 
+import { cautionOf } from './_shared/guide.ts';
 import { inLanguage } from './_shared/language.ts';
 
-/** The calculator is filled in on the page: a line says what it works out. */
+/** The calculator is filled in on the page: a line says what it works out, with the page's own word on its bounds. */
 export const FteCalculator: RuleFn = (_props, _node, context) =>
-  inLanguage({
+  `${inLanguage({
     tr: '> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.',
     en: '> [FteCalculator] A tool that works out the full-time equivalent (FTE) of a team from the number of people on it and the share of their time. It can be used on the live page.',
-  }, context);
+  }, context)} ${cautionOf(context, '../_shared/components/FteCalculator')}`;

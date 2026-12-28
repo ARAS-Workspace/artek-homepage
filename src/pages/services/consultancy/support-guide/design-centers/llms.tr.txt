@@ -48,7 +48,7 @@ bu bölmede 0,5 TZE eder. [2]
 > ekip 8 + 4 × 0,5 = **10 TZE** sağlar. Fiziksel yerleşim, proje portföyü ve yönetim kapasitesi ayrıca
 > değerlendirilir. [2] [5]
 
-> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir.
+> [FteCalculator] Ekipteki kişi sayısını ve ayrılan süreyi alıp tam zaman eşdeğerini (TZE) hesaplayan araç. Canlı sayfada kullanılabilir. Araç yalnızca süre hesabını gösterir. Merkez başvurusunda öteki koşullar da aranır.
 
 ---
 

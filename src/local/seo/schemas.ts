@@ -120,10 +120,25 @@ export const localBusiness: Schema = (context) => {
 /** The two nodes every page of the site carries. */
 export const siteSchemas: readonly Schema[] = [organization, localBusiness];
 
+// ============================================================================
+// The site
+// ----------------------------------------------------------------------------
+// A search engine shows one name for a site, whichever language the page it
+// lists is in, and reads it from the home page. So the site has the same name
+// in both languages. The business keeps its name in each.
+// ============================================================================
+
+const SITE_NAME = BUSINESS.tr.name;
+/** The other ways the site is written: its header, its English pages and its address. */
+const OTHER_NAMES = ['ARTEK Ar-Ge İnovasyon', BUSINESS.en.name, 'artek.tc'];
+
 /** The site, as a node another node is part of. */
 export const webSiteRef: Schema = (context) => ({
   '@type': 'WebSite',
   '@id': context.id('website'),
-  name: context.site.name,
+  name: SITE_NAME,
   url: context.url(),
 });
+
+/** The site itself, for the home page. */
+export const webSite: Schema = (context) => ({ ...webSiteRef(context), alternateName: OTHER_NAMES });
