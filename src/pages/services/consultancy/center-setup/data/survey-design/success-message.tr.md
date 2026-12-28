@@ -1,6 +1,6 @@
 ### Tebrikler!
 
-Tasarım merkezi kuruluşu için gerekli ön koşulları sağlıyorsunuz. Şirketiniz Tasarım merkezi kurulumu için uygun görünmektedir.
+Verdiğiniz cevaplara göre şirketiniz tasarım merkezi olabilir. Bu bir ön değerlendirmedir. Başvuruda ayrıca sermaye şirketi olmanız, yeterli tasarım birikimi ve yeteneği ile projelerinizin tasarım niteliği taşıması aranır. Kararı Bakanlık verir.
 
 **Bir sonraki adımlar:**
 

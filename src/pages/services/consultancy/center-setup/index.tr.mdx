@@ -21,7 +21,8 @@ yapısı, uygun fiziksel altyapı ve sürdürülebilir bir yönetim sistemi gere
 ## Kurulum Süreci Akış Diyagramı
 
 Ar-Ge veya Tasarım Merkezi kurulumu, sistematik bir planlama ve uygulama süreci gerektirir.
-Aşağıdaki akış diyagramı, başvurudan operasyona kadar geçen sürecin ana adımlarını göstermektedir.
+Bakanlık başvuruda merkezin hazır olmasını arar: ayrı birim, personel, tanımlı projeler ve fiziki kontrol düzeni başvurudan
+önce kurulur. Aşağıdaki akış diyagramı, ihtiyaç analizinden operasyona kadar geçen sürecin ana adımlarını göstermektedir.
 
 <InlineNotificationWrapper
     kind="info"
@@ -35,14 +36,14 @@ Aşağıdaki akış diyagramı, başvurudan operasyona kadar geçen sürecin ana
     Start[Başlangıç] --> Analysis[İhtiyaç Analizi]
     Analysis --> Feasibility[Fizibilite Çalışması]
     Feasibility --> Planning[Proje Planlama]
-    Planning --> Preparation[Başvuru Hazırlığı]
+    Planning --> Setup[Birim, Personel ve Altyapının Kurulması]
+    Setup --> Preparation[Başvuru Hazırlığı]
     Preparation --> Application[Bakanlık Başvurusu]
     Application --> Tracking[Başvuru Takibi]
     Tracking --> Decision{Onay?}
-    Decision -->|Evet| Setup[Ar-Ge / Tasarım Merkezi Kurulumu]
+    Decision -->|Evet| Operation[Merkez Belgesi ve Operasyon Başlangıcı]
     Decision -->|Hayır| Revision[Revizyon]
     Revision --> Application
-    Setup --> Operation[Operasyon Başlangıcı]
     Operation --> Support[Sürekli Danışmanlık]
     Support --> End[Tamamlandı]`} />
 
@@ -67,8 +68,12 @@ analizleri ve detaylı grafik gösterimler ile sektörünüzde öne çıkabilece
 
 ## İşletmenizi Değerlendirin
 
-İşletmenizin *Ar-Ge* veya *Tasarım* merkezi olma kriterlerine uygun olup olmadığını **T.C. Sanayi ve Teknoloji
-Bakanlığı** tarafından hazırlanmış 6 sorudan oluşan kısa anket ile değerlendirin.
+İşletmenizin *Ar-Ge* veya *Tasarım* merkezi olma kriterlerine uygun olup olmadığını, **T.C. Sanayi ve Teknoloji
+Bakanlığı**'nın [Ar-Ge merkezi](https://agtm.sanayi.gov.tr/Agm/ArgeAnket) ve
+[tasarım merkezi](https://agtm.sanayi.gov.tr/Tasarim/TasarimAnket) için hazırladığı altışar ifadelik kısa anketle değerlendirin.
+
+İfadeler Bakanlık'ın sayfasındaki haliyle verilir. 30 tam zaman eşdeğer personel yalnız belirli sektörlerde aranır, bu sektörlerin
+listesi [Ar-Ge Merkezleri](/services/consultancy/support-guide/rd-centers) sayfasındadır. Sonuç bir ön değerlendirmedir, kararı başvuru üzerine Bakanlık verir.
 
 <ContentTabs contained={false} tabs={[
     {

@@ -1,6 +1,6 @@
 ### Congratulations!
 
-You meet the necessary prerequisites for establishing an R&D center. Your company appears suitable for R&D center setup.
+By your answers, your company can become an R&D center. This is a preliminary assessment. The application also requires you to be a capital company, to have sufficient R&D knowledge and capability, and your projects to qualify as R&D. The Ministry decides.
 
 **Next Steps:**
 

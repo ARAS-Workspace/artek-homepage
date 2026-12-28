@@ -1,6 +1,6 @@
 ### Tebrikler!
 
-Ar-Ge merkezi kuruluşu için gerekli ön koşulları sağlıyorsunuz. Şirketiniz Ar-Ge merkezi kurulumu için uygun görünmektedir.
+Verdiğiniz cevaplara göre şirketiniz Ar-Ge merkezi olabilir. Bu bir ön değerlendirmedir. Başvuruda ayrıca sermaye şirketi olmanız, yeterli Ar-Ge birikimi ve yeteneği ile projelerinizin Ar-Ge niteliği taşıması aranır. Kararı Bakanlık verir.
 
 **Bir sonraki adımlar:**
 

@@ -11,8 +11,8 @@
     },
     "results": {
       "success": {
-        "title": "Değerlendirme Başarılı",
-        "subtitle": "Tüm kriterleri sağladınız!"
+        "title": "Ön Değerlendirme Olumlu",
+        "subtitle": "Altı ifadenin hepsine evet dediniz."
       },
       "failure": {
         "title": "Değerlendirme Başarısız",

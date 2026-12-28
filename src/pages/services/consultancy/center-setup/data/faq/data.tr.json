@@ -1,19 +1,19 @@
 [
   {
     "question": "Ar-Ge Merkezi nedir?",
-    "answer": "Ar-Ge Merkezi, işletmenin organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenmiş, münhasıran yurtiçinde araştırma ve geliştirme faaliyetlerinde bulunan ve en az 15 tam zaman eşdeğer Ar-Ge personeli istihdam eden, yeterli Ar-Ge birikimi ve yeteneği olan, aynı bina veya aynı yerleşke içinde yer alan birimlerdir."
+    "answer": "Ar-Ge Merkezi, kanuni veya iş merkezi Türkiye'de bulunan bir sermaye şirketinin organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenmiş, münhasıran yurt içinde araştırma ve geliştirme faaliyetlerinde bulunan, yeterli Ar-Ge birikimi ve yeteneği olan ve en az 15 tam zaman eşdeğer Ar-Ge personeli istihdam eden birimdir. Taşıt, hava ve uzay aracı ile askeri savaş aracı imalatındaki belirli sektörlerde bu sayı 30'dur. Dar mükellef kurumların Türkiye'deki iş yerleri de merkez kurabilir."
   },
   {
     "question": "Tasarım Merkezi nedir?",
-    "answer": "Tasarım Merkezi, tasarım projelerini veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen tasarım faaliyetlerini gerçekleştirmek üzere kurulan, organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenmiş, münhasıran yurtiçinde tasarım faaliyetlerinde bulunan ve en az 10 tam zaman eşdeğer tasarım personeli istihdam eden birimlerdir."
+    "answer": "Tasarım Merkezi, tasarım projelerini veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen tasarım faaliyetlerini gerçekleştirmek üzere kurulan birimdir. Kanuni veya iş merkezi Türkiye'de bulunan bir sermaye şirketinin organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenir, münhasıran yurt içinde tasarım faaliyetlerinde bulunur, yeterli tasarım birikimi ve yeteneği taşır ve en az 10 tam zaman eşdeğer tasarım personeli istihdam eder."
   },
   {
     "question": "Ar-Ge Merkezi başvurusunda aranan temel şartlar nelerdir?",
-    "answer": "Ar-Ge Merkezi başvurusu için en az 15 tam zaman eşdeğer Ar-Ge personeli istihdam edilmesi, faaliyetlerin yurt içinde gerçekleştirilmesi, yeterli Ar-Ge yönetimi ve teknolojik varlıkların bulunması, personelin fiziki kontrolünü yapacak mekanizmaların olması, tanımlanmış Ar-Ge projelerin bulunması ve merkezin ayrı bir birim olarak tek bir yerleşke içinde yer alması gerekmektedir."
+    "answer": "Başvuruda en az 15 tam zaman eşdeğer Ar-Ge personeli istihdam edilmesi aranır, belirli sektörlerde bu sayı 30'dur. Ar-Ge faaliyetlerinin yurt içinde yürütülmesi ve merkezin ayrı bir birim olarak tek bir yerleşke veya fiziki mekân içinde yer alması gerekir. İşletmenin yeterli bir Ar-Ge yönetimi ile teknolojik varlıklarını, insan kaynaklarını, fikrî haklarını, proje ve bilgi kaynaklarını yönetme yeteneği ve kapasitesi bulunmalıdır. Ayrıca personelin merkezde çalıştığının fiziki kontrolünü yapacak mekanizmalar ile konusu, süresi, bütçesi ve personel ihtiyacı tanımlanmış Ar-Ge ve yenilik program ve projeleri aranır."
   },
   {
     "question": "Tasarım Merkezi başvurusunda aranan temel şartlar nelerdir?",
-    "answer": "Tasarım Merkezi başvurusu için en az 10 tam zaman eşdeğer tasarım personeli istihdam edilmesi, faaliyetlerin yurt içinde gerçekleştirilmesi, yeterli tasarım yönetimi ve teknolojik varlıkların bulunması, personelin fiziki kontrolünü yapacak mekanizmaların olması, tanımlanmış tasarım projelerinin bulunması ve merkezin ayrı bir birim olarak tek bir yerleşke içinde yer alması gerekmektedir."
+    "answer": "Başvuruda en az 10 tam zaman eşdeğer tasarım personeli istihdam edilmesi aranır. Tasarım faaliyetlerinin yurt içinde yürütülmesi ve merkezin ayrı bir birim olarak tek bir yerleşke veya fiziki mekân içinde yer alması gerekir. İşletmenin yeterli bir tasarım yönetimi ile teknolojik varlıklarını, insan kaynaklarını, fikrî haklarını, proje ve bilgi kaynaklarını yönetme yeteneği ve kapasitesi bulunmalıdır. Ayrıca personelin merkezde çalıştığının fiziki kontrolünü yapacak mekanizmalar ile konusu, süresi, bütçesi ve personel ihtiyacı tanımlanmış tasarım program ve projeleri aranır."
   },
   {
     "question": "Tam zaman eşdeğer (TZE) personel sayısı nasıl hesaplanır?",
@@ -37,27 +37,27 @@
   },
   {
     "question": "5746 sayılı Kanun kapsamında sağlanan teşvik ve destekler nelerdir?",
-    "answer": "Kanun kapsamında; Ar-Ge harcamalarının %100'ü için vergi indirimi, Ar-Ge personeli ücretleri üzerinden gelir vergisi stopajı teşviki, sigorta primi işveren hissesinin yarısı için destek, damga vergisi istisnası, gümrük vergisi istisnası, desteklenecek programlar desteği ve yeni makine-teçhizat alımlarında KDV istisnası sağlanmaktadır."
+    "answer": "Ar-Ge ve tasarım merkezlerinde uygun Ar-Ge, yenilik ve tasarım harcamalarının %100'ü kazançtan indirilir. Ar-Ge, tasarım ve destek personelinin ücretine ilişkin gelir vergisi stopajında eğitim durumuna göre %80 ile %95 arasında teşvik uygulanır, sigorta primi işveren hissesinin yarısı karşılanır. Bu faaliyetlere ilişkin kâğıtlar damga vergisinden, ilgili araştırmalarda kullanılmak üzere ithal edilen eşya gümrük vergisinden istisnadır. Desteklenecek program mezunları için ücret desteği yalnız Ar-Ge merkezlerine verilir. Yeni makine ve teçhizat alımındaki KDV istisnası ise 3065 sayılı Katma Değer Vergisi Kanunu'nda yer alır. Koşullar, sınırlar ve uygulama süresi sitemizdeki Destek Rehberi'nde kaynaklarıyla anlatılır."
   },
   {
     "question": "Ar-Ge ve yenilik sayılmayan faaliyetler nelerdir?",
-    "answer": "Pazarlama faaliyetleri, kalite kontrol, sosyal bilimlerdeki araştırmalar, maden arama ve sondaj faaliyetleri, Ar-Ge projesi kapsamında olmayan mevcut süreçlerin kullanımı, estetik ve görsel değişiklikler, mevcut yazılımlarla yapılan web sitesi geliştirme, üretim altyapısına yönelik yatırımlar ve reklam amaçlı tüketici testleri Ar-Ge sayılmaz."
+    "answer": "Yönetmelik 14 faaliyet sayar. Başlıcaları pazarlama ve pazar araştırması, kalite kontrol, sosyal bilimlerdeki araştırmalar, petrol, doğalgaz ve maden arama ile sondaj, bir Ar-Ge projesi kapsamında olmayan mevcut süreçlerin kullanımı, Ar-Ge ve yeniliğe yönelik olmayan biçimsel değişiklikler, mevcut yazılımlarla internet sitesi hazırlanması, yazılımdaki olağan ve tekrarlanan faaliyetler, kuruluş ve örgütlenme araştırmaları, üretim altyapısı yatırımları ve seri üretim, reklam amaçlı tüketici testleri, proje dışı teknoloji transferi ve fikrî mülkiyet haklarının korunmasıdır. İlaçta klinik çalışmaların bir bölümü de Ar-Ge sayılmaz."
   },
   {
     "question": "Tasarım sayılmayan faaliyetler nelerdir?",
-    "answer": "Pazarlama faaliyetleri, kalite kontrol, tasarım projesi kapsamında olmayan mevcut süreçlerin kullanımı, kuruluş ve örgütlenme araştırma giderleri, üretim altyapısına yönelik yatırımlar, reklam amaçlı tüketici testleri, kamu düzenine veya genel ahlaka aykırı tasarım faaliyetleri tasarım kapsamında değerlendirilmez."
+    "answer": "Yönetmelik 10 faaliyet sayar. Bunlar pazarlama ve pazar araştırması, kalite kontrol, bir tasarım projesi kapsamında olmayan mevcut süreçlerin kullanımı, kuruluş ve örgütlenme araştırmaları, üretim altyapısı yatırımları ve seri üretim, numune dağıtımı ve reklam amaçlı tüketici testleri, proje dışı teknoloji transferi, fikrî mülkiyet haklarının korunması, hükümranlık alametleri ile halka mal olmuş işaret, arma ve amblemlerin uygunsuz kullanımını içeren tasarımlar ve kamu düzenine veya genel ahlaka aykırı tasarımlardır."
   },
   {
     "question": "Siparişe dayalı Ar-Ge ve tasarım faaliyetleri nedir?",
-    "answer": "Ar-Ge veya tasarım merkezlerinin sözleşme çerçevesinde siparişe dayalı olarak yürüttükleri faaliyetlerdir. Bu faaliyetlere ilişkin harcamaların %50'si merkez tarafından, kalan %50'si siparişi veren mükellef tarafından Ar-Ge ve tasarım indirimi olarak dikkate alınabilir."
+    "answer": "Ar-Ge veya tasarım merkezlerinin sözleşme çerçevesinde siparişe dayalı olarak yürüttükleri faaliyetlerdir. Bu faaliyetlere ilişkin harcamaların %50'si merkez tarafından, kalan %50'si siparişi veren gelir veya kurumlar vergisi mükellefi tarafından Ar-Ge ve tasarım indirimi olarak dikkate alınabilir. Sipariş verenin bu vergilerde mükellefiyeti yoksa harcamanın tamamını merkez indirebilir."
   },
   {
     "question": "Desteklenecek program desteğinden kimler yararlanabilir?",
-    "answer": "Yükseköğretim kurumlarının matematik, fizik, kimya, biyoloji lisans programları ile biyokimya, biyoteknoloji, endüstriyel tasarım, endüstriyel tasarım mühendisliği, metalurji ve malzeme mühendisliği, moleküler biyoloji ve genetik programlarından mezun Ar-Ge personeli bu destekten yararlanabilir."
+    "answer": "Destek Ar-Ge merkezlerine verilir. Yükseköğretim kurumlarının matematik, fizik, kimya ve biyoloji lisans programları ile biyokimya, biyoteknoloji, endüstriyel tasarım, endüstriyel tasarım mühendisliği, metalurji ve malzeme mühendisliği, moleküler biyoloji ve genetik programlarından mezun Ar-Ge personelinin ücretinin aylık brüt asgari ücret kadarlık kısmı iki yıl süreyle karşılanır. Personelin işletmede ilk kez istihdam edilmesi ve kamu personeli olmaması aranır. Matematik, fizik, kimya ve biyoloji mezunlarının 1 Mart 2016, diğer programların mezunlarının 3 Şubat 2021 veya sonrasında işe alınmış olması gerekir. Desteklenen personel sayısı merkezdeki toplam personelin %10'unu geçemez."
   },
   {
     "question": "Öğretim elemanları Ar-Ge merkezlerinde görev yapabilir mi?",
-    "answer": "Evet, öğretim elemanları Ar-Ge veya tasarım merkezlerinde araştırmacı, tasarımcı ya da idari personel olarak üniversite yönetim kurullarının izniyle tam zamanlı veya yarı zamanlı olarak görevlendirilebilirler."
+    "answer": "Evet, öğretim elemanları Ar-Ge veya tasarım merkezlerinde araştırmacı, tasarımcı ya da idari personel olarak üniversite yönetim kurullarının izniyle tam zamanlı veya yarı zamanlı olarak görevlendirilebilirler. Tam zamanlı görev için üniversitede altı yıl tam zamanlı çalışmış olmak gerekir, görev süresi her altı yıl sonrasında bir yıldır."
   },
   {
     "question": "Ar-Ge projesi nedir?",
