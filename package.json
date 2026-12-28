@@ -1,6 +1,6 @@
 {
 	"name": "artek-ai-worker",
-	"description": "artek.tc AI Worker - Claude-backed site agent with llms-full context injection",
+	"description": "artek.tc AI Worker - Claude-backed AI assistant with llms-full context injection",
 	"author": "Rıza Emre ARAS",
 	"license": "AGPL-3.0-or-later",
 	"private": true,

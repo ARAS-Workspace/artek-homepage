@@ -1,6 +1,6 @@
 # Artek AI Worker
 
-**ARTEK AI Worker** is the site agent behind the AI page (`/ai`) of our corporate website. It runs on *Cloudflare Workers* and answers visitors' questions with *Claude*, from the site's own text.
+**ARTEK AI Worker** is the AI assistant behind the AI page (`/ai`) of our corporate website. It runs on *Cloudflare Workers* and answers visitors' questions with *Claude*, from the site's own text.
 
 The model is called through *Cloudflare AI Gateway*. The whole text of the site goes with every message as context and is kept in the prompt cache. The answer arrives piece by piece over SSE (Server-Sent Events). Every finished turn is written to *Cloudflare D1* with an integrity chain bound to the conversation.
 

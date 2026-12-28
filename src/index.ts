@@ -13,7 +13,7 @@
  */
 
 /**
- * artek.tc AI Worker — Claude-backed site agent (ai.artek.tc)
+ * artek.tc AI Worker — Claude-backed AI assistant (ai.artek.tc)
  *
  * Endpoints: POST /api/v1/session (Turnstile → session token), POST
  * /api/v1/conversation (session → conversation key) and POST /api/v1/chat.

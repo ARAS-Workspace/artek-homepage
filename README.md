@@ -1,6 +1,6 @@
 # Artek AI Worker
 
-**ARTEK AI Worker**, kurumsal web sitemizin yapay zekâ sayfasının (`/ai`) arkasındaki site ajanıdır (site agent). *Cloudflare Workers* üzerinde çalışır ve ziyaretçinin sorularını sitenin kendi metnine dayanarak *Claude* ile cevaplar.
+**ARTEK AI Worker**, kurumsal web sitemizin yapay zekâ sayfasının (`/ai`) arkasındaki AI Asistan'dır (AI assistant). *Cloudflare Workers* üzerinde çalışır ve ziyaretçinin sorularını sitenin kendi metnine dayanarak *Claude* ile cevaplar.
 
 Model *Cloudflare AI Gateway* üzerinden çağrılır. Sitenin bütün metni her mesajda bağlam olarak gönderilir ve prompt cache'te (istem önbelleği) tutulur. Cevap SSE (Server-Sent Events, sunucunun gönderdiği olay akışı) ile parça parça gelir. Tamamlanan her tur, konuşmaya bağlı bir integrity chain (bütünlük zinciri) ile *Cloudflare D1*'e yazılır.
 
