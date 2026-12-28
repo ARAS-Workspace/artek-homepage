@@ -36,6 +36,7 @@ import FooterLogo from './FooterLogo';
 import { useLocale } from '@shared/i18n';
 import type { Locale } from '@shared/i18n';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
+import { MeasurementChoice } from '@shared/measurement';
 
 // Local components/data
 import footerContentTr from './lang.tr.json';
@@ -85,6 +86,9 @@ const Footer: React.FC = () => {
                   </a>
                 </li>
               ))}
+              <li className="footer-nav-item">
+                <MeasurementChoice className="footer-nav-link" />
+              </li>
             </ul>
           </nav>
 

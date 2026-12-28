@@ -2,6 +2,10 @@
   "url": "https://www.artek.tc",
   "defaultLocale": "tr",
   "timeZone": "Europe/Istanbul",
+  "measurement": {
+    "token": "3056ff094d2b43ef9756e44684b1e87d",
+    "notice": "/kvkk"
+  },
   "unlistedRoutes": ["/under-construction"],
   "redirects": {
     "permanent": {
