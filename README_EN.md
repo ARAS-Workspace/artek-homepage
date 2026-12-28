@@ -66,6 +66,7 @@ artek-homepage/
 │   └── router/    the route table
 ├── tools/         build scripts, the prerender and the tests (www-framework)
 ├── scripts/       scripts for the brand assets
+├── agents/        documents on how the content is built and updated (in Turkish)
 ├── public/        images, fonts and the province map
 ├── framework.sh   brings the shared branches
 └── dist/          build output

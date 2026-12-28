@@ -66,6 +66,7 @@ artek-homepage/
 │   └── router/    rota tablosu
 ├── tools/         derleme betikleri, prerender ve testler (www-framework)
 ├── scripts/       marka görsellerinin betikleri
+├── agents/        içeriğin nasıl kurulduğunu ve güncellendiğini anlatan belgeler
 ├── public/        görseller, fontlar ve il haritası
 ├── framework.sh   ortak dalları getirir
 └── dist/          derleme çıktısı
