@@ -64,6 +64,12 @@
       color: var(--cds-text-primary);
     }
 
+    .form-privacy {
+      margin-block-start: spacing.$spacing-05;
+      color: var(--cds-text-secondary);
+      font-size: 0.875rem;
+    }
+
     form {
       > div {
         margin-bottom: spacing.$spacing-06;

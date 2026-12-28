@@ -6,6 +6,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Form, TextInput, TextArea, Button, InlineNotification } from '@carbon/react';
 import type { ContactFormData, ContactFormResponse, FormErrors } from './types';
 import type { Locale } from '@shared/i18n';
+import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 
 // Mail Worker Configuration
 const MAIL_WORKER_MODE = import.meta.env.VITE_MAIL_WORKER_MODE || 'prod';
@@ -31,6 +32,7 @@ interface ContactFormProps {
       company: { label: string; placeholder: string };
       subject: { label: string; placeholder: string };
       message: { label: string; placeholder: string };
+      privacy: { before: string; link: string; after: string };
       submit: string;
       submitting: string;
       success: string;
@@ -51,6 +53,9 @@ interface ContactFormProps {
 }
 
 export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: t }) => {
+  const go = useLinkNavigation();
+  // A link is drawn under the language of the document. The click is still given the route.
+  const drawn = useSiteHref();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -394,6 +399,14 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
             </div>
           )}
         </div>
+
+        <p className="form-privacy">
+          {t.form.privacy.before}
+          <a href={drawn('/kvkk')} onClick={(event) => go(event, '/kvkk')}>
+            {t.form.privacy.link}
+          </a>
+          {t.form.privacy.after}
+        </p>
 
         <Button
           kind="primary"

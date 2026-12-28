@@ -30,6 +30,11 @@
         "label": "Your Message",
         "placeholder": "I would like to get detailed information about your services..."
       },
+      "privacy": {
+        "before": "When you send the form, the information you share is processed to answer your request. Details are in the ",
+        "link": "Privacy Notice",
+        "after": "."
+      },
       "submit": "Send",
       "submitting": "Sending...",
       "success": "Your message has been sent successfully. We will get back to you soon.",

@@ -37,6 +37,7 @@ import en from './lang.en.json';
 import tr from './lang.tr.json';
 
 import { DinoGame } from '@shared/games/DinoGame';
+import { MeasurementChoice } from '@shared/measurement';
 
 import meta from './meta.json';
 
@@ -84,6 +85,9 @@ const UnderConstructionPage: React.FC = () => {
               {t.errorPages.underConstruction.goBack}
             </Button>
           </div>
+
+          {/* This page has no layout, and so no foot that would hold the choice. */}
+          <MeasurementChoice className="under-construction-measurement" />
         </div>
       </div>
     </>

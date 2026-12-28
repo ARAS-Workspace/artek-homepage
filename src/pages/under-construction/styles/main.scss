@@ -102,6 +102,13 @@
   flex-wrap: wrap;
 }
 
+// The way back to the question of the measurement
+.under-construction-measurement {
+  margin-block-start: spacing.$spacing-07;
+  color: var(--cds-link-primary);
+  font-size: 0.75rem;
+}
+
 // Responsive Breakpoints
 @include breakpoint.breakpoint-down(md) {
   .under-construction-code {

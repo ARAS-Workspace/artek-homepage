@@ -30,6 +30,11 @@
         "label": "Mesajınız",
         "placeholder": "Hizmetleriniz hakkında detaylı bilgi almak istiyorum..."
       },
+      "privacy": {
+        "before": "Formu gönderdiğinizde paylaştığınız bilgiler talebinizi cevaplamak için işlenir. Ayrıntılar ",
+        "link": "KVKK Aydınlatma Metni",
+        "after": " sayfasındadır."
+      },
       "submit": "Gönder",
       "submitting": "Gönderiliyor...",
       "success": "Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.",

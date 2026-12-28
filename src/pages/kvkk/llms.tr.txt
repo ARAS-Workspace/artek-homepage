@@ -51,22 +51,22 @@ Web sitemiz ile aramızdaki ilişkiye göre ilgili bölümü seçerek işlediği
 
 Bu bölüm web sitemizi ziyaret ettiğinizde, bir form doldurmasanız da işlenen veriler hakkındadır.
 
-| Kişisel Veri Kategorisi                                                                                                                                          | İşlenme Amaçları                                                                                                                                           | Hukuka Uygunluk Sebebi                                                                                                                             |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| İşlem Güvenliği (IP adresi, tarayıcı bilgisi, istenen sayfa)                                                                                                     | Web sitesinin sunulması, altyapı güvenliğinin sağlanması                                                                                                   | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) |
-| İşlem Güvenliği (iletişim ve AI Asistan sayfalarında Turnstile için IP adresi, tarayıcı bilgisi ve tarayıcı sinyalleri)                                          | İletişim formunun ve AI Asistan'ın otomatik isteklerden korunması. Doğrulama sayfa açıldığında yüklenir, formu doldurmanızı ya da soru sormanızı beklemez. | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       |
-| Kullanım Bilgileri (Cloudflare Web Analytics: ülke, görüntülenen sayfa, siteye getiren adres, cihaz türü, tarayıcı, işletim sistemi, sayfanın yüklenme süreleri) | Site trafiğinin ve sayfaların yüklenme hızının ölçülmesi                                                                                                   | Meşru menfaat (KVKK m.5/2-f). Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilerde açık rıza (KVKK m.5/1)                   |
-| Tercih (tema seçimi)                                                                                                                                             | Sayfanın seçtiğiniz temada sunulması                                                                                                                       | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       |
-| İşlem Güvenliği (iletişim sayfasındaki harita için IP adresi, tarayıcı bilgisi)                                                                                  | İletişim sayfasındaki haritanın gösterilmesi                                                                                                               | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       |
+| Kişisel Veri Kategorisi                                                                                                                                          | İşlenme Amaçları                                                                                                                                           | Hukuka Uygunluk Sebebi                                                                                                                                      |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| İşlem Güvenliği (IP adresi, tarayıcı bilgisi, istenen sayfa)                                                                                                     | Web sitesinin sunulması, altyapı güvenliğinin sağlanması                                                                                                   | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f)          |
+| İşlem Güvenliği (iletişim ve AI Asistan sayfalarında Turnstile için IP adresi, tarayıcı bilgisi ve tarayıcı sinyalleri)                                          | İletişim formunun ve AI Asistan'ın otomatik isteklerden korunması. Doğrulama sayfa açıldığında yüklenir, formu doldurmanızı ya da soru sormanızı beklemez. | Meşru menfaat (KVKK m.5/2-f)                                                                                                                                |
+| Kullanım Bilgileri (Cloudflare Web Analytics: ülke, görüntülenen sayfa, siteye getiren adres, cihaz türü, tarayıcı, işletim sistemi, sayfanın yüklenme süreleri) | Site trafiğinin ve sayfaların yüklenme hızının ölçülmesi                                                                                                   | Meşru menfaat (KVKK m.5/2-f). Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelenlerde ve önce sorulan öteki ziyaretçilerde açık rıza (KVKK m.5/1) |
+| Tercih (tema seçimi)                                                                                                                                             | Sayfanın seçtiğiniz temada sunulması                                                                                                                       | Meşru menfaat (KVKK m.5/2-f)                                                                                                                                |
+| İşlem Güvenliği (iletişim sayfasındaki harita için IP adresi, tarayıcı bilgisi)                                                                                  | İletişim sayfasındaki haritanın gösterilmesi                                                                                                               | Meşru menfaat (KVKK m.5/2-f)                                                                                                                                |
 
 ### İletişim Formu Süreçleri
 
 Bu bölüm web sitemiz üzerinden bizimle iletişime geçmeniz halinde işlediğimiz kişisel veriler hakkında sizleri bilgilendirmek amacıyla hazırlanmıştır.
 
-| Kişisel Veri Kategorisi                                                             | İşlenme Amaçları                                                                                                    | Hukuka Uygunluk Sebebi                                                                                                                                                                                     |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Kimlik (Ad, Soyad), İletişim (E-posta, Telefon), Müşteri İşlem (Firma, Konu, Mesaj) | İletişim taleplerinin alınması ve cevaplanması, Talep ve şikayetlerinizin takibi, Müşteri memnuniyetinin sağlanması | Sözleşme öncesi talep ile ilgili olması (KVKK m.5/2-c), İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) |
-| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)           | Bot ve spam koruması için güvenlik doğrulaması (Turnstile), Otomatik isteklerin engellenmesi                        | Hukuki yükümlülüğümüzü yerine getirebilmesi için zorunlu olması (KVKK m.5/2-ç), Meşru menfaat (KVKK m.5/2-f)                                                                                               |
+| Kişisel Veri Kategorisi                                                                                                             | İşlenme Amaçları                                                                                                    | Hukuka Uygunluk Sebebi                                                                                                                                                                                                         |
+| ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Kimlik (Ad, Soyad), İletişim (E-posta, Telefon), Müşteri İşlem (Firma, Konu, Mesaj), Sistem Verileri (Formun dili, Gönderim zamanı) | İletişim taleplerinin alınması ve cevaplanması, Talep ve şikayetlerinizin takibi, Müşteri memnuniyetinin sağlanması | Bir sözleşmenin kurulmasıyla doğrudan doğruya ilgili olması (KVKK m.5/2-c), İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) |
+| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)                                                           | Bot ve spam koruması için güvenlik doğrulaması (Turnstile), Otomatik isteklerin engellenmesi                        | Meşru menfaat (KVKK m.5/2-f)                                                                                                                                                                                                   |
 
 ### AI Asistan
 
@@ -74,7 +74,7 @@ Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğim
 
 | Kişisel Veri Kategorisi                                                                                                                                                                                                                                                     | İşlenme Amaçları                                                                                                                                            | Hukuka Uygunluk Sebebi                                                                                                                             | Saklama Yöntemi ve Süresi                                                                                       |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)                                                                                                                                                                                                   | Oturum açılmadan önce bot doğrulaması, Otomatik isteklerin engellenmesi                                                                                     | Hukuki yükümlülüğümüzü yerine getirebilmesi için zorunlu olması (KVKK m.5/2-ç), Meşru menfaat (KVKK m.5/2-f)                                       | Şirketimiz saklamaz. Cloudflare'in Turnstile hizmetince işlenir.                                                |
+| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)                                                                                                                                                                                                   | Oturum açılmadan önce bot doğrulaması, Otomatik isteklerin engellenmesi                                                                                     | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Şirketimiz saklamaz. Cloudflare'in Turnstile hizmetince işlenir.                                                |
 | Müşteri İşlem (sorularınız ve asistanın cevapları), İşlem Güvenliği (IP adresi, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği), Sistem Verileri (dil, model, token sayıları, süre, zaman), Bütünlük Verileri (konuşma zincirinin özet değerleri) | AI Asistan'ın sunulması, Hizmet kalitesinin analizi ve iyileştirilmesi, Kötüye kullanımın tespiti, Konuşmanın sonradan değiştirilmediğinin gösterilebilmesi | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) | **Cloudflare D1:** 90 gün. Her gün 03:00'te (UTC) çalışan zamanlanmış bir görev 90 günden eski kayıtları siler. |
 | Müşteri İşlem (konuşmanın metni)                                                                                                                                                                                                                                            | Cevabın üretilmesi için yapay zeka hizmet sağlayıcısına (Anthropic) iletilmesi                                                                              | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Anthropic tarafında en geç 30 gün (ayrıntısı "Saklanma Süreleri" bölümünde).                                    |
 
@@ -96,7 +96,7 @@ Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğim
 
 > Tamamlanan her soru ve cevap, konuşma zincirinin bir halkası olarak kaydedilir. Halkalar birbirine özet değerleriyle (hash) bağlanır. Bu yapı bir konuşmanın sonradan değiştirilmediğini gösterebilmemizi sağlar. Aynı yapı konuşmaların Şirketimiz tarafında okunabilir halde durduğu anlamına da gelir. Bir soru sormadan önce bunu bilmenizi isteriz.
 >
-> Yarıda bıraktığınız bir tur ile asistanın bitiremediği bir cevap (uzunluk sınırında kesilen, yapay zeka modelince reddedilen ya da başka bir nedenle tamamlanmayan) kaydedilmez. AI Gateway bu isteği de görür ve üst verisini kaydeder. Bitirilemeyen cevap ekranda bir notla kalır ve sayfa yenilenince kalkar.
+> Yarıda bıraktığınız bir tur ile asistanın bitiremediği bir cevap (uzunluk sınırında kesilen, yapay zeka modelince reddedilen ya da başka bir nedenle tamamlanmayan) kaydedilmez. AI Gateway bu isteği de görür ve üst verisini kaydeder. Bitirilemeyen cevap ekranda bir notla kalır ve sayfa yenilenince kalkar. Bağlantı kesilirse yarım kalan metnin yerini bir hata iletisi alır.
 
 **Yapay zeka modeline gidenler:**
 
@@ -104,7 +104,7 @@ Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğim
 
 **Sunucu günlükleri:**
 
-> Cloudflare, asistanın sunucusuna gelen her isteğin günlüğünü tutar. Günlük isteğin adresini, başlıklarını ve Cloudflare'in isteğe eklediği bilgilerin bir bölümünü içerir. IP adresiniz istek başlıkları arasındadır. Oturum belirteci de bir istek başlığında gider, günlükte değeri gizlenir. Sunucunun kendi yazdığı günlük satırları mesajlarınızın içeriğini ve IP adresinizi içermez. Bu satırlarda konuşma zincirinin kimliğinin bir parçası, turun sırası, token toplamları, cevabın ilk parçasının ne kadar sürede geldiği ve bir cevap bitirilemediyse bunun nedeni bulunur.
+> Cloudflare, asistanın sunucusuna gelen her isteğin günlüğünü tutar. Günlük isteğin adresini, başlıklarını ve Cloudflare'in isteğe eklediği bilgilerin bir bölümünü içerir. IP adresiniz istek başlıkları arasındadır. Oturum belirteci de bir istek başlığında gider, günlükte değeri gizlenir. Sunucunun kendi yazdığı günlük satırları mesajlarınızın içeriğini ve IP adresinizi içermez. Bu satırlarda konuşma zincirinin kimliğinin bir parçası, turun sırası, token toplamları, cevabın ilk parçasının ne kadar sürede geldiği, oturumun ne zaman biteceği, Turnstile'ın hata kodları ve bir cevap bitirilemediyse o ana kadar yazılan metnin uzunluğu ile bunun nedeni bulunur.
 
 ---
 
@@ -114,15 +114,15 @@ Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğim
 
 ### Kişisel Verileriniz
 
-| Kişisel Veri Kategorisi   | Kişisel Veri                                                                                                                                       | İşlendiği Hizmet                       |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| Kimlik Bilgileri          | Ad, Soyad                                                                                                                                          | İletişim Formu                         |
-| İletişim Bilgileri        | E-posta adresi, Telefon numarası                                                                                                                   | İletişim Formu                         |
-| Müşteri İşlem Bilgileri   | Firma, İletişim konusu, Mesaj içeriği, AI Asistan'a yazdığınız sorular ve aldığınız cevaplar                                                       | İletişim Formu, AI Asistan             |
-| İşlem Güvenliği Bilgileri | IP adresi, Tarayıcı bilgisi ve Turnstile'ın işlediği tarayıcı sinyalleri, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği | Web Sitesi, İletişim Formu, AI Asistan |
-| Kullanım Bilgileri        | Ülke, Görüntülenen sayfa, Siteye getiren adres, Cihaz türü, Tarayıcı, İşletim sistemi, Sayfanın yüklenme süreleri                                  | Web Sitesi                             |
-| Tercih Bilgileri          | Tema tercihi (açık/koyu), Ziyaret ölçümüne verdiğiniz cevap                                                                                        | Web Sitesi                             |
-| Sistem Verileri           | Konuşmanın dili, Kullanılan yapay zeka modeli, Token sayıları, Yanıt süresi, Kayıt zamanı, Konuşma zincirinin özet değerleri                       | AI Asistan                             |
+| Kişisel Veri Kategorisi   | Kişisel Veri                                                                                                                                                            | İşlendiği Hizmet                       |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| Kimlik Bilgileri          | Ad, Soyad                                                                                                                                                               | İletişim Formu                         |
+| İletişim Bilgileri        | E-posta adresi, Telefon numarası                                                                                                                                        | İletişim Formu                         |
+| Müşteri İşlem Bilgileri   | Firma, İletişim konusu, Mesaj içeriği, AI Asistan'a yazdığınız sorular ve aldığınız cevaplar                                                                            | İletişim Formu, AI Asistan             |
+| İşlem Güvenliği Bilgileri | IP adresi, İstenen sayfa, Tarayıcı bilgisi ve Turnstile'ın işlediği tarayıcı sinyalleri, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği       | Web Sitesi, İletişim Formu, AI Asistan |
+| Kullanım Bilgileri        | Ülke, Görüntülenen sayfa, Siteye getiren adres, Cihaz türü, Tarayıcı, İşletim sistemi, Sayfanın yüklenme süreleri                                                       | Web Sitesi                             |
+| Tercih Bilgileri          | Tema tercihi (açık/koyu), Ziyaret ölçümüne verdiğiniz cevap                                                                                                             | Web Sitesi                             |
+| Sistem Verileri           | Konuşmanın dili, Kullanılan yapay zeka modeli, Token sayıları, Yanıt süresi, Kayıt zamanı, Konuşma zincirinin özet değerleri, İletişim formunun dili ve gönderim zamanı | İletişim Formu, AI Asistan             |
 
 ### Özel Nitelikli Kişisel Verileriniz
 
@@ -141,8 +141,9 @@ Artek olarak kişisel verilerinizi elektronik ortamda, otomatik veya kısmen oto
 
 - IP adresiniz ve Cloudflare'in isteğe eklediği ağ ve konum bilgileri, web sitemizi ve sunucularımızı barındıran Cloudflare altyapısı tarafından her istekte belirlenir
 - İletişim ve AI Asistan sayfalarını açtığınızda Cloudflare Turnstile yüklenir ve bot doğrulaması için tarayıcınızdan sinyaller toplar (IP adresi, TLS parmak izi, tarayıcı kimliği gibi)
-- Sayfalarda Cloudflare Web Analytics çalışır. Betik Cloudflare'den yüklenir, sayfa görüntülemelerini ve yüklenme sürelerini ölçer. Ölçümle birlikte ülke, sayfanın yolu, sizi siteye getiren adres, cihaz türü, tarayıcı ve işletim sistemi kaydedilir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere önce sorulur ve kabul etmedikçe betik yüklenmez. Nereden gelirseniz gelin, sayfanın altındaki "Ölçüm tercihi" düğmesiyle ölçümü kapatabilirsiniz
+- Sayfalarda Cloudflare Web Analytics çalışır. Betik Cloudflare'den yüklenir, sayfa görüntülemelerini ve yüklenme sürelerini ölçer. Ölçümle birlikte ülke, sayfanın yolu, sizi siteye getiren adres, cihaz türü, tarayıcı ve işletim sistemi kaydedilir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen, hangi ülkeden geldiği anlaşılamayan ya da tarayıcısı cevabını saklamayan ziyaretçilere önce sorulur ve kabul etmedikçe betik yüklenmez. Nereden gelirseniz gelin, sayfanın altındaki "Ölçüm tercihi" düğmesiyle ölçümü kapatabilirsiniz
 - Tema tercihiniz, yalnızca sitedeki tema düğmesine bastığınızda tarayıcınıza bir çerez olarak yazılır
+- İletişim formuyla birlikte formun dili ve gönderildiği zaman da iletilir
 - AI Asistan'ın her cevabında konuşmanın dili ile model, token, süre ve zaman bilgileri otomatik olarak kaydedilir
 - İletişim sayfasındaki harita OpenFreeMap sunucularından yüklenir. Bu istekler IP adresinizi ve tarayıcı bilgisini OpenFreeMap'e iletir
 
@@ -159,7 +160,8 @@ Bu bölümde aktarım yaptığımız hizmet sağlayıcıları ve aktarım amaçl
 | Alıcı Kategori                  | Firma/Hizmet                                                             | Konum                            | Aktarım Amacı                                                                                                                                                                                                                      |
 | ------------------------------- | ------------------------------------------------------------------------ | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | E-posta hizmet sağlayıcısı      | Resend                                                                   | ABD                              | İletişim formundan gelen mesajın Şirketimizin e-posta adreslerine iletilmesi, Size otomatik yanıt e-postası gönderilmesi                                                                                                           |
-| Yapay zeka hizmet sağlayıcısı   | Anthropic (Claude API)                                                   | ABD                              | AI Asistan'ın cevaplarının üretilmesi                                                                                                                                                                                              |
+| E-posta kutusu hizmeti          | Proton                                                                   | İsviçre, Almanya veya Norveç     | İletişim formundan gelen mesajların ve yazışmaların Şirketimizin e-posta kutularında saklanması                                                                                                                                    |
+| Yapay zeka hizmet sağlayıcısı   | Anthropic (Claude API)                                                   | Saklama ABD, işleme küresel      | AI Asistan'ın cevaplarının üretilmesi                                                                                                                                                                                              |
 | Altyapı ve güvenlik sağlayıcısı | Cloudflare (Pages, Web Analytics, Workers, D1, AI Gateway, Workers Logs) | Küresel Altyapı (Edge Computing) | Web sitesinin barındırılması, Site trafiğinin ölçülmesi (Web Analytics), Sunucu işlevleri ve günlükleri, AI Asistan konuşma kayıtlarının saklanması (D1), Yapay zeka isteklerinin iletilmesi ve üst verilerinin kaydı (AI Gateway) |
 | Güvenlik doğrulama hizmeti      | Cloudflare Turnstile                                                     | Küresel Altyapı (Edge Computing) | Bot koruması, Spam önleme                                                                                                                                                                                                          |
 | Harita hizmeti                  | OpenFreeMap                                                              | Almanya ve Finlandiya (Hetzner)  | İletişim sayfasındaki haritanın stil ve karolarının yüklenmesi                                                                                                                                                                     |
@@ -168,11 +170,12 @@ Bu bölümde aktarım yaptığımız hizmet sağlayıcıları ve aktarım amaçl
 
 #### Yurt Dışı Veri Aktarımı Hakkında
 
-Web sitemiz ve hizmetlerimiz, global teknoloji altyapıları üzerinde çalışmaktadır. Bu kapsamda kişisel verileriniz, hizmet sağlayıcılarımızın bulunduğu ülkelere (özellikle Amerika Birleşik Devletleri) aktarılabilmektedir. Resend gönderdiği e-postaları ve kayıtlarını ABD'de saklar. Anthropic yapay zeka isteklerini ABD'de işler. OpenFreeMap harita karolarını Almanya ve Finlandiya'daki sunuculardan Cloudflare üzerinden sunar, işleteni Macaristan'dadır. Daha detaylı bilgi almak için hizmet sağlayıcılarının kendi veri politikaları incelenebilir.
+Web sitemiz ve hizmetlerimiz, global teknoloji altyapıları üzerinde çalışmaktadır. Bu kapsamda kişisel verileriniz, hizmet sağlayıcılarımızın bulunduğu ülkelere (özellikle Amerika Birleşik Devletleri) aktarılabilmektedir. Resend gönderdiği e-postaları ve kayıtlarını ABD'de saklar. Anthropic kendisinde saklanan verileri ABD'de tutar. Cevabın üretilmesi ise Anthropic'in hizmet verdiği başka bir ülkede de gerçekleşebilir. E-posta kutularımızı sunan Proton bir İsviçre şirketidir ve verileri İsviçre, Almanya ya da Norveç'teki kendi sunucularında saklar. Cloudflare, Turnstile'ın topladığı sinyalleri bot korumasını geliştirmek için kendi adına, veri sorumlusu olarak da işler. OpenFreeMap harita karolarını Almanya ve Finlandiya'daki sunuculardan Cloudflare üzerinden sunar, işleteni Macaristan'dadır. Daha detaylı bilgi almak için hizmet sağlayıcılarının kendi veri politikaları incelenebilir.
 
 **Hizmet Sağlayıcılarımızın Kendi Veri Politikaları:**
 
 - Resend: [https://resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy)
+- Proton: [https://proton.me/mail/privacy-policy](https://proton.me/mail/privacy-policy)
 - Anthropic: [https://www.anthropic.com/privacy](https://www.anthropic.com/privacy)
 - Cloudflare: [https://www.cloudflare.com/privacypolicy/](https://www.cloudflare.com/privacypolicy/)
 - Cloudflare Turnstile: [https://www.cloudflare.com/turnstile-privacy-policy/](https://www.cloudflare.com/turnstile-privacy-policy/)
@@ -196,24 +199,24 @@ Kişisel veriler, ilgili yasal saklama süreleri boyunca veya işleme amaçları
 
 ### İletişim Formu Verileri
 
-| Veri                                            | Saklama Yöntemi               | Saklama Süresi                     | Açıklama                                                                                                       |
-| ----------------------------------------------- | ----------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Ad, Soyad, E-posta, Telefon, Firma, Konu, Mesaj | Şirketimizin e-posta kutuları | Talebinizin karşılanması süresince | Form verileri bir veritabanına yazılmaz, e-posta olarak iletilir.                                              |
-| Aynı veriler ve otomatik yanıt                  | Resend                        | 30 gün (yedeklerde 7 gün daha)     | Resend'in kendi saklama süresidir.                                                                             |
-| IP adresi ve tarayıcı sinyalleri (Turnstile)    | Cloudflare Turnstile          | Şirketimiz saklamaz                | Doğrulama için Cloudflare'e iletilir. Cloudflare'in saklama süresi Turnstile gizlilik ekinde belirtilmemiştir. |
-| İstek günlüğü (IP adresi istek başlıklarında)   | Cloudflare Workers Logs       | 7 gün                              | Form sunucusunun kendi günlük satırları formdaki bilgileri ve IP adresinizi içermez.                           |
+| Veri                                                                            | Saklama Yöntemi                        | Saklama Süresi                     | Açıklama                                                                                                       |
+| ------------------------------------------------------------------------------- | -------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Ad, Soyad, E-posta, Telefon, Firma, Konu, Mesaj, formun dili ve gönderim zamanı | Şirketimizin e-posta kutuları (Proton) | Talebinizin karşılanması süresince | Form verileri bir veritabanına yazılmaz, e-posta olarak iletilir.                                              |
+| Aynı veriler ve otomatik yanıt                                                  | Resend                                 | 30 gün (yedeklerde 7 gün daha)     | Resend'in kendi saklama süresidir.                                                                             |
+| IP adresi ve tarayıcı sinyalleri (Turnstile)                                    | Cloudflare Turnstile                   | Şirketimiz saklamaz                | Doğrulama için Cloudflare'e iletilir. Cloudflare'in saklama süresi Turnstile gizlilik ekinde belirtilmemiştir. |
+| İstek günlüğü (IP adresi istek başlıklarında)                                   | Cloudflare Workers Logs                | 7 gün                              | Form sunucusunun kendi günlük satırları formdaki bilgileri ve IP adresinizi içermez.                           |
 
 ### AI Asistan Verileri
 
-| Veri                                                                                                               | Saklama Yöntemi              | Saklama Süresi                                                                        | Silinme Koşulu                                                                                                                                                                                                |
-| ------------------------------------------------------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Sorular ve cevaplar, IP adresi, ağ ve konum bilgileri, Cloudflare istek kimliği, sistem verileri, zincir değerleri | Cloudflare D1                | 90 gün                                                                                | Her gün 03:00'te (UTC) çalışan zamanlanmış görev 90 günden eski kayıtları **otomatik siler**. Cloudflare'in veritabanı yedekleri (Time Travel) silinen kayıtları en çok 30 gün daha geri getirilebilir tutar. |
-| İstek üst verileri (model, token, maliyet, durum, süre)                                                            | Cloudflare AI Gateway        | Silinene ya da 10.000 kayıtlık sınır dolana kadar (sınır dolunca en eskileri silinir) | İsteğin ve cevabın kendisi kaydedilmez.                                                                                                                                                                       |
-| İstek günlüğü (IP adresi istek başlıklarında)                                                                      | Cloudflare Workers Logs      | 7 gün                                                                                 | Otomatik silinir.                                                                                                                                                                                             |
-| Konuşmanın metni                                                                                                   | Anthropic                    | En geç 30 gün                                                                         | Anthropic'in otomatik silmesidir. Güvenlik sistemlerince işaretlenen içerik en çok 2 yıl, sınıflandırma puanları en çok 7 yıl saklanabilir. Anthropic bu verileri izniniz olmadan model eğitiminde kullanmaz. |
-| Mesaj sayacı (oturum belirtecinin özetiyle)                                                                        | Cloudflare Rate Limiting     | 60 saniye                                                                             | Kaydedilmez, pencere bitince sıfırlanır.                                                                                                                                                                      |
-| Oturum belirteci                                                                                                   | Tarayıcınızın belleği        | En çok 15 dakika                                                                      | Sayfayı kapattığınızda ya da yenilediğinizde silinir.                                                                                                                                                         |
-| Konuşma geçmişi ve konuşma anahtarı                                                                                | Tarayıcınızda yerel depolama | Siz silene kadar                                                                      | Sohbet penceresindeki "Yeni konuşma" düğmesiyle ya da tarayıcı ayarlarından silinir. Son turunun kaydı silinmiş bir konuşma sürdürülemez, yeni bir konuşma başlatmanız gerekir.                               |
+| Veri                                                                                                               | Saklama Yöntemi              | Saklama Süresi                                                                        | Silinme Koşulu                                                                                                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sorular ve cevaplar, IP adresi, ağ ve konum bilgileri, Cloudflare istek kimliği, sistem verileri, zincir değerleri | Cloudflare D1                | 90 gün                                                                                | Her gün 03:00'te (UTC) çalışan zamanlanmış görev 90 günden eski kayıtları **otomatik siler**. Cloudflare'in veritabanı yedekleri (Time Travel) silinen kayıtları en çok 30 gün daha geri getirilebilir tutar.                            |
+| İstek üst verileri (model, token, maliyet, durum, süre)                                                            | Cloudflare AI Gateway        | Silinene ya da 10.000 kayıtlık sınır dolana kadar (sınır dolunca en eskileri silinir) | İsteğin ve cevabın kendisi kaydedilmez.                                                                                                                                                                                                  |
+| İstek günlüğü (IP adresi istek başlıklarında)                                                                      | Cloudflare Workers Logs      | 7 gün                                                                                 | Otomatik silinir.                                                                                                                                                                                                                        |
+| Konuşmanın metni                                                                                                   | Anthropic                    | En geç 30 gün                                                                         | Anthropic'in otomatik silmesidir. Güvenlik sistemlerince işaretlenen içerik en çok 2 yıl, sınıflandırma puanları en çok 7 yıl saklanabilir. Anthropic, müşterisi olan Şirketimiz izin vermedikçe bu verileri model eğitiminde kullanmaz. |
+| Mesaj sayacı (oturum belirtecinin özetiyle)                                                                        | Cloudflare Rate Limiting     | 60 saniye                                                                             | Kaydedilmez, pencere bitince sıfırlanır.                                                                                                                                                                                                 |
+| Oturum belirteci                                                                                                   | Tarayıcınızın belleği        | En çok 15 dakika                                                                      | Sayfayı kapattığınızda ya da yenilediğinizde silinir.                                                                                                                                                                                    |
+| Konuşma geçmişi ve konuşma anahtarı                                                                                | Tarayıcınızda yerel depolama | Siz silene kadar                                                                      | Sohbet penceresindeki "Yeni konuşma" düğmesiyle ya da tarayıcı ayarlarından silinir. Son turunun kaydı silinmiş bir konuşma sürdürülemez, yeni bir konuşma başlatmanız gerekir.                                                          |
 
 > **Önemli Not:** AI Asistan konuşma kayıtlarınız 90 gün saklanır ve her gün 03:00'te (UTC) çalışan bir görevle kendiliğinden silinir. Daha önce silinmesini isterseniz aşağıdaki "İlgili Kişinin Hakları" bölümündeki prosedürü kullanabilirsiniz.
 
@@ -230,7 +233,7 @@ KVKK hükümleri uyarınca, _**Artek İnovasyon Arge San. ve Tic. Ltd. Şti.'ye*
 - **Amaç Öğrenme Hakkı:** Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme
 - **Aktarım Bilgisi Hakkı:** Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme
 - **Düzeltme Hakkı:** Kişisel verilerin eksik veya yanlış işlenmiş olması halinde bunların düzeltilmesini isteme
-- **Silme ve Yok Etme Hakkı:** Kişisel verilerin silinmesini veya yok edilmesini isteme
+- **Silme ve Yok Etme Hakkı:** KVKK'nın 7. maddesinde öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme
 - **Bildirim Hakkı:** Kişisel verilerin düzeltilmesi, silinmesi ya da yok edilmesi halinde bu işlemlerin kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme
 - **İtiraz Hakkı:** İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle kişinin kendisi aleyhine bir sonucun ortaya çıkmasına itiraz etme
 - **Tazminat Hakkı:** Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğraması halinde zararın giderilmesini talep etme
@@ -251,7 +254,27 @@ Konuşma kayıtları sizi tanımlayan bir hesapla değil, konuşmanın yapıldı
 - Konuşma sırasında farklı bir ağ (mobil veri, farklı Wi-Fi) kullandıysanız o ağın IP adresini belirtmelisiniz. Birden fazla IP adresinden konuşma yaptıysanız hepsini belirtmelisiniz.
 - IP adresiniz değişmişse eski IP adresinizi internet servis sağlayıcınızdan öğrenmeniz gerekebilir.
 
-#### 2. Başvuru Yöntemleri
+#### 2. Kısa Yol: Kimlik Bilgisi Gerekmez
+
+Kayıtlar adınızla saklanmaz, bu yüzden silinmeleri için bize kim olduğunuzu söylemeniz gerekmez. Herhangi bir e-posta adresinden [info@artek.tc](mailto:info@artek.tc) adresine şunu yazmanız yeterlidir:
+
+```
+
+Konu: Konuşma Kaydımın Silinmesi - AI Asistan
+
+Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati]
+Konuşmadan bir soru: [Sorunun metni. IP adresini yazdıysanız gerekmez]
+IP Adresi: [Konuşma yaptığınız IP adresi. Soruyu yazdıysanız gerekmez]
+
+Bu bilgilere uyan konuşma kayıtlarımın silinmesini istiyorum.
+
+```
+
+Adınızı, kimlik numaranızı ya da adresinizi yazmayın, bunlar kayıtlarınızı bulmamıza yaramaz. Uyan kayıtları en geç 30 gün içinde siler, sonucu aynı e-posta adresine yazarız.
+
+#### 3. Resmî Başvuru
+
+KVKK'nın 11. maddesine dayanan resmî bir başvuru da yapabilirsiniz. Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilmek için önce bu yolun izlenmesi gerekir (KVKK m.14/2). Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'in 5. maddesi resmî başvuruda ad, kimlik numarası ve adresi zorunlu tutar. Bu bilgileri yalnızca bu yüzden istiyoruz, kayıtlarınızı bulmakta kullanmıyoruz.
 
 **A. KEP (Kayıtlı Elektronik Posta) ile Başvuru (Önerilen):**
 
@@ -264,15 +287,16 @@ Konuşma kayıtları sizi tanımlayan bir hesapla değil, konuşmanın yapıldı
 ```
 
 Ad Soyad: [Adınız Soyadınız]
-İletişim E-posta: [E-posta adresiniz]
-Telefon: [Telefon numaranız]
+T.C. Kimlik No: [Kimlik numaranız. Yabancıysanız uyruğunuz ve pasaport ya da kimlik numaranız]
+Tebligat Adresi: [Yerleşim yeri veya iş yeri adresiniz]
+İletişim E-posta: [Varsa e-posta adresiniz]
+Telefon: [Varsa telefon numaranız]
 
-IP Adresi: [Konuşma yaptığınız IP adresi]
-(Birden fazla IP adresi varsa hepsini listeleyin)
 Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati]
-Konuşmadan bir soru (isteğe bağlı): [Sorunun metni]
+IP Adresi: [Konuşma yaptığınız IP adresi. Birden fazlaysa hepsi]
+Konuşmadan bir soru: [Sorunun metni. IP adresini yazdıysanız gerekmez]
 
-Talep: Belirtilen IP adresi/adreslerine ve tarihlere ait AI Asistan konuşma kayıtlarımın KVKK kapsamında silinmesini talep ediyorum.
+Talep: Yukarıdaki bilgilere uyan AI Asistan konuşma kayıtlarımın KVKK kapsamında silinmesini talep ediyorum.
 
 Tarih: [Başvuru tarihi]
 İmza: [KEP imzası]
@@ -283,21 +307,26 @@ Tarih: [Başvuru tarihi]
 
 - Adres: Artek İnovasyon Arge San. ve Tic. Ltd. Şti., Çalca Osb Mah. 1 Cad. No:1/3 İç Kapı:218 Merkez - Kütahya / Türkiye
 - Başvuru formunu yazdırarak imzalayıp posta yoluyla veya elden teslim edebilirsiniz
-- Kimlik belgesi fotokopisi eklemeyi unutmayın
 
 **C. Noter Kanalıyla:**
 
 - Yukarıdaki fiziki adrese noter kanalıyla talebi iletebilirsiniz
 
-#### 3. Başvuruda Bulunması Gereken Bilgiler
+**D. Diğer Yollar:**
+
+- Başvurunuzu güvenli elektronik imza ya da mobil imzayla imzalayarak veya daha önce bize bildirdiğiniz e-posta adresinizden [info@artek.tc](mailto:info@artek.tc) adresine gönderebilirsiniz
+
+#### 4. Resmî Başvuruda Bulunması Gereken Bilgiler
 
 - **Zorunlu:**
 
-- Ad, Soyad
+- Ad, Soyad ve başvuru yazılı ise imza
 
-- İletişim bilgileri (e-posta, telefon)
+- T.C. Kimlik Numarası, yabancılar için uyruk ve pasaport ya da kimlik numarası
 
-- T.C. Kimlik Numarası veya Kimlik Belgesi fotokopisi
+- Tebligata esas yerleşim yeri veya iş yeri adresi
+
+- Varsa e-posta adresi ve telefon numarası
 
 - **IP adresi ve yaklaşık tarih ya da konuşmadan bir sorunun metni ve yaklaşık tarih**
 
@@ -307,10 +336,10 @@ Tarih: [Başvuru tarihi]
 
 - Ek açıklamalar
 
-#### 4. İşlem Süreci
+#### 5. İşlem Süreci
 
 1. **Başvuru Alındı (0-3 gün):**
-   - Başvurunuz tarafımıza ulaştıktan sonra kimlik doğrulaması yapılır
+   - Resmî başvuruda zorunlu bilgilerin tam olup olmadığına bakılır
    - Başvurunun alındığına dair bilgilendirme e-postası gönderilir
 
 2. **İnceleme ve Sorgulama (3-15 gün):**
@@ -327,32 +356,30 @@ Tarih: [Başvuru tarihi]
 
 **Not:** Mesaj sayacı ve oturum belirteci zaten kaydedilmez (sunucu günlüğünde belirtecin değeri gizlenir). Sunucu günlükleri 7 gün sonra, Anthropic'teki kopyalar en geç 30 gün sonra kendiliğinden silinir. Tarayıcınızdaki konuşma geçmişini sohbet penceresindeki "Yeni konuşma" düğmesiyle kendiniz silebilirsiniz.
 
-#### 5. Yanıt Süresi ve Ücret
+#### 6. Yanıt Süresi ve Ücret
 
 - **Yanıt Süresi:** Başvurular en geç **30 gün** içinde ücretsiz olarak sonuçlandırılır.
 - **Ücret:** İşlem ücretsizdir. Ancak, işlemin ayrıca bir maliyeti gerektirmesi halinde Kişisel Verileri Koruma Kurulu tarafından belirlenen tarifedeki ücret alınabilir.
 
 ### İletişim Formu Verilerinin Silinmesi İçin Başvuru
 
-İletişim formuyla gönderdiğiniz bilgiler Şirketimizin e-posta kutularında, yazdığınız e-posta adresiyle birlikte durur. Silinmesini istiyorsanız yukarıdaki KEP adresine ya da formda kullandığınız e-posta adresinden [info@artek.tc](mailto:info@artek.tc) adresine şu metni gönderebilirsiniz:
+İletişim formuyla gönderdiğiniz bilgiler Şirketimizin e-posta kutularında, yazdığınız e-posta adresiyle birlikte durur. Silinmeleri için formda kullandığınız e-posta adresinden [info@artek.tc](mailto:info@artek.tc) adresine şunu yazmanız yeterlidir. Adresin aynı olması mesajın sizden geldiğini gösterir, başka kimlik bilgisi istemiyoruz:
 
 ```
 
-Konu: KVKK Kapsamında Veri Silme Talebi - İletişim Formu
+Konu: İletişim Formu Mesajımın Silinmesi
 
-Ad Soyad: [Formda yazdığınız ad ve soyad]
-E-posta: [Formda yazdığınız e-posta adresi]
 Yaklaşık tarih: [Formu gönderdiğiniz tarih]
 
-Talep: Yukarıdaki bilgilerle gönderdiğim iletişim formu mesajının ve bu mesajdaki kişisel verilerimin KVKK kapsamında silinmesini talep ediyorum.
+Bu e-posta adresiyle gönderdiğim iletişim formu mesajının silinmesini istiyorum.
 
 ```
 
-Bu başvuruda IP adresi istemiyoruz: form mesajı IP adresinizi taşımaz. E-posta hizmetimiz Resend'deki kopya en geç 30 gün içinde, yedeklerden de 7 gün sonra kendiliğinden silinir.
+O e-posta adresine artık erişemiyorsanız ya da resmî bir başvuru yapmak istiyorsanız yukarıdaki resmî başvuru yöntemlerini kullanabilirsiniz. IP adresi istemiyoruz: form mesajı IP adresinizi taşımaz. E-posta hizmetimiz Resend'deki kopya en geç 30 gün içinde, yedeklerden de 7 gün sonra kendiliğinden silinir.
 
 ### Diğer KVKK Hakları İçin Başvuru
 
-Silme hakkı dışındaki diğer KVKK haklarınızı (bilgi alma, düzeltme, itiraz vb.) kullanmak için yukarıdaki başvuru yöntemlerini kullanabilirsiniz. Bu talepler için IP adresi belirtmeniz gerekmeyebilir.
+Silme hakkı dışındaki diğer KVKK haklarınızı (bilgi alma, düzeltme, itiraz vb.) kullanmak için yukarıdaki resmî başvuru yöntemlerini kullanabilirsiniz. Bu talepler için IP adresi belirtmeniz gerekmeyebilir.
 
 ---
 
@@ -369,7 +396,7 @@ Artek olarak kişisel verilerinizin gizliliğini ve güvenliğini korumaya önem
 - **Veri bütünlüğü:** Konuşma kayıtları birbirine özet değerleriyle bağlanır, değiştirilmiş bir geçmiş reddedilir
 - **İstek ve harcama sınırları:** Oturum başına ve site genelinde istek sınırları, günlük ve aylık harcama tavanları
 - **Anahtarların korunması:** Yapay zeka hizmet sağlayıcısının anahtarı tarayıcıya gönderilmez, Cloudflare AI Gateway'de saklanır
-- **İçerik güvenlik politikası:** Sayfalar yalnızca izin verilen kaynaklardan betik, yazı tipi ve bağlantı yükler
+- **İçerik güvenlik politikası:** Sayfalar yalnızca sunucunun her sayfa için verdiği tek kullanımlık anahtarı taşıyan betikleri ve onların yüklediklerini çalıştırır, yazı tiplerini ve bağlantıları yalnızca izin verilen kaynaklara açar
 
 ### İdari Güvenlik Önlemleri
 
@@ -420,7 +447,7 @@ AI Asistan ve sitenin bazı işlevleri tarayıcınızın yerel depolamasını ku
 | `chunk-reload:<sayfa adresi>`   | Session Storage | Bir sayfa parçası yüklenemediğinde sayfanın bir kez yenilendiğini (yalnızca zaman) | Sekmeyi kapattığınızda                                |
 | `react-router-scroll-positions` | Session Storage | Sayfalar arasında gezinirken sayfaların kaydırma konumları                         | Sekmeyi kapattığınızda                                |
 
-- **Konum:** Bu veriler yalnızca sizin cihazınızda tutulur. Konuşma geçmişi, konuşmanın sürdürülebilmesi için her mesajla birlikte sunucuya gönderilir.
+- **Konum:** Bu veriler sizin cihazınızda tutulur. Konuşma geçmişi, konuşmanın sürdürülebilmesi için her mesajla birlikte sunucuya gönderilir. Tamamlanan sorular ve cevaplar ayrıca Cloudflare D1'de 90 gün saklanır.
 - **Oturum belirteci:** AI Asistan'ın oturum belirteci yerel depolamaya yazılmaz, yalnızca sayfanın belleğinde tutulur.
 - **Bitirilemeyen cevaplar:** Asistanın bitiremediği bir cevap geçmişe yazılmaz.
 - **Kontrol:** Konuşma geçmişini sohbet penceresindeki "Yeni konuşma" düğmesiyle, diğer verileri tarayıcınızın ayarlarından silebilirsiniz.
@@ -437,7 +464,7 @@ Bilgisayarınızda halihazırda bulunan çerezleri ve yerel depolamadaki veriler
 
 ### KVKK Nedir?
 
-KVKK (Kişisel Verilerin Korunması Kanunu), 24 Mart 2016 tarihinde Türkiye Büyük Millet Meclisi'nde kabul edilmiş ve 7 Nisan 2016 tarihli 29677 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girmiştir.
+KVKK (Kişisel Verilerin Korunması Kanunu), 24 Mart 2016 tarihinde Türkiye Büyük Millet Meclisi'nde kabul edilmiş ve 7 Nisan 2016 tarihli 29677 sayılı Resmi Gazete'de yayımlanmıştır. İlgili kişinin haklarını düzenleyen 11. madde ile bazı maddeler yayımdan altı ay sonra, diğer maddeler yayım tarihinde yürürlüğe girmiştir.
 
 Kanun, kişisel verilerin gizliliğinin sağlanması, korunması ve izinsiz kullanımının önüne geçilmesi gibi temel amaçlar çerçevesinde tüm veri işleyen kişi ve kurumların uyumluluğunu esas almıştır. Şirketimiz de, tüm kuruluşlar gibi bu Kanuna uymakla yükümlüdür ve Şirketimizin tüm süreçlerinde işlenen kişisel veriler bu kapsamdadır.
 
@@ -454,8 +481,8 @@ Kişisel veriler üzerinde gerçekleştirilen her türlü işlem "veri işleme" 
 KVKK'nın 5. maddesinin 2. fıkrasında yer alan hukuka uygunluk nedenleri oluştuğunda veya ilgili kişi açık rıza verdiğinde veri işleme hakkı doğar:
 
 - **KVKK m.5/2-a:** Kanunlarda açıkça öngörülmesi
-- **KVKK m.5/2-b:** Fiili imkansızlık nedeniyle rızasını açıklayamayacak durumda bulunan kişinin hayatı veya beden bütünlüğünün korunması için zorunlu olması
-- **KVKK m.5/2-c:** Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması
+- **KVKK m.5/2-b:** Fiili imkansızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için zorunlu olması
+- **KVKK m.5/2-c:** Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla, sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması
 - **KVKK m.5/2-ç:** Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması
 - **KVKK m.5/2-d:** İlgili kişinin kendisi tarafından alenileştirilmiş olması
 - **KVKK m.5/2-e:** Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması
@@ -485,7 +512,7 @@ Merkez - Kütahya / Türkiye
 
 Bu Aydınlatma Metni, yasal düzenlemelere uyum sağlamak veya hizmetlerimizde yapılan değişiklikleri yansıtmak amacıyla zaman zaman güncellenebilir. Güncellemeler bu sayfada yayımlandığı anda yürürlüğe girer.
 
-28 Aralık 2026: Yapay zeka ajanı metnin her yerinde sitedeki adıyla, "AI Asistan" olarak anılıyor. Turnstile doğrulamasının iletişim ve AI Asistan sayfaları açıldığında yüklendiği yazıldı. Konuşmanın dili ve Cloudflare istek kimliği eksik oldukları listelere eklendi. İletişim formu verilerinin silinmesi için nasıl başvurulacağı eklendi. Sayfalarda çalışan Cloudflare Web Analytics ölçümü ve Cloudflare panelinden izlenen trafik istatistikleri anlatıldı. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere ölçümden önce soruluyor, her ziyaretçi ölçümü sayfanın altından kapatabiliyor.
+28 Aralık 2026: Yapay zeka ajanı metnin her yerinde sitedeki adıyla, "AI Asistan" olarak anılıyor. Turnstile doğrulamasının iletişim ve AI Asistan sayfaları açıldığında yüklendiği yazıldı. Konuşmanın dili ve Cloudflare istek kimliği eksik oldukları listelere eklendi. İletişim formu verilerinin silinmesi için nasıl başvurulacağı eklendi. Sayfalarda çalışan Cloudflare Web Analytics ölçümü ve Cloudflare panelinden izlenen trafik istatistikleri anlatıldı. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere ölçümden önce soruluyor, her ziyaretçi ölçümü sayfanın altından kapatabiliyor. Kayıtların kimlik bilgisi vermeden silinmesi için kısa bir yol eklendi. Resmî başvurunun örnek metni Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'in aradığı bilgilerle tamamlandı. E-posta kutularımızı sunan Proton alıcılara eklendi, Anthropic'in verileri nerede sakladığı ve işlediği ayrı ayrı yazıldı.
 
 26 Aralık 2026: Sayfanın dili artık adresten okunuyor (`/tr/…`, `/en/…`). Dil tercihi çerezi (`preferred_locale`) artık yazılmıyor ve okunmuyor.
 
