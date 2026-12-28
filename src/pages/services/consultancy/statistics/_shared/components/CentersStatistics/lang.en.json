@@ -1,7 +1,10 @@
 {
   "centersStatistics": {
     "activeCenters": "Number of Active {centerType} Centers",
-    "totalPersonnel": "Total Personnel (Including support staff)",
+    "totalPersonnel": {
+      "rd": "Total Personnel (Including support staff)",
+      "design": "Total Personnel"
+    },
     "educationLevel": {
       "title": "Personnel Distribution by Education Level",
       "bachelor": "Bachelor's Degree",
@@ -19,7 +22,10 @@
       "registered": "Registered Patents",
       "applied": "In Application"
     },
-    "foreignPartnership": "Foreign/Foreign Partnership {centerType} Centers"
+    "foreignPartnership": {
+      "rd": "Foreign/Foreign Partnership R&D Centers",
+      "design": "Foreign/Foreign Partnership Companies with a Design Center"
+    }
   },
   "centerType": {
     "rd": "R&D",

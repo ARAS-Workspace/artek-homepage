@@ -61,7 +61,7 @@ The figures are as of 2026-11-30.
 | Technology and Software | 289 | Software, Computer and Communication Technologies, Electronics |
 | Automotive and Supplier Industry | 164 | Automotive Supplier Industry, Automotive, Automotive Design and Engineering |
 | Machinery and Manufacturing Industry | 222 | Machinery and Equipment Manufacturing, Manufacturing Industry, HVAC |
-| Chemistry and Healthcare Sector | 167 | Chemistry, Pharmaceuticals, Healthcare, Cosmetics and Cleaning Products, Medical |
+| Chemicals and Healthcare Sector | 167 | Chemicals, Pharmaceuticals, Healthcare, Cosmetics and Cleaning Products, Medical |
 | Consumer and Food Industry | 195 | Textile, Food Industry, Durable Consumer Goods, Furniture, Packaging, Paper and Paper Products |
 | Defense and Security | 76 | Defense Industry, Aviation, Weapons and Ammunition Manufacturing |
 | Energy and Infrastructure | 66 | Energy, Engineering/Architecture Activities, Cement and Cement Products, Construction |
@@ -79,7 +79,7 @@ The figures are as of 2026-11-30.
 | Automotive Supplier Industry | 134 |
 | Software | 128 |
 | Computer and Communication Technologies | 85 |
-| Chemistry | 80 |
+| Chemicals | 80 |
 | Textile | 77 |
 | Electronics | 76 |
 | Food Industry | 67 |
@@ -134,7 +134,7 @@ The figures are as of 2026-11-30.
 
 **Tab: Table View**
 
-| City | Number of R&D Centers |
+| Province | Number of R&D Centers |
 |---|---|
 | İstanbul | 425 |
 | Ankara | 169 |
@@ -198,11 +198,11 @@ The figures are as of 2026-11-30.
 
 ## List of R\&D Centers
 
-| Company Name | City | Sector |
+| Company Name | Province | Sector |
 |---|---|---|
 | 2m Kablo Sanayi ve Ticaret A.Ş. | Tekirdağ | Electronics |
 | 2N Medya Anonim Şirketi | İstanbul | Media and Communication |
-| 3-S Mühendislik Müşavirlik San. ve Tic. A.Ş. | Düzce | Chemistry |
+| 3-S Mühendislik Müşavirlik San. ve Tic. A.Ş. | Düzce | Chemicals |
 | 3BFAB Teknoloji Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
 | 3E Elektro Optik Sistemler Sanayi ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
 | 3EN Savunma ve Havacılık Sistemleri A.Ş. | Ankara | Defense Industry |
@@ -213,17 +213,17 @@ The figures are as of 2026-11-30.
 | Abdi İbrahim İlaç Sanayi ve Ticaret A.Ş. (Abdibio Şubesi) | İstanbul | Pharmaceuticals |
 | Abdi İbrahim İlaç Sanayi ve Ticaret A.Ş. (Esenyurt Şubesi) | İstanbul | Pharmaceuticals |
 | Abdulkadir Özcan Otomotiv Lastik Sanayi Ve Ticaret Anonim Şirketi | Çankırı | Automotive Supplier Industry |
-| Achitex Minerva Kimya Ltd. Şti. | İstanbul | Chemistry |
+| Achitex Minerva Kimya Ltd. Şti. | İstanbul | Chemicals |
 | Acıbadem Teknoloji Anonim Şirketi | İstanbul | Software |
 | ACV Süspansiyon Sistemleri Anonim Şirketi | Konya | Automotive Supplier Industry |
-| Adel Kalemcilik Ticaret Ve Sanayi Anonim Şirketi | Kocaeli | Chemistry |
+| Adel Kalemcilik Ticaret Ve Sanayi Anonim Şirketi | Kocaeli | Chemicals |
 | Adesso Turkey Bilgi Teknolojileri Ltd. Şti. | İstanbul | Computer and Communication Technologies |
 | Adm Elektrik Dağıtım Anonim Şirketi | Denizli | Energy |
 | Adresgezgini Yazılım Tasarım Bilişim İletişim ve Reklam Hizmetleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Computer and Communication Technologies |
 | Aep Anadolu Etap Penkon Gıda ve Tarım Ürünleri San. ve Tic. A.Ş. | Balıkesir | Agriculture |
 | AGM Teknoloji Yatırım Sanayi Ticaret A.Ş. | İstanbul | Telecommunication |
 | AGRA Fintech Yazılım Çözümleri A.Ş. | İstanbul | Software |
-| Agrobest Grup Tarım İlaçları Tohumculuk İmalat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Manisa | Chemistry |
+| Agrobest Grup Tarım İlaçları Tohumculuk İmalat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Manisa | Chemicals |
 | Agromar Marmara Tarım Ürünleri San. ve Tic. A.Ş. | Bursa | Agriculture |
 | Ağaoğlu Tekstil San. ve Tic. A.Ş. | Uşak | Textile |
 | Ağteks Örme Ve Tekstil Endüstrileri Sanayi Ve Ticaret Limited Şirketi | İstanbul | Machinery and Equipment Manufacturing |
@@ -235,36 +235,36 @@ The figures are as of 2026-11-30.
 | Akafor Membran Sistemleri Sanayi Ve Ticaret Limited Şirketi | Düzce | Food Industry |
 | Akana Mühendislik ve Ticaret A.Ş. | Ankara | Defense Industry |
 | Akbaşlar Tekstil Enerji San. ve Tic. A.Ş. | Bursa | Textile |
-| Akcoat İleri Kimyasal Kaplama Malzemeleri San. ve Tic. A.Ş. | Sakarya | Chemistry |
+| Akcoat İleri Kimyasal Kaplama Malzemeleri San. ve Tic. A.Ş. | Sakarya | Chemicals |
 | Akdaş Döküm San. Ve Tic. A.Ş. | Ankara | Foundry |
 | Akdaş Silah Anonim Şirketi | Konya | Manufacturing Industry |
-| Akdeniz Chemson Kimya San. Ve Tic. A.Ş. | İzmir | Chemistry |
+| Akdeniz Chemson Kimya San. Ve Tic. A.Ş. | İzmir | Chemicals |
 | Akedaş Elektrik Dağıtım Anonim Şirketi | Kahramanmaraş | Energy |
 | Akgün Bilgisayar Program Ve Hizmetleri Sanayi Ticaret Anonim Şirketi | Ankara | Software |
 | Akım Metal Sanayi Ve Ticaret A.Ş. | İstanbul | Manufacturing Industry |
 | Akın Yazılım Bilgisayar İthalat İhracat Sanayi ve Ticaret Limited Şirketi | Konya | Machinery and Equipment Manufacturing |
-| Akkim Kimya Sanayi ve Ticaret A.Ş. | Yalova | Chemistry |
-| Akkim Yapı Kimyasalları San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| Akkim Kimya Sanayi ve Ticaret A.Ş. | Yalova | Chemicals |
+| Akkim Yapı Kimyasalları San. ve Tic. A.Ş. | İstanbul | Chemicals |
 | Akko Makina Sanayi ve Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
-| Akpa Kimya Ambalaj San. ve Tic. A.Ş. | Tekirdağ | Chemistry |
+| Akpa Kimya Ambalaj San. ve Tic. A.Ş. | Tekirdağ | Chemicals |
 | Aksa Akrilik Kimya San. A.Ş. | Yalova | Textile |
 | Aksa İleri Kompozit Teknolojileri ve Havacılık Sanayi Anonim Şirketi Malıköy OSB 2 Şubesi | Ankara | Manufacturing Industry |
 | Aksa Jeneratör San. A.Ş. | Tekirdağ | Energy |
 | Aksuvital Doğal Ürünler Gıda San. Ve Tic. A.Ş. | İstanbul | Food Industry |
 | Aktaş Hava Süspansiyon Sistemleri Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
 | Akyapak Uluslararası Dış Tic. Makina San. ve Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
-| Akzo Nobel Server Boya Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Chemistry |
-| Akzonobel Kemipol A.Ş. | İzmir | Chemistry |
+| Akzo Nobel Server Boya Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Chemicals |
+| Akzonobel Kemipol A.Ş. | İzmir | Chemicals |
 | Al-kor Makine Kalıp Sanayi Ve Ticaret A.Ş. | İstanbul | Automotive Supplier Industry |
 | Alapala Makina Gıda San. ve Tic. A.Ş. | Çorum | Machinery and Equipment Manufacturing |
 | Alarko Carrier Sanayi ve Ticaret A.Ş. | Kocaeli | HVAC |
 | Alcatel Lucent Teletaş Telekomünikasyon Anonim Şirketi | İstanbul | Telecommunication |
-| Alfa Kimya Anonim Şirketi | İstanbul | Chemistry |
+| Alfa Kimya Anonim Şirketi | İstanbul | Chemicals |
 | Alfa Tohum Tarım Gıda İnşaat Hayvancılık Pazarlama San. ve Tic. Ltd. Şti. | Balıkesir | Agriculture |
 | Alışan Lojistik A.Ş. | İstanbul | Transportation and Logistics |
 | Ali Raif İlaç Sanayi A.Ş. | İstanbul | Pharmaceuticals |
 | Alkın Kompresör San. ve Tic. Ltd. Şti. | İzmir | Machinery and Equipment Manufacturing |
-| All Alçı San. ve Tic. A.Ş. | Batman | Chemistry |
+| All Alçı San. ve Tic. A.Ş. | Batman | Chemicals |
 | Almaxtex Tekstil Sanayi ve Ticaret A.Ş. | Bursa | Textile |
 | AloTech İletişim Teknolojileri Ticaret A.Ş. | İstanbul | Software |
 | Alp Havacılık Sanayi ve Ticaret A.Ş. | Eskişehir | Aviation |
@@ -275,7 +275,7 @@ The figures are as of 2026-11-30.
 | Alterna Gıda Sanayi Pazarlama Ve Ticaret A.Ş. | İstanbul | Food Industry |
 | Altınay Robot Teknolojileri San.ve Tic. A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
 | Altıparmak Gıda San. ve Tic. A.Ş. | İstanbul | Food Industry |
-| Altium International Laboratuvar Cihazları A.Ş. | İstanbul | Chemistry |
+| Altium International Laboratuvar Cihazları A.Ş. | İstanbul | Chemicals |
 | Amadeus Bilgi Teknolojisi Hizmetleri Anonim Şirketi | İstanbul | Software |
 | Anadolu Ajansı Türk A.Ş. | Ankara | Media and Communication |
 | Anadolu Anonim Türk Sigorta Şirketi | İstanbul | Banking and Finance |
@@ -393,7 +393,7 @@ The figures are as of 2026-11-30.
 | Baylan Ölçü Aletleri Sanayi Ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
 | Bayramoğlu Endüstriyel Çelik Anonim Şirketi | Bursa | Manufacturing Industry |
 | Bekamak Makina Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
-| Belgin Madeni Yağlar Tic. ve San. A.Ş. | Kocaeli | Chemistry |
+| Belgin Madeni Yağlar Tic. ve San. A.Ş. | Kocaeli | Chemicals |
 | Bellona Mobilya Sanayi ve Ticaret A.Ş. | Kayseri | Furniture |
 | Bentaş Bentonit Madencilik Sanayi ve Ticaret Anonim Şirketi | Ordu | Manufacturing Industry |
 | Berdan Cıvata Enerji İmalat Savunma Sanayi ve Laboratuar Hizmetleri Ticaret Anonim Şirketi | Mersin | Machinery and Equipment Manufacturing |
@@ -406,7 +406,7 @@ The figures are as of 2026-11-30.
 | Bestaş Elektronik Optik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
 | Beta Enerji ve Teknoloji Anonim Şirketi | Adana | Energy |
 | Beta Gıda Sanayi ve Ticaret A.Ş. | Adana | Food Industry |
-| Betek Boya Ve Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Betek Boya Ve Kimya Sanayi A.Ş. | Kocaeli | Chemicals |
 | Beyaz Kağıt ve Hijyenik Ürünler Tem. İnş. San. Tic. A.Ş. | Adana | Cosmetics and Cleaning Products |
 | Beyçelik Gestamp Şasi Otomotiv Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Bıçakcılar Tıbbi Cihazlar Sanayi ve Ticaret A.Ş. (Çamlıca Şubesi) | İstanbul | Medical |
@@ -439,13 +439,13 @@ The figures are as of 2026-11-30.
 | Bosch Sanayi ve Ticaret Anonim Şirketi (BMG-8TR) | Bursa | Automotive Supplier Industry |
 | Bosch Termoteknik Isıtma ve Klima San. Tic. A.Ş. | Manisa | HVAC |
 | Bossa Ticaret ve Sanayi İşletmeleri T. A.Ş. | Adana | Textile |
-| BOTEK Ar-Ge Kimya A.Ş. | Ankara | Chemistry |
+| BOTEK Ar-Ge Kimya A.Ş. | Ankara | Chemicals |
 | Boyner Büyük Mağazacılık A.Ş. | İstanbul | Software |
 | Bozankaya Raylı Sistemler A.Ş. | Ankara | Automotive |
 | Brisa Bridgestone Sabancı Lastik Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Bsh Ev Aletleri Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Durable Consumer Goods |
 | BTC Bilişim Hizmetleri Anonim Şirketi | İstanbul | Software |
-| Btm Bitümlü Tecrit Maddeleri Sanayi ve Ticaret A.Ş. | İzmir | Chemistry |
+| Btm Bitümlü Tecrit Maddeleri Sanayi ve Ticaret A.Ş. | İzmir | Chemicals |
 | BTS Kurumsal Bilişim Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
 | Butkon Asansör Mühendislik İnşaat Doğalgaz Gıda Sanayi ve Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
 | BVS Bülbüloğlu Vinç San. ve Tic. A.Ş. | Ankara | Machinery and Equipment Manufacturing |
@@ -491,7 +491,7 @@ The figures are as of 2026-11-30.
 | Çözüm Makina Sanayi ve Ticaret Ltd. Şti. | İstanbul | Computer and Communication Technologies |
 | Çözümevi Yönetim Danışmanlığı ve Bilgisayar Yazılım Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Çuhadaroğlu Metal Sanayi ve Pazarlama A.Ş. | İstanbul | Ferrous and Non-Ferrous Metals |
-| Çukurova Kimya Endüstrisi A.Ş. | Manisa | Chemistry |
+| Çukurova Kimya Endüstrisi A.Ş. | Manisa | Chemicals |
 | Çukurova Makina İmalat ve Ticaret A.Ş. | Mersin | Machinery and Equipment Manufacturing |
 | D Fast Dağıtım Hizmetleri Ve Lojistik Anonim Şirketi | İstanbul | Transportation and Logistics |
 | D Ödeme Elektronik Para ve Ödeme Hizmetleri A.Ş. | İstanbul | Software |
@@ -500,7 +500,7 @@ The figures are as of 2026-11-30.
 | DAIKIN Isıtma ve Soğutma Sistemleri San. Tic. A.Ş. | Sakarya | HVAC |
 | Daiichi Elektronik San. ve Tic. A.Ş. | Kocaeli | Engineering/Architecture Activities |
 | Dalgakıran Makina Sanayi ve Ticaret A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
-| Danfoss Polimer Sanayi A.Ş. | Tekirdağ | Chemistry |
+| Danfoss Polimer Sanayi A.Ş. | Tekirdağ | Chemicals |
 | Danone Tikveşli Gıda Ve İçecek San. Ve Tic. A.Ş. | Kırklareli | Food Industry |
 | Datamind Bilişim Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | David Walker Kozmetik Sanayi ve Ticaret Anonim Şirketi | Ankara | Cosmetics and Cleaning Products |
@@ -517,7 +517,7 @@ The figures are as of 2026-11-30.
 | Demo Plastik Ürünleri San. ve Tic. A.Ş. | Bursa | Tire-Plastic-Rubber |
 | Demsay Elektronik Sanayi ve Ticaret Anonim Şirketi | İstanbul | Electronics |
 | Dener Makina Sanayi ve Ticaret Anonim Şirketi | Kayseri | Machinery and Equipment Manufacturing |
-| Denge Kimya ve Tekstil San. Tic. A.Ş. | Tekirdağ | Chemistry |
+| Denge Kimya ve Tekstil San. Tic. A.Ş. | Tekirdağ | Chemicals |
 | Dentaş Kağıt Sanayi A.Ş. | Denizli | Paper and Paper Products |
 | Desi Alarm Ve Güvenlik Sistemleri Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Electronics |
 | Desird Tasarım Arge Anonim Şirketi | Antalya | Engineering/Architecture Activities |
@@ -565,15 +565,15 @@ The figures are as of 2026-11-30.
 | Durmazlar Makine Sanayi ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
 | Durukan Şekerleme San. ve Tic. A.Ş. | Ankara | Food Industry |
 | Durum Gıda Sanayi ve Ticaret Anonim Şirketi (Arbella) | Mersin | Food Industry |
-| Dyo Boya Fabrikaları San. ve Tic. A.Ş. (Kocaeli) | Kocaeli | Chemistry |
-| Dyo Boya Fabrikaları Sanayi ve Ticaret A.Ş. (İzmir) | İzmir | Chemistry |
+| Dyo Boya Fabrikaları San. ve Tic. A.Ş. (Kocaeli) | Kocaeli | Chemicals |
+| Dyo Boya Fabrikaları Sanayi ve Ticaret A.Ş. (İzmir) | İzmir | Chemicals |
 | E Data Elektronik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
 | E-berk Makina Metalurji İnşaat Turizm Danışmanlık İthalat İhracat Sanayi Ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
 | E-Kalite Yazılım Donanım Mühendislik Tasarım Ve İnternet Hizmetleri Sanayi Ticaret Limited Şirketi | Ankara | Computer and Communication Technologies |
 | Eae Elektrik Asansör Endüstrisi İnşaat San. ve Tic. A.Ş. | İstanbul | Electronics |
 | EAE Elektrik Aydınlatma Endüstri Sanayi ve Ticaret A.Ş. | Kocaeli | Electronics |
 | Eae Teknoloji Araştırma Geliştirme Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
-| Ece Boya Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Ece Boya Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Eczacıbaşı Bilişim Sanayi ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Eczacıbaşı Yapı Gereçleri Sanayi ve Ticaret A.Ş. | Bilecik | Ceramic and Refractory |
 | Eds Elektronik Destek Sanayi Ve Ticaret Limited Şirketi | İstanbul | Electronics |
@@ -581,12 +581,12 @@ The figures are as of 2026-11-30.
 | EFG Elektrik Enerji Anonim Şirketi | Diyarbakır | Energy |
 | Ege Dinamik Mühendislik Elektromekanik Enerji Ve Robot Sistemleri Sanayi Ve Ticaret Anonim Şirketi | İzmir | Defense Industry |
 | Ege Fren Sanayii ve Ticaret A.Ş. | İzmir | Automotive Supplier Industry |
-| Ege Profil Tic. ve San. A.Ş. | İzmir | Chemistry |
+| Ege Profil Tic. ve San. A.Ş. | İzmir | Chemicals |
 | Egger Dekor Anonim Şirketi | Kocaeli | Forest Products |
 | Eker Süt Ürünleri Gıda San. Ve Tic. A.Ş. | Bursa | Food Industry |
 | Ekol Lojistik A.Ş. | İstanbul | Transportation and Logistics |
 | Eksagate Elektronik Mühendislik ve Bilgisayar San. Tic. A.Ş. | İstanbul | Computer and Communication Technologies |
-| Eksoy Kimya Sanayi ve Ticaret A.Ş. | Adana | Chemistry |
+| Eksoy Kimya Sanayi ve Ticaret A.Ş. | Adana | Chemicals |
 | Eksun Gıda Tarım Sanayi Ve Ticaret Anonim Şirketi | Tekirdağ | Food Industry |
 | Ektam Makine Sanayi ve Ticaret A.Ş. | İzmir | Machinery and Equipment Manufacturing |
 | Elatek Kauçuk Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
@@ -601,7 +601,7 @@ The figures are as of 2026-11-30.
 | Elkon Elektrik Sanayi ve Ticaret A.Ş. | İstanbul | Electronics |
 | Elkon Elevatör Konveyör ve Makina San. ve Tic. A.Ş. | Tekirdağ | Machinery and Equipment Manufacturing |
 | Elsis Elektronik Sistemler Sanayi A.Ş. | Ankara | Electronics |
-| Elso Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Elso Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemicals |
 | Eltaş Transformatör San. ve Tic. A.Ş. | İzmir | Energy |
 | Elvan Gıda Sanayi Ve Ticaret A.Ş. | İstanbul | Food Industry |
 | Elyaf Tekstil Sanayi ve Ticaret Anonim Şirketi | Bursa | Textile |
@@ -628,7 +628,7 @@ The figures are as of 2026-11-30.
 | Erak Giyim Sanayi ve Ticaret A.Ş. | Tekirdağ | Textile |
 | Eralp Makine Kazan Kimya Ve Ekipmanları Sanayi Ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
 | Erbay Alüminyum İnş. San. ve Tic. A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
-| Erca Group Kimya San. ve Tic. A.Ş. | Tekirdağ | Chemistry |
+| Erca Group Kimya San. ve Tic. A.Ş. | Tekirdağ | Chemicals |
 | Ereğli Demir Ve Çelik Fabrikaları T. A.Ş. | Zonguldak | Ferrous and Non-Ferrous Metals |
 | Eren Balatacılık Sanayi Ve Ticaret Anonim Şirketi | İzmir | Automotive Supplier Industry |
 | Eren Perakende ve Tekstil A.Ş. (Ar-Ge-1) | Tekirdağ | Textile |
@@ -654,7 +654,7 @@ The figures are as of 2026-11-30.
 | Esan Eczacıbaşı Endüstriyel Hammaddeler Sanayi ve Ticaret A.Ş. | İstanbul | Mining |
 | Esit Elektronik Anonim Şirketi | İstanbul | Electronics |
 | Eska Valve Anonim Şirketi | Sakarya | Manufacturing Industry |
-| Eskim Kimya Sanayi ve Ticaret Anonim Şirketi | Eskişehir | Chemistry |
+| Eskim Kimya Sanayi ve Ticaret Anonim Şirketi | Eskişehir | Chemicals |
 | Estaş Eksantrik Sanayi Ve Ticaret A.Ş. | Sivas | Automotive Supplier Industry |
 | Eti Bakır Anonim Şirketi | Samsun | Mining |
 | Eti Gıda Sanayi ve Ticaret A.Ş. | Eskişehir | Food Industry |
@@ -692,7 +692,7 @@ The figures are as of 2026-11-30.
 | Fibrobeton Yapı Elemanları Sanayi İnşaat Ve Ticaret Anonim Şirketi | Düzce | Manufacturing Industry |
 | Fimak Fırın Makinaları İmalatı Sanayi ve Ticaret A.Ş. | Konya | Machinery and Equipment Manufacturing |
 | Fkt Koltuk Sistemleri A.Ş. | Bursa | Automotive Supplier Industry |
-| Flokser Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Flokser Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemicals |
 | Floteks Plastik Sanayi ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
 | FNSS Savunma Sistemleri A.Ş. | Ankara | Defense Industry |
 | Fompak Ambalaj Ve Poliüretan Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
@@ -724,7 +724,7 @@ The figures are as of 2026-11-30.
 | Gen İlaç ve Sağlık Ürünleri Sanayi Ticaret Anonim Şirketi | Ankara | Pharmaceuticals |
 | GENETİKA Tohum Tarım İthalat İhracat Tic. Ltd. Şti. | Antalya | Agriculture |
 | Gensenta İlaç Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Pharmaceuticals |
-| Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. | Kocaeli | Chemistry |
+| Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. | Kocaeli | Chemicals |
 | Genveon İlaç Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Pharmaceuticals |
 | Ges Teknik Klima Kontrol Ve Otomasyon Sistemleri Sanayi Ticaret Anonim Şirketi | İstanbul | Electronics |
 | Gesbey Enerji Türbini Kule Üretim Sanayi ve Ticaret Anonim Şirketi | Balıkesir | Energy |
@@ -735,13 +735,13 @@ The figures are as of 2026-11-30.
 | Golive Yazılım Hizmetleri Anonim Şirketi | İstanbul | Software |
 | Göknur Gıda Maddeleri Enerji İml. İth. İhr. Tic. ve San. A.Ş. | Niğde | Food Industry |
 | Grammer Koltuk Sistemleri Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
-| Green Chemicals Kimyasal Maddeler Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Green Chemicals Kimyasal Maddeler Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Green Transfo Energy Turkey Enerji Endüstrisi San. ve Tic. A.Ş. | Kocaeli | Energy |
 | Grid Solutions Enerji Endüstrisi Anonim Şirketi | Kocaeli | Energy |
 | GST Elektronik A.Ş. | Uşak | Electronics |
 | Gtc Güneş Sanayi Ve Ticaret A.Ş. | Niğde | Energy |
-| Gübre Fabrikaları T. A.Ş. | Kocaeli | Chemistry |
-| Gülçiçek Kimya ve Uçanyağlar Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Gübre Fabrikaları T. A.Ş. | Kocaeli | Chemicals |
+| Gülçiçek Kimya ve Uçanyağlar Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Güleryüz Karoseri Otomotiv Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive |
 | Gülle Entegre Tekstil İşletmeleri Eml. Dan. San. ve Tic. A.Ş. | Tekirdağ | Textile |
 | Gümüş Arslan Genel Mak. İmal. Ener. ve Isı Sis. San. Tic. Ltd. Şti. | Bursa | Machinery and Equipment Manufacturing |
@@ -768,7 +768,7 @@ The figures are as of 2026-11-30.
 | Havelsan Hava Elektronik Sanayi Ve Ticaret A.Ş. (Ankara) | Ankara | Defense Industry |
 | Havelsan Hava Elektronik Sanayi Ve Ticaret A.Ş. (İstanbul) | İstanbul | Defense Industry |
 | Havelsan Teknoloji Radar (HTR) Sanayi Ve Ticaret Anonim Şirketi | Ankara | Defense Industry |
-| Hayat Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Hayat Kimya Sanayi A.Ş. | Kocaeli | Chemicals |
 | Hektaş Ticaret Türk A.Ş. (Ankara - Yüksek Teknoloji) | Ankara | Agriculture |
 | Hektaş Ticaret Türk A.Ş. (Gebze Şubesi) | Kocaeli | Agriculture |
 | Hektaş Ticaret Türk A.Ş. (Orhangazi Şubesi) | Bursa | Agriculture |
@@ -808,7 +808,7 @@ The figures are as of 2026-11-30.
 | Işık Plastik San. ve Dış Tic. Paz. A.Ş. | Kocaeli | Tire-Plastic-Rubber |
 | Işık Tarım Ürünleri San. Ve Tic. A.Ş. | İzmir | Agriculture |
 | Işıksoy Tekstil A.Ş. | Bursa | Textile |
-| İba Kimya Sanayi ve Ticaret A.Ş. | Ankara | Chemistry |
+| İba Kimya Sanayi ve Ticaret A.Ş. | Ankara | Chemicals |
 | İbraş Kauçuk Otomotiv Yan Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
 | İçdaş Çelik Enerji Tersane ve Ulaşım Sanayi Anonim Şirketi | Çanakkale | Ferrous and Non-Ferrous Metals |
 | İdea Teknoloji Çözümleri Bilgisayar San. ve Tic. A.Ş. | İstanbul | Software |
@@ -831,13 +831,13 @@ The figures are as of 2026-11-30.
 | İnoksan Mutfak Sanayi Ve Ticaret A.Ş. | Bursa | Machinery and Equipment Manufacturing |
 | İnsu Teknik Makine Sanayi Ve Ticaret Anonim Şirketi | Bursa | Automotive Supplier Industry |
 | İntergen Genetik ve Nadir Hastalıklar Tanı Araştırma ve Uygulama Merkezi A.Ş. | Ankara | Healthcare |
-| İnterplast Kimya San. Ve Tic. A.Ş. | İstanbul | Chemistry |
+| İnterplast Kimya San. Ve Tic. A.Ş. | İstanbul | Chemicals |
 | İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş. | İstanbul | Electronics |
 | İskur Denim İşletmeleri San. ve Tic. A.Ş. | Kahramanmaraş | Textile |
 | İskur Tekstil Enerji Ticaret ve Sanayi A.Ş. | Kahramanmaraş | Textile |
 | İsnet İstanbul Nettelekomünikasyon Elektronik Servis Hizmetleri Ticaret ve Sanayi A.Ş. | İstanbul | Telecommunication |
 | İspak Esnek Ambalaj Sanayi Anonim Şirketi | Kocaeli | Packaging |
-| İstanbul Gübre Sanayii Anonim Şirketi (Kütahya) | Kütahya | Chemistry |
+| İstanbul Gübre Sanayii Anonim Şirketi (Kütahya) | Kütahya | Chemicals |
 | İstanbul Takas ve Saklama Bankası A.Ş. | İstanbul | Banking and Finance |
 | İstanbul Tarım San. ve Tic. A.Ş. | Antalya | Agriculture |
 | İstanbul Teknik İnşaat San. ve Tic. A.Ş. | İstanbul | Construction |
@@ -847,28 +847,28 @@ The figures are as of 2026-11-30.
 | İşbir Sentetik Dokuma Sanayi A.Ş. | Balıkesir | Textile |
 | İtech Robotik Otomasyon Yen. Enerji Eğt. Med. Taah. San. Ve Tic. Ltd. Şti. | Isparta | Software |
 | İzmir Doğalgaz Dağıtım Ticaret ve Taahhüt Anonim Şirketi | İzmir | Energy |
-| İzmir Eğitim Sağlık Sanayi Yatırım A.Ş. | Manisa | Chemistry |
+| İzmir Eğitim Sağlık Sanayi Yatırım A.Ş. | Manisa | Chemicals |
 | İzsal Bilgi Sistemleri ve Gayrimenkul Geliştirme A.Ş. | İstanbul | Computer and Communication Technologies |
 | Jforce Bilişim Teknolojileri Anonim Şirketi | İstanbul | Software |
-| Jotun Boya Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Chemistry |
+| Jotun Boya Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Chemicals |
 | K.f.c. Gıda A.Ş. | İzmir | Food Industry |
 | Kadifeteks Mensucat Sanayi A.Ş. (İstanbul Şubesi) | İstanbul | Textile |
 | Kadifeteks Mensucat Sanayi A.Ş. (Kuzuluk Şubesi) | Sakarya | Textile |
 | Kahramanmaraş Kağıt Sanayi ve Ticaret A.Ş. | Kahramanmaraş | Paper and Paper Products |
 | Kale Bağlantı Teknolojileri Sanayi ve Ticaret Anonim Şirketi | İstanbul | Automotive Supplier Industry |
-| Kale Care Chemicals Kimyevi Maddeler Anonim Şirketi | Kocaeli | Chemistry |
+| Kale Care Chemicals Kimyevi Maddeler Anonim Şirketi | Kocaeli | Chemicals |
 | Kale Jet Motorları Sanayi A.Ş. | İstanbul | Aviation |
 | Kale Kilit ve Kalıp Sanayi Anonim Şirketi | Tekirdağ | Manufacturing Industry |
 | Kale Oto Radyatör Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Automotive Supplier Industry |
 | Kalekalıp Makina Ve Kalıp Sanayi Anonim Şirketi | İstanbul | Defense Industry |
-| Kalekim Kimyevi Maddeler Sanayi Ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Kalekim Kimyevi Maddeler Sanayi Ve Ticaret A.Ş. | İstanbul | Chemicals |
 | Kaleseramik Çanakkale Kalebodur Seramik San. A.Ş. | Çanakkale | Ceramic and Refractory |
 | Kalibre Boru San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Kalyon Güneş Teknolojileri Üretim Anonim Şirketi | Ankara | Energy |
 | Kambeton A.Ş. | Adana | Construction |
-| Kanat Boyacılık Ticaret ve Sanayi A.Ş. | İzmir | Chemistry |
+| Kanat Boyacılık Ticaret ve Sanayi A.Ş. | İzmir | Chemicals |
 | Kanca El Aletleri Dövme Çelik ve Makine Sanayi A.Ş. | Kocaeli | Automotive Supplier Industry |
-| Kansai Altan Boya Sanayi ve Ticaret A.Ş. | İzmir | Chemistry |
+| Kansai Altan Boya Sanayi ve Ticaret A.Ş. | İzmir | Chemicals |
 | Kansan Makina Kağıt San. ve Tic. A.Ş. | İzmir | Machinery and Equipment Manufacturing |
 | Kaplanlar Soğutma San. ve Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
 | Kar Metal Sanayi Ve Ticaret Limited Şirketi | Sakarya | Machinery and Equipment Manufacturing |
@@ -891,11 +891,11 @@ The figures are as of 2026-11-30.
 | Kastaş Sızdırmazlık Teknolojileri San. ve Tic. A.Ş. | İzmir | Tire-Plastic-Rubber |
 | Katmerciler Araç Üstü Ekipman San. ve Tic. A.Ş. | İzmir | Automotive |
 | Kayalar Bakır Alaşımları San. ve Tic. A.Ş. | Tekirdağ | Ferrous and Non-Ferrous Metals |
-| Kayalar Kimya San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| Kayalar Kimya San. ve Tic. A.Ş. | İstanbul | Chemicals |
 | Kayhan Ertuğrul Makina Sanayi ve Ticaret A.Ş. | Burdur | Machinery and Equipment Manufacturing |
 | Kayseri Şeker Fabrikası A.Ş. | Kayseri | Food Industry |
 | Kazlıçeşme Deri Ürünleri Araştırma Geliştirme San. ve Tic. Ltd. Şti | İstanbul | Leather and Leather Products |
-| Kempropol Kimyasal Ve Polimer Maddeler Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Chemistry |
+| Kempropol Kimyasal Ve Polimer Maddeler Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Chemicals |
 | Kent Kart Ege Elektronik San. ve Tic. A.Ş. | İzmir | Electronics |
 | Kentpar Otomotiv Yedek Parça A.Ş. | Konya | Automotive Design and Engineering |
 | Keramik Makina Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Machinery and Equipment Manufacturing |
@@ -906,7 +906,7 @@ The figures are as of 2026-11-30.
 | Kırpart Otomotiv Parçaları San. Ve Tic. A.Ş. | Bursa | Automotive Supplier Industry |
 | Kızılay İçecek A.Ş. | Afyonkarahisar | Food Industry |
 | KİM Kayseri İleri Malzemeler Sanayi ve Teknoloji A.Ş. | Kayseri | Defense Industry |
-| Kimteks Poliüretan Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Kimteks Poliüretan Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | KİPAŞ Kağıt Sanayi İşletmeleri A.Ş. | Kahramanmaraş | Paper and Paper Products |
 | Kipaş Mensucat İşletmeleri A.Ş. | Kahramanmaraş | Textile |
 | KKB Kredi Kayıt Bürosu Anonim Şirketi | İstanbul | Computer and Communication Technologies |
@@ -931,7 +931,7 @@ The figures are as of 2026-11-30.
 | Korkmaz Mutfak Eşyaları San. ve Tic. A.Ş. | İstanbul | Durable Consumer Goods |
 | Kormas Elektrikli Motor Sanayi ve Ticaret A.Ş. | Kocaeli | Electronics |
 | Korteks Mensucat San. ve Tic. A.Ş. | Bursa | Textile |
-| Koruma Klor Alkali Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Koruma Klor Alkali Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Kosan Kozmetik Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Cosmetics and Cleaning Products |
 | Kösedağ Tel Örme Çit Sanayi ve Ticaret İthalat İhracat Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
 | Krea İçerik Hizmetleri Ve Prodüksiyon A.Ş. | İstanbul | Computer and Communication Technologies |
@@ -950,7 +950,7 @@ The figures are as of 2026-11-30.
 | Küçükler Tekstil Sanayi ve Ticaret A.Ş. | Kayseri | Textile |
 | Kümaş Manyezit Sanayi A.Ş. | Kütahya | Ceramic and Refractory |
 | Kütahya Porselen Sanayi A.Ş. | Kütahya | Ceramic and Refractory |
-| Latro Kimya Dış Ticaret A.Ş. | İstanbul | Chemistry |
+| Latro Kimya Dış Ticaret A.Ş. | İstanbul | Chemicals |
 | Lentatek Uzay Havacılık ve Teknoloji A.Ş. | Ankara | Defense Industry |
 | Lettra Teknoloji Anonim Şirketi | Ankara | Software |
 | Lidersan Sağlık ve Gıda A.Ş. | Gaziantep | Healthcare |
@@ -958,7 +958,7 @@ The figures are as of 2026-11-30.
 | Limak Çimento Sanayi ve Ticaret Anonim Şirketi | Ankara | Cement and Cement Products |
 | Linkas Teknoloji San. Tic. A.Ş. | Ankara | Electronics |
 | Litum Bilgi Teknolojileri Sanayi ve Dış Ticaret Anonim Şirketi | İzmir | Computer and Communication Technologies |
-| Livzym Biyoteknoloji Araştırma Geliştirme Sanayi ve Ticaret Anonim Şirketi | İstanbul | Chemistry |
+| Livzym Biyoteknoloji Araştırma Geliştirme Sanayi ve Ticaret Anonim Şirketi | İstanbul | Chemicals |
 | Logos Kimya Teknolojileri Sanayi ve Ticaret Ltd. Şti. | Ankara | Machinery and Equipment Manufacturing |
 | Loodos Teknoloji Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Lotte Chemical Turkey Yüzey Tasarımları Sanayi ve Ticaret A.Ş. | Manisa | Construction |
@@ -983,8 +983,8 @@ The figures are as of 2026-11-30.
 | Maptriks Bilişim Teknolojileri Sanayi Ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Marelli Mako Turkey Elektrik Sanayi Ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
 | Maritaş Denim San. Tic. A.Ş. | Kahramanmaraş | Textile |
-| Marlateks Teknoloji Tekstil Makine Ve Kimya San. Tic. A.ş. | İstanbul | Chemistry |
-| Marshall Boya ve Vernik San. A.Ş. | Kocaeli | Chemistry |
+| Marlateks Teknoloji Tekstil Makine Ve Kimya San. Tic. A.ş. | İstanbul | Chemicals |
+| Marshall Boya ve Vernik San. A.Ş. | Kocaeli | Chemicals |
 | Martur Sünger ve Koltuk Tesisleri Tic. ve San. A.Ş. | Bursa | Automotive Supplier Industry |
 | Maspo Enerji San. ve Tic. A.Ş. | Manisa | Energy |
 | Master Savunma ve Bilişim Teknolojileri Sanayi Ticaret Anonim Şirketi | Ankara | Defense Industry |
@@ -1009,7 +1009,7 @@ The figures are as of 2026-11-30.
 | Memak Plastik Gıda Makina Sanayi Ticaret Anonim Şirketi | Konya | Machinery and Equipment Manufacturing |
 | Menderes Tekstil Sanayi ve Ticaret A.Ş. | Denizli | Textile |
 | Mepsan Petrol Cih. San. ve Tic. A.Ş. | Konya | Machinery and Equipment Manufacturing |
-| Mercan Kimya San. Tic. Anonim Şirketi | Denizli | Chemistry |
+| Mercan Kimya San. Tic. Anonim Şirketi | Denizli | Chemicals |
 | Mercedes Benz Türk A.Ş. (Aksaray) | Aksaray | Automotive |
 | Mercedes Benz Türk A.Ş. (İstanbul) | İstanbul | Automotive |
 | Merih Asansör Sanayi Ve Ticaret Anonim Şirketi | Ankara | Machinery and Equipment Manufacturing |
@@ -1019,7 +1019,7 @@ The figures are as of 2026-11-30.
 | Mesa Makina Döküm Gıda Sanayi Ve Ticaret A.Ş. | Konya | Automotive Supplier Industry |
 | Mesan Kilit Anonim Şirketi | İstanbul | Machinery and Equipment Manufacturing |
 | Metal Ve Yapı Sistemleri Ticaret A.Ş. | İstanbul | Construction |
-| Metaltek Teknoloji Laboratuvarı Eğitim ve Danışmanlık Hizmetleri Sanayi Ticaret Limited Şirketi | Ankara | Chemistry |
+| Metaltek Teknoloji Laboratuvarı Eğitim ve Danışmanlık Hizmetleri Sanayi Ticaret Limited Şirketi | Ankara | Chemicals |
 | Metrik Bilgisayar Yaz. Dan. Ser. San. Tic. Ltd. Şti. | İstanbul | Software |
 | Metro İstanbul Sanayi ve Ticaret Anonim Şirketi | İstanbul | Transportation and Logistics |
 | Metropal Kurumsal Hizmetler Anonim Şirketi | İstanbul | Software |
@@ -1028,7 +1028,7 @@ The figures are as of 2026-11-30.
 | Migros Ticaret A.Ş. | İstanbul | Retail |
 | Milvus Robotics Teknoloji Anonim Şirketi | Ankara | Machinery and Equipment Manufacturing |
 | Mirsis Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
-| Mks Devo Kimya Sanayi Ticaret A.Ş. | Balıkesir | Chemistry |
+| Mks Devo Kimya Sanayi Ticaret A.Ş. | Balıkesir | Chemicals |
 | MLP Sağlık Hizmetleri A.Ş. | İstanbul | Healthcare |
 | MMM ERBA Makina Otomotiv Proje Çelik Müh. Eğitim Ve Dan. İnş. Enerji Taah. Sanayi Ve Ticaret A.Ş. | Ankara | Machinery and Equipment Manufacturing |
 | MND İzolasyon ve Teknoloji Sanayi Ticaret Anonim Şirketi | Manisa | Machinery and Equipment Manufacturing |
@@ -1068,7 +1068,7 @@ The figures are as of 2026-11-30.
 | Nexans Türkiye Endüstri Ve Ticaret A.Ş. (Denizli) | Denizli | Electronics |
 | Nexans Türkiye Endüstri Ve Ticaret A.Ş. (İstanbul) | İstanbul | Electronics |
 | Next4biz Bilgi Teknolojileri A.Ş. | İstanbul | Computer and Communication Technologies |
-| NF Kimya Sanayi ve Dış Ticaret Anonim Şirketi | Denizli | Chemistry |
+| NF Kimya Sanayi ve Dış Ticaret Anonim Şirketi | Denizli | Chemicals |
 | NG Kütahya Seramik Anonim Şirketi | Kütahya | Ceramic and Refractory |
 | Ng Lojistik Pazarlama Yatırım ve Gayrimenkul A.Ş. | Kütahya | Machinery and Equipment Manufacturing |
 | Nit Örme Tekstil Sanayi ve Ticaret Ltd. Şti. | İstanbul | Machinery and Equipment Manufacturing |
@@ -1111,7 +1111,7 @@ The figures are as of 2026-11-30.
 | Optimus Solutions Teknoloji Üretim Sanayi Tic. A.Ş. | İstanbul | Electronics |
 | Orau Orhan Otomotiv Kontrol Sistemleri Sanayi A.Ş. | Bursa | Automotive Supplier Industry |
 | Ordulu Teknoloji Anonim Şirketi | Ankara | Software |
-| Organik Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Organik Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemicals |
 | Orge Grup Yapı Mobilya Anonim Şirketi | Aydın | Furniture |
 | Orion Innovation Bilgi Teknolojileri Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Ormo Yün İplik Sanayi ve Ticaret A.Ş. | Bursa | Textile |
@@ -1157,28 +1157,28 @@ The figures are as of 2026-11-30.
 | Petektar Tohum Sanayi Ticaret Anonim Şirketi | Antalya | Agriculture |
 | Petlas Lastik Sanayi ve Ticaret A.Ş. | Kırşehir | Tire-Plastic-Rubber |
 | Petrol Ofisi Anonim Şirketi | Kocaeli | Oil and Petroleum Products |
-| Petroyağ ve Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Chemistry |
+| Petroyağ ve Kimyasalları San. ve Tic. A.Ş. | Kocaeli | Chemicals |
 | Phi Metal San. Ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Pınar Entegre Et ve Un Sanayii Anonim Şirketi | İzmir | Food Industry |
 | Pınar Süt Mamulleri Sanayii A.Ş. | İzmir | Food Industry |
 | Pilenpak Ambalaj San. ve Tic. A.Ş. | Manisa | Packaging |
 | Pilot Taşıt Koltukları Sanayi ve Ticaret A.Ş. | Bursa | Automotive Supplier Industry |
 | Pimsa Otomotiv A.Ş. | Kocaeli | Automotive Supplier Industry |
-| Pimtaş Plastik İnşaat Malzemeleri San. Tic. A.Ş. | Kocaeli | Chemistry |
+| Pimtaş Plastik İnşaat Malzemeleri San. Tic. A.Ş. | Kocaeli | Chemicals |
 | Pirelli Otomobil Lastikleri A.Ş. | Kocaeli | Automotive Supplier Industry |
-| Plastay Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Plastay Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Plasti-Med Plastik Medikal Ürn. San. Tic. Ltd. Şti. | İstanbul | Healthcare |
 | Pleksan Plastik Eşya Kalıp Sanayi A.Ş. | İstanbul | Tire-Plastic-Rubber |
 | Poelsan Plastik Sanayi ve Ticaret Anonim Şirketi | Samsun | Tire-Plastic-Rubber |
 | Poıntr Bilişim A.Ş. | İstanbul | Software |
 | Polat Makina Sanayi ve Ticaret A.Ş. | Aydın | Machinery and Equipment Manufacturing |
-| Poleks Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemistry |
+| Poleks Kimya Sanayi ve Ticaret A.Ş. | İstanbul | Chemicals |
 | Polen Un ve Gıda Katkı Maddeleri San. ve Tic. A.Ş. | İstanbul | Food Industry |
 | Polgün Su Kaydırakları Oyun Parkları Ahşap Sanayii İnşaat Turizm İthalat İhracat Pazarlama Limited Şirketi | Muğla | Machinery and Equipment Manufacturing |
 | Polifarma İlaç Sanayi Ve Ticaret A.Ş. | Tekirdağ | Pharmaceuticals |
 | Polin Su Parkları Ve Havuz Sistemleri A.Ş. | Kocaeli | Manufacturing Industry |
-| Polisan Kansai Boya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
-| Polisan Kimya Sanayi A.Ş. | Kocaeli | Chemistry |
+| Polisan Kansai Boya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
+| Polisan Kimya Sanayi A.Ş. | Kocaeli | Chemicals |
 | Poloptech Optik ve Uzay Sanayi Ticaret Anonim Şirketi | Ankara | Defense Industry |
 | Polyteks Tekstil Sanayi Araştırma ve Eğitim A.Ş. | Bursa | Textile |
 | Porland Porselen San. ve Tic. A.Ş. | Bilecik | Ceramic and Refractory |
@@ -1198,14 +1198,14 @@ The figures are as of 2026-11-30.
 | Proted Protez Ortez Anonim Şirketi | Ankara | Healthcare |
 | Protel Bilgisayar A.Ş. | İstanbul | Computer and Communication Technologies |
 | Psl Elek. San. ve Tic. A.Ş. | Antalya | Machinery and Equipment Manufacturing |
-| Pulver Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Pulver Kimya Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Pusula Kurumsal İş Çözümleri Yazılım Danışmanlık Ve Ticaret Anonim Şirketi | İstanbul | Software |
 | Pürplast Otomotiv Sanayi ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Qnb Bank Anonim Şirketi | İstanbul | Banking and Finance |
 | RADİM RADYATÖR SANAYİ VE TİCARET ANONİM ŞİRKETİ | Eskişehir | HVAC |
 | Radkor Eğitim-Öğretim Sağlık Ürünleri Enerji Elektrik Elektronik ve Bilişim Teknolojileri Limited Şirketi | Ankara | Machinery and Equipment Manufacturing |
 | Rapsodo Yazılım Anonim Şirketi | İzmir | Computer and Communication Technologies |
-| Ravago Petrokimya Üretim A.Ş. | Kocaeli | Chemistry |
+| Ravago Petrokimya Üretim A.Ş. | Kocaeli | Chemicals |
 | RC Endüstri Ulaşım Araçları A.Ş. | Sakarya | Machinery and Equipment Manufacturing |
 | Reaksiyon Kimya A.Ş. | Kocaeli | Oil and Petroleum Products |
 | Rebul Kozmetik Sanayi ve Ticaret A.Ş. | Tekirdağ | Cosmetics and Cleaning Products |
@@ -1225,12 +1225,12 @@ The figures are as of 2026-11-30.
 | Rönesans Holding A.Ş. | Ankara | Construction |
 | Rs İnternet Pazarlama Anonim Şirketi | İstanbul | Computer and Communication Technologies |
 | Rta Laboratuvarları Biyolojik Ürünler İlaç ve Makine San. Tic. A.Ş. | Kocaeli | Healthcare |
-| RTC Kimya İthalat İhracat Sanayi ve Ticaret Ltd. Şti. | Kocaeli | Chemistry |
-| Rudolf Duraner Kimyevi Madde Tic. San. A.Ş. | Bursa | Chemistry |
+| RTC Kimya İthalat İhracat Sanayi ve Ticaret Ltd. Şti. | Kocaeli | Chemicals |
+| Rudolf Duraner Kimyevi Madde Tic. San. A.Ş. | Bursa | Chemicals |
 | S.y.k. Tekstil Sanayi Ve Ticaret Anonim Şirketi | Bursa | Textile |
 | Saattek Yazılım Danışmanlık ve Ticaret Ltd. Şti. | Kastamonu | Computer and Communication Technologies |
 | Sabancı Dijital Teknoloji Hizmetleri A.Ş. | İstanbul | Software |
-| Safa Tarım A.Ş. | Konya | Chemistry |
+| Safa Tarım A.Ş. | Konya | Chemicals |
 | Sağlam Metal Sanayi ve Ticaret A.Ş. | Kocaeli | Ferrous and Non-Ferrous Metals |
 | Sahabt Yazılım Danışmanlık ve Eğitim Anonim Şirketi | İstanbul | Software |
 | Sahibinden Bilgi Teknolojileri Paz. ve Tic. A.Ş. | İstanbul | Software |
@@ -1242,7 +1242,7 @@ The figures are as of 2026-11-30.
 | Samsun Yurt Savunma Sanayi ve Ticaret Anonim Şirketi (Nuri Killigil) | Samsun | Defense Industry |
 | Samsung Electronics Elektronik San. ve Tic. Ltd. Şti. | Tekirdağ | Telecommunication |
 | Sanel Sanayi Elektroniği İmalat Ve Ticaret Anonim Şirketi | İstanbul | Automotive Supplier Industry |
-| Sanipak Sağlıklı Yaşam Ürünleri Sanayi ve Ticaret A.Ş. | Kocaeli | Chemistry |
+| Sanipak Sağlıklı Yaşam Ürünleri Sanayi ve Ticaret A.Ş. | Kocaeli | Chemicals |
 | Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (Gaziantep Şubesi) | Gaziantep | Textile |
 | Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (Havlu Şubesi) | Gaziantep | Textile |
 | Sanko Tekstil İşletmeleri Sanayi ve Ticaret A.Ş. (İsko Şubesi) | Bursa | Textile |
@@ -1253,7 +1253,7 @@ The figures are as of 2026-11-30.
 | Sarkuysan Elektrolitik Bakır Sanayi Ve Ticaret A.Ş. | Kocaeli | Foundry |
 | Sarsılmaz Silah Sanayi A.Ş. | Düzce | Defense Industry |
 | Sarten Ambalaj Sanayi ve Ticaret A.Ş. | İstanbul | Packaging |
-| Saruhan Kimya ve Temizlik Ürünleri San. Tic. A.Ş. | Tekirdağ | Chemistry |
+| Saruhan Kimya ve Temizlik Ürünleri San. Tic. A.Ş. | Tekirdağ | Chemicals |
 | Sasa Polyester Sanayi A.Ş. | Adana | Manufacturing Industry |
 | Savronik Elektronik Sanayi ve Ticaret A.Ş. (Ankara) | Ankara | Electronics |
 | Savronik Elektronik Sanayi ve Ticaret A.Ş. (Eskişehir) | Eskişehir | Electronics |
@@ -1265,7 +1265,7 @@ The figures are as of 2026-11-30.
 | Sedef Gemi İnşaatı Anonim Şirketi | İstanbul | Maritime |
 | Sefine Denizcilik Tersanecilik Turizm San. ve Tic. A.Ş. | Yalova | Maritime |
 | Segmentify Yazılım Anonim Şirketi | İstanbul | Computer and Communication Technologies |
-| Seluz Kimya ve Kozmetik Sanayi A.Ş. | İstanbul | Chemistry |
+| Seluz Kimya ve Kozmetik Sanayi A.Ş. | İstanbul | Chemicals |
 | Sem-As Gıda Turizm Sanayi ve Ticaret Limited Şirketi | Ankara | Food Industry |
 | Sempa Pompa Makina A.Ş. | Konya | Machinery and Equipment Manufacturing |
 | Sentes-Bir Metalurji Kimya Enerji Üretim ve Geri Dönüşüm Teknolojileri Sanayi Ticaret Anonim Şirketi | İzmir | Ferrous and Non-Ferrous Metals |
@@ -1277,13 +1277,13 @@ The figures are as of 2026-11-30.
 | Sestek Ses ve İletişim Bilgisayar Tek. San. ve Tic. A.Ş. (Ankara) | Ankara | Software |
 | Sestek Ses ve İletişim Bilgisayar Tek. San. ve Tic. A.Ş. (İstanbul) | İstanbul | Computer and Communication Technologies |
 | Set Medikal Sanayi ve Ticaret A.Ş. | İstanbul | Medical |
-| Setaş Kimya Sanayi A.Ş. (Çerkezköy Şubesi) | Tekirdağ | Chemistry |
-| Setaş Kimya Sanayi A.Ş. (Gebze Şubesi) | Kocaeli | Chemistry |
+| Setaş Kimya Sanayi A.Ş. (Çerkezköy Şubesi) | Tekirdağ | Chemicals |
+| Setaş Kimya Sanayi A.Ş. (Gebze Şubesi) | Kocaeli | Chemicals |
 | Setur Servis Turistik A.Ş. | İstanbul | Software |
 | Seval Kablo Aydınlatma Cihazları İthalat İhracat Sanayi ve Ticaret Anonim Şirketi | Aydın | Energy |
 | Seyir Mobil Yazılım Elektronik Otomasyon Sistemleri Sanayi ve Ticaret A.Ş. | Kocaeli | Software |
 | Seyir Savunma Anonim Şirketi | Ankara | Defense Industry |
-| SIEGWERK Baskı Mürekkepleri San. ve Tic. A.Ş. | İstanbul | Chemistry |
+| SIEGWERK Baskı Mürekkepleri San. ve Tic. A.Ş. | İstanbul | Chemicals |
 | Sıo Automotıve Taşıt Yedek Parça Sanayi ve Ticaret A.Ş. | Tekirdağ | Automotive Supplier Industry |
 | Sibernetik Makina ve Otomasyon Uygulamaları San. Tic. A.Ş. | Bursa | Machinery and Equipment Manufacturing |
 | Siemens Gamesa Renewable Enerji Anonim Şirketi | İzmir | Energy |
@@ -1306,7 +1306,7 @@ The figures are as of 2026-11-30.
 | Sora Kozmetik San. Tic. A.Ş. | İstanbul | Cosmetics and Cleaning Products |
 | Sosyo Plus Bilgi Bilişim Teknolojileri Danışmanlık Hizmetleri Ticaret Anonim Şirketi | İstanbul | Software |
 | Sönmez Transformatör Sanayi ve Ticaret Anonim Şirketi | Kocaeli | Energy |
-| Sözal Kimya Sanayi ve Ticaret Anonim Şirketi | Bursa | Chemistry |
+| Sözal Kimya Sanayi ve Ticaret Anonim Şirketi | Bursa | Chemicals |
 | Standard Profil Ege Otomotiv San. ve Tic. A.Ş. (Düzce Şubesi) | Düzce | Automotive Supplier Industry |
 | Standard Profil Ege Otomotiv San. ve Tic. A.Ş. (Manisa Şubesi) | Manisa | Automotive Supplier Industry |
 | Standart Pompa ve Makina Sanayi Ticaret A.Ş. | İstanbul | Machinery and Equipment Manufacturing |
@@ -1316,7 +1316,7 @@ The figures are as of 2026-11-30.
 | STM Savunma Teknolojileri Mühendislik ve Ticaret A.Ş. (İstanbul Şube) | İstanbul | Defense Industry |
 | STM Savunma Teknolojileri Mühendislik ve Ticaret. A.Ş. (Ankara İleri Teknolojiler Ofisi) | Ankara | Defense Industry |
 | Su Biyomedikal Sistemler ve Sağlık Hizmetleri Sanayi ve Ticaret Anonim Şirketi | Tekirdağ | Healthcare |
-| Sun Chemical Matbaa Mürekkepleri ve Gereçleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Chemistry |
+| Sun Chemical Matbaa Mürekkepleri ve Gereçleri Sanayi ve Ticaret Anonim Şirketi | İzmir | Chemicals |
 | Sun Tekstil Sanayi ve Ticaret A.Ş. | İzmir | Textile |
 | Sunar Mısır Entegre Tesisleri San. ve Tic. A.Ş. | Adana | Food Industry |
 | Supply Chain Wizard Teknolojı̇ Lı̇mı̇ted Şı̇rketi | İzmir | Software |
@@ -1406,7 +1406,7 @@ The figures are as of 2026-11-30.
 | Torun Metal Anonim Şirketi | Kocaeli | Ferrous and Non-Ferrous Metals |
 | Tosçelik Profil ve Sac Endüstrisi A.Ş. | Osmaniye | Ferrous and Non-Ferrous Metals |
 | Tosunoğulları Mobilya Sanayi ve Ticaret A.Ş. | Konya | Furniture |
-| Toyo Matbaa Mürekkepleri San. ve Tic. A.Ş. | Manisa | Chemistry |
+| Toyo Matbaa Mürekkepleri San. ve Tic. A.Ş. | Manisa | Chemicals |
 | Toyotetsu Otomotiv Parçaları San. ve Tic. A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Tören Gıda Sanayi ve Ticaret A.Ş. | Gaziantep | Food Industry |
 | TR Mekatronik Sistemler Sanayi ve Ticaret A.Ş. | Düzce | Defense Industry |
@@ -1471,7 +1471,7 @@ The figures are as of 2026-11-30.
 | Ulus Metal Sanayi Ve Ticaret A.Ş. | Kocaeli | Automotive Supplier Industry |
 | Ulusoy Elektrik İmalat Taahhüt ve Tic. A.Ş. | Ankara | Energy |
 | Ulusoy Tekstil Sanayi ve Ticaret A.Ş. | Adana | Textile |
-| Unilever Sanayi ve Ticaret Türk A.Ş. (Sarıgazi) | İstanbul | Chemistry |
+| Unilever Sanayi ve Ticaret Türk A.Ş. (Sarıgazi) | İstanbul | Chemicals |
 | Unilever Sanayi ve Ticaret Türk A.Ş. (Ümraniye) | İstanbul | Food Industry |
 | Unimak Makina Sanayi Ve Ticaret Anonim Şirketi | Bursa | Machinery and Equipment Manufacturing |
 | Unirobotics Robotik Sistemler Sanayi ve Ticaret Anonim Şirketi | İstanbul | Defense Industry |
@@ -1480,7 +1480,7 @@ The figures are as of 2026-11-30.
 | Universal Yazılım A.Ş. | İstanbul | Computer and Communication Technologies |
 | Unmaş Unlu Mamüller Sanayi ve Ticaret A.Ş. | İstanbul | Food Industry |
 | Unvest Araştırma Geliştirme Danışmanlık ve Ticaret Anonim Şirketi | İstanbul | Computer and Communication Technologies |
-| UYSAL MAKİNA SANAYİ İTHALAT İHRACAT VE TİCARET ANONİM ŞİRKETİ UYSAL 2 ŞUBESİ | İzmir | Chemistry |
+| UYSAL MAKİNA SANAYİ İTHALAT İHRACAT VE TİCARET ANONİM ŞİRKETİ UYSAL 2 ŞUBESİ | İzmir | Chemicals |
 | Uzer Makina ve Kalıp Sanayi A.Ş. | Kocaeli | Machinery and Equipment Manufacturing |
 | Uzman Bilişim Danışmanlık Anonim Şirketi | İstanbul | Software |
 | Uzman Kataforez Yüzey Kaplama San. Tic. A.Ş. | Bursa | Automotive Supplier Industry |
@@ -1521,7 +1521,7 @@ The figures are as of 2026-11-30.
 | Vestel Mobilite Sanayi Ve Ticaret Anonim Şirketi | İzmir | Electronics |
 | Vetal Hayvan Sağlığı Ürünleri Anonim Şirketi | Adıyaman | Healthcare |
 | Vezirköprü Orman Ürünleri ve Kağıt Sanayi A.Ş. | Samsun | Forest Products |
-| Viking Temizlik ve Kozmetik Ürün. Paz. San. ve Tic. A.Ş. | İzmir | Chemistry |
+| Viking Temizlik ve Kozmetik Ürün. Paz. San. ve Tic. A.Ş. | İzmir | Chemicals |
 | Virgosol Bilişim ve Yazılım Çözümleri Anonim Şirketi | İstanbul | Software |
 | Visan Vinç ve Hareket Sistemleri Sanayi ve Ticaret Limited Şirketi | Bilecik | Machinery and Equipment Manufacturing |
 | Vispera Bilgi Teknolojileri San. İç ve Dış Tic. A.Ş. | İstanbul | Software |
@@ -1573,4 +1573,6 @@ The figures are as of 2026-11-30.
 
 ## Data Sources
 
-**Statistics Data:** [R&D Center Statistics 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - Ministry of Industry and Technology of the Republic of Turkey (_Statistics are compiled as of November 30, 2026._)
+**Statistics Data:** [R&D Center Statistics 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - Republic of Türkiye Ministry of Industry and Technology (_Statistics are compiled as of November 30, 2026._)
+
+The list of centers is taken from the list the Ministry links to in the same PDF. The sector groups are our own classification. In the Ministry's file the total number of patents is one more than the sum of the registered patents and those in application.

@@ -72,15 +72,15 @@ We evaluate the technical feasibility of your new product, process, or investmen
 
 ### (icon: Close) Financial Advisory and Accounting
 
-We do not provide consultancy on accounting for R\&D expenditures, cost calculations, financial statements, or tax declarations.
+We do not provide consultancy on accounting for R\&D expenditures, cost accounting, financial statements, or tax declarations. We do prepare the project budget of a support application together with you.
 
 ### (icon: Close) Tax Calculations and Incentive Applications
 
 R\&D deductions, income tax withholding incentives, social security premium support calculations, or tax optimization are not within our area of expertise.
 
-### (icon: Close) Certified Public Accountant Reports and Auditing
+### (icon: Close) Sworn-in Certified Public Accountant Reports and Auditing
 
-We do not prepare certified public accountant attestation reports. We do not provide independent auditing or financial statement auditing services.
+We do not prepare attestation reports of sworn-in certified public accountants. We do not provide independent auditing or financial statement auditing services.
 
 ### (icon: Close) Legal Consultancy
 
@@ -150,7 +150,7 @@ We provide consultancy for all processes requiring engineering knowledge and tec
 
 ### What does academic credibility mean?
 
-R&D and innovation are, by definition, activities based on scientific methods. Identifying the technological uncertainty and innovation aspects of your projects requires an academic perspective. At ARTEK, thanks to our academic background and knowledge base, we can evaluate your projects on their scientific foundations and coordinate university-industry collaboration opportunities more effectively. This perspective strengthens the technical consistency of your projects, especially during audit processes and project evaluations.
+R&D is, by definition, an activity based on scientific methods. Identifying the technological uncertainty and innovation aspects of your projects requires an academic perspective. At ARTEK, thanks to our academic background and knowledge base, we can evaluate your projects on their scientific foundations and coordinate university-industry collaboration opportunities more effectively. This perspective strengthens the technical consistency of your projects, especially during audit processes and project evaluations.
 
 ### Can you work remotely?
 
@@ -158,4 +158,4 @@ Yes, we can conduct most of our services remotely. Project evaluation, documenta
 
 ### How does your service pricing work?
 
-We work on a project basis or consultancy duration basis. After evaluating your needs in the initial meeting, we clarify the scope and fee. Our initial introductory meeting is free of charge.
+We work on a project basis or consultancy duration basis. After evaluating your needs in the initial meeting, we clarify the scope and fee. Our introductory meeting is free of charge.

@@ -4,7 +4,7 @@
   "design": "Tasarım",
   "figures": {
     "centers": "Faaliyette olan merkez",
-    "personnel": "Toplam personel (destek personeli dahil)",
+    "personnel": "Toplam personel (Ar-Ge’de destek personeli dahil)",
     "personnelPerCenter": "Merkez başına ortalama personel",
     "bachelor": "Lisans mezunu personel",
     "master": "Yüksek lisans mezunu personel",
@@ -13,6 +13,6 @@
     "ongoingProjects": "Devam eden proje",
     "registeredPatents": "Tescilli patent",
     "appliedPatents": "Başvuru aşamasındaki patent",
-    "foreignPartnership": "Yabancı ya da yabancı ortaklı merkez"
+    "foreignPartnership": "Yabancı ya da yabancı ortaklı merkez (tasarımda firma)"
   }
 }

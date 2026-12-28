@@ -57,17 +57,17 @@ const CentersStatisticsRDCenters: React.FC = () => {
       name:
         locale === 'tr'
           ? 'Türkiye Ar-Ge Merkezleri İstatistikleri'
-          : 'Turkey R&D Centers Statistics',
+          : 'Türkiye R&D Centers Statistics',
       description:
         locale === 'tr'
           ? 'T.C. Sanayi ve Teknoloji Bakanlığı resmi verilerine dayanan Ar-Ge merkezleri istatistikleri. Personel, proje, patent, sektörel ve bölgesel dağılım analizleri.'
-          : 'R&D centers statistics based on official data from the Republic of Turkey Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
+          : 'R&D centers statistics based on official data from the Republic of Türkiye Ministry of Industry and Technology. Personnel, project, patent, sectoral and regional distribution analyses.',
       creator: {
         '@type': 'Organization',
         name:
           locale === 'tr'
             ? 'T.C. Sanayi ve Teknoloji Bakanlığı'
-            : 'Republic of Turkey Ministry of Industry and Technology',
+            : 'Republic of Türkiye Ministry of Industry and Technology',
         url: 'https://www.sanayi.gov.tr',
       },
       publisher: {
@@ -76,7 +76,7 @@ const CentersStatisticsRDCenters: React.FC = () => {
         name: context.site.name,
       },
       temporalCoverage: asOf('rd'),
-      spatialCoverage: locale === 'tr' ? 'Türkiye' : 'Turkey',
+      spatialCoverage: 'Türkiye',
     });
     return [
       ...siteSchemas,

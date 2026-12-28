@@ -53,8 +53,8 @@ const HomePage: React.FC = () => {
       '@id': context.id('hero-video'),
       name: heroContent.title,
       description: heroContent.description,
-      thumbnailUrl: heroContent.video.poster,
-      contentUrl: heroContent.video.src,
+      thumbnailUrl: context.url(heroContent.video.poster),
+      contentUrl: context.url(heroContent.video.src),
       uploadDate: '2025-01-15T00:00:00Z',
       duration: 'PT9S', // 9 seconds
     });

@@ -2,11 +2,11 @@
   "seo": {
     "tr": {
       "title": "Teknik Eğitim",
-      "description": "Sanayi işletmeniz için teknik eğitim ve gelişim programları. Yetkinlik haritalaması, teknik programlar, mentörlük desteği ve sürekli gelişim takibi."
+      "description": "Sanayi işletmeniz için teknik eğitim ve gelişim programları. İhtiyaç analizi, işletmenize özel programlar, atölye çalışmaları ve mentorluk desteği."
     },
     "en": {
-      "title": "Technical Education",
-      "description": "Technical education and development programs for your industrial enterprise. Competency mapping, technical programs, mentorship support, and continuous development tracking."
+      "title": "Technical Training",
+      "description": "Technical training and development programs for your industrial enterprise. Needs analysis, programs designed for your enterprise, workshops, and mentorship support."
     }
   }
 }

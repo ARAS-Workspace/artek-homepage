@@ -1,7 +1,7 @@
 {
   "regionalDistributionDataTable": {
     "headers": {
-      "city": "City",
+      "city": "Province",
       "centerCount": "Number of {centerType} Centers"
     },
     "searchPlaceholder": "Search city..."

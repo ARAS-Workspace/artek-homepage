@@ -76,7 +76,7 @@ const CenterStatistics: React.FC<CenterStatisticsProps> = ({ centerType }) => {
       <Column lg={8} md={4} sm={4} className="center-statistics-grid-column">
         <Tile className="statistic-tile statistic-tile--primary">
           <StatisticItem
-            label={t.centersStatistics.totalPersonnel}
+            label={t.centersStatistics.totalPersonnel[centerType]}
             value={centerStatisticsData.totalPersonnel}
             highlighted
           />
@@ -152,7 +152,7 @@ const CenterStatistics: React.FC<CenterStatisticsProps> = ({ centerType }) => {
       <Column lg={16} md={8} sm={4} className="center-statistics-grid-column">
         <Tile className="statistic-tile statistic-tile--accent">
           <StatisticItem
-            label={t.centersStatistics.foreignPartnership.replace('{centerType}', centerTypeLabel)}
+            label={t.centersStatistics.foreignPartnership[centerType]}
             value={centerStatisticsData.foreignPartnership}
           />
         </Tile>

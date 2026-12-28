@@ -8,13 +8,13 @@
 
 # ARTEK İnovasyon
 
-ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışmanlık hizmetlerinden özel yazılım geliştirme çözümlerine, işletmelerin dijital dönüşüm ve inovasyon yolculuğunda mühendislik vizyonuyla bütünsel çözümler sunar. Merkez: Kütahya / Türkiye.
+ARTEK İnovasyon Arge Sanayi ve Ticaret Limited Şirketi — sektörel danışmanlık hizmetlerinden özel yazılım geliştirme çözümlerine, işletmelerin dijital dönüşüm ve inovasyon yolculuğunda mühendislik vizyonuyla bütünsel çözümler sunar. Merkez: Kütahya / Türkiye.
 
 **Tek dosyada her şey:** [llms-full.txt](https://www.artek.tc/tr/llms-full.txt) — aşağıda listelenen tüm sayfalar tek belgede birleştirilmiş.
 
 ## Hizmetler
 
-- **Merkez Kurulum Danışmanlığı** — 5746 sayılı Kanun kapsamında Ar-Ge/Tasarım Merkezi kuruluş başvurusu, altyapı ve belge alım sürecinde uçtan uca danışmanlık.
+- **Merkez Kurulum Danışmanlığı** — 5746 sayılı Kanun kapsamında Ar-Ge/Tasarım Merkezi kuruluşunun teknik boyutunda danışmanlık: başvuru, altyapı ve belge süreci.
 - **Proje Danışmanlığı** — TÜBİTAK, KOSGEB, Kalkınma Ajansları ve uluslararası fonlara yönelik proje hazırlama, başvuru ve yönetim desteği.
 - **Teknik Eğitim** — Ar-Ge yönetimi, proje dokümantasyonu, teknik yazım ve mühendislik süreçlerinde kurumsal eğitim programları.
 - **Kurumsal Yazılım Çözümleri** — operasyonel süreçleri dijitalleştiren özel kurumsal yazılım geliştirme.
@@ -37,8 +37,20 @@ ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi — sektörel danışm
 - [KVKK](https://www.artek.tc/tr/kvkk/llms.txt): kişisel verilerin korunması aydınlatma metni.
 - [Danışmanlık Hizmetleri](https://www.artek.tc/tr/services/consultancy/llms.txt): danışmanlık ana sayfası — hizmet alanlarına genel bakış.
 - [Proje Danışmanlığı](https://www.artek.tc/tr/services/consultancy/project/llms.txt): destek programları, proje yazımı/başvurusu, yönetim ve raporlama.
-- [Teknik Eğitim](https://www.artek.tc/tr/services/consultancy/technical-education/llms.txt): yetkinlik haritalaması ve kurumsal teknik eğitim programları.
+- [Teknik Eğitim](https://www.artek.tc/tr/services/consultancy/technical-education/llms.txt): ihtiyaç analizi ve işletmeye özel teknik eğitim programları.
 - [Merkez Kurulumu](https://www.artek.tc/tr/services/consultancy/center-setup/llms.txt): Ar-Ge/Tasarım Merkezi kuruluş süreci, akış ve öz-değerlendirme anketleri.
+- [Destek Rehberi](https://www.artek.tc/tr/services/consultancy/support-guide/llms.txt): kamu desteklerine genel bakış ve amaca göre konu seçimi.
+- [Ar-Ge Merkezleri](https://www.artek.tc/tr/services/consultancy/support-guide/rd-centers/llms.txt): kuruluş koşulları, personel hesabı ve 5746 sayılı Kanun teşvikleri.
+- [Tasarım Merkezleri](https://www.artek.tc/tr/services/consultancy/support-guide/design-centers/llms.txt): kuruluş koşulları, personel hesabı ve teşvikler.
+- [Teknoloji Geliştirme Bölgeleri](https://www.artek.tc/tr/services/consultancy/support-guide/technology-development-zones/llms.txt): 4691 sayılı Kanun kapsamındaki istisnalar ve destek personeli sınırı.
+- [Teknoloji Merkezleri (TEKMER)](https://www.artek.tc/tr/services/consultancy/support-guide/tekmer/llms.txt): KOSGEB desteği, işletmelerin teşvikleri ve illere göre merkez listesi.
+- [TÜBİTAK Destekleri](https://www.artek.tc/tr/services/consultancy/support-guide/tubitak/llms.txt): 1501, 1505, 1507, 1511 ve öteki programlar, oranlar ve sınırlar.
+- [KOSGEB Destekleri](https://www.artek.tc/tr/services/consultancy/support-guide/kosgeb/llms.txt): KOBİ tanımı, programlar ve ödeme türleri.
+- [Uluslararası Programlar](https://www.artek.tc/tr/services/consultancy/support-guide/international-programs/llms.txt): 1509, Ufuk Avrupa, Eurostars ve Eureka Network.
+- [Yatırım Teşvik Sistemi](https://www.artek.tc/tr/services/consultancy/support-guide/investment-incentives/llms.txt): 9903 sayılı Karar, bölgeler ve Teknoloji Hamlesi Programı.
+- [Dijital Dönüşüm Destekleri](https://www.artek.tc/tr/services/consultancy/support-guide/digital-transformation/llms.txt): Bakanlık ve KOSGEB programları.
+- [İhracat Destekleri](https://www.artek.tc/tr/services/consultancy/support-guide/export/llms.txt): TURQUALITY, e-ihracat ve öteki destekler.
+- [Kalkınma Ajansları](https://www.artek.tc/tr/services/consultancy/support-guide/development-agencies/llms.txt): mali ve teknik destek, illere göre ajanslar.
 - [Merkez İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/llms.txt): Ar-Ge ve tasarım merkezlerinin sayılarına genel bakış ve karşılaştırma.
 - [Ar-Ge Merkezleri İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/rd-centers/llms.txt): Türkiye Ar-Ge merkezlerinin bölgesel/sektörel dağılım verileri.
 - [Tasarım Merkezleri İstatistikleri](https://www.artek.tc/tr/services/consultancy/statistics/design-centers/llms.txt): Türkiye tasarım merkezlerinin bölgesel/sektörel dağılım verileri.

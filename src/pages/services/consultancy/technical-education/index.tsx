@@ -43,7 +43,7 @@ const TechnicalEducation: React.FC = () => {
   const schemas = useMemo(() => {
     const breadcrumbListSchema = createBreadcrumbSchema([
       {
-        name: { tr: 'Teknik Eğitim', en: 'Technical Education' },
+        name: { tr: 'Teknik Eğitim', en: 'Technical Training' },
         path: '/services/consultancy/technical-education',
       },
     ]);

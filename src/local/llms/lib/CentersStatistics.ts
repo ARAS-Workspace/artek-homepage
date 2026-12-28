@@ -18,11 +18,11 @@ import { statisticsOf, table } from './_shared/statistics.ts';
 interface CenterTexts {
   centersStatistics: {
     activeCenters: string;
-    totalPersonnel: string;
+    totalPersonnel: Record<'rd' | 'design', string>;
     educationLevel: { title: string; bachelor: string; master: string; doctorate: string };
     projects: { title: string; completed: string; ongoing: string };
     patents: { title: string; total: string; registered: string; applied: string };
-    foreignPartnership: string;
+    foreignPartnership: Record<'rd' | 'design', string>;
   };
   centerType: Record<'rd' | 'design', string>;
 }
@@ -37,7 +37,7 @@ export const CentersStatistics: RuleFn = (_props, _node, context) => {
     inLanguage({ tr: `Veriler ${data.asOf} tarihi itibarıyladır.`, en: `The figures are as of ${data.asOf}.` }, context),
     table([inLanguage({ tr: 'Gösterge', en: 'Figure' }, context), inLanguage({ tr: 'Sayı', en: 'Count' }, context)], [
       [of(t.activeCenters), data.centers.length],
-      [t.totalPersonnel, summary.totalPersonnel],
+      [t.totalPersonnel[kind], summary.totalPersonnel],
       [`${t.educationLevel.title}: ${t.educationLevel.bachelor}`, summary.educationLevel.bachelor],
       [`${t.educationLevel.title}: ${t.educationLevel.master}`, summary.educationLevel.master],
       [`${t.educationLevel.title}: ${t.educationLevel.doctorate}`, summary.educationLevel.doctorate],
@@ -46,7 +46,7 @@ export const CentersStatistics: RuleFn = (_props, _node, context) => {
       [t.patents.total, summary.patents.total],
       [t.patents.registered, summary.patents.registered],
       [t.patents.applied, summary.patents.applied],
-      [of(t.foreignPartnership), summary.foreignPartnership],
+      [t.foreignPartnership[kind], summary.foreignPartnership],
     ]),
   ].join('\n\n');
 };

@@ -1,7 +1,10 @@
 {
   "centersStatistics": {
     "activeCenters": "Faaliyette Olan {centerType} Merkezi Sayısı",
-    "totalPersonnel": "Toplam Personel Sayısı (Destek personeli dahil)",
+    "totalPersonnel": {
+      "rd": "Toplam Personel Sayısı (Destek personeli dahil)",
+      "design": "Toplam Personel Sayısı"
+    },
     "educationLevel": {
       "title": "Eğitim Seviyesine Göre Personel Dağılımı",
       "bachelor": "Lisans",
@@ -19,7 +22,10 @@
       "registered": "Tescilli Patent",
       "applied": "Başvuru Aşaması"
     },
-    "foreignPartnership": "Yabancı/Yabancı Ortaklı {centerType} Merkezi Sayısı"
+    "foreignPartnership": {
+      "rd": "Yabancı/Yabancı Ortaklı Ar-Ge Merkezi Sayısı",
+      "design": "Tasarım Merkezi Olan Yabancı/Yabancı Ortaklı Firma Sayısı"
+    }
   },
   "centerType": {
     "rd": "Ar-Ge",

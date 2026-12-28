@@ -29,10 +29,10 @@
       }
     },
     {
-      "name": {"tr": "Kimya ve Sağlık Sektörü", "en": "Chemistry and Healthcare Sector"},
+      "name": {"tr": "Kimya ve Sağlık Sektörü", "en": "Chemicals and Healthcare Sector"},
       "color": "#71ca36",
       "sectors": {
-        "Kimya": "Chemistry",
+        "Kimya": "Chemicals",
         "Kozmetik ve Temizlik Ürünleri": "Cosmetics and Cleaning Products",
         "Medikal": "Medical",
         "Sağlık": "Healthcare",

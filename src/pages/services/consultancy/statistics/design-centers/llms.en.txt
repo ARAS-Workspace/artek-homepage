@@ -40,7 +40,7 @@ The figures are as of 2026-11-30.
 | Figure | Count |
 |---|---|
 | Number of Active Design Centers | 348 |
-| Total Personnel (Including support staff) | 8576 |
+| Total Personnel | 8576 |
 | Personnel Distribution by Education Level: Bachelor's Degree | 5627 |
 | Personnel Distribution by Education Level: Master's Degree | 833 |
 | Personnel Distribution by Education Level: Doctorate and Above | 49 |
@@ -49,7 +49,7 @@ The figures are as of 2026-11-30.
 | Total Patents | 1050 |
 | Registered Patents | 402 |
 | In Application | 648 |
-| Foreign/Foreign Partnership Design Centers | 41 |
+| Foreign/Foreign Partnership Companies with a Design Center | 41 |
 
 ---
 
@@ -121,7 +121,7 @@ The figures are as of 2026-11-30.
 
 **Tab: Table View**
 
-| City | Number of Design Centers |
+| Province | Number of Design Centers |
 |---|---|
 | İstanbul | 154 |
 | Ankara | 40 |
@@ -157,7 +157,7 @@ The figures are as of 2026-11-30.
 
 ## List of Design Centers
 
-| Company Name | City | Sector |
+| Company Name | Province | Sector |
 |---|---|---|
 | 1000 Volt Film Prodüksiyon Ve Tasarım San. Ve Tic. Ltd. Şti. | İstanbul | Media and Communication |
 | 4a Elektrik Elektronik Teknoloji San. A.ş. | İstanbul | Engineering/Architecture Activities |
@@ -512,4 +512,6 @@ The figures are as of 2026-11-30.
 
 ## Data Sources
 
-**Statistics Data:** [Design Center Statistics 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf) - Ministry of Industry and Technology of the Republic of Turkey (_Statistics are compiled as of November 30, 2026._)
+**Statistics Data:** [Design Center Statistics 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf) - Republic of Türkiye Ministry of Industry and Technology (_Statistics are compiled as of November 30, 2026._)
+
+The list of centers is taken from the list the Ministry links to in the same PDF. The sector groups are our own classification.

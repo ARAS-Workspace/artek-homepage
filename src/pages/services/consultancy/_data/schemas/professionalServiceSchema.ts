@@ -31,11 +31,11 @@ export const CONSULTANCY_SERVICE_OFFERS: ServiceOffer[] = [
   {
     name: {
       tr: 'Teknik Eğitim',
-      en: 'Technical Education',
+      en: 'Technical Training',
     },
     description: {
-      tr: 'Sanayi işletmeniz için teknik eğitim ve gelişim programları. Yetkinlik haritalaması, teknik programlar, mentörlük desteği ve sürekli gelişim takibi.',
-      en: 'Technical education and development programs for your industrial enterprise. Competency mapping, technical programs, mentorship support, and continuous development tracking.',
+      tr: 'Sanayi işletmeniz için teknik eğitim ve gelişim programları. İhtiyaç analizi, işletmenize özel programlar, atölye çalışmaları ve mentorluk desteği.',
+      en: 'Technical training and development programs for your industrial enterprise. Needs analysis, programs designed for your enterprise, workshops, and mentorship support.',
     },
   },
   {
@@ -60,7 +60,7 @@ export const CONSULTANCY_KNOWS_ABOUT = {
   en: [
     'Center Setup Consultancy',
     'Project Consultancy',
-    'Technical Education',
+    'Technical Training',
     'Statistics & Data Analysis',
   ],
 };
@@ -97,7 +97,7 @@ export const createProfessionalServiceSchema =
     },
     areaServed: {
       '@type': 'Country',
-      name: locale === 'tr' ? 'Türkiye' : 'Turkey',
+      name: 'Türkiye',
     },
     knowsAbout: knowsAbout[locale],
     hasOfferCatalog: {

@@ -134,7 +134,7 @@ Veriler 2026-11-30 tarihi itibarıyladır.
 
 **Tab: Tablo Gösterimi**
 
-| Şehir | Ar-Ge Merkezi Sayısı |
+| İl | Ar-Ge Merkezi Sayısı |
 |---|---|
 | İstanbul | 425 |
 | Ankara | 169 |
@@ -198,7 +198,7 @@ Veriler 2026-11-30 tarihi itibarıyladır.
 
 ## Ar-Ge Merkezleri Listesi
 
-| Şirketin Adı | Şehir | Sektör |
+| Şirketin Adı | İl | Sektör |
 |---|---|---|
 | 2m Kablo Sanayi ve Ticaret A.Ş. | Tekirdağ | Elektronik |
 | 2N Medya Anonim Şirketi | İstanbul | Medya ve İletişim |
@@ -1574,3 +1574,5 @@ Veriler 2026-11-30 tarihi itibarıyladır.
 ## Veri Kaynakları
 
 **İstatistik Verisi:** [Ar-Ge Merkezi İstatistik 2026 (PDF)](https://www.sanayi.gov.tr/assets/pdf/istatistik/ArGeMerkeziIstatistik2026.pdf) - T.C. Sanayi ve Teknoloji Bakanlığı (_İstatistikler 30 Kasım 2026 tarihi itibarıyla derlenmiştir._)
+
+Merkez listesi, Bakanlık'ın aynı PDF'te bağlantısını verdiği listeden alınır. Sektör grupları sitemizin sınıflandırmasıdır. Bakanlık'ın dosyasında toplam patent sayısı, tescilli ve başvuru aşamasındaki patentlerin toplamından bir fazladır.

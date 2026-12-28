@@ -4,9 +4,9 @@
     "title": "ARTEK - İnovasyon & Ar-Ge",
     "description": "Araştırma ve Geliştirme faaliyetlerinizde danışmanlık, proje yönetimi ve inovasyon stratejisi geliştirme. Sektörel uzmanlığımızla hedeflerinize ulaşın.",
     "locale": "tr_TR",
-    "legalName": "ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi",
+    "legalName": "ARTEK İnovasyon Arge Sanayi ve Ticaret Limited Şirketi",
     "author": {
-      "name": "ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi",
+      "name": "ARTEK İnovasyon Arge Sanayi ve Ticaret Limited Şirketi",
       "url": "https://www.artek.tc"
     },
     "social": {
@@ -48,10 +48,10 @@
   },
   "en": {
     "name": "ARTEK R&D Innovation",
-    "title": "ARTEK - R&D Center Setup Consultancy",
-    "description": "We provide R&D solutions across a wide range of sectors from Space-Tech and defense industry to software and biotechnology.",
+    "title": "ARTEK - Innovation & R&D",
+    "description": "Consultancy, project management and innovation strategy development for your research and development activities. Reach your goals with our sectoral expertise.",
     "locale": "en_US",
-    "legalName": "ARTEK İnovasyon Ar-Ge Sanayi ve Ticaret Limited Şirketi",
+    "legalName": "ARTEK İnovasyon Arge Sanayi ve Ticaret Limited Şirketi",
     "author": {
       "name": "ARTEK R&D Innovation",
       "url": "https://www.artek.tc"

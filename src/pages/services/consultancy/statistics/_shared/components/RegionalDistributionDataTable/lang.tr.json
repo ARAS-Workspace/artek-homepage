@@ -1,7 +1,7 @@
 {
   "regionalDistributionDataTable": {
     "headers": {
-      "city": "Şehir",
+      "city": "İl",
       "centerCount": "{centerType} Merkezi Sayısı"
     },
     "searchPlaceholder": "Şehir ara..."

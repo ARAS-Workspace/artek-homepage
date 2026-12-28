@@ -4,8 +4,8 @@
   "description": "We deliver sectoral consultancy services and custom software development solutions tailored to your enterprise's technical needs with an engineering vision.",
   "services": [
     {
-      "title": "Center Establishment Consultancy",
-      "description": "End-to-end professional consultancy for preparing your R&D or Design Center establishment application under Law No. 5746, building the necessary infrastructure, and successfully completing the certification process.",
+      "title": "Center Setup Consultancy",
+      "description": "Technical consultancy for preparing your R&D or Design Center application under Law No. 5746, planning the necessary infrastructure, and following up the certification process.",
       "icon": "rocket",
       "features": [
         "Feasibility Analysis",

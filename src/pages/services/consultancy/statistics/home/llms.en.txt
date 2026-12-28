@@ -30,7 +30,7 @@ regional distribution of each kind of center, and the list of its centers, are o
 | Figure | R&D | Design |
 |---|---|---|
 | Active centers | 1368 | 348 |
-| Total personnel (support staff included) | 94594 | 8576 |
+| Total personnel (support staff included for R&D) | 94594 | 8576 |
 | Average personnel per center | 69 | 25 |
 | Personnel with a bachelor's degree | 58095 | 5627 |
 | Personnel with a master's degree | 18623 | 833 |
@@ -39,7 +39,7 @@ regional distribution of each kind of center, and the list of its centers, are o
 | Ongoing projects | 16457 | 2476 |
 | Registered patents | 17529 | 402 |
 | Patents at the application stage | 31217 | 648 |
-| Centers with foreign ownership or partnership | 236 | 41 |
+| Centers with foreign ownership or partnership (companies for design) | 236 | 41 |
 
 ---
 
@@ -49,23 +49,23 @@ The five sectors with the most centers, and their share of the total.
 
 ### R&D Centers
 
-| Sector | Centers |
-|---|---|
-| Machinery and Equipment Manufacturing | 161 |
-| Automotive Supplier Industry | 134 |
-| Software | 128 |
-| Computer and Communication Technologies | 85 |
-| Chemistry | 80 |
+| Sector | Centers | Share |
+|---|---|---|
+| Machinery and Equipment Manufacturing | 161 | 12% |
+| Automotive Supplier Industry | 134 | 10% |
+| Software | 128 | 9% |
+| Computer and Communication Technologies | 85 | 6% |
+| Chemicals | 80 | 6% |
 
 ### Design Centers
 
-| Sector | Centers |
-|---|---|
-| Textile | 53 |
-| Engineering/Architecture Activities | 51 |
-| Manufacturing Industry | 46 |
-| Machinery and Equipment Manufacturing | 43 |
-| Automotive Supplier Industry | 23 |
+| Sector | Centers | Share |
+|---|---|---|
+| Textile | 53 | 15% |
+| Engineering/Architecture Activities | 51 | 15% |
+| Manufacturing Industry | 46 | 13% |
+| Machinery and Equipment Manufacturing | 43 | 12% |
+| Automotive Supplier Industry | 23 | 7% |
 
 ---
 
@@ -75,23 +75,23 @@ The five provinces with the most centers, and their share of the total.
 
 ### R&D Centers
 
-| Province | Centers |
-|---|---|
-| İstanbul | 425 |
-| Ankara | 169 |
-| Kocaeli | 140 |
-| Bursa | 133 |
-| İzmir | 103 |
+| Province | Centers | Share |
+|---|---|---|
+| İstanbul | 425 | 31% |
+| Ankara | 169 | 12% |
+| Kocaeli | 140 | 10% |
+| Bursa | 133 | 10% |
+| İzmir | 103 | 8% |
 
 ### Design Centers
 
-| Province | Centers |
-|---|---|
-| İstanbul | 154 |
-| Ankara | 40 |
-| Bursa | 30 |
-| İzmir | 28 |
-| Tekirdağ | 16 |
+| Province | Centers | Share |
+|---|---|---|
+| İstanbul | 154 | 44% |
+| Ankara | 40 | 11% |
+| Bursa | 30 | 9% |
+| İzmir | 28 | 8% |
+| Tekirdağ | 16 | 5% |
 
 ---
 
@@ -109,3 +109,5 @@ We provide consultancy on the technical side of establishing an R\&D or Design C
 - [Design Center Statistics 2026 (PDF, in Turkish)](https://www.sanayi.gov.tr/assets/pdf/istatistik/TasarimMerkezi2026.pdf) - Republic of Türkiye Ministry of Industry and Technology
 
 _The statistics are as of November 30, 2026._
+
+_The average personnel per center is worked out on our site by dividing the total personnel by the number of centers._

@@ -90,8 +90,9 @@ mühendislik girdisi sağlarız.
 
 ### (icon: Close) Mali Müşavirlik ve Muhasebe
 
-Ar-Ge harcamalarının muhasebeleştirilmesi, maliyet hesaplamaları, mali
+Ar-Ge harcamalarının muhasebeleştirilmesi, maliyet muhasebesi, mali
 tablolar veya vergi beyannameleri konularında danışmanlık vermeyiz.
+Destek başvurularının proje bütçesini ise birlikte hazırlarız.
 
 ### (icon: Close) Vergi Hesaplamaları ve Teşvik Uygulamaları
 
@@ -184,7 +185,7 @@ Mühendislik bilgisi ve teknik uzmanlık gerektiren tüm süreçlerde danışman
 
 ### Akademik meşruiyet ne demek?
 
-Ar-Ge ve inovasyon kavramları tanımları gereği bilimsel yöntemlere dayanan faaliyetlerdir. Projelerinizin teknolojik belirsizliği ve yenilik unsurunu tespit etmek akademik bakış açısı gerektirir. ARTEK olarak akademik geçmişimiz ve bilgi birikimimiz sayesinde, projelerinizi bilimsel temelleri üzerinden değerlendirebiliyor, üniversite-sanayi işbirliği fırsatlarını daha etkin koordine edebiliyoruz. Bu perspektif, özellikle denetim süreçlerinde ve proje değerlendirmelerinde projenizin teknik tutarlılığını güçlendirir.
+Ar-Ge, tanımı gereği bilimsel yöntemlere dayanan bir faaliyettir. Projelerinizin teknolojik belirsizliği ve yenilik unsurunu tespit etmek akademik bakış açısı gerektirir. ARTEK olarak akademik geçmişimiz ve bilgi birikimimiz sayesinde, projelerinizi bilimsel temelleri üzerinden değerlendirebiliyor, üniversite-sanayi işbirliği fırsatlarını daha etkin koordine edebiliyoruz. Bu perspektif, özellikle denetim süreçlerinde ve proje değerlendirmelerinde projenizin teknik tutarlılığını güçlendirir.
 
 ### Uzaktan çalışabiliyor musunuz?
 
