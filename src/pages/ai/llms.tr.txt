@@ -12,4 +12,6 @@
 
 # AI Asistan
 
-> [AIChatAssistant] Site ajanıyla etkileşimli sohbet — sitenin içeriğiyle beslenen Claude tabanlı bir asistan. Canlı sayfada /tr/ai adresinde kullanılabilir.
+> [AIChatAssistant] AI Asistan ile etkileşimli sohbet — sitenin içeriğiyle beslenir ve Claude ile çalışır. Canlı sayfada /tr/ai adresinde kullanılabilir.
+
+_AI Asistan cevaplarını bu sitenin içeriğine dayanarak yapay zeka ile üretir ve yanılabilir. Başvuru yapmadan önce bilgileri ilgili sayfadaki resmî kaynaklardan doğrulayın. Sorularınız ve aldığınız cevaplar IP adresinizle birlikte kaydedilir ve 90 gün saklanır. Ayrıntılar [KVKK Aydınlatma Metni](/tr/kvkk) sayfasındadır._

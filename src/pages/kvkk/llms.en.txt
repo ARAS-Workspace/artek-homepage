@@ -16,7 +16,7 @@
 
 As _**Artek İnovasyon Arge San. ve Tic. Ltd. Şti. ("our Company" or "Artek")**_, acting as Data Controller, we take the necessary measures to keep, process and lawfully transfer your personal data in line with the privacy of private life and the protection of fundamental rights and freedoms.
 
-This **Privacy Notice** ("Notice") is prepared under the Turkish Personal Data Protection Law No. 6698 (KVKK) and related legislation. It covers the [www.artek.tc](http://www.artek.tc) website, the contact form on it and the AI agent. It describes which data is processed, for what purpose, where and for how long, as our systems work today.
+This **Privacy Notice** ("Notice") is prepared under the Turkish Personal Data Protection Law No. 6698 (KVKK) and related legislation. It covers the [www.artek.tc](http://www.artek.tc) website, the contact form on it and the AI Assistant (the AI-powered chat). It describes which data is processed, for what purpose, where and for how long, as our systems work today.
 
 This text is a full translation of the Turkish text.
 
@@ -53,11 +53,13 @@ Choose the section that matches your relationship with our website to learn whic
 
 This section is about the data processed when you visit our website, even if you fill in no form.
 
-| Personal Data Category                                                                     | Purposes of Processing                           | Legal Ground                                                                                                                           |
-| ------------------------------------------------------------------------------------------ | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Transaction Security (IP address, browser information, the page requested)                 | Serving the website, securing the infrastructure | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) |
-| Preference (theme choice)                                                                  | Serving the page in the theme you chose          | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  |
-| Transaction Security (IP address and browser information, for the map on the contact page) | Showing the map on the contact page              | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  |
+| Personal Data Category                                                                                                                                                    | Purposes of Processing                                                                                                                                                             | Legal Ground                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Transaction Security (IP address, browser information, the page requested)                                                                                                | Serving the website, securing the infrastructure                                                                                                                                   | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f)                   |
+| Transaction Security (IP address, browser information and browser signals, for Turnstile on the contact page and the AI Assistant page)                                   | Protecting the contact form and the AI Assistant from automated requests. The check is loaded when the page opens. It does not wait for you to fill in the form or ask a question. | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                    |
+| Usage Information (Cloudflare Web Analytics: country, the page viewed, the address that brought you to the site, device type, browser, operating system, page load times) | Measuring the traffic of the site and how fast its pages load                                                                                                                      | Legitimate interest (KVKK Art. 5/2-f). For visitors from the European Economic Area, the United Kingdom or Switzerland, explicit consent (KVKK Art. 5/1) |
+| Preference (theme choice)                                                                                                                                                 | Serving the page in the theme you chose                                                                                                                                            | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                    |
+| Transaction Security (IP address and browser information, for the map on the contact page)                                                                                | Showing the map on the contact page                                                                                                                                                | Legitimate interest (KVKK Art. 5/2-f)                                                                                                                    |
 
 ### Contact Form
 
@@ -68,21 +70,21 @@ This section informs you about the personal data we process when you contact us 
 | Identity (first name, last name), Contact (email, phone), Customer Transaction (company, subject, message) | Receiving and answering contact requests, following up requests and complaints, customer satisfaction | Relating to a pre-contractual request (KVKK Art. 5/2-c), Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) |
 | Transaction Security (IP address and browser signals, Turnstile verification)                              | Security verification against bots and spam (Turnstile), blocking automated requests                  | Necessary for us to fulfil a legal obligation (KVKK Art. 5/2-ç), Legitimate interest (KVKK Art. 5/2-f)                                                                                          |
 
-### AI Agent
+### AI Assistant
 
-This section informs you about the personal data we process for the AI agent offered on our website.
+This section informs you about the personal data we process for the AI Assistant offered on our website.
 
-| Personal Data Category                                                                                                                                                                                                                                                                                      | Purposes of Processing                                                                                                                              | Legal Ground                                                                                                                           | Storage Method and Period                                                                                               |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Transaction Security (IP address and browser signals, Turnstile verification)                                                                                                                                                                                                                               | Bot verification before a session opens, blocking automated requests                                                                                | Necessary for us to fulfil a legal obligation (KVKK Art. 5/2-ç), Legitimate interest (KVKK Art. 5/2-f)                                 | Not stored by our Company. Processed by Cloudflare's Turnstile service.                                                 |
-| Customer Transaction (your questions and the agent's answers), Transaction Security (IP address, network and location information reported by Cloudflare, Cloudflare request ID), System Data (language, model, token counts, duration, time), Integrity Data (the digest values of the conversation chain) | Providing the AI agent, analysing and improving service quality, detecting abuse, being able to show that a conversation was not changed afterwards | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) | **Cloudflare D1:** 90 days. A scheduled task that runs every day at 03:00 (UTC) deletes the records older than 90 days. |
-| Customer Transaction (the text of the conversation)                                                                                                                                                                                                                                                         | Passing it to the AI service provider (Anthropic) so that an answer can be produced                                                                 | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | At most 30 days at Anthropic (details under "Retention Periods").                                                       |
+| Personal Data Category                                                                                                                                                                                                                                                                                          | Purposes of Processing                                                                                                                                  | Legal Ground                                                                                                                           | Storage Method and Period                                                                                               |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Transaction Security (IP address and browser signals, Turnstile verification)                                                                                                                                                                                                                                   | Bot verification before a session opens, blocking automated requests                                                                                    | Necessary for us to fulfil a legal obligation (KVKK Art. 5/2-ç), Legitimate interest (KVKK Art. 5/2-f)                                 | Not stored by our Company. Processed by Cloudflare's Turnstile service.                                                 |
+| Customer Transaction (your questions and the assistant's answers), Transaction Security (IP address, network and location information reported by Cloudflare, Cloudflare request ID), System Data (language, model, token counts, duration, time), Integrity Data (the digest values of the conversation chain) | Providing the AI Assistant, analysing and improving service quality, detecting abuse, being able to show that a conversation was not changed afterwards | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) | **Cloudflare D1:** 90 days. A scheduled task that runs every day at 03:00 (UTC) deletes the records older than 90 days. |
+| Customer Transaction (the text of the conversation)                                                                                                                                                                                                                                                             | Passing it to the AI service provider (Anthropic) so that an answer can be produced                                                                     | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | At most 30 days at Anthropic (details under "Retention Periods").                                                       |
 
-#### Details of Data Processing for the AI Agent
+#### Details of Data Processing for the AI Assistant
 
 **Session and conversation key:**
 
-> Before you use the agent, a Cloudflare Turnstile verification takes place. Once it passes, the agent's server issues a signed session token. The token is valid for 15 minutes and is held only in the page's memory. It is gone when you reload or close the page. At the start of every conversation the server issues a signed key that belongs to that conversation alone. The key is kept in your browser beside the conversation. It identifies the conversation, not you: it carries a random conversation id and the moment it was issued. The server does not record it anywhere.
+> When you open the AI Assistant page, Cloudflare Turnstile is loaded and the verification starts. Once it passes, the assistant's server issues a signed session token. The token is valid for 15 minutes and is held only in the page's memory. It is gone when you reload or close the page. At the start of every conversation the server issues a signed key that belongs to that conversation alone. The key is kept in your browser beside the conversation. It identifies the conversation, not you: it carries a random conversation id and the moment it was issued. The server does not record it anywhere.
 
 **Preventing abuse:**
 
@@ -96,15 +98,15 @@ This section informs you about the personal data we process for the AI agent off
 
 > Every completed question and answer is recorded as one link of the conversation chain. The links are tied to one another by digest values (hashes). This lets us show that a conversation was not changed afterwards. The same design also means that conversations are readable on our Company's side. We want you to know this before you ask a question.
 >
-> A turn you abandon, and an answer the agent could not finish (cut off at its length limit, declined by the AI model, or not completed for another reason), are not recorded. AI Gateway sees such a request too and records its metadata. An unfinished answer stays on screen with a note and is gone when the page is reloaded.
+> A turn you abandon, and an answer the assistant could not finish (cut off at its length limit, declined by the AI model, or not completed for another reason), are not recorded. AI Gateway sees such a request too and records its metadata. An unfinished answer stays on screen with a note and is gone when the page is reloaded.
 
 **What goes to the AI model:**
 
-> To produce an answer, the text of the conversation, the agent's instructions and the content of our website are passed to the AI service provider (Anthropic). Your IP address, your network and location information and the conversation key are not passed to the model. The request goes through Cloudflare AI Gateway. The gateway records each request's metadata such as the model, token counts, cost, status and duration. It does not record the request and the answer themselves, that is the conversation, the site content given to the model and the answer. Your IP address does not reach this record: the request comes to the gateway from the agent's server.
+> To produce an answer, the text of the conversation, the assistant's instructions and the content of our website are passed to the AI service provider (Anthropic). Your IP address, your network and location information and the conversation key are not passed to the model. The request goes through Cloudflare AI Gateway. The gateway records each request's metadata such as the model, token counts, cost, status and duration. It does not record the request and the answer themselves, that is the conversation, the site content given to the model and the answer. Your IP address does not reach this record: the request comes to the gateway from the assistant's server.
 
 **Server logs:**
 
-> Cloudflare keeps a log of every request to the agent's server. The log holds the address of the request, its headers and part of what Cloudflare adds to the request. Your IP address is among the request headers. The session token also travels in a request header, and its value is masked in the log. The log lines the server writes itself do not contain the content of your messages or your IP address. They carry a part of the conversation chain's identifier, the turn's position, token totals, how long the first part of the answer took and, when an answer could not be finished, the reason.
+> Cloudflare keeps a log of every request to the assistant's server. The log holds the address of the request, its headers and part of what Cloudflare adds to the request. Your IP address is among the request headers. The session token also travels in a request header, and its value is masked in the log. The log lines the server writes itself do not contain the content of your messages or your IP address. They carry a part of the conversation chain's identifier, the turn's position, token totals, how long the first part of the answer took and, when an answer could not be finished, the reason.
 
 ---
 
@@ -114,18 +116,19 @@ The personal data our Company processes is grouped in the table below.
 
 ### Your Personal Data
 
-| Personal Data Category           | Personal Data                                                                                                                                               | Service                         |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
-| Identity Information             | First name, last name                                                                                                                                       | Contact Form                    |
-| Contact Information              | Email address, phone number                                                                                                                                 | Contact Form                    |
-| Customer Transaction Information | Company, subject, message content, the questions you write to the AI agent and the answers you receive                                                      | Contact Form, AI Agent          |
-| Transaction Security Information | IP address, browser information and the browser signals Turnstile processes, network and location information reported by Cloudflare, Cloudflare request ID | Website, Contact Form, AI Agent |
-| Preference Information           | Theme preference (light/dark)                                                                                                                               | Website                         |
-| System Data                      | The AI model used, token counts, response time, time of record, the digest values of the conversation chain                                                 | AI Agent                        |
+| Personal Data Category           | Personal Data                                                                                                                                               | Service                             |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| Identity Information             | First name, last name                                                                                                                                       | Contact Form                        |
+| Contact Information              | Email address, phone number                                                                                                                                 | Contact Form                        |
+| Customer Transaction Information | Company, subject, message content, the questions you write to the AI Assistant and the answers you receive                                                  | Contact Form, AI Assistant          |
+| Transaction Security Information | IP address, browser information and the browser signals Turnstile processes, network and location information reported by Cloudflare, Cloudflare request ID | Website, Contact Form, AI Assistant |
+| Usage Information                | Country, the page viewed, the address that brought you to the site, device type, browser, operating system, page load times                                 | Website                             |
+| Preference Information           | Theme preference (light/dark), your answer about the measurement of visits                                                                                  | Website                             |
+| System Data                      | The language of the conversation, the AI model used, token counts, response time, time of record, the digest values of the conversation chain               | AI Assistant                        |
 
 ### Special Categories of Personal Data
 
-**No special categories of personal data (KVKK Article 6: data on race, ethnic origin, political opinion, philosophical belief, religion, sect or other beliefs, appearance and dress, membership of associations, foundations or trade unions, health, sexual life, criminal convictions and security measures, and biometric and genetic data) are requested through our website and services.** Please do not include such data in what you write to the contact form or the AI agent.
+**No special categories of personal data (KVKK Article 6: data on race, ethnic origin, political opinion, philosophical belief, religion, sect or other beliefs, appearance and dress, membership of associations, foundations or trade unions, health, sexual life, criminal convictions and security measures, and biometric and genetic data) are requested through our website and services.** Please do not include such data in what you write to the contact form or the AI Assistant.
 
 ### How We Collect It
 
@@ -134,14 +137,15 @@ As Artek, we collect your personal data electronically, by automated or partly a
 **Information you share:**
 
 - What you write in the contact form (first name, last name, email, phone, company, subject, message)
-- The questions you write to the AI agent
+- The questions you write to the AI Assistant
 
 **Information obtained automatically:**
 
 - Your IP address and the network and location information Cloudflare adds to the request are determined on every request by the Cloudflare infrastructure that hosts our website and servers
-- On the contact form and the AI agent, Cloudflare Turnstile collects signals from your browser for bot verification (such as the IP address, the TLS fingerprint and the browser's user agent)
+- When you open the contact page or the AI Assistant page, Cloudflare Turnstile is loaded and collects signals from your browser for bot verification (such as the IP address, the TLS fingerprint and the browser's user agent)
+- Cloudflare Web Analytics runs on the pages. The script is loaded from Cloudflare and measures page views and load times. The country, the path of the page, the address that brought you to the site, the device type, the browser and the operating system are recorded with the measurement. Visitors from the European Economic Area, the United Kingdom or Switzerland are asked first, and the script is not loaded unless they accept. Wherever you come from, you can turn the measurement off with the "Measurement preference" button at the foot of the page
 - Your theme preference is written to your browser as a cookie only when you press the theme button on the site
-- The model, tokens, duration and time of the AI agent are recorded automatically with every answer
+- The language of the conversation and the model, tokens, duration and time are recorded automatically with every answer of the AI Assistant
 - The map on the contact page is loaded from OpenFreeMap's servers. These requests pass your IP address and browser information to OpenFreeMap
 
 ---
@@ -154,13 +158,13 @@ This section lists the service providers we transfer data to and the purposes of
 
 ### Domestic and International Transfers
 
-| Recipient Category                   | Company/Service                                           | Location                               | Purpose of Transfer                                                                                                                                                      |
-| ------------------------------------ | --------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Email service provider               | Resend                                                    | USA                                    | Forwarding the message from the contact form to our Company's email addresses, sending you an automatic reply                                                            |
-| AI service provider                  | Anthropic (Claude API)                                    | USA                                    | Producing the AI agent's answers                                                                                                                                         |
-| Infrastructure and security provider | Cloudflare (Pages, Workers, D1, AI Gateway, Workers Logs) | Global infrastructure (edge computing) | Hosting the website, server functions and their logs, storing the AI agent's conversation records (D1), forwarding AI requests and recording their metadata (AI Gateway) |
-| Security verification service        | Cloudflare Turnstile                                      | Global infrastructure (edge computing) | Bot protection, spam prevention                                                                                                                                          |
-| Map service                          | OpenFreeMap                                               | Germany and Finland (Hetzner)          | Loading the style and tiles of the map on the contact page                                                                                                               |
+| Recipient Category                   | Company/Service                                                          | Location                               | Purpose of Transfer                                                                                                                                                                                                 |
+| ------------------------------------ | ------------------------------------------------------------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Email service provider               | Resend                                                                   | USA                                    | Forwarding the message from the contact form to our Company's email addresses, sending you an automatic reply                                                                                                       |
+| AI service provider                  | Anthropic (Claude API)                                                   | USA                                    | Producing the AI Assistant's answers                                                                                                                                                                                |
+| Infrastructure and security provider | Cloudflare (Pages, Web Analytics, Workers, D1, AI Gateway, Workers Logs) | Global infrastructure (edge computing) | Hosting the website, measuring its traffic (Web Analytics), server functions and their logs, storing the AI Assistant's conversation records (D1), forwarding AI requests and recording their metadata (AI Gateway) |
+| Security verification service        | Cloudflare Turnstile                                                     | Global infrastructure (edge computing) | Bot protection, spam prevention                                                                                                                                                                                     |
+| Map service                          | OpenFreeMap                                                              | Germany and Finland (Hetzner)          | Loading the style and tiles of the map on the contact page                                                                                                                                                          |
 
 The "directions" link on the contact page opens Apple Maps or Google Maps in a new tab. This happens only when you click the link, and from there on that service's own policy applies.
 
@@ -184,10 +188,13 @@ Personal data is kept for the legal retention periods that apply or for as long 
 
 ### Website and Preferences
 
-| Data                                   | Storage Method         | Retention Period | Explanation                                                                                                                                                                   |
-| -------------------------------------- | ---------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Theme preference                       | Cookie in your browser | 1 year           | Written only when you press the theme button. You can delete it from your browser at any time.                                                                                |
-| Map requests (IP, browser information) | OpenFreeMap            | 7 days           | Our Company does not see or store these requests. OpenFreeMap's access logs hold no IP address, its error logs may. In a security incident logs are kept for at most 30 days. |
+| Data                                                                                                                            | Storage Method                | Retention Period                         | Explanation                                                                                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| IP address, browser information, the page requested                                                                             | Cloudflare                    | Our Company does not store it separately | Processed by the infrastructure that serves the site. Cloudflare produces traffic statistics from these requests. Our Company follows them in the Cloudflare dashboard.       |
+| Usage information (country, page, the address that brought you to the site, device type, browser, operating system, load times) | Cloudflare Web Analytics      | The last 6 months in the dashboard       | Cloudflare keeps the measurements in full for 7 days, then reduces them to about a tenth. Our Company follows them in the Cloudflare dashboard as aggregate statistics.       |
+| Your answer about the measurement of visits                                                                                     | Local storage in your browser | Until you delete it                      | Written only when you answer the question. You can change it with the "Measurement preference" button.                                                                        |
+| Theme preference                                                                                                                | Cookie in your browser        | 1 year                                   | Written only when you press the theme button. You can delete it from your browser at any time.                                                                                |
+| Map requests (IP, browser information)                                                                                          | OpenFreeMap                   | 7 days                                   | Our Company does not see or store these requests. OpenFreeMap's access logs hold no IP address, its error logs may. In a security incident logs are kept for at most 30 days. |
 
 ### Contact Form Data
 
@@ -198,19 +205,19 @@ Personal data is kept for the legal retention periods that apply or for as long 
 | IP address and browser signals (Turnstile)                     | Cloudflare Turnstile    | Not stored by our Company              | Passed to Cloudflare for verification. Cloudflare's retention period is not stated in the Turnstile privacy addendum. |
 | Request log (IP address among the request headers)             | Cloudflare Workers Logs | 7 days                                 | The form server's own log lines do not contain the form data or your IP address.                                      |
 
-### AI Agent Data
+### AI Assistant Data
 
-| Data                                                                                           | Storage Method                | Retention Period                                                                             | Deletion                                                                                                                                                                                                             |
-| ---------------------------------------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Questions and answers, IP address, network and location information, system data, chain values | Cloudflare D1                 | 90 days                                                                                      | A scheduled task that runs every day at 03:00 (UTC) **deletes automatically** the records older than 90 days. Cloudflare's database backups (Time Travel) keep deleted records recoverable for at most 30 more days. |
-| Request metadata (model, tokens, cost, status, duration)                                       | Cloudflare AI Gateway         | Until deleted, or until the limit of 10,000 records is reached (then the oldest are deleted) | The request and the answer themselves are not recorded.                                                                                                                                                              |
-| Request log (IP address among the request headers)                                             | Cloudflare Workers Logs       | 7 days                                                                                       | Deleted automatically.                                                                                                                                                                                               |
-| The text of the conversation                                                                   | Anthropic                     | At most 30 days                                                                              | Anthropic's automatic deletion. Content flagged by safety systems may be kept for up to 2 years, classification scores for up to 7 years. Anthropic does not use this data to train models without your permission.  |
-| Message counter (on a digest of the session token)                                             | Cloudflare Rate Limiting      | 60 seconds                                                                                   | Not recorded, reset when the window ends.                                                                                                                                                                            |
-| Session token                                                                                  | Your browser's memory         | At most 15 minutes                                                                           | Deleted when you close or reload the page.                                                                                                                                                                           |
-| Conversation history and conversation key                                                      | Local storage in your browser | Until you delete them                                                                        | Deleted with the "New conversation" button in the chat window or from your browser settings. A conversation whose last turn's record was deleted cannot be continued, and you need to start a new one.               |
+| Data                                                                                                                  | Storage Method                | Retention Period                                                                             | Deletion                                                                                                                                                                                                             |
+| --------------------------------------------------------------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Questions and answers, IP address, network and location information, Cloudflare request ID, system data, chain values | Cloudflare D1                 | 90 days                                                                                      | A scheduled task that runs every day at 03:00 (UTC) **deletes automatically** the records older than 90 days. Cloudflare's database backups (Time Travel) keep deleted records recoverable for at most 30 more days. |
+| Request metadata (model, tokens, cost, status, duration)                                                              | Cloudflare AI Gateway         | Until deleted, or until the limit of 10,000 records is reached (then the oldest are deleted) | The request and the answer themselves are not recorded.                                                                                                                                                              |
+| Request log (IP address among the request headers)                                                                    | Cloudflare Workers Logs       | 7 days                                                                                       | Deleted automatically.                                                                                                                                                                                               |
+| The text of the conversation                                                                                          | Anthropic                     | At most 30 days                                                                              | Anthropic's automatic deletion. Content flagged by safety systems may be kept for up to 2 years, classification scores for up to 7 years. Anthropic does not use this data to train models without your permission.  |
+| Message counter (on a digest of the session token)                                                                    | Cloudflare Rate Limiting      | 60 seconds                                                                                   | Not recorded, reset when the window ends.                                                                                                                                                                            |
+| Session token                                                                                                         | Your browser's memory         | At most 15 minutes                                                                           | Deleted when you close or reload the page.                                                                                                                                                                           |
+| Conversation history and conversation key                                                                             | Local storage in your browser | Until you delete them                                                                        | Deleted with the "Restart conversation" button in the chat window or from your browser settings. A conversation whose last turn's record was deleted cannot be continued, and you need to start a new one.           |
 
-> **Important:** Your AI agent conversation records are kept for 90 days and deleted automatically by a task that runs every day at 03:00 (UTC). If you want them deleted sooner, you can use the procedure under "Rights of the Data Subject" below.
+> **Important:** Your AI Assistant conversation records are kept for 90 days and deleted automatically by a task that runs every day at 03:00 (UTC). If you want them deleted sooner, you can use the procedure under "Rights of the Data Subject" below.
 
 ---
 
@@ -230,7 +237,7 @@ Under the KVKK, you can exercise the following rights by applying to _**Artek İ
 - **Right to object:** to object to a result against you that arises from the data being analysed exclusively by automated systems
 - **Right to compensation:** to claim compensation for damage caused by unlawful processing of your personal data
 
-### Special Procedure for Deleting AI Agent Data
+### Special Procedure for Deleting AI Assistant Data
 
 Conversation records are kept for 90 days and deleted automatically by a task that runs every day. If you want them deleted before then, follow the steps below.
 
@@ -243,7 +250,7 @@ Conversation records are not kept under an account that identifies you. They are
 
 **Important Details**
 
-- If you used a different network (mobile data, another Wi-Fi) during the conversation, state that network's IP address. If you talked to the agent from more than one IP address, state them all.
+- If you used a different network (mobile data, another Wi-Fi) during the conversation, state that network's IP address. If you talked to the assistant from more than one IP address, state them all.
 - If your IP address has changed, you may need to ask your internet service provider for the earlier one.
 
 #### 2. How to Apply
@@ -252,7 +259,7 @@ Conversation records are not kept under an account that identifies you. They are
 
 - KEP address: [artekinovasyon@hs01.kep.tr](mailto:artekinovasyon@hs01.kep.tr)
 
-- Subject: "Data Deletion Request under the KVKK - AI Agent"
+- Subject: "Data Deletion Request under the KVKK - AI Assistant"
 
 - Content:
 
@@ -267,7 +274,7 @@ IP address: [The IP address you used for the conversation]
 Approximate date and time: [Date and time of the conversation]
 A question from the conversation (optional): [The text of the question]
 
-Request: Under the KVKK, I request the deletion of my AI agent conversation records for the IP address(es) and dates stated above.
+Request: Under the KVKK, I request the deletion of my AI Assistant conversation records for the IP address(es) and dates stated above.
 
 Date: [Date of application]
 Signature: [KEP signature]
@@ -320,12 +327,30 @@ Signature: [KEP signature]
    - You are informed once the deletion is complete
    - The number of records deleted and the details of the process are shared
 
-**Note:** The message counter and the session token are not recorded in the first place (the token's value is masked in the server log). Server logs are deleted automatically after 7 days, and the copies at Anthropic after at most 30 days. You can delete the conversation history in your browser yourself with the "New conversation" button in the chat window.
+**Note:** The message counter and the session token are not recorded in the first place (the token's value is masked in the server log). Server logs are deleted automatically after 7 days, and the copies at Anthropic after at most 30 days. You can delete the conversation history in your browser yourself with the "Restart conversation" button in the chat window.
 
 #### 5. Response Time and Fee
 
 - **Response time:** Applications are concluded free of charge within **30 days** at the latest.
 - **Fee:** The process is free of charge. If it requires an additional cost, the fee in the tariff set by the Personal Data Protection Board may be charged.
+
+### Applying for the Deletion of Contact Form Data
+
+What you send with the contact form is kept in our Company's mailboxes, together with the email address you wrote. If you want it deleted, you can send the following text to the KEP address above, or to [info@artek.tc](mailto:info@artek.tc) from the email address you used in the form:
+
+```
+
+Subject: Data Deletion Request under the KVKK - Contact Form
+
+Full name: [The name you wrote in the form]
+Email: [The email address you wrote in the form]
+Approximate date: [The date you sent the form]
+
+Request: Under the KVKK, I request the deletion of the contact form message I sent with the details above and of my personal data in it.
+
+```
+
+We do not ask for an IP address here: the message of the form does not carry your IP address. The copy at Resend, our email service, is deleted automatically after at most 30 days, and from its backups 7 days later.
 
 ### Applying for Your Other KVKK Rights
 
@@ -341,8 +366,8 @@ As Artek, we care about keeping your personal data private and secure. To this e
 
 - **Encrypted transmission:** All communication with the website and the servers goes over HTTPS (TLS)
 - **Encrypted storage:** Records in the Cloudflare D1 database are stored encrypted with AES-256
-- **Bot and spam protection:** The contact form and the AI agent require a Cloudflare Turnstile verification
-- **Signed session and conversation keys:** The AI agent's session token and conversation key are signed with the server's secret key and cannot be forged
+- **Bot and spam protection:** The contact form and the AI Assistant require a Cloudflare Turnstile verification
+- **Signed session and conversation keys:** The AI Assistant's session token and conversation key are signed with the server's secret key and cannot be forged
 - **Data integrity:** Conversation records are tied to one another by digest values, and a changed history is refused
 - **Request and spending limits:** Per-session and site-wide request limits, daily and monthly spending caps
 - **Protecting keys:** The AI service provider's key is not sent to the browser. It is stored in Cloudflare AI Gateway
@@ -379,31 +404,34 @@ Our website uses no tracking or advertising cookies. The only cookie the site it
 
 The language of a page is read from the start of its address (`/tr` or `/en`). No cookie is written to your browser for the language. If you pressed the language button on an earlier visit, a cookie named `preferred_locale` may still be in your browser. The site no longer reads it, and your browser deletes it by itself within a year at the latest.
 
-Cloudflare Turnstile produces a single-use token for each verification. Turnstile's pre-clearance feature is off by default, and while it is off Turnstile writes no verification cookie (`cf_clearance`). Pre-clearance is off on the site's two Turnstile widgets (the contact form and the AI agent). Cloudflare's bot management cookie (`__cf_bm`) is not set on the site.
+Cloudflare Turnstile produces a single-use token for each verification. Turnstile's pre-clearance feature is off by default, and while it is off Turnstile writes no verification cookie (`cf_clearance`). Pre-clearance is off on the site's two Turnstile widgets (the contact form and the AI Assistant). Cloudflare's bot management cookie (`__cf_bm`) is not set on the site.
+
+No cookie is written to your browser for Cloudflare Web Analytics. Cloudflare states that this measurement uses no cookies or local storage and does not fingerprint visitors.
 
 ### Use of Local Storage and Session Storage
 
-The AI agent and some functions of the site use your browser's local storage:
+The AI Assistant and some functions of the site use your browser's local storage:
 
-| Key                             | Storage         | What It Holds                                                                       | When It Is Deleted                                               |
-| ------------------------------- | --------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| `artek-agent-history-items`     | Local Storage   | The conversation shown in the chat window                                           | With the "New conversation" button or from your browser settings |
-| `artek-agent-api-context`       | Local Storage   | The conversation as sent to the server (only the text of the questions and answers) | The same                                                         |
-| `artek-agent-conversation`      | Local Storage   | The signed key the server issued for this conversation                              | The same                                                         |
-| `CARBON_CHAT_SESSION`           | Session Storage | The display state of the chat window                                                | When you close the tab                                           |
-| `chunk-reload:<page address>`   | Session Storage | That the page was reloaded once after a part of it failed to load (the time only)   | When you close the tab                                           |
-| `react-router-scroll-positions` | Session Storage | The pages' scroll positions while you move between pages                            | When you close the tab                                           |
+| Key                             | Storage         | What It Holds                                                                       | When It Is Deleted                                                   |
+| ------------------------------- | --------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `artek-agent-history-items`     | Local Storage   | The conversation shown in the chat window                                           | With the "Restart conversation" button or from your browser settings |
+| `artek-agent-api-context`       | Local Storage   | The conversation as sent to the server (only the text of the questions and answers) | The same                                                             |
+| `artek-agent-conversation`      | Local Storage   | The signed key the server issued for this conversation                              | The same                                                             |
+| `measurement`                   | Local Storage   | Your answer about the measurement of visits (accepted or declined)                  | From your browser settings                                           |
+| `CARBON_CHAT_SESSION`           | Session Storage | The display state of the chat window                                                | When you close the tab                                               |
+| `chunk-reload:<page address>`   | Session Storage | That the page was reloaded once after a part of it failed to load (the time only)   | When you close the tab                                               |
+| `react-router-scroll-positions` | Session Storage | The pages' scroll positions while you move between pages                            | When you close the tab                                               |
 
 - **Location:** This data is kept only on your device. The conversation history is sent to the server with every message so that the conversation can continue.
-- **Session token:** The AI agent's session token is not written to local storage. It is held only in the page's memory.
-- **Unfinished answers:** An answer the agent could not finish is not written to the history.
-- **Control:** You can delete the conversation history with the "New conversation" button in the chat window, and the other data from your browser settings.
+- **Session token:** The AI Assistant's session token is not written to local storage. It is held only in the page's memory.
+- **Unfinished answers:** An answer the assistant could not finish is not written to the history.
+- **Control:** You can delete the conversation history with the "Restart conversation" button in the chat window, and the other data from your browser settings.
 
 ### How Can You Control Cookies?
 
 You can delete the cookies and local storage data already on your computer from your browser settings, and you can block cookies from being saved.
 
-**Warning:** If you block the preference cookie, the site will not remember your theme. If you block local storage, the AI agent cannot keep your conversation across pages.
+**Warning:** If you block the preference cookie, the site will not remember your theme. If you block local storage, the AI Assistant cannot keep your conversation across pages.
 
 ---
 
@@ -458,6 +486,8 @@ Merkez - Kütahya / Türkiye
 ## Changes
 
 This Notice may be updated from time to time to comply with legislation or to reflect changes in our services. Updates take effect when published on this page.
+
+28 December 2026: The AI agent is called by its name on the site, "AI Assistant", throughout the text. It now says that the Turnstile check is loaded when the contact page and the AI Assistant page open. The language of the conversation and the Cloudflare request ID were added to the lists that lacked them. How to apply for the deletion of contact form data was added. The text now describes the Cloudflare Web Analytics measurement that runs on the pages and the traffic statistics followed in the Cloudflare dashboard. Visitors from the European Economic Area, the United Kingdom or Switzerland are asked before anything is measured, and every visitor can turn the measurement off at the foot of the page.
 
 26 December 2026: The language of a page is now read from its address (`/tr/…`, `/en/…`). The language preference cookie (`preferred_locale`) is no longer written or read.
 

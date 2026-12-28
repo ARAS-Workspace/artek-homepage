@@ -12,4 +12,6 @@
 
 # AI Assistant
 
-> [AIChatAssistant] Interactive chat with the site agent — a Claude-backed assistant grounded in this site's content. Available on the live page at /en/ai.
+> [AIChatAssistant] Interactive chat with the AI Assistant — backed by Claude and grounded in this site's content. Available on the live page at /en/ai.
+
+_The AI Assistant uses artificial intelligence to answer from the content of this site, and it can be wrong. Before you apply for a program, check the information against the official sources on the page concerned. Your questions and the answers you receive are recorded together with your IP address and kept for 90 days. Details are in the [Privacy Notice](/en/kvkk)._
