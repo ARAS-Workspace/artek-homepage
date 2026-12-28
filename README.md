@@ -74,7 +74,7 @@ Worker isteğin yoluna bakmaz, tek uç noktası vardır. `OPTIONS` isteğine kö
 
 #### Zorunlu Alanlar
 - `name` (string, 2-100 karakter)
-- `email` (string, geçerli e-posta formatı, en fazla 254 karakter)
+- `email` (string, yalnız adres, en fazla 254 karakter. Ayraç, tırnak, virgül, iki nokta ya da noktalı virgül taşıyan bir değer reddedilir)
 - `subject` (string, 3-200 karakter, satır sonları boşluğa çevrilir)
 - `message` (string, 10-5000 karakter)
 - `turnstileToken` (string)
@@ -196,6 +196,13 @@ npx wrangler secret put RECIPIENT_EMAILS
 info@artek.tc,support@artek.tc,sales@artek.tc
 ```
 
+### Anahtar Yenileme
+
+Önce yenisi yerine konur ve form bir kez gönderilerek denenir, eskisi ondan sonra sonlandırılır.
+
+- **`RESEND_API_KEY`:** Resend panelinde yenisi açılır, `wrangler secret put` ile konur, denenir, eskisi silinir. Eskisi önce silinirse form 500 alır ve günlükte `notification_failed` görünür
+- **`TURNSTILE_SECRET_KEY`:** Turnstile panelinde formun widget'ının ayarlarından yenilenir (Rotate Secret Key). Eskisi iki saat daha geçerlidir, yenisi bu sürede konur. Kaçırılırsa hiçbir form gönderilemez ve günlükte `turnstile_secret_refused` görünür
+
 ### Statik Yapılandırma
 
 **Dosya:** `src/config.ts`
@@ -208,6 +215,8 @@ export const CONFIG = {
     fromNameAutoReply: 'ARTEK',
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
+    notificationTimeoutMs,                              // bildirim için Resend'e tanınan süre, 10 saniye
+    autoReplyTimeoutMs,                                 // otomatik yanıt için, 20 saniye
   },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // köken listesi
   turnstile: { expectedHostnames, timeoutMs },          // doğrulamanın alan adları
@@ -231,7 +240,7 @@ const autoReplyRecipient = isDevelopment
   : data.email;                      // Real user email
 ```
 
-Günlükler her iki ortamda da yapılandırılmış JSON'dur. Worker'ın kendi günlük satırlarında ziyaretçinin yazdığı metin, adresi ve IP'si bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar.
+Günlükler her iki ortamda da yapılandırılmış JSON'dur. Gönderilemeyen e-posta `notification_failed` ya da `auto_reply_failed` ile, Resend'in verdiği ad ve durumla yazılır. Süresi dolanın adı `timeout`'tur. Worker'ın kendi günlük satırlarında ziyaretçinin yazdığı metin, adresi ve IP'si bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar.
 
 ---
 

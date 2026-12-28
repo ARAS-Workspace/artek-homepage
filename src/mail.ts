@@ -25,7 +25,15 @@ import type { ContactRequest, Env } from './types';
  *
  * Each has a time limit, and the log is told of a failure by its name and its
  * status. What Resend says of it in words stays out: it can quote an address.
+ * A mail that ran out of time is told as one: Resend's client gives it the name
+ * it gives a request that could not be made.
  */
+
+/** Tell the log why a mail did not go out: `limit` is the signal that ended it if it took too long. */
+function logFailure(event: string, error: { name: string; statusCode: number | null }, limit: AbortSignal): void {
+	const reason = limit.aborted ? 'timed out' : 'refused';
+	logError(event, reason, { name: limit.aborted ? 'timeout' : error.name, status: error.statusCode });
+}
 
 /**
  * Recipients from the comma-separated RECIPIENT_EMAILS secret.
@@ -43,6 +51,7 @@ export function parseRecipientEmails(emails: string | undefined): string[] {
  * @example if (!(await sendNotification(env, recipients, data))) return 500;
  */
 export async function sendNotification(env: Env, recipients: string[], data: ContactRequest): Promise<boolean> {
+	const limit = AbortSignal.timeout(CONFIG.email.notificationTimeoutMs);
 	try {
 		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
 			{
@@ -52,10 +61,10 @@ export async function sendNotification(env: Env, recipients: string[], data: Con
 				subject: `${CONFIG.email.subjectPrefix} ${data.subject}`,
 				html: generateContactEmail(data),
 			},
-			{ signal: AbortSignal.timeout(CONFIG.email.notificationTimeoutMs) },
+			{ signal: limit },
 		);
 		if (error) {
-			logError('notification_failed', 'refused', { name: error.name, status: error.statusCode });
+			logFailure('notification_failed', error, limit);
 			return false;
 		}
 	} catch (error) {
@@ -79,6 +88,7 @@ export async function sendAutoReply(env: Env, data: ContactRequest): Promise<voi
 		logInfo('auto_reply_redirected', { to: autoReplyRecipient });
 	}
 
+	const limit = AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs);
 	try {
 		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
 			{
@@ -87,10 +97,10 @@ export async function sendAutoReply(env: Env, data: ContactRequest): Promise<voi
 				subject: getTranslations(data.locale).email.autoReplySubject,
 				html: generateAutoReplyEmail(data.locale),
 			},
-			{ signal: AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs) },
+			{ signal: limit },
 		);
 		if (error) {
-			logError('auto_reply_failed', 'refused', { name: error.name, status: error.statusCode });
+			logFailure('auto_reply_failed', error, limit);
 		}
 	} catch (error) {
 		logError('auto_reply_failed', error);

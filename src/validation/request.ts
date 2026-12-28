@@ -32,7 +32,13 @@ export type ValidationResult =
 	| { valid: false; error: string; locale: Locale };
 
 const V = CONFIG.validation;
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/**
+ * An address and nothing beside it. The characters a mail header gives a
+ * meaning of its own (a bracket, a quote, a comma, a colon) are refused: with
+ * them the field could carry a name to be read beside somebody else's address.
+ */
+const EMAIL_PATTERN = /^[^\s@<>()[\]\\,;:"]+@[^\s@<>()[\]\\,;:"]+\.[^\s@<>()[\]\\,;:"]+$/;
 
 /** A string field, trimmed; '' when it is absent or not a string. */
 function required(value: unknown): string {

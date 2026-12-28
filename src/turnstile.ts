@@ -11,7 +11,7 @@
  */
 
 import { CONFIG } from './config';
-import { logWarn } from './utils/logging';
+import { logError, logWarn } from './utils/logging';
 import type { Env, TurnstileVerifyResponse } from './types';
 
 /**
@@ -24,6 +24,9 @@ import type { Env, TurnstileVerifyResponse } from './types';
  */
 
 const SITEVERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+
+/** What siteverify says of the secret itself, not of the visitor: no form can be sent until it is mended. */
+const SECRET_REFUSED = ['missing-input-secret', 'invalid-input-secret'];
 
 /**
  * @example if (!(await verifyTurnstileToken(env, token, clientIp))) return 403;
@@ -44,7 +47,12 @@ export async function verifyTurnstileToken(env: Env, token: string, remoteIp: st
 		const data = (await response.json()) as TurnstileVerifyResponse;
 
 		if (!data.success) {
-			logWarn('turnstile_rejected', { errorCodes: data['error-codes'] ?? [] });
+			const errorCodes = data['error-codes'] ?? [];
+			if (errorCodes.some((code) => SECRET_REFUSED.includes(code))) {
+				logError('turnstile_secret_refused', "Turnstile does not take this worker's secret", { errorCodes });
+			} else {
+				logWarn('turnstile_rejected', { errorCodes });
+			}
 			return false;
 		}
 

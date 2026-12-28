@@ -74,7 +74,7 @@ The worker does not look at the request path: it has a single endpoint. It answe
 
 #### Required Fields
 - `name` (string, 2-100 characters)
-- `email` (string, valid email format, at most 254 characters)
+- `email` (string, the address alone, at most 254 characters. A value with a bracket, a quote, a comma, a colon or a semicolon is refused)
 - `subject` (string, 3-200 characters, line breaks become spaces)
 - `message` (string, 10-5000 characters)
 - `turnstileToken` (string)
@@ -196,6 +196,13 @@ npx wrangler secret put RECIPIENT_EMAILS
 info@artek.tc,support@artek.tc,sales@artek.tc
 ```
 
+### Changing a Key
+
+The new one is put in place and tried by sending the form once. The old one is ended after that.
+
+- **`RESEND_API_KEY`:** create a new one in the Resend dashboard, put it in with `wrangler secret put`, try it, delete the old one. If the old one is deleted first, the form is answered with a 500 and the log shows `notification_failed`
+- **`TURNSTILE_SECRET_KEY`:** changed in the settings of the form's widget in the Turnstile dashboard (Rotate Secret Key). The old one holds for two more hours, and the new one is put in in that time. If it is missed, no form can be sent, and the log shows `turnstile_secret_refused`
+
 ### Static Configuration
 
 **File:** `src/config.ts`
@@ -208,6 +215,8 @@ export const CONFIG = {
     fromNameAutoReply: 'ARTEK',
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
+    notificationTimeoutMs,                              // how long Resend may take over the notification, 10 seconds
+    autoReplyTimeoutMs,                                 // over the automatic reply, 20 seconds
   },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // origin allowlist
   turnstile: { expectedHostnames, timeoutMs },          // hostnames of the check
@@ -231,7 +240,7 @@ const autoReplyRecipient = isDevelopment
   : data.email;                      // Real user email
 ```
 
-Logs are structured JSON in both environments. The worker's own log lines carry neither what the visitor wrote, nor their address, nor their IP. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days.
+Logs are structured JSON in both environments. A mail that could not be sent is logged as `notification_failed` or `auto_reply_failed`, with the name and the status Resend gives. One that ran out of time has the name `timeout`. The worker's own log lines carry neither what the visitor wrote, nor their address, nor their IP. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days.
 
 ---
 
