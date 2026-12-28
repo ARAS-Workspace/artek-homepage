@@ -21,6 +21,20 @@ const TURNSTILE_SITE_KEY =
     ? import.meta.env.VITE_TURNSTILE_DEV_SITE_KEY
     : import.meta.env.VITE_TURNSTILE_SITE_KEY;
 
+/**
+ * The most characters a field may hold: the limits of the mail worker itself
+ * (src/config.ts on the branch workers/mail-worker). The inputs take no more,
+ * and a message that is longer is said to be so before it is sent.
+ */
+const MAX_LENGTH = {
+  name: 100,
+  email: 254,
+  phone: 40,
+  company: 200,
+  subject: 200,
+  message: 5000,
+} as const;
+
 interface ContactFormProps {
   locale: Locale;
   translations: {
@@ -46,6 +60,7 @@ interface ContactFormProps {
         companyRequired: string;
         subjectMinLength: string;
         messageMinLength: string;
+        messageMaxLength: string;
         securityCheck: string;
       };
     };
@@ -208,6 +223,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
 
     if (!formData.message || formData.message.trim().length < 10) {
       newErrors.message = t.form.validation.messageMinLength;
+    } else if (formData.message.trim().length > MAX_LENGTH.message) {
+      newErrors.message = t.form.validation.messageMaxLength;
     }
 
     if (!turnstileToken) {
@@ -310,6 +327,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           id="name"
           labelText={t.form.name.label}
           placeholder={t.form.name.placeholder}
+          maxLength={MAX_LENGTH.name}
           value={formData.name}
           onChange={handleChange}
           invalid={!!errors.name}
@@ -322,6 +340,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           labelText={t.form.email.label}
           placeholder={t.form.email.placeholder}
           type="email"
+          maxLength={MAX_LENGTH.email}
           value={formData.email}
           onChange={handleChange}
           invalid={!!errors.email}
@@ -334,6 +353,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           labelText={t.form.phone.label}
           placeholder={t.form.phone.placeholder}
           type="tel"
+          maxLength={MAX_LENGTH.phone}
           value={formData.phone}
           onChange={handleChange}
           invalid={!!errors.phone}
@@ -345,6 +365,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           id="company"
           labelText={t.form.company.label}
           placeholder={t.form.company.placeholder}
+          maxLength={MAX_LENGTH.company}
           value={formData.company}
           onChange={handleChange}
           invalid={!!errors.company}
@@ -356,6 +377,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           id="subject"
           labelText={t.form.subject.label}
           placeholder={t.form.subject.placeholder}
+          maxLength={MAX_LENGTH.subject}
           value={formData.subject}
           onChange={handleChange}
           invalid={!!errors.subject}

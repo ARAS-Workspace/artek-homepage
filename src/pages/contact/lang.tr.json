@@ -48,6 +48,7 @@
         "companyRequired": "Firma adı gereklidir",
         "subjectMinLength": "Konu en az 3 karakter olmalıdır",
         "messageMinLength": "Mesaj en az 10 karakter olmalıdır",
+        "messageMaxLength": "Mesaj en fazla 5000 karakter olabilir",
         "securityCheck": "Lütfen güvenlik kontrolünü tamamlayın"
       }
     },
