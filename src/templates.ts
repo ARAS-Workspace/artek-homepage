@@ -14,6 +14,7 @@
  * Email HTML templates for ARTEK Contact Form
  */
 
+import type { Locale } from './translations';
 import type { ContactRequest } from './types';
 import contactNotificationTemplateTR from './templates/tr/contact-notification.html';
 import contactNotificationTemplateEN from './templates/en/contact-notification.html';
@@ -36,18 +37,18 @@ function escapeHtml(text: string): string {
 }
 
 /**
- * Replace placeholders in template.
+ * Replace placeholders in template, in one pass.
+ *
+ * One pass is what keeps a visitor's text a text: a placeholder written into a
+ * field is never read as one. Filled one after another they were, and fields
+ * that named each other grew one form into an email of tens of megabytes.
  *
  * The value goes in through a function. Given as a string, `replace` reads
  * `$&`, `` $` `` and `$'` in it as patterns and copies parts of the template
  * into the email in their place, and a visitor's text may contain them.
  */
 function replacePlaceholders(template: string, replacements: Record<string, string>): string {
-	let result = template;
-	for (const [key, value] of Object.entries(replacements)) {
-		result = result.replace(new RegExp(`{{${key}}}`, 'g'), () => value);
-	}
-	return result;
+	return template.replace(/{{([A-Z]+)}}/g, (placeholder, key: string) => replacements[key] ?? placeholder);
 }
 
 /**
@@ -83,17 +84,10 @@ export function generateContactEmail(data: ContactRequest): string {
 }
 
 /**
- * Generate auto-reply email (sent to user)
+ * The auto-reply email, the same for everyone. It goes to the address in the
+ * form, and whether that is the address of the person who filled it in is not
+ * known: nothing written in the form is carried to it.
  */
-export function generateAutoReplyEmail(data: ContactRequest): string {
-	// Select template based on locale
-	const template = data.locale === 'tr' ? autoReplyTemplateTR : autoReplyTemplateEN;
-
-	// Replace dynamic placeholders only
-	const replacements = {
-		NAME: escapeHtml(data.name),
-		SUBJECT: escapeHtml(data.subject),
-	};
-
-	return replacePlaceholders(template, replacements);
+export function generateAutoReplyEmail(locale: Locale): string {
+	return locale === 'tr' ? autoReplyTemplateTR : autoReplyTemplateEN;
 }

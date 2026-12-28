@@ -32,9 +32,8 @@ flowchart TD
     LoadTemplate --> SendTeam[Send to ARTEK Team]
     SendTeam --> TeamSuccess{Success?}
     TeamSuccess -->|Failed| Error500[ 500 Server Error]
-    TeamSuccess -->|Success| SendUser[Send Auto-Reply to User]
-
-    SendUser --> Success200[ 200 Success]
+    TeamSuccess -->|Success| Success200[ 200 Success]
+    TeamSuccess -.->|After the Answer| SendUser[Send Auto-Reply to User]
 
     SendTeam -.->|Email| TeamInbox[ ARTEK Team<br/>Multiple Recipients]
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
@@ -85,7 +84,7 @@ The worker does not look at the request path: it has a single endpoint. It answe
 - `company` (string, at most 200 characters)
 - `locale` (string: "tr" | "en", any other value or none counts as "tr")
 
-Lengths are counted on the value with leading and trailing whitespace removed. At most 32 KiB of the body is read.
+Lengths are counted on the value with leading and trailing whitespace removed. At most 32 KiB of the body is kept, and a larger one gets 413.
 
 ### Success Response
 
@@ -152,7 +151,9 @@ The system uses two different email templates, both supporting Turkish/English l
 
 ### 2. Auto-Reply (To User)
 - **File:** `src/templates/{locale}/auto-reply.html`
-- **Recipient:** Form submitting user
+- **Recipient:** The email address in the form
+- **When:** After the form has been answered. One that cannot be sent is logged, and the form counts as sent
+- **Content:** The automatic reply carries nothing the visitor wrote: that the address in the form belongs to the person who filled it in is not known
 - **Subject:** `Mesajınız Alındı - ARTEK` (TR) / `Your Message Received - ARTEK` (EN)
 
 **Template Structure:**
@@ -230,7 +231,7 @@ const autoReplyRecipient = isDevelopment
   : data.email;                      // Real user email
 ```
 
-Logs are structured JSON in both environments. What the visitor wrote, their address and their IP are never logged.
+Logs are structured JSON in both environments. The worker's own log lines carry neither what the visitor wrote, nor their address, nor their IP. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days.
 
 ---
 
@@ -256,7 +257,8 @@ A deploy is only asked for by hand, and only from this branch:
 The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck and publishes with `wrangler deploy`.
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, removed when the job ends)
-- **Order:** the English automatic reply links to the English page of the site (`https://www.artek.tc/en`). The worker is not deployed before the site is in production with that page. The workflow asks for the page before the deploy and ends with an error when no English page opens
+- **Order:** the English automatic reply links to the English page of the site (`https://www.artek.tc/en`). The worker is not deployed before the site is in production with that page. The workflow asks for the page before the deploy. A 404, or a page that is not in English, ends it with an error. Any other answer is written as a warning and the deploy goes on, so the warnings are to be read
+- **Going back:** `npx wrangler versions list` shows the versions and `npx wrangler rollback <version>` puts one back. The change is then reverted on the branch, or the next deploy brings it back
 - **Runtime secrets:** live in Cloudflare, set with `wrangler secret put`, never in CI
 - **Hostname:** the worker's hostname is attached in the Cloudflare dashboard; `wrangler.jsonc` carries no routes and a deploy leaves that binding alone
 
@@ -308,7 +310,7 @@ workers/mail-worker (branch root)
 
 ## Contact
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 [www.artek.tc](https://www.artek.tc)
 - 📧 info@artek.tc

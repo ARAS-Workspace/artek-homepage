@@ -32,9 +32,8 @@ flowchart TD
     LoadTemplate --> SendTeam[Send to ARTEK Team]
     SendTeam --> TeamSuccess{Success?}
     TeamSuccess -->|Failed| Error500[ 500 Server Error]
-    TeamSuccess -->|Success| SendUser[Send Auto-Reply to User]
-
-    SendUser --> Success200[ 200 Success]
+    TeamSuccess -->|Success| Success200[ 200 Success]
+    TeamSuccess -.->|After the Answer| SendUser[Send Auto-Reply to User]
 
     SendTeam -.->|Email| TeamInbox[ ARTEK Team<br/>Multiple Recipients]
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
@@ -85,7 +84,7 @@ Worker isteğin yoluna bakmaz, tek uç noktası vardır. `OPTIONS` isteğine kö
 - `company` (string, en fazla 200 karakter)
 - `locale` (string: "tr" | "en", başka bir değer ya da yokluğu "tr" sayılır)
 
-Uzunluklar değerin baştaki ve sondaki boşlukları atılmış hâliyle sayılır. Gövde en fazla 32 KiB okunur.
+Uzunluklar değerin baştaki ve sondaki boşlukları atılmış hâliyle sayılır. Gövdenin en fazla 32 KiB'ı tutulur, daha büyüğü 413 alır.
 
 ### Başarılı Yanıt
 
@@ -152,7 +151,9 @@ Sistem iki farklı e-posta şablonu kullanır ve her ikisi de Türkçe/İngilizc
 
 ### 2. Otomatik Yanıt (Kullanıcıya)
 - **Dosya:** `src/templates/{locale}/auto-reply.html`
-- **Alıcı:** Form gönderen kullanıcı
+- **Alıcı:** Formdaki e-posta adresi
+- **Zamanı:** Forma cevap verildikten sonra. Gönderilemezse günlüğe yazılır, form gönderilmiş sayılır
+- **İçerik:** Otomatik yanıt ziyaretçinin yazdığı hiçbir şeyi taşımaz: formdaki adresin formu dolduranın olduğu bilinmez
 - **Konu:** `Mesajınız Alındı - ARTEK` (TR) / `Your Message Received - ARTEK` (EN)
 
 **Şablon Yapısı:**
@@ -230,7 +231,7 @@ const autoReplyRecipient = isDevelopment
   : data.email;                      // Real user email
 ```
 
-Günlükler her iki ortamda da yapılandırılmış JSON'dur. Ziyaretçinin yazdığı metin, adresi ve IP'si günlüğe yazılmaz.
+Günlükler her iki ortamda da yapılandırılmış JSON'dur. Worker'ın kendi günlük satırlarında ziyaretçinin yazdığı metin, adresi ve IP'si bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar.
 
 ---
 
@@ -256,7 +257,8 @@ Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
 Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar ve `wrangler deploy` ile yayınlar.
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
-- **Sıra:** İngilizce otomatik yanıt sitenin İngilizce sayfasına bağlanır (`https://www.artek.tc/en`). Site bu sayfayla production'a çıkmadan worker deploy edilmez. İş akışı deploy'dan önce sayfayı ister ve İngilizce bir sayfa açılmazsa durur
+- **Sıra:** İngilizce otomatik yanıt sitenin İngilizce sayfasına bağlanır (`https://www.artek.tc/en`). Site bu sayfayla production'a çıkmadan worker deploy edilmez. İş akışı deploy'dan önce sayfayı ister. 404 ya da İngilizce olmayan bir sayfa deploy'u durdurur. Başka bir cevap uyarı olarak yazılır ve deploy sürer, bu yüzden uyarılar okunur
+- **Geri alma:** `npx wrangler versions list` sürümleri gösterir, `npx wrangler rollback <sürüm>` seçileni yeniden yayımlar. Ardından daldaki değişiklik geri alınır, yoksa sonraki deploy onu yeniden getirir
 - **Çalışma anı sırları:** Cloudflare'de durur, `wrangler secret put` ile ayarlanır, CI'a girmez
 - **Alan adı:** Worker'ın alan adı Cloudflare panelinde bağlıdır, `wrangler.jsonc` rota taşımaz ve deploy bu bağa dokunmaz
 
@@ -308,7 +310,7 @@ workers/mail-worker (dal kökü)
 
 ## İletişim
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 [www.artek.tc](https://www.artek.tc)
 - 📧 info@artek.tc

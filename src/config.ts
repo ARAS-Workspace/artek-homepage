@@ -46,6 +46,20 @@ export const CONFIG = {
 		 * @example const autoReplyRecipient = isDevelopment ? CONFIG.email.devAutoReplyEmail : data.email
 		 */
 		devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
+
+		/**
+		 * How long Resend may take over the notification before the form is
+		 * answered that it could not be sent.
+		 * @example signal: AbortSignal.timeout(CONFIG.email.notificationTimeoutMs)
+		 */
+		notificationTimeoutMs: 10_000,
+
+		/**
+		 * How long Resend may take over the auto-reply. It is sent after the
+		 * answer, and Cloudflare ends such work after thirty seconds.
+		 * @example signal: AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs)
+		 */
+		autoReplyTimeoutMs: 20_000,
 	},
 
 	/**
@@ -99,8 +113,9 @@ export const CONFIG = {
 	 */
 	validation: {
 		/**
-		 * Largest request body read, in bytes. Every field at its limit fits
-		 * well inside it.
+		 * Largest request body kept, in bytes. A larger one is read to its end
+		 * and refused (utils/body.ts). Every field at its limit fits well
+		 * inside it.
 		 * @example await readJsonBody(request, CONFIG.validation.maxRequestBodySize)
 		 */
 		maxRequestBodySize: 32 * 1024,

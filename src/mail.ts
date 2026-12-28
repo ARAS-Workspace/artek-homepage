@@ -20,8 +20,11 @@ import type { ContactRequest, Env } from './types';
 /**
  * The two emails a form sends through Resend: the notification to the
  * recipients, then the auto-reply to the visitor. Only the first decides the
- * answer; an auto-reply that fails is logged and the form still counts as
- * sent.
+ * answer. The auto-reply is sent after the visitor has been answered; one that
+ * fails is logged and the form still counts as sent.
+ *
+ * Each has a time limit, and the log is told of a failure by its name and its
+ * status. What Resend says of it in words stays out: it can quote an address.
  */
 
 /**
@@ -36,30 +39,38 @@ export function parseRecipientEmails(emails: string | undefined): string[] {
 }
 
 /**
- * Sends both emails. Returns whether the notification went out.
- * @example if (!(await sendContactEmails(env, recipients, data))) return 500;
+ * Sends the notification. Returns whether it went out.
+ * @example if (!(await sendNotification(env, recipients, data))) return 500;
  */
-export async function sendContactEmails(env: Env, recipients: string[], data: ContactRequest): Promise<boolean> {
-	const resend = new Resend(env.RESEND_API_KEY);
-	const t = getTranslations(data.locale);
-
+export async function sendNotification(env: Env, recipients: string[], data: ContactRequest): Promise<boolean> {
 	try {
-		const { error } = await resend.emails.send({
-			from: `${CONFIG.email.fromNameContactForm} <${CONFIG.email.fromAddress}>`,
-			to: recipients,
-			replyTo: data.email,
-			subject: `${CONFIG.email.subjectPrefix} ${data.subject}`,
-			html: generateContactEmail(data),
-		});
+		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
+			{
+				from: `${CONFIG.email.fromNameContactForm} <${CONFIG.email.fromAddress}>`,
+				to: recipients,
+				replyTo: data.email,
+				subject: `${CONFIG.email.subjectPrefix} ${data.subject}`,
+				html: generateContactEmail(data),
+			},
+			{ signal: AbortSignal.timeout(CONFIG.email.notificationTimeoutMs) },
+		);
 		if (error) {
-			logError('notification_failed', error.message, { name: error.name });
+			logError('notification_failed', 'refused', { name: error.name, status: error.statusCode });
 			return false;
 		}
 	} catch (error) {
 		logError('notification_failed', error);
 		return false;
 	}
+	return true;
+}
 
+/**
+ * Sends the auto-reply. It never throws: nobody waits for it, and a failure is
+ * the log's to tell.
+ * @example ctx.waitUntil(sendAutoReply(env, data));
+ */
+export async function sendAutoReply(env: Env, data: ContactRequest): Promise<void> {
 	// In development the auto-reply goes to a Resend test address, never to
 	// the address the form named.
 	const isDevelopment = env.ENVIRONMENT === 'development';
@@ -69,18 +80,19 @@ export async function sendContactEmails(env: Env, recipients: string[], data: Co
 	}
 
 	try {
-		const { error } = await resend.emails.send({
-			from: `${CONFIG.email.fromNameAutoReply} <${CONFIG.email.fromAddress}>`,
-			to: autoReplyRecipient,
-			subject: t.email.autoReplySubject,
-			html: generateAutoReplyEmail(data),
-		});
+		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
+			{
+				from: `${CONFIG.email.fromNameAutoReply} <${CONFIG.email.fromAddress}>`,
+				to: autoReplyRecipient,
+				subject: getTranslations(data.locale).email.autoReplySubject,
+				html: generateAutoReplyEmail(data.locale),
+			},
+			{ signal: AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs) },
+		);
 		if (error) {
-			logError('auto_reply_failed', error.message, { name: error.name });
+			logError('auto_reply_failed', 'refused', { name: error.name, status: error.statusCode });
 		}
 	} catch (error) {
 		logError('auto_reply_failed', error);
 	}
-
-	return true;
 }

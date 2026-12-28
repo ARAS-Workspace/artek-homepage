@@ -18,8 +18,9 @@
  * Pipeline (order is load-bearing):
  *   CORS/preflight → method (405) → Content-Type (400) → declared-length fast
  *   path + size-bounded body read (413) → JSON (400) → validation (400) →
- *   Turnstile (403) → recipients (500) → notification (500) → auto-reply
- *   (logged, never fails the form) → 200.
+ *   Turnstile (403) → Resend key and recipients (500) → notification (500) →
+ *   200. The auto-reply is sent after the answer, and its failure is only
+ *   logged.
  *
  * Every answer is JSON in the shape the site's ContactForm reads and carries
  * the CORS headers. Messages after the body is read follow the form's locale.
@@ -29,7 +30,7 @@
 
 import { CONFIG } from './config';
 import { preflightResponse } from './cors';
-import { parseRecipientEmails, sendContactEmails } from './mail';
+import { parseRecipientEmails, sendAutoReply, sendNotification } from './mail';
 import { getTranslations } from './translations';
 import { verifyTurnstileToken } from './turnstile';
 import { readJsonBody } from './utils/body';
@@ -39,7 +40,7 @@ import { validateContactRequest } from './validation/request';
 import type { Env } from './types';
 
 export default {
-	async fetch(request, env): Promise<Response> {
+	async fetch(request, env, ctx): Promise<Response> {
 		try {
 			if (request.method === 'OPTIONS') {
 				return preflightResponse(request, env);
@@ -66,7 +67,7 @@ export default {
 			// Awaited, not just returned: `return promise` leaves the try block
 			// before the promise settles, so a rejection would bypass the catch
 			// below and the CORS headers its answer carries.
-			return await handleContact(request, env, body.value);
+			return await handleContact(request, env, ctx, body.value);
 		} catch (error) {
 			logError('unhandled_error', error);
 			return jsonResponse(request, env, { error: 'Internal server error' }, 500);
@@ -87,7 +88,7 @@ function declaresOversizedBody(request: Request): boolean {
 	return Number.isFinite(declared) && declared > CONFIG.validation.maxRequestBodySize;
 }
 
-async function handleContact(request: Request, env: Env, rawBody: unknown): Promise<Response> {
+async function handleContact(request: Request, env: Env, ctx: ExecutionContext, rawBody: unknown): Promise<Response> {
 	const result = validateContactRequest(rawBody);
 	if (!result.valid) {
 		return jsonResponse(request, env, { error: result.error }, 400);
@@ -101,15 +102,20 @@ async function handleContact(request: Request, env: Env, rawBody: unknown): Prom
 		return jsonResponse(request, env, { error: t.errors.securityVerificationFailed }, 403);
 	}
 
+	if (!env.RESEND_API_KEY) {
+		logError('resend_not_configured', 'RESEND_API_KEY is not configured');
+		return jsonResponse(request, env, { error: t.errors.internalServerError }, 500);
+	}
 	const recipients = parseRecipientEmails(env.RECIPIENT_EMAILS);
 	if (recipients.length === 0) {
 		logError('recipients_not_configured', 'RECIPIENT_EMAILS is not configured or empty');
 		return jsonResponse(request, env, { error: t.errors.internalServerError }, 500);
 	}
 
-	if (!(await sendContactEmails(env, recipients, data))) {
+	if (!(await sendNotification(env, recipients, data))) {
 		return jsonResponse(request, env, { error: t.errors.emailSendFailed }, 500);
 	}
+	ctx.waitUntil(sendAutoReply(env, data));
 
 	return jsonResponse(request, env, { success: true, message: t.success.messageSent }, 200);
 }
