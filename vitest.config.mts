@@ -66,6 +66,15 @@ export default defineConfig({
 					// context-address.mts to hold the site they name. The suites run
 					// with the ones pinned below.
 					TEST_WRANGLER_VARS: JSON.stringify(declared.vars ?? {}),
+					// What else wrangler.jsonc says of the deployed worker, for
+					// environment-variants.mts: whether it has an address of its own
+					// beside the site's, its logs, and its database.
+					TEST_WRANGLER_DEPLOYED: JSON.stringify({
+						workersDev: declared.workers_dev,
+						previewUrls: declared.preview_urls,
+						logs: declared.observability?.enabled,
+						databases: (declared.d1_databases ?? []).map((one) => `${one.binding} ${one.database_name} ${one.database_id}`),
+					}),
 					// Generated for the run: the suite signs its session tokens with it.
 					SESSION_SIGNING_KEY: randomBytes(32).toString('hex'),
 					// Generated for the run as well, and another one: a conversation key

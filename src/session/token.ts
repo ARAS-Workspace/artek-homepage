@@ -30,11 +30,21 @@ export function base64urlEncode(bytes: Uint8Array): string {
 	return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
+/**
+ * The bytes of a base64url value, or null when it is not written the way
+ * `base64urlEncode` writes them.
+ *
+ * `atob` is lenient: it ignores the spare bits of the last character, skips
+ * white space and takes padding, so the same bytes can be written in many
+ * ways. A signature read that leniently would give one session many tokens,
+ * and each of them a count of its own (session/rate.ts).
+ */
 export function base64urlDecode(value: string): Uint8Array | null {
 	try {
 		const base64 = value.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - (value.length % 4)) % 4);
 		const binary = atob(base64);
-		return Uint8Array.from(binary, (c) => c.charCodeAt(0));
+		const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+		return base64urlEncode(bytes) === value ? bytes : null;
 	} catch {
 		return null;
 	}

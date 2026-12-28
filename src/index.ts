@@ -52,7 +52,7 @@
  * `RATE_LIMITED` before anything of it is read.
  */
 
-import { streamChatCompletion } from './claude/manager';
+import { describeFailure, streamChatCompletion } from './claude/manager';
 import type { Upstream } from './claude/manager';
 import { CONFIG } from './config';
 import { corsHeaders, preflightResponse } from './cors';
@@ -70,6 +70,7 @@ import { issueSessionToken, verifySessionToken } from './session/token';
 import { validateChatRequest } from './validation/request';
 import { verifyTurnstileToken } from './session/turnstile';
 import { getTranslations, parseLocale } from './translations';
+import type { Locale } from './translations';
 import { readJsonBody } from './utils/body';
 import { errorResponse } from './utils/errors';
 import { logError, logInfo, logWarn } from './utils/logging';
@@ -84,7 +85,7 @@ export default {
 				return preflightResponse(request, env);
 			}
 
-			const t = getTranslations(CONFIG.localization.defaultLocale);
+			const t = getTranslations(addressLocale(request));
 			const { pathname } = new URL(request.url);
 			const isSession = pathname === CONFIG.endpoints.session;
 			const isChat = pathname === CONFIG.endpoints.chat;
@@ -110,7 +111,7 @@ export default {
 			return await handleChat(request, env);
 		} catch (error) {
 			logError('unhandled_error', error);
-			const t = getTranslations(CONFIG.localization.defaultLocale);
+			const t = getTranslations(addressLocale(request));
 			return errorResponse(request, env, 'API_ERROR', t.errors.apiError, 500);
 		}
 	},
@@ -142,6 +143,15 @@ export default {
 		}
 	},
 } satisfies ExportedHandler<Env>;
+
+/**
+ * The language the address asks for (`?locale=`), the default when it names
+ * none. It is the language of everything said before the body is read, and of
+ * a fault that leaves no body to read it from.
+ */
+function addressLocale(request: Request): Locale {
+	return parseLocale(new URL(request.url).searchParams.get('locale'));
+}
 
 /** Client IP for Turnstile's remoteip. The record reads its own (visitor/origin.ts). */
 function getClientIp(request: Request): string {
@@ -247,20 +257,20 @@ function spendingCapReached(body: unknown): boolean {
  * POST /api/v1/session — Turnstile siteverify → signed session token.
  * Order: parse → token presence → siteverify → issue. Nothing throttles
  * siteverify; Turnstile itself is the gate. `locale` in the body is
- * optional and only localizes errors.
+ * optional and only localizes errors; the refusals before the body is read
+ * take it from the address.
  */
 async function handleSession(request: Request, env: Env): Promise<Response> {
+	const unread = getTranslations(addressLocale(request));
 	if (declaresOversizedBody(request)) {
-		const t = getTranslations(CONFIG.localization.defaultLocale);
-		return errorResponse(request, env, 'PAYLOAD_TOO_LARGE', t.errors.payloadTooLarge, 413);
+		return errorResponse(request, env, 'PAYLOAD_TOO_LARGE', unread.errors.payloadTooLarge, 413);
 	}
 
 	const read = await readJsonBody(request, CONFIG.validation.maxRequestBodySize);
 	if (!read.ok) {
-		const t = getTranslations(CONFIG.localization.defaultLocale);
 		return read.reason === 'too-large'
-			? errorResponse(request, env, 'PAYLOAD_TOO_LARGE', t.errors.payloadTooLarge, 413)
-			: errorResponse(request, env, 'VALIDATION_ERROR', t.errors.invalidJson, 400);
+			? errorResponse(request, env, 'PAYLOAD_TOO_LARGE', unread.errors.payloadTooLarge, 413)
+			: errorResponse(request, env, 'VALIDATION_ERROR', unread.errors.invalidJson, 400);
 	}
 
 	const body = (read.value ?? {}) as Record<string, unknown>;
@@ -297,8 +307,7 @@ async function handleSession(request: Request, env: Env): Promise<Response> {
  * comes from the query string and only localizes the refusal.
  */
 async function handleConversation(request: Request, env: Env): Promise<Response> {
-	const locale = parseLocale(new URL(request.url).searchParams.get('locale'));
-	const t = getTranslations(locale);
+	const t = getTranslations(addressLocale(request));
 
 	const given = request.headers.get('Authorization') ?? '';
 	const holder = given.startsWith('Bearer ') ? await verifySessionToken(given.slice(7), env.SESSION_SIGNING_KEY) : null;
@@ -318,7 +327,7 @@ async function handleConversation(request: Request, env: Env): Promise<Response>
 
 /**
  * POST /api/v1/chat — session-gated, integrity-chained, SSE-streamed chat.
- * Pre-parse gates run with the default locale (the body is unread yet).
+ * Pre-parse gates speak the language of the address (the body is unread yet).
  */
 async function handleChat(request: Request, env: Env): Promise<Response> {
 	// The locale twice over, and both are needed. The body carries it, but the
@@ -327,7 +336,7 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 	// the query string where it can be read first. Without it every visitor who
 	// simply reached the end of a conversation, which is a routine event rather
 	// than an error, would be told so in the default language.
-	const t = getTranslations(parseLocale(new URL(request.url).searchParams.get('locale')));
+	const t = getTranslations(addressLocale(request));
 
 	// 1. Session (cheap HMAC — before anything stateful; 401 → client re-solves Turnstile)
 	const authorization = request.headers.get('Authorization') ?? '';
@@ -587,7 +596,8 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 					}),
 				);
 			} else {
-				logError('chat_failed', error);
+				const failure = describeFailure(error);
+				logError('chat_failed', failure.message, failure.data);
 				await write(sseEvent('error', { error: { type: 'API_ERROR', message: tl.errors.apiError }, status: 500 }));
 			}
 		} finally {

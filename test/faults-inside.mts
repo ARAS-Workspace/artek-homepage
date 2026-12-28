@@ -41,20 +41,25 @@ import {
   ALLOWED_ORIGIN,
   ANSWERED,
   CHAT,
+  CONVERSATION,
   DATABASE,
+  SESSION,
   SITE_HOSTNAME,
   WITH_GATEWAY,
   allowOrigin,
   ask,
   call,
   countBlocks,
+  english,
   expect,
   hello,
+  message,
   mintToken,
   openSession,
   refused,
   same,
   seen,
+  turkish,
   turn,
   upstream,
   user,
@@ -87,6 +92,21 @@ describe('1. A handler that throws — 500, in the envelope', () => {
     const r = await openSession(solved, fromTheSite);
     refused(r, 500, 'API_ERROR');
     same(allowOrigin(r), ALLOWED_ORIGIN, 'Allow-Origin');
+  });
+
+  test('a fault is told in the language of ?locale, Turkish when there is none', async () => {
+    const solved: Verdict = { success: true, hostname: SITE_HOSTNAME };
+    const told = {
+      en: [
+        await call(`${CHAT}?locale=en`, { token: mintToken(), body: hello, ...fromTheSite }),
+        await call(`${CONVERSATION}?locale=en`, { token: mintToken(), ...fromTheSite }),
+        await openSession(solved, { ...fromTheSite, at: `${SESSION}?locale=en` }),
+      ],
+      tr: [await call(CHAT, { token: mintToken(), body: hello, ...fromTheSite }), await openSession(solved, fromTheSite)],
+    };
+    for (const r of [...told.en, ...told.tr]) refused(r, 500, 'API_ERROR');
+    for (const r of told.en) english(message(r));
+    for (const r of told.tr) turkish(message(r));
   });
 });
 

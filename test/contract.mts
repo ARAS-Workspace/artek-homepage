@@ -290,6 +290,15 @@ describe('2. Path and method — two endpoints, POST only', () => {
     turkish(message(r));
   });
 
+  test('an unknown path and another method are told in the language of ?locale', async () => {
+    const unknown = await call('/api/v1/nothing?locale=en');
+    refused(unknown, 404, 'NOT_FOUND');
+    english(message(unknown));
+    const method = await call(`${CHAT}?locale=en`, { method: 'GET' });
+    refused(method, 405, 'METHOD_NOT_ALLOWED');
+    english(message(method));
+  });
+
   test('GET on the chat endpoint is 405', async () => {
     refused(await call(CHAT, { method: 'GET' }), 405, 'METHOD_NOT_ALLOWED');
   });
@@ -444,6 +453,16 @@ describe('5. Validation — every fault named by its field', () => {
     same(fields(r), 'messages[0].role,messages[1].content', 'details');
   });
 
+  test('a refusal names at most twenty faults, however many the body holds', async () => {
+    const r = await chat(chatBody(Array.from({ length: 5000 }, () => 0), { conversation: '' }));
+    refused(r, 400, 'VALIDATION_ERROR');
+    same(r.json.error.details.length, 20, 'details');
+    same(CONFIG.validation.maxDetails, 20, 'CONFIG.validation.maxDetails');
+    const last = await chat(chatBody([...Array.from({ length: 19 }, () => 0), user('a')], { conversation: '' }));
+    same(fields(last).split(',').length, 20, 'details of a body with twenty faults');
+    same(fields(last).split(',').at(-1), 'conversation', 'the last of them');
+  });
+
   test(`a visitor message is capped at ${MAX_MESSAGE_BYTES} bytes, counted as bytes`, async () => {
     // 'ğ' is two bytes: 2048 of them are exactly the cap, 2049 are two over it
     // while still far under it as characters.
@@ -533,6 +552,16 @@ describe('8. Session endpoint — what is refused before Turnstile is asked', ()
 
   test('a body that is not JSON is 400', async () => {
     refused(await call(SESSION, { body: 'not json' }), 400, 'VALIDATION_ERROR');
+  });
+
+  test('a refusal before the body is read is in the language of ?locale', async () => {
+    const large = sessionBody({ turnstileToken: 'x'.repeat(MAX_BODY_BYTES) });
+    for (const body of [large, chunked(large), 'not json']) {
+      const en = await call(`${SESSION}?locale=en`, { body });
+      expect(en.status === 413 || en.status === 400, `status ${en.status}`);
+      english(message(en));
+    }
+    turkish(message(await call(SESSION, { body: 'not json' })));
   });
 
   test('a missing Turnstile token is 400, in the language of the body', async () => {
@@ -709,6 +738,15 @@ describe('12. After the stream has opened — a refusal arrives as an event', ()
     same(r.names, 'error', 'events');
     same(r.failure.error.type, 'API_ERROR', 'error.type');
     same(r.failure.status, 500, 'status in the event');
+  });
+
+  test('a call to the model that fails is not made again', async () => {
+    for (const directive of ['500', '429', 'cut']) {
+      const before = upstream.modelRequests.length;
+      const r = await failing(directive);
+      expect(r.names.endsWith('error'), seen(r));
+      same(upstream.modelRequests.length, before + 1, `calls to the model after ${directive}`);
+    }
   });
 
   test('an answer with no text is an API_ERROR event, 502', async () => {

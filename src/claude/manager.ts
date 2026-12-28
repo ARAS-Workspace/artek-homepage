@@ -87,6 +87,40 @@ export interface StreamResult {
 }
 
 /**
+ * What the log is told of a turn that failed: the status, the type, the
+ * gateway's own code and the request id, by which the failure can be looked
+ * up on the other side.
+ *
+ * The text of the error stays out when it was written on the other side, or
+ * quotes what was read from it: a refusal can repeat the message it refuses,
+ * and the parser quotes the piece of an answer it could not read. The lines
+ * this worker writes hold nothing a visitor wrote and nothing the model
+ * answered. The SDK has one line of its own: it writes a piece of the stream
+ * it cannot read to the console, and takes no setting for it.
+ * @example const failure = describeFailure(error); logError('chat_failed', failure.message, failure.data);
+ */
+export function describeFailure(error: unknown): { message: string; data: Record<string, unknown> } {
+	const {
+		status,
+		type,
+		requestID,
+		error: answered,
+		cause,
+	} = (error ?? {}) as { status?: unknown; type?: unknown; requestID?: unknown; error?: unknown; cause?: unknown };
+	const isQuoting = answered !== undefined || cause instanceof SyntaxError;
+	const message = error instanceof Error ? error.message : String(error);
+	return {
+		message: isQuoting ? 'the text of this error is kept out of the log: it can quote the conversation' : message,
+		data: {
+			status,
+			type: type ?? undefined,
+			code: (answered as { internalCode?: unknown } | undefined)?.internalCode,
+			request_id: requestID ?? undefined,
+		},
+	};
+}
+
+/**
  * @example const result = await streamChatCompletion(upstream, messages, llmsContext, callbacks, signal);
  */
 export async function streamChatCompletion(

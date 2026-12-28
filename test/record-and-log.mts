@@ -11,7 +11,7 @@
  */
 
 /**
- * The record's ninety days, and the log's first token.
+ * The record's ninety days, the log's first token, and what the log leaves out.
  *
  * A turn is kept in the record (conversation_logs) for ninety days from when
  * it was written. Once a day, on the cron wrangler.jsonc gives Cloudflare, the
@@ -25,6 +25,10 @@
  * the time from the call to the model to the first piece of the answer
  * (first_token_ms): the wait a visitor sees before anything appears. It is
  * logged, and the record is not changed for it.
+ *
+ * What a visitor wrote, what was answered, where they came from and the keys
+ * they hold are not in the log, whatever becomes of the turn: the privacy
+ * notice of the site says so.
  *
  * It runs the way every suite here does (see harness.mts).
  *
@@ -40,12 +44,21 @@ import { CONFIG } from '../src/config';
 import type { Env } from '../src/types';
 import {
   ANSWERED,
+  CHAT,
+  CONVERSATION,
+  CONVERSATION_KEY,
   DATABASE,
+  DENIED,
+  SITE_HOSTNAME,
   SLOW_MS,
   WITH_GATEWAY,
   ask,
   assistant,
+  call,
+  chatBody,
   expect,
+  mintToken,
+  openSession,
   readBlocks,
   refused,
   same,
@@ -65,10 +78,10 @@ type Logged = Record<string, unknown>;
 /** What the worker logged while `run` ran, each line read back as the JSON it was written as. */
 async function logged<T>(run: () => Promise<T>): Promise<{ result: T; events: Logged[] }> {
   const lines: unknown[] = [];
-  const keep = (line?: unknown) => {
-    lines.push(line);
+  const keep = (...line: unknown[]) => {
+    lines.push(line.length > 1 ? line.join(' ') : line[0]);
   };
-  const spies = [vi.spyOn(console, 'log'), vi.spyOn(console, 'warn'), vi.spyOn(console, 'error')];
+  const spies = (['log', 'warn', 'error', 'info', 'debug'] as const).map((level) => vi.spyOn(console, level));
   for (const spy of spies) spy.mockImplementation(keep);
   try {
     const result = await run();
@@ -249,5 +262,87 @@ describe("2. The log's first token — the wait before the answer's first piece"
     const incomplete = events.find((event) => event.event === 'chat_incomplete');
     const first = incomplete?.first_token_ms;
     expect(typeof first === 'number' && first >= 0, `first_token_ms ${String(first)}`);
+  });
+});
+
+describe('3. What the log leaves out — the conversation, the address and the keys', () => {
+  const ADDRESS = '203.0.113.77';
+  const headers = { 'CF-Connecting-IP': ADDRESS };
+  const SECRET = 'gizli-soru-metni';
+
+  /** Everything logged while `run` ran, as one text, held against what must not be in it. */
+  async function heldBack(what: string, run: () => Promise<unknown>, ...more: string[]): Promise<Logged[]> {
+    const { events } = await logged(run);
+    const text = JSON.stringify(events);
+    for (const kept of [SECRET, 'ikinci satır', ADDRESS, CONVERSATION_KEY, ...more]) {
+      expect(!text.includes(kept), `${what}: the log holds ${JSON.stringify(kept)} in ${text.slice(0, 400)}`);
+    }
+    return events;
+  }
+
+  test('a session, a conversation key and an answered turn leave none of it', async () => {
+    const token = mintToken();
+    const solved = { success: true, hostname: SITE_HOSTNAME };
+    const opened = await heldBack('a session', () => openSession(solved, { headers }));
+    const key = await heldBack('a key', () => call(CONVERSATION, { token, headers }), token);
+    const body = chatBody([user(ask(SECRET))]);
+    const spoken = await heldBack('a turn', () => call(CHAT, { token, body, headers, bindings: WITH_GATEWAY }), token);
+    same([...opened, ...key, ...spoken].map((event) => event.event).join(), 'session_issued,conversation_issued,chat_completed', 'events');
+  });
+
+  test('a turn that is refused, cut short or broken off leaves none of it either', async () => {
+    const expected: Record<string, string> = {
+      quoted: 'chat_failed',
+      denied: 'chat_failed',
+      midway: 'chat_failed',
+      500: 'chat_failed',
+      cut: 'chat_failed',
+      rate: 'upstream_refused',
+      401: 'upstream_refused',
+      length: 'chat_incomplete',
+      refusal: 'chat_incomplete',
+      empty: 'chat_empty_response',
+    };
+    for (const [directive, event] of Object.entries(expected)) {
+      const question = ask(`[${directive}] ${SECRET}`);
+      const events = await heldBack(directive, () => turn([user(question)], { bindings: WITH_GATEWAY, headers }));
+      same(events.map((one) => one.event).join(), event, `events after ${directive}`);
+    }
+  });
+
+  test('a piece of an answer that cannot be read is not quoted in the line the worker writes', async () => {
+    // The SDK writes such a piece to the console itself, whatever logger it is
+    // given. That is its line and not the worker's.
+    // The parser quotes the ten characters on either side of what it stopped at.
+    const { events } = await logged(() => answering([user('[garbled] sonsöz')]));
+    const [own] = events.filter((one) => one.event === 'chat_failed');
+    expect(own !== undefined && !JSON.stringify(own).includes('sonsöz'), `the line is ${JSON.stringify(own)}`);
+  });
+
+  test('a refused session, history or pace leaves none of it', async () => {
+    const token = mintToken();
+    const limited: Env = { ...WITH_GATEWAY, SESSION_RATE_LIMITER: { limit: async () => ({ success: false }) } };
+    const forged = chatBody([user(SECRET), assistant(SECRET), user(SECRET)]);
+    const ways: Record<string, () => Promise<unknown>> = {
+      'turnstile_rejected,session_turnstile_rejected': () => openSession({ success: false, 'error-codes': ['invalid-input-response'] }, { headers }),
+      session_rate_limited: () => call(CHAT, { token, body: forged, headers, bindings: limited }),
+      integrity_violation: () => call(CHAT, { token, body: forged, headers, bindings: WITH_GATEWAY }),
+    };
+    for (const [event, way] of Object.entries(ways)) {
+      const events = await heldBack(event, way, token);
+      same(events.map((one) => one.event).join(), event, 'events');
+    }
+  });
+
+  test('a failure is told by its status, its type and its request id, and a fault of the network by its text', async () => {
+    const tell = async (directive: string) =>
+      (await logged(() => answering([user(ask(`[${directive}] soru`))]))).events[0];
+    const refusedByModel = await tell('quoted');
+    same(refusedByModel.status, 400, 'status');
+    same(refusedByModel.type, 'invalid_request_error', 'type');
+    expect(/^msg_suite_/.test(String(refusedByModel.request_id)), `request_id ${String(refusedByModel.request_id)}`);
+    same((await tell('midway')).type, 'overloaded_error', 'type of an error in the stream');
+    same((await tell('denied')).code, DENIED, "the gateway's code");
+    same((await tell('cut')).message, 'the suite cut the stream', 'message');
   });
 });

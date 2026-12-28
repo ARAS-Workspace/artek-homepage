@@ -57,6 +57,7 @@ import {
   message,
   mintConversationKey,
   mintToken,
+  otherSpellings,
   readBlocks,
   refused,
   same,
@@ -222,6 +223,7 @@ describe('3. The chain starts from the key — a conversation is its key and its
         JSON.stringify({ cid: 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', iat: 1 }),
       )}.${signature}`,
       'a signature cut short': `${payload}.${signature.slice(0, 8)}`,
+      'a signature written another way': otherSpellings(`${payload}.${signature}`)[0],
       'a word': 'anahtar',
     };
     const before = upstream.modelRequests.length;

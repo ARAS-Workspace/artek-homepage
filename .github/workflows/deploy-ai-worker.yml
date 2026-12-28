@@ -62,16 +62,6 @@ jobs:
           cache: 'npm'
           cache-dependency-path: package-lock.json
 
-      - name: Create .env
-        # `npm run deploy` is `dotenv -- wrangler deploy`, which reads .env.
-        # Only Wrangler's own credentials belong here; the worker's runtime
-        # secrets live in Cloudflare (wrangler secret put), never in CI.
-        run: |
-          cat > .env << EOF
-          CLOUDFLARE_API_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          EOF
-
       - name: Install dependencies
         run: npm ci
 
@@ -82,8 +72,9 @@ jobs:
         # comes from the two files the worker has it from, in the worker's own
         # order (src/llms/context.ts), and wrangler.jsonc is read by wrangler.
         # A 404, or a page in place of the text, ends the run: the worker would
-        # refuse every turn. Any other answer is the network's, or a guard in
-        # front of the site, and is said without ending the run.
+        # refuse every turn. A redirect is followed, as the worker follows it.
+        # Any other answer is the network's, or a guard in front of the site,
+        # and is said without ending the run.
         run: |
           site="$(node --no-warnings --input-type=module -e '
             import { experimental_readRawConfig } from "wrangler";
@@ -93,7 +84,7 @@ jobs:
           ')"
           for language in tr en; do
             address="$site/$language/llms-full.txt"
-            answer="$(curl -s -o /dev/null -w '%{http_code} %{content_type}' --max-time 20 "$address" || true)"
+            answer="$(curl -sL -o /dev/null -w '%{http_code} %{content_type}' --max-time 20 "$address" || true)"
             case "$answer" in
               404*)
                 echo "::error::$address answers 404: the site that serves this address is deployed before the worker, or the address is wrong."
@@ -107,6 +98,18 @@ jobs:
               *) echo "::warning::$address answered $answer: whether the site serves the text is not known." ;;
             esac
           done
+
+      - name: Create .env
+        # `npm run deploy` is `dotenv -- wrangler deploy`, which reads .env.
+        # Only Wrangler's own credentials belong here; the worker's runtime
+        # secrets live in Cloudflare (wrangler secret put), never in CI. The
+        # file is written last: the packages are installed, and their scripts
+        # run, before the token is on the disk.
+        run: |
+          cat > .env << EOF
+          CLOUDFLARE_API_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EOF
 
       - name: Deploy to Cloudflare Workers
         run: npm run deploy

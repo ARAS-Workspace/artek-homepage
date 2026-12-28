@@ -58,7 +58,8 @@
 	 * gateway's rate limit is one for the whole site; this one keeps a single
 	 * session from using it up. One more request inside the window is answered
 	 * 429 RATE_LIMITED before its body is read. Cloudflare counts in each of
-	 * its locations, and a burst can let more through than the limit.
+	 * its locations, and a burst can let more through than the limit. The
+	 * privacy notice of the site names both numbers (src/pages/kvkk).
 	 *
 	 * The namespace id names the counter in the account: a worker that gives
 	 * the same id shares its counts.

@@ -26,7 +26,8 @@ const encoder = new TextEncoder();
  * everything before the trailing user message as the prior context. Detail
  * messages are localized and returned in `details`, which is what the site
  * shows the visitor when a refusal names exactly one field — the envelope's
- * own message only points at the list.
+ * own message only points at the list. The list stops at
+ * CONFIG.validation.maxDetails.
  */
 
 export type ValidationResult =
@@ -55,7 +56,7 @@ export function validateChatRequest(rawBody: unknown): ValidationResult {
 	// it twice in two units only made the two caps drift apart.
 
 	const messages: ChatMessage[] = [];
-	for (let i = 0; i < rawMessages.length; i++) {
+	for (let i = 0; i < rawMessages.length && details.length < CONFIG.validation.maxDetails; i++) {
 		const item = (typeof rawMessages[i] === 'object' && rawMessages[i] !== null ? rawMessages[i] : {}) as Record<
 			string,
 			unknown
@@ -110,7 +111,7 @@ export function validateChatRequest(rawBody: unknown): ValidationResult {
 	}
 
 	if (details.length > 0) {
-		return { valid: false, details, locale };
+		return { valid: false, details: details.slice(0, CONFIG.validation.maxDetails), locale };
 	}
 
 	if (messages[0].role !== 'user') {
@@ -120,7 +121,7 @@ export function validateChatRequest(rawBody: unknown): ValidationResult {
 		details.push({ field: `messages[${messages.length - 1}].role`, message: t.errors.lastMessageNotUser });
 	}
 	if (details.length > 0) {
-		return { valid: false, details, locale };
+		return { valid: false, details: details.slice(0, CONFIG.validation.maxDetails), locale };
 	}
 
 	return { valid: true, request: { messages, conversation }, locale };

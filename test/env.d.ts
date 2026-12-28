@@ -17,8 +17,8 @@ import type { Env as WorkerEnv } from '../src/types';
 /**
  * `env` from "cloudflare:workers", as the tests see it: the worker's own
  * bindings, the migrations vitest.config.mts hands over for the suite to
- * apply, and the rate limiters, the crons and the variables wrangler.jsonc
- * declares.
+ * apply, and what wrangler.jsonc declares: the rate limiters, the crons, the
+ * variables and the settings of the deployed worker.
  */
 declare global {
 	namespace Cloudflare {
@@ -30,6 +30,8 @@ declare global {
 			TEST_WRANGLER_CRONS: string;
 			/** wrangler.jsonc's `vars`, as JSON (vitest.config.mts). */
 			TEST_WRANGLER_VARS: string;
+			/** The settings of the deployed worker, as JSON (vitest.config.mts). */
+			TEST_WRANGLER_DEPLOYED: string;
 		}
 	}
 }

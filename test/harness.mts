@@ -220,7 +220,10 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // the first piece of the answer. It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
-// the worker does not expect).
+// the worker does not expect). Some of its failures repeat the question back:
+// `[quoted]` refuses the request with it, `[denied]` does so as the gateway,
+// `[midway]` ends an answer that has begun with an error that holds it, and
+// `[garbled]` sends a piece that is not JSON and holds it.
 //
 // The same function answers Turnstile's siteverify, at its own address, but
 // only while a suite has said what it answers (`upstream.turnstile`). The rest
@@ -256,6 +259,8 @@ const GATEWAY_REFUSALS: Record<string, { code?: number; message: string }> = {
   rate: { code: 2003, message: 'Rate limited' },
   spend: { message: 'Spending limit exceeded' },
 };
+/** The code of `[denied]`, the gateway's refusal of a request. The suite made it up. */
+export const DENIED = 2999;
 /** How the fake stops when it is asked to stop short of a whole answer. */
 const STOP_REASONS: Record<string, string> = {
   length: 'max_tokens',
@@ -352,6 +357,16 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
     return new Response(body, { status: Number(directive), headers });
   }
 
+  if (directive === 'denied') {
+    const error = [{ code: DENIED, message: `denied: ${question}` }];
+    return Response.json({ success: false, error, internalCode: DENIED, message: error[0].message }, { status: 400 });
+  }
+  if (directive === 'quoted') {
+    const error = { type: 'invalid_request_error', message: `messages.0.content: ${question}` };
+    const headers = { 'content-type': 'application/json', 'request-id': record.messageId };
+    return new Response(JSON.stringify({ type: 'error', error }), { status: 400, headers });
+  }
+
   const refusal = GATEWAY_REFUSALS[directive];
   if (refusal) {
     const { code, message } = refusal;
@@ -396,6 +411,16 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
             upstream.hangUp = () => end(new Error('the suite hung up'), false);
             if (signal?.aborted) end(signal.reason, true);
             else signal?.addEventListener('abort', () => end(signal.reason, true), { once: true });
+            return;
+          }
+          if (directive === 'midway' && index === 1) {
+            send({ type: 'error', error: { type: 'overloaded_error', message: `busy with: ${question}` } });
+            controller.close();
+            return;
+          }
+          if (directive === 'garbled' && index === 1) {
+            controller.enqueue(encoder.encode(`event: content_block_delta\ndata: ["${question}", x]\n\n`));
+            controller.close();
             return;
           }
           if (directive === 'cut' && index === 2) {
@@ -534,6 +559,19 @@ export const cidOf = (key: string) =>
 export const CONVERSATION_KEY = mintConversationKey();
 export const CONVERSATION_ID = cidOf(CONVERSATION_KEY);
 
+/**
+ * The other ways of writing the last part of a signed value: `atob` reads each
+ * of them as the same bytes. The last character of 32 bytes carries two spare
+ * bits, so it has three neighbours; padding and white space are skipped.
+ */
+export function otherSpellings(signed: string): string[] {
+  const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+  const start = signed.slice(0, -1);
+  const last = alphabet.indexOf(signed.slice(-1));
+  const neighbours = [1, 2, 3].map((spare) => start + alphabet[(last & ~3) | spare]);
+  return [...neighbours, `${signed}=`, `${signed.slice(0, -4)} ${signed.slice(-4)}`];
+}
+
 export function mintToken(payload: Record<string, unknown> = {}, key: string = SIGNING_KEY): string {
   const now = Math.floor(Date.now() / 1000);
   const encoded = b64url(JSON.stringify({ iat: now, exp: now + 600, ...payload }));
@@ -647,6 +685,8 @@ export const CHALLENGE = 'suite-solved-challenge';
 
 export interface SessionOptions extends CallOptions {
   locale?: string;
+  /** The session endpoint under another address, with a query string say. */
+  at?: string;
 }
 
 /**
@@ -655,11 +695,11 @@ export interface SessionOptions extends CallOptions {
  * not answered at all.
  */
 export async function openSession(turnstile: Turnstile, options: SessionOptions = {}): Promise<Called> {
-  const { locale, ...request } = options;
+  const { locale, at = SESSION, ...request } = options;
   const body = JSON.stringify({ turnstileToken: CHALLENGE, ...(locale ? { locale } : {}) });
   upstream.turnstile = turnstile;
   try {
-    return await call(SESSION, { body, ...request });
+    return await call(at, { body, ...request });
   } finally {
     upstream.turnstile = null;
   }

@@ -61,6 +61,7 @@ import {
   hello,
   message,
   mintToken,
+  otherSpellings,
   refused,
   same,
   seen,
@@ -221,6 +222,20 @@ describe("2. The session's own counter — eight chat requests in sixty seconds"
     expect(answered(r), `status ${r.status} ${r.text.slice(0, 120)}`);
     same(keys.join(), createHash('sha256').update(token).digest('hex'), 'the keys asked about');
     expect(!keys.includes(token), 'the token itself was handed to the counter');
+  });
+
+  test('a session has one token and one count: written any other way it is refused, and not counted', async () => {
+    const { keys, bindings } = counter(true);
+    const token = ownToken();
+    const signature = Buffer.from(token.split('.')[1], 'base64url').toString('hex');
+    for (const other of otherSpellings(token)) {
+      const bytes = Buffer.from(atob(other.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')), 'latin1');
+      same(bytes.toString('hex'), signature, `the signature read out of ${other.slice(-6)}`);
+      refused(await asking(other, bindings), 401, 'SESSION_INVALID');
+    }
+    same(keys.length, 0, 'the counter was asked');
+    expect(answered(await asking(token, bindings)), 'the token as the worker wrote it was refused');
+    same(keys.length, 1, 'the counter was asked');
   });
 
   test('a request without a valid session is answered 401 and not counted', async () => {

@@ -87,7 +87,7 @@ Any other path gets 404, and a method other than `POST` gets 405. An `OPTIONS` r
 }
 ```
 
-The token is valid for 900 seconds. `expiresAt` is in milliseconds. The worker asks Turnstile through `siteverify` and passes on the visitor's IP address. The check passes with `success` and a hostname on the list. If Turnstile does not answer within 5 seconds, no session is opened. `locale` only sets the language of refusals.
+The token is valid for 900 seconds. `expiresAt` is in milliseconds. The worker asks Turnstile through `siteverify` and passes on the visitor's IP address. The check passes with `success` and a hostname on the list. If Turnstile does not answer within 5 seconds, no session is opened. `locale` only sets the language of refusals. The language goes on the address too (`?locale=en`), because refusals given before the body is read, and faults inside the worker, take it from there.
 
 ### Conversation Key
 
@@ -180,7 +180,7 @@ A refusal after the stream has opened comes in an `error` event with the same `e
 
 | Type | Status | Meaning |
 |---|---|---|
-| `VALIDATION_ERROR` | 400 | The body is not JSON or breaks the rules. `details` gives the reason field by field |
+| `VALIDATION_ERROR` | 400 | The body is not JSON or breaks the rules. `details` gives the reason field by field, at most 20 of them |
 | `SESSION_INVALID` | 401 | No session token, a signature that does not match, or an expired token |
 | `TURNSTILE_FAILED` | 403 | The Turnstile check did not pass |
 | `NOT_FOUND` | 404 | Unknown path |
@@ -232,7 +232,7 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 
 ### Limits
 
-- **Session counter:** the Rate Limiting binding `SESSION_RATE_LIMITER`. Each session token may send 8 chat requests in 60 seconds. The counter's key is the SHA-256 digest of the token; the token itself is not handed to the counter. The counter is asked right after the session check: a ninth request gets 429 before its body is read. Cloudflare keeps the count in each of its locations.
+- **Session counter:** the Rate Limiting binding `SESSION_RATE_LIMITER`. Each session token may send 8 chat requests in 60 seconds. The counter's key is the SHA-256 digest of the token; the token itself is not handed to the counter. The token passes only as the worker wrote it, and another spelling of the same token gets 401. Two sessions opened in the same second carry the same token and share the count. The counter is asked right after the session check: a ninth request gets 429 before its body is read. Cloudflare keeps the count in each of its locations.
 - **Gateway:** a rate limit for the whole site, and daily and monthly spending caps. Their values are in the gateway's dashboard.
 - **Size:** a visitor's message 4,096 bytes, a conversation 256 KiB.
 
@@ -243,15 +243,36 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 - Every day at 03:00 UTC the turns older than 90 days are deleted, each by its own age. A conversation whose first turns are deleted goes on from its last turn on record. A conversation whose last turn is deleted as well cannot be continued, and the visitor starts a new one. The deletion can be turned off with `CONFIG.records.isEnabled`: while it is off, the task deletes nothing and writes that to the log.
 - The schema is the file `migrations/0001_initial_schema.sql`.
 
+### Deleting a Record on Request
+
+The site's privacy notice says that a conversation is deleted on request within 30 days at the latest. Nobody is asked who they are. The deletion is done by hand, and nothing the person wrote is pasted into a command: pasted text can run as a command.
+
+1. **List the records of those hours.** Only the date and the hours change in the command, written in Türkiye's time.
+
+   ```bash
+   npx wrangler d1 execute artek-ai-logs --remote --json --command "SELECT chain_id, datetime(created_at / 1000, 'unixepoch', '+3 hours') AS time_tr, ip, user_message FROM conversation_logs WHERE created_at >= unixepoch('2026-12-28 14:00', '-3 hours') * 1000 AND created_at < unixepoch('2026-12-28 16:00', '-3 hours') * 1000 ORDER BY id"
+   ```
+
+2. **Compare by eye.** The question or the IP address has to be the one in the list. Several people can use one IP address: where one address has more than one conversation in those hours, ask which one it is. Where nothing matches, nothing is deleted.
+3. **Delete the whole conversation.** The `chain_id` is copied from the list. The command writes the ids of the rows it deleted.
+
+   ```bash
+   npx wrangler d1 execute artek-ai-logs --remote --command "DELETE FROM conversation_logs WHERE chain_id = '<chain_id>' RETURNING id"
+   ```
+
+A deleted conversation cannot be continued. Cloudflare's backups (Time Travel) keep the deleted rows for up to 30 days more.
+
 ### Logs
 
-The logs are structured JSON and go to Workers Logs. Message contents and raw IP addresses are not written to them. The main events:
+The logs are structured JSON and go to Workers Logs. The worker's own log lines carry neither message contents nor IP addresses. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days. The main events:
 
 - `session_issued`, `conversation_issued`
 - `chat_completed`: the first 12 characters of the chain, the turn, the token count, `first_token_ms`
 - `chat_incomplete`: why it stopped, `first_token_ms`
 - `chat_aborted`: the visitor left before the answer finished
 - `upstream_refused`: the gateway's refusal, its status and the gateway's code
+- `chat_failed`: any other failure, its status, its type and its request id. The text of an error that can quote the conversation is left out
+- `gateway_not_configured`, `llms_context_unavailable`, `unhandled_error`
 - `session_rate_limited`
 - `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
@@ -362,6 +383,7 @@ The script triggers the `Deploy ai-worker` workflow (`.github/workflows/deploy-a
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, deleted at the end of the job)
 - **Order:** the site is deployed before the worker. Going back is the reverse, the worker first and then the site. The workflow asks for the site's text in both languages before the deploy. A 404, or a page in place of the text, ends it with an error. Any other answer is written as a warning and the deploy goes on, so the warnings are to be read
+- **Going back:** `npx wrangler versions list` shows the versions and `npx wrangler rollback <version>` puts one back. The change is then reverted on the branch, or the next deploy brings it back
 - **Runtime secrets:** they live in Cloudflare, are set with `wrangler secret put` and never enter CI
 - **Domain:** `ai.artek.tc` is bound to the worker in the Cloudflare dashboard; `wrangler.jsonc` carries no route and the deploy does not touch the binding
 - **Before the first deploy:** the gateway (`artektc-site`) is set up, D1 is created and the migration applied remotely, the Turnstile widget is opened and the four secrets are set

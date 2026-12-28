@@ -87,7 +87,7 @@ Başka bir yol 404, `POST` dışındaki bir yöntem 405 alır. `OPTIONS` isteği
 }
 ```
 
-Belirteç 900 saniye geçerlidir. `expiresAt` milisaniyedir. Worker Turnstile'a `siteverify` ile sorar ve ziyaretçinin IP adresini de iletir. Doğrulamanın geçmesi için `success` ve listedeki bir alan adı (hostname) gerekir. Turnstile 5 saniye içinde cevap vermezse oturum açılmaz. `locale` yalnız ret mesajlarının dilini belirler.
+Belirteç 900 saniye geçerlidir. `expiresAt` milisaniyedir. Worker Turnstile'a `siteverify` ile sorar ve ziyaretçinin IP adresini de iletir. Doğrulamanın geçmesi için `success` ve listedeki bir alan adı (hostname) gerekir. Turnstile 5 saniye içinde cevap vermezse oturum açılmaz. `locale` yalnız ret mesajlarının dilini belirler. Dil adreste de taşınır (`?locale=tr`), çünkü gövde okunmadan verilen retler ve iç hatalar dili oradan alır.
 
 ### Konuşma Anahtarı
 
@@ -180,7 +180,7 @@ Akış açıldıktan sonraki ret aynı `error` ve `status` alanlarıyla bir `err
 
 | Tür | Durum | Anlamı |
 |---|---|---|
-| `VALIDATION_ERROR` | 400 | Gövde JSON değil ya da kurallara uymuyor. `details` alan alan nedenini verir |
+| `VALIDATION_ERROR` | 400 | Gövde JSON değil ya da kurallara uymuyor. `details` alan alan nedenini verir, en çok 20 tanesini |
 | `SESSION_INVALID` | 401 | Oturum belirteci yok, imzası tutmuyor ya da süresi doldu |
 | `TURNSTILE_FAILED` | 403 | Turnstile doğrulaması geçmedi |
 | `NOT_FOUND` | 404 | Bilinmeyen yol |
@@ -232,7 +232,7 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 
 ### Sınırlar
 
-- **Oturum sayacı:** Rate Limiting binding'i `SESSION_RATE_LIMITER`. Her oturum belirteci 60 saniyede 8 sohbet isteği gönderebilir. Sayacın anahtarı belirtecin SHA-256 özetidir, belirtecin kendisi sayaca verilmez. Sayaç oturum denetiminin hemen arkasında sorulur: dokuzuncu istek gövdesi okunmadan 429 alır. Cloudflare sayacı her konumunda ayrı tutar.
+- **Oturum sayacı:** Rate Limiting binding'i `SESSION_RATE_LIMITER`. Her oturum belirteci 60 saniyede 8 sohbet isteği gönderebilir. Sayacın anahtarı belirtecin SHA-256 özetidir, belirtecin kendisi sayaca verilmez. Belirteç yalnız worker'ın yazdığı haliyle geçer, aynı belirtecin başka bir yazılışı 401 alır. Aynı saniyede açılan iki oturum aynı belirteci taşır ve sayacı paylaşır. Sayaç oturum denetiminin hemen arkasında sorulur: dokuzuncu istek gövdesi okunmadan 429 alır. Cloudflare sayacı her konumunda ayrı tutar.
 - **Gateway:** bütün site için istek sınırı ve günlük ve aylık harcama tavanları. Değerleri gateway'in panelindedir.
 - **Boyut:** ziyaretçinin bir mesajı 4.096 bayt, bir konuşma 256 KiB.
 
@@ -243,15 +243,36 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 - Her gün 03:00 UTC'de 90 günden eski turlar silinir, her tur kendi yaşına göre. İlk turları silinen bir konuşma son kayıtlı turundan sürer. Son turu da silinen konuşma sürdürülemez, ziyaretçi yeni bir konuşma açar. Silme `CONFIG.records.isEnabled` ile kapatılabilir: kapalıyken görev hiçbir şey silmez ve bunu günlüğe yazar.
 - Şema `migrations/0001_initial_schema.sql` dosyasıdır.
 
+### Kayıt Silme İsteği
+
+Sitenin KVKK metni, istek üzerine konuşma kaydının en geç 30 gün içinde silineceğini söyler. İsteyenin kimliği sorulmaz. Silme elle yapılır ve isteyenin yazdığı hiçbir şey komuta yapıştırılmaz: yapıştırılan metin komut olarak çalışabilir.
+
+1. **O saatlerin kayıtlarını listeleyin.** Komutta yalnız tarih ve saatler değişir, Türkiye saatiyle yazılır.
+
+   ```bash
+   npx wrangler d1 execute artek-ai-logs --remote --json --command "SELECT chain_id, datetime(created_at / 1000, 'unixepoch', '+3 hours') AS time_tr, ip, user_message FROM conversation_logs WHERE created_at >= unixepoch('2026-12-28 14:00', '-3 hours') * 1000 AND created_at < unixepoch('2026-12-28 16:00', '-3 hours') * 1000 ORDER BY id"
+   ```
+
+2. **Gözle karşılaştırın.** Soru ya da IP adresi listedekiyle aynı olmalıdır. Bir IP adresini birden çok kişi kullanabilir: aynı adresten o saatlerde birden çok konuşma varsa hangisi olduğu sorulur. Eşleşen yoksa hiçbir şey silinmez.
+3. **Konuşmanın bütününü silin.** `chain_id` listeden kopyalanır. Komut sildiği satırların numaralarını yazar.
+
+   ```bash
+   npx wrangler d1 execute artek-ai-logs --remote --command "DELETE FROM conversation_logs WHERE chain_id = '<chain_id>' RETURNING id"
+   ```
+
+Silinen konuşma sürdürülemez. Cloudflare'in yedekleri (Time Travel) silinen satırları en çok 30 gün daha tutar.
+
 ### Günlükler
 
-Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Mesajların içeriği ve ham IP adresi günlüğe yazılmaz. Başlıca olaylar:
+Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Worker'ın kendi günlük satırlarında mesajların içeriği ve IP adresi bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar. Başlıca olaylar:
 
 - `session_issued`, `conversation_issued`
 - `chat_completed`: zincirin ilk 12 karakteri, tur, token sayısı, `first_token_ms`
 - `chat_incomplete`: durma nedeni, `first_token_ms`
 - `chat_aborted`: ziyaretçi cevap bitmeden ayrıldı
 - `upstream_refused`: gateway'in reddi, durum ve gateway'in kodu
+- `chat_failed`: başka bir hata, durumu, türü ve istek kimliği. Hatanın metni konuşmayı alıntılayabilecekse yazılmaz
+- `gateway_not_configured`, `llms_context_unavailable`, `unhandled_error`
 - `session_rate_limited`
 - `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
@@ -362,6 +383,7 @@ Betik `Deploy ai-worker` iş akışını (`.github/workflows/deploy-ai-worker.ym
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
 - **Sıra:** site, worker'dan önce deploy edilir. Geri dönüşte sıra terstir, önce worker, sonra site. İş akışı deploy'dan önce sitenin metnini iki dilde ister. 404 ya da metin yerine bir sayfa alırsa durur. Başka bir cevabı uyarı olarak yazar ve sürer, bu yüzden uyarılar okunur
+- **Geri alma:** `npx wrangler versions list` sürümleri gösterir, `npx wrangler rollback <sürüm>` seçileni yeniden yayımlar. Ardından daldaki değişiklik geri alınır, yoksa sonraki deploy onu yeniden getirir
 - **Çalışma anı secret'ları:** Cloudflare'de durur, `wrangler secret put` ile konur, CI'a girmez
 - **Alan adı:** `ai.artek.tc` Cloudflare panelinde worker'a bağlıdır, `wrangler.jsonc` rota taşımaz ve deploy bu bağa dokunmaz
 - **İlk deploy'dan önce:** gateway (`artektc-site`) kurulur, D1 oluşturulup göç uzakta uygulanır, Turnstile widget'ı açılır ve dört secret konur

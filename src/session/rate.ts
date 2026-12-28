@@ -20,8 +20,10 @@
  * session from using it up.
  *
  * The key is the token's SHA-256, in hex. The counter tells sessions apart by
- * it, and the token itself is never handed to the binding. Two tokens issued
- * in the same second are the same token (session/token.ts) and share a count.
+ * it, and the token itself is never handed to the binding. A session has one
+ * token: written any other way it is refused before it is counted
+ * (session/token.ts). Two tokens issued in the same second are the same token
+ * and share a count.
  *
  * Cloudflare keeps the count for the window, in each of its locations, and
  * not exactly: a burst can let more requests through than the limit. Nothing
