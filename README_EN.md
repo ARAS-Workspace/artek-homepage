@@ -121,7 +121,7 @@ npm --prefix tools/agentic-data-builder ci
 3. Write `index.tsx`. `src/pages/kvkk/index.tsx` is a short example, `src/pages/services/consultancy/project/index.tsx` one with questions. The questions stand in `data/faq/data.tr.json` and `data/faq/data.en.json`.
 4. Add the page to `src/router/index.tsx` with `lazy(() => import('@pages/...'))` and write its route. The build stops on a route whose page is taken another way.
 5. Add the line of the menu to `src/local/nav/nav.ts`, and that of the consultancy pages' side menu to `src/local/sidenav/consultancy/consultancy.ts`. The labels are in the `lang` files of the same folders.
-6. Run `npm run generate-llms` and commit the `llms.*.txt` files it writes. The root index (`src/pages/home/llms.tr.txt` and `llms.en.txt`) is written by hand. If the page is to be named there too, add its line to both files. If the body draws one of the site's own components, write the component's rule in `src/local/llms/lib/<Tag>.ts` and add its line to the table `src/local/llms/rules.ts`. The command names a component that is left without a rule.
+6. Run `npm run generate-llms` and commit the `llms.*.txt` files it writes. The root index (`src/pages/home/llms.tr.txt` and `llms.en.txt`) is written by hand. If the page is to be named there too, add its line to both files. If the body draws one of the site's own components, write the component's rule in `src/local/llms/lib/<Tag>.ts` and add its line to the table `src/local/llms/rules.ts`. If a component is left without a rule, the command names it and fails.
 7. Run `npm run test:structure`, `npm run prod`, `npm run test:worker` and `npm run test:browser`. `npm run preview` shows the built site as it is served once deployed, at `http://localhost:8788`.
 
 ---
