@@ -86,6 +86,9 @@ export interface StreamResult {
 	refusalCategory: string | null;
 }
 
+/** What stands in the log in place of a text that is not the worker's to repeat. */
+const WITHHELD = 'the text of this error is kept out of the log: it can quote the conversation';
+
 /**
  * What the log is told of a turn that failed: the status, the type, the
  * gateway's own code and the request id, by which the failure can be looked
@@ -110,7 +113,7 @@ export function describeFailure(error: unknown): { message: string; data: Record
 	const isQuoting = answered !== undefined || cause instanceof SyntaxError;
 	const message = error instanceof Error ? error.message : String(error);
 	return {
-		message: isQuoting ? 'the text of this error is kept out of the log: it can quote the conversation' : message,
+		message: isQuoting ? WITHHELD : message,
 		data: {
 			status,
 			type: type ?? undefined,
@@ -118,6 +121,38 @@ export function describeFailure(error: unknown): { message: string; data: Record
 			request_id: requestID ?? undefined,
 		},
 	};
+}
+
+/**
+ * What the log is told of a refusal: the same, and the sentence of the gateway
+ * where the refusal is the gateway's own. That sentence is about the account
+ * ("Rate limited"), and one it words anew is seen by it. The provider's is left
+ * out: it can repeat what it refuses.
+ * @example const told = describeRefusal(error); logWarn('upstream_refused', { message: told.message, ...told.data });
+ */
+export function describeRefusal(error: unknown): { message: string; data: Record<string, unknown> } {
+	const { data } = describeFailure(error);
+	const said = new Set(gatewaySentences((error as { error?: unknown } | null)?.error));
+	return { message: said.size > 0 ? [...said].join(' / ') : WITHHELD, data };
+}
+
+/**
+ * What the gateway says in an error body of its own, every sentence of it. None
+ * where the body is the provider's.
+ *
+ * The gateway marks its answers with `success` and has more than one shape for
+ * them. Its policies, the spending caps among them, put the sentence into
+ * `error.message`. Its older envelope (`AiGatewayError`) has it at the top
+ * (`message`, `description`) and in a list (`error[].message`). All of them are
+ * read, so a sentence is found wherever the gateway puts it.
+ */
+export function gatewaySentences(body: unknown): string[] {
+	const { success, message, description, error } = (body ?? {}) as Record<string, unknown>;
+	if (success !== false) {
+		return [];
+	}
+	const named = (Array.isArray(error) ? error : [error]) as ({ message?: unknown } | null | undefined)[];
+	return [message, description, ...named.map((entry) => entry?.message)].filter((said) => typeof said === 'string');
 }
 
 /**

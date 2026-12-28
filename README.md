@@ -227,13 +227,23 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
   - `cf-aig-collect-log-payload: false`: gateway'in günlüğü isteğin ve cevabın gövdesini tutmaz
   - `cf-aig-custom-cost`: isteğin fiyatı
 - SDK yeniden denemez (`maxRetries: 0`).
-- Gövdesinde "Spending limit exceeded" geçen 429 `AGENT_UNAVAILABLE`, öteki 429'lar `RATE_LIMITED` olur. 401 ve 403 `AGENT_UNAVAILABLE` olur.
+- Modele giden isteğin reddi günlükte nedeniyle (`reason`) yazılır:
+
+  | Ret                                                                                                                                            | `reason`          | Ziyaretçiye                                 |
+  |------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------------------------------|
+  | 401, 403                                                                                                                                       | `credential`      | `AGENT_UNAVAILABLE`, konuşma kapanır        |
+  | Gövdesinde "Spending limit exceeded" geçen 429: gateway'in harcama tavanı                                                                      | `gateway_budget`  | `AGENT_UNAVAILABLE`                         |
+  | `error_code`'u `enforced_spend_limit_reached` olan 429 ya da "You have reached your specified" ile başlayan 400: Anthropic'teki harcama tavanı | `provider_budget` | `AGENT_UNAVAILABLE`                         |
+  | 402: Anthropic hesabının ödemesi                                                                                                               | `billing`         | `AGENT_UNAVAILABLE`                         |
+  | Öteki 429'lar                                                                                                                                  | `rate`            | `RATE_LIMITED`, biraz sonra yeniden denenir |
+
+  Anthropic'in para yüzünden verdiği retler belgesine göre tanınır, canlıda görülmedi.
 - Gateway'in kendi ayarları (kimlik doğrulama, saklı anahtar, istek sınırı, harcama tavanları, günlükler) Cloudflare panelindedir.
 
 ### Sınırlar
 
 - **Oturum sayacı:** Rate Limiting binding'i `SESSION_RATE_LIMITER`. Her oturum belirteci 60 saniyede 8 sohbet isteği gönderebilir. Sayacın anahtarı belirtecin SHA-256 özetidir, belirtecin kendisi sayaca verilmez. Belirteç yalnız worker'ın yazdığı haliyle geçer, aynı belirtecin başka bir yazılışı 401 alır. Aynı saniyede açılan iki oturum aynı belirteci taşır ve sayacı paylaşır. Sayaç oturum denetiminin hemen arkasında sorulur: dokuzuncu istek gövdesi okunmadan 429 alır. Cloudflare sayacı her konumunda ayrı tutar.
-- **Gateway:** bütün site için istek sınırı ve günlük ve aylık harcama tavanları. Değerleri gateway'in panelindedir.
+- **Gateway:** bütün site için istek sınırı ve günlük ve aylık harcama tavanları. Değerleri gateway'in panelindedir (Policies ve Settings). Günlük tavan her gün, aylık tavan ayın birinde 00:00 UTC'de (Türkiye'de 03:00) sıfırlanır. Gateway harcamayı istek bitince sayar, bu yüzden aynı anda gelen istekler tavanı biraz aşabilir.
 - **Boyut:** ziyaretçinin bir mesajı 4.096 bayt, bir konuşma 256 KiB.
 
 ### Kayıt ve Bütünlük Zinciri
@@ -247,7 +257,7 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 
 Sitenin KVKK metni, istek üzerine konuşma kaydının en geç 30 gün içinde silineceğini söyler. İsteyenin kimliği sorulmaz. Silme elle yapılır ve isteyenin yazdığı hiçbir şey komuta yapıştırılmaz: yapıştırılan metin komut olarak çalışabilir.
 
-1. **O saatlerin kayıtlarını listeleyin.** Komutta yalnız tarih ve saatler değişir, Türkiye saatiyle yazılır.
+1. **O saatlerin kayıtlarını listeleyin.** Komutta yalnız tarih ve saatler değişir, Türkiye saatiyle yazılır. İstekte başka bir yerin saati varsa önce Türkiye saatine çevrilir, hangi yerin saati olduğu belli değilse sorulur.
 
    ```bash
    npx wrangler d1 execute artek-ai-logs --remote --json --command "SELECT chain_id, datetime(created_at / 1000, 'unixepoch', '+3 hours') AS time_tr, ip, user_message FROM conversation_logs WHERE created_at >= unixepoch('2026-12-28 14:00', '-3 hours') * 1000 AND created_at < unixepoch('2026-12-28 16:00', '-3 hours') * 1000 ORDER BY id"
@@ -260,7 +270,9 @@ Sitenin KVKK metni, istek üzerine konuşma kaydının en geç 30 gün içinde s
    npx wrangler d1 execute artek-ai-logs --remote --command "DELETE FROM conversation_logs WHERE chain_id = '<chain_id>' RETURNING id"
    ```
 
-Silinen konuşma sürdürülemez. Cloudflare'in yedekleri (Time Travel) silinen satırları en çok 30 gün daha tutar.
+4. **Sonucu yazın.** İsteğin geldiği adrese kaydın silindiği ya da eşleşen kayıt bulunmadığı yazılır.
+
+Silinen konuşma sürdürülemez. Cloudflare'in yedekleri (Time Travel) silinen satırları en çok 30 gün daha tutar. Veritabanı bu yedeklerden geri yüklenirse o noktadan sonra istek üzerine silinenler de geri gelir ve yeniden silinmeleri gerekir. Bunun için silinen `chain_id` ile silme günü not edilir. Günlük görev onları ancak 90 günleri dolunca siler.
 
 ### Günlükler
 
@@ -270,10 +282,12 @@ Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Worker'ın ke
 - `chat_completed`: zincirin ilk 12 karakteri, tur, token sayısı, `first_token_ms`
 - `chat_incomplete`: durma nedeni, `first_token_ms`
 - `chat_aborted`: ziyaretçi cevap bitmeden ayrıldı
-- `upstream_refused`: gateway'in reddi, durum ve gateway'in kodu
+- `upstream_refused`: modele giden isteğin reddi, nedeni (`reason`), durumu, türü, gateway'in kodu, istek kimliği ve gateway'in kendi cümlesi. Anthropic'in cümlesi konuşmayı alıntılayabileceği için yazılmaz. `rate` ve `gateway_budget` uyarı, ötekiler hata düzeyindedir
 - `chat_failed`: başka bir hata, durumu, türü ve istek kimliği. Hatanın metni konuşmayı alıntılayabilecekse yazılmaz
 - `gateway_not_configured`, `llms_context_unavailable`, `unhandled_error`
 - `session_rate_limited`
+- `turnstile_rejected`, `turnstile_hostname_mismatch`, `turnstile_siteverify_unreachable`, `session_turnstile_rejected`
+- `turnstile_secret_refused`: Turnstile worker'ın secret'ını kabul etmiyor. Düzelene kadar hiçbir ziyaretçi oturum açamaz
 - `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
 `first_token_ms`, modele yapılan çağrıdan cevabın ilk metin parçasına kadar geçen süredir (milisaniye).
@@ -315,7 +329,15 @@ openssl rand -base64 48 | npx wrangler secret put SESSION_SIGNING_KEY
 openssl rand -base64 48 | npx wrangler secret put CONVERSATION_SIGNING_KEY
 ```
 
-Oturum imza anahtarını değiştirmek açık oturumları bitirir, ziyaretçiler Turnstile'ı yeniden çözer. Konuşma imza anahtarını değiştirmek bütün konuşmaları bitirir, ziyaretçiler yeni konuşma açar.
+### Anahtar Yenileme
+
+Önce yenisi yerine konur ve sohbette bir soruyla denenir, eskisi ondan sonra sonlandırılır.
+
+- **`TURNSTILE_SECRET_KEY`:** Turnstile panelinde widget'ın ayarlarından yenilenir (Rotate Secret Key). Eskisi iki saat daha geçerlidir, yenisi bu sürede `wrangler secret put` ile konur. Kaçırılırsa hiçbir ziyaretçi oturum açamaz ve günlükte `turnstile_secret_refused` görünür
+- **`CF_AIG_TOKEN`:** "AI Gateway Run" izniyle yeni bir token açılır, `wrangler secret put` ile konur, denenir, eskisi silinir
+- **Anthropic anahtarı:** Anthropic'te yenisi açılır, gateway'in panelinde saklı anahtarın kaydı düzenlenip yerine yazılır, denenir, eskisi Anthropic'te silinir. Yeni anahtar hemen geçerlidir. Worker değişmez
+- **`SESSION_SIGNING_KEY`:** değişince açık oturumlar biter, ziyaretçiler Turnstile'ı yeniden çözer
+- **`CONVERSATION_SIGNING_KEY`:** değişince bütün konuşmalar biter, ziyaretçiler yeni konuşma açar
 
 ### D1
 
@@ -337,7 +359,7 @@ export const CONFIG = {
   records: { isEnabled, keepDays, retentionCron },        // açık, 90 gün, 03:00 UTC
   endpoints: { session, chat, conversation },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },    // köken listesi
-  validation: { maxMessageLength, maxRequestBodySize },   // 4.096 bayt, 256 KiB
+  validation: { maxMessageLength, maxRequestBodySize, maxDetails }, // 4.096 bayt, 256 KiB, en çok 20 alan
   session: { ttlSeconds, expectedHostnames },             // 900 saniye, Turnstile alan adları
   llms: { site },                                         // metnin okunduğu site
   localization: { defaultLocale, supportedLocales },
@@ -359,7 +381,7 @@ npm run typecheck  # tsc, kaynak ve testler
 npm test           # vitest
 ```
 
-`.dev.vars.example` Turnstile'ın her zaman geçen test anahtarını taşır. Yerelde de model gateway üzerinden çağrılır, bu yüzden `.dev.vars`'a bir gateway token'ı gerekir ve her tur harcama yapar.
+`.dev.vars.example` Turnstile'ın her zaman geçen test anahtarını taşır. Yerelde de model gateway üzerinden çağrılır, bu yüzden `.dev.vars`'a gateway'in adresi (`ANTHROPIC_BASE_URL`) ve token'ı (`CF_AIG_TOKEN`) yazılır. Her tur harcama yapar.
 
 ---
 

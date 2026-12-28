@@ -44,6 +44,7 @@ import { CONFIG } from '../src/config';
 import type { Env } from '../src/types';
 import {
   ANSWERED,
+  CHALLENGE,
   CHAT,
   CONVERSATION,
   CONVERSATION_KEY,
@@ -59,11 +60,14 @@ import {
   expect,
   mintToken,
   openSession,
+  mintConversationKey,
   readBlocks,
   refused,
   same,
   scheduled,
   seen,
+  send,
+  sleep,
   turn,
   upstream,
   user,
@@ -298,7 +302,16 @@ describe('3. What the log leaves out — the conversation, the address and the k
       500: 'chat_failed',
       cut: 'chat_failed',
       rate: 'upstream_refused',
+      spend: 'upstream_refused',
+      cap: 'upstream_refused',
+      blocked: 'upstream_refused',
       401: 'upstream_refused',
+      403: 'upstream_refused',
+      429: 'upstream_refused',
+      billing: 'upstream_refused',
+      tier: 'upstream_refused',
+      limit: 'upstream_refused',
+      workspace: 'upstream_refused',
       length: 'chat_incomplete',
       refusal: 'chat_incomplete',
       empty: 'chat_empty_response',
@@ -331,6 +344,113 @@ describe('3. What the log leaves out — the conversation, the address and the k
     for (const [event, way] of Object.entries(ways)) {
       const events = await heldBack(event, way, token);
       same(events.map((one) => one.event).join(), event, 'events');
+    }
+  });
+
+  test('a visitor who leaves takes what was said along, whenever the leaving is noticed', async () => {
+    // `[stall]`: the call to the model is ended with the visitor. `[slow]`: that
+    // end is held off here, so the answer is finished all the same and dropped
+    // then, as it is for a visitor who leaves at its last piece.
+    for (const directive of ['stall', 'slow']) {
+      const body = chatBody([user(ask(`[${directive}] ${SECRET}`))]);
+      const token = mintToken();
+      let events: Logged[] = [];
+      const held = directive === 'slow' ? vi.spyOn(AbortController.prototype, 'abort').mockImplementation(() => {}) : null;
+      try {
+        events = await heldBack(
+          directive,
+          () =>
+            send(CHAT, { token, body, headers, bindings: WITH_GATEWAY }, async (res) => {
+              const reader = (res.body as ReadableStream<Uint8Array>).getReader();
+              const decoder = new TextDecoder();
+              let arrived = '';
+              while (!arrived.includes('event: delta')) {
+                const { value, done } = await reader.read();
+                if (done) break;
+                arrived += decoder.decode(value, { stream: true });
+              }
+              expect(arrived.includes('event: delta'), `the visitor left before a piece arrived: ${arrived}`);
+              await reader.cancel();
+              await sleep(SLOW_MS * 2);
+            }),
+          token,
+          'Yanıt',
+        );
+      } finally {
+        held?.mockRestore();
+        upstream.hangUp?.();
+        upstream.hangUp = null;
+      }
+      same(events.map((one) => one.event).join(), 'chat_aborted', `events after ${directive}`);
+      expect(Number(events[0].streamed) > 0, `streamed ${String(events[0].streamed)}`);
+    }
+  });
+
+  test('a key the worker did not issue, and a text or a siteverify that does not answer, leave none of it', async () => {
+    const token = mintToken();
+    const foreign = mintConversationKey({}, 'a key of somebody else, long enough to sign with');
+    const messages = [user(SECRET), assistant(SECRET), user(SECRET)];
+    const ways: Record<string, [() => Promise<unknown>, ...string[]]> = {
+      conversation_key_invalid: [
+        () => call(CHAT, { token, body: JSON.stringify({ conversation: foreign, messages }), headers, bindings: WITH_GATEWAY }),
+        foreign,
+      ],
+      'llms_fetch_retry,llms_context_unavailable': [
+        async () => {
+          upstream.contextMode = 'fail';
+          try {
+            await call(CHAT, { token, body: chatBody([user(ask(SECRET))]), headers, bindings: WITH_GATEWAY });
+          } finally {
+            upstream.contextMode = 'ok';
+          }
+        },
+      ],
+      'turnstile_siteverify_unreachable,session_turnstile_rejected': [() => openSession('unreachable', { headers }), CHALLENGE],
+    };
+    for (const [event, [way, ...more]] of Object.entries(ways)) {
+      const events = await heldBack(event, way, token, ...more);
+      same(events.map((one) => one.event).join(), event, 'events');
+    }
+  });
+
+  test('a refusal is told by its reason, and only the gateway is quoted', async () => {
+    const told = async (directive: string) =>
+      (await logged(() => answering([user(ask(`[${directive}] soru`))]))).events[0];
+    const reasons: Record<string, [reason: string, level: string]> = {
+      401: ['credential', 'error'],
+      403: ['credential', 'error'],
+      429: ['rate', 'warn'],
+      rate: ['rate', 'warn'],
+      spend: ['gateway_budget', 'warn'],
+      cap: ['gateway_budget', 'warn'],
+      blocked: ['credential', 'error'],
+      tier: ['provider_budget', 'error'],
+      limit: ['provider_budget', 'error'],
+      workspace: ['provider_budget', 'error'],
+      billing: ['billing', 'error'],
+    };
+    for (const [directive, [reason, level]] of Object.entries(reasons)) {
+      const line = await told(directive);
+      same(line.reason, reason, `reason of ${directive}`);
+      same(line.level, level, `level of ${directive}`);
+    }
+    const limited = await told('rate');
+    same(limited.message, 'Rate limited', "the gateway's own sentence");
+    same(limited.code, 2003, "the gateway's code");
+    same((await told('cap')).message, 'Spending limit exceeded', "a policy's own sentence");
+    same((await told('blocked')).message, 'Access denied by policy', "a policy's own sentence");
+    const unpaid = await told('billing');
+    same(unpaid.status, 402, 'status');
+    same(unpaid.type, 'billing_error', 'type');
+    expect(/^msg_suite_/.test(String(unpaid.request_id)), `request_id ${String(unpaid.request_id)}`);
+  });
+
+  test('a secret Turnstile does not take is an error of its own: no visitor can open a session', async () => {
+    for (const code of ['invalid-input-secret', 'missing-input-secret']) {
+      const events = await heldBack(code, () => openSession({ success: false, 'error-codes': [code] }, { headers }));
+      same(events.map((one) => one.event).join(), 'turnstile_secret_refused,session_turnstile_rejected', 'events');
+      same(events[0].level, 'error', 'level');
+      same(JSON.stringify(events[0].errorCodes), JSON.stringify([code]), 'errorCodes');
     }
   });
 

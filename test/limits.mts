@@ -172,6 +172,39 @@ describe("1. The gateway's 429 — a used-up budget ends the conversation, a rat
     same(r.failure.status, 503, 'status in the event');
     same(r.failure.error.message, TR.agentUnavailable, 'error.message');
   });
+
+  test("the budget of a policy is told the same way, in the shape the gateway's policies answer with", async () => {
+    for (const directive of ['cap', 'listed']) {
+      const r = await failing(directive);
+      same(r.names, 'error', `events after ${directive}`);
+      same(r.failure.error.type, 'AGENT_UNAVAILABLE', `error.type after ${directive}`);
+      same(r.failure.status, 503, `status in the event after ${directive}`);
+      same(r.failure.error.message, TR.agentUnavailable, `error.message after ${directive}`);
+    }
+  });
+
+  test("a rate of the provider's stays a rate, whatever the question it repeats says", async () => {
+    const r = await turn([user(ask('[429] Spending limit exceeded'))], { bindings: WITH_GATEWAY });
+    same(r.failure.error.type, 'RATE_LIMITED', 'error.type');
+  });
+
+  test('money that runs out at the provider ends the conversation too, whichever way it is told', async () => {
+    for (const directive of ['billing', 'tier', 'limit', 'workspace']) {
+      const r = await failing(directive);
+      same(r.names, 'error', `events after ${directive}`);
+      same(r.failure.error.type, 'AGENT_UNAVAILABLE', `error.type after ${directive}`);
+      same(r.failure.status, 503, `status in the event after ${directive}`);
+      same(r.failure.error.message, TR.agentUnavailable, `error.message after ${directive}`);
+    }
+    const en = await failing('limit', 'en');
+    same(en.failure.error.message, EN.agentUnavailable, 'error.message (en)');
+  });
+
+  test('a request the provider refuses for what it holds is still a fault, whatever the question says', async () => {
+    const r = await turn([user(ask('[quoted] You have reached your specified API usage limits'))], { bindings: WITH_GATEWAY });
+    same(r.failure.error.type, 'API_ERROR', 'error.type');
+    same(r.failure.error.message, TR.apiError, 'error.message');
+  });
 });
 
 describe("2. The session's own counter — eight chat requests in sixty seconds", () => {
@@ -186,7 +219,9 @@ describe("2. The session's own counter — eight chat requests in sixty seconds"
     same(declaredCounter.name, 'SESSION_RATE_LIMITER', 'name');
     same(declaredCounter.simple.limit, 8, 'limit');
     same(declaredCounter.simple.period, 60, 'period');
-    expect(/^[1-9][0-9]*$/.test(declaredCounter.namespace_id), `namespace_id ${declaredCounter.namespace_id}`);
+    // The counter's own number in the account. Another worker's number would
+    // have the two of them count together.
+    same(declaredCounter.namespace_id, '1001', 'namespace_id');
   });
 
   test('the ninth request of a session inside a minute is refused, and nothing of it is read, asked or written', async () => {

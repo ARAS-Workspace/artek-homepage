@@ -227,13 +227,23 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
   - `cf-aig-collect-log-payload: false`: the gateway's log does not keep the bodies of the request and the answer
   - `cf-aig-custom-cost`: the price of the request
 - The SDK does not retry (`maxRetries: 0`).
-- A 429 whose body says "Spending limit exceeded" becomes `AGENT_UNAVAILABLE`, any other 429 `RATE_LIMITED`. 401 and 403 become `AGENT_UNAVAILABLE`.
+- A refused call to the model is logged with its reason (`reason`):
+
+  | Refusal                                                                                                                                              | `reason`          | The visitor is told                          |
+  |------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------------------------------------|
+  | 401, 403                                                                                                                                             | `credential`      | `AGENT_UNAVAILABLE`, the conversation closes |
+  | A 429 whose body says "Spending limit exceeded": the gateway's spending cap                                                                          | `gateway_budget`  | `AGENT_UNAVAILABLE`                          |
+  | A 429 with the `error_code` `enforced_spend_limit_reached`, or a 400 that begins with "You have reached your specified": a spending cap at Anthropic | `provider_budget` | `AGENT_UNAVAILABLE`                          |
+  | 402: the billing of the Anthropic account                                                                                                            | `billing`         | `AGENT_UNAVAILABLE`                          |
+  | Any other 429                                                                                                                                        | `rate`            | `RATE_LIMITED`, to try again in a moment     |
+
+  The refusals Anthropic gives for money are read from its documentation and have not been seen live.
 - The gateway's own settings (authentication, the stored key, the rate limit, the spending caps, the logs) are in the Cloudflare dashboard.
 
 ### Limits
 
 - **Session counter:** the Rate Limiting binding `SESSION_RATE_LIMITER`. Each session token may send 8 chat requests in 60 seconds. The counter's key is the SHA-256 digest of the token; the token itself is not handed to the counter. The token passes only as the worker wrote it, and another spelling of the same token gets 401. Two sessions opened in the same second carry the same token and share the count. The counter is asked right after the session check: a ninth request gets 429 before its body is read. Cloudflare keeps the count in each of its locations.
-- **Gateway:** a rate limit for the whole site, and daily and monthly spending caps. Their values are in the gateway's dashboard.
+- **Gateway:** a rate limit for the whole site, and daily and monthly spending caps. Their values are in the gateway's dashboard (Policies and Settings). The daily cap starts anew every day and the monthly one on the first of the month, at 00:00 UTC (03:00 in Türkiye). The gateway counts a request once it is over, so requests that run at the same time can go a little past the cap.
 - **Size:** a visitor's message 4,096 bytes, a conversation 256 KiB.
 
 ### Records and the Integrity Chain
@@ -247,7 +257,7 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 
 The site's privacy notice says that a conversation is deleted on request within 30 days at the latest. Nobody is asked who they are. The deletion is done by hand, and nothing the person wrote is pasted into a command: pasted text can run as a command.
 
-1. **List the records of those hours.** Only the date and the hours change in the command, written in Türkiye's time.
+1. **List the records of those hours.** Only the date and the hours change in the command, written in Türkiye's time. Where the request gives another place's time, turn it into Türkiye's first. Where it does not say which place's time it is, ask.
 
    ```bash
    npx wrangler d1 execute artek-ai-logs --remote --json --command "SELECT chain_id, datetime(created_at / 1000, 'unixepoch', '+3 hours') AS time_tr, ip, user_message FROM conversation_logs WHERE created_at >= unixepoch('2026-12-28 14:00', '-3 hours') * 1000 AND created_at < unixepoch('2026-12-28 16:00', '-3 hours') * 1000 ORDER BY id"
@@ -260,7 +270,9 @@ The site's privacy notice says that a conversation is deleted on request within 
    npx wrangler d1 execute artek-ai-logs --remote --command "DELETE FROM conversation_logs WHERE chain_id = '<chain_id>' RETURNING id"
    ```
 
-A deleted conversation cannot be continued. Cloudflare's backups (Time Travel) keep the deleted rows for up to 30 days more.
+4. **Write the result.** The address the request came from is told that the record was deleted, or that none matched.
+
+A deleted conversation cannot be continued. Cloudflare's backups (Time Travel) keep the deleted rows for up to 30 days more. Restoring the database from them brings back what was deleted on request after that point, and it has to be deleted again. For that, note the `chain_id` and the day of each deletion. The daily run deletes such rows only once their 90 days are over.
 
 ### Logs
 
@@ -270,10 +282,12 @@ The logs are structured JSON and go to Workers Logs. The worker's own log lines 
 - `chat_completed`: the first 12 characters of the chain, the turn, the token count, `first_token_ms`
 - `chat_incomplete`: why it stopped, `first_token_ms`
 - `chat_aborted`: the visitor left before the answer finished
-- `upstream_refused`: the gateway's refusal, its status and the gateway's code
+- `upstream_refused`: a refused call to the model, its reason (`reason`), status and type, the gateway's code, the request id and the gateway's own sentence. Anthropic's sentence is left out, for it can quote the conversation. `rate` and `gateway_budget` are warnings, the others errors
 - `chat_failed`: any other failure, its status, its type and its request id. The text of an error that can quote the conversation is left out
 - `gateway_not_configured`, `llms_context_unavailable`, `unhandled_error`
 - `session_rate_limited`
+- `turnstile_rejected`, `turnstile_hostname_mismatch`, `turnstile_siteverify_unreachable`, `session_turnstile_rejected`
+- `turnstile_secret_refused`: Turnstile does not take the worker's secret. No visitor can open a session until it is mended
 - `records_expired`, `records_expiry_failed`, `records_retention_disabled`
 
 `first_token_ms` is the time from the call to the model to the answer's first piece of text (milliseconds).
@@ -315,7 +329,15 @@ openssl rand -base64 48 | npx wrangler secret put SESSION_SIGNING_KEY
 openssl rand -base64 48 | npx wrangler secret put CONVERSATION_SIGNING_KEY
 ```
 
-Changing the session signing key ends the open sessions, and visitors solve Turnstile again. Changing the conversation signing key ends every conversation, and visitors start new ones.
+### Changing a Key
+
+The new one is put in place and tried with a question in the chat first. The old one is ended after that.
+
+- **`TURNSTILE_SECRET_KEY`:** changed in the widget's settings in the Turnstile dashboard (Rotate Secret Key). The old one holds for two more hours, and the new one is put in with `wrangler secret put` in that time. If it is missed, no visitor can open a session, and the log shows `turnstile_secret_refused`
+- **`CF_AIG_TOKEN`:** create a new token with the "AI Gateway Run" permission, put it in with `wrangler secret put`, try it, delete the old one
+- **The Anthropic key:** create a new one at Anthropic, edit the entry of the stored key in the gateway's dashboard and write it there, try it, delete the old one at Anthropic. The new key holds at once. The worker does not change
+- **`SESSION_SIGNING_KEY`:** changing it ends the open sessions, and visitors solve Turnstile again
+- **`CONVERSATION_SIGNING_KEY`:** changing it ends every conversation, and visitors start new ones
 
 ### D1
 
@@ -337,7 +359,7 @@ export const CONFIG = {
   records: { isEnabled, keepDays, retentionCron },        // on, 90 days, 03:00 UTC
   endpoints: { session, chat, conversation },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },    // origin allowlist
-  validation: { maxMessageLength, maxRequestBodySize },   // 4,096 bytes, 256 KiB
+  validation: { maxMessageLength, maxRequestBodySize, maxDetails }, // 4,096 bytes, 256 KiB, 20 fields at most
   session: { ttlSeconds, expectedHostnames },             // 900 seconds, Turnstile hostnames
   llms: { site },                                         // the site the text is read from
   localization: { defaultLocale, supportedLocales },
@@ -359,7 +381,7 @@ npm run typecheck  # tsc, the source and the tests
 npm test           # vitest
 ```
 
-`.dev.vars.example` carries Turnstile's test key that always passes. Locally too the model is called through the gateway, so `.dev.vars` needs a gateway token and every turn is billed.
+`.dev.vars.example` carries Turnstile's test key that always passes. Locally too the model is called through the gateway, so `.dev.vars` takes the gateway's address (`ANTHROPIC_BASE_URL`) and token (`CF_AIG_TOKEN`). Every turn is billed.
 
 ---
 

@@ -18,9 +18,9 @@ import type { Locale } from '../translations';
 const encoder = new TextEncoder();
 
 /**
- * Chat body validation. Unknown/legacy fields (stream, max_tokens,
- * temperature, turnstileToken) are IGNORED, never rejected — the old
- * frontend keeps working. An invalid `locale` silently falls back to the
+ * Chat body validation. Fields it does not know are ignored, never rejected.
+ * The conversation key is not one of them: without it a request is refused. An
+ * invalid `locale` silently falls back to the
  * default. The first and last message must both be user turns — enforced
  * here, because the integrity chain downstream assumes it: it hashes
  * everything before the trailing user message as the prior context. Detail

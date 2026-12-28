@@ -52,7 +52,7 @@
  * `RATE_LIMITED` before anything of it is read.
  */
 
-import { describeFailure, streamChatCompletion } from './claude/manager';
+import { describeFailure, describeRefusal, gatewaySentences, streamChatCompletion } from './claude/manager';
 import type { Upstream } from './claude/manager';
 import { CONFIG } from './config';
 import { corsHeaders, preflightResponse } from './cors';
@@ -197,59 +197,83 @@ function readUpstream(env: Env): Upstream | null {
 	return { baseURL, token, keyAlias: alias === '' ? 'default' : alias };
 }
 
+/** Why a call to the model was refused, by the name the log gives it. */
+type RefusalReason = 'credential' | 'gateway_budget' | 'provider_budget' | 'billing' | 'rate';
+
 /**
- * How a thrown upstream error is reported when it is the gateway turning the
- * request away rather than a fault: `AGENT_UNAVAILABLE`, which ends the
- * conversation, or `RATE_LIMITED`, which asks for another try. Null for
- * anything else.
+ * How a thrown upstream error is reported when it is a refusal rather than a
+ * fault: `AGENT_UNAVAILABLE`, which ends the conversation, or `RATE_LIMITED`,
+ * which asks for another try. Null for anything else.
  *
- * 429 is a limit, and the gateway gives it for two reasons a visitor has to be
- * told apart. A budget that is used up stays used up until its period turns
- * over, so the conversation ends. A rate that is too high passes in a moment,
- * so the visitor is asked to try again. The gateway names the budget in what
- * it says ("Spending limit exceeded"; no code is documented for it), and only
- * that 429 ends the conversation. The gateway's own rate limit (code 2003,
- * "Rate limited") and a 429 of the model's are rates. None of them carries a
- * retry time, and none is promised.
+ * 429 is a limit, and it is given for reasons a visitor has to be told apart. A
+ * budget that is used up stays used up until its period turns over, so the
+ * conversation ends. A rate that is too high passes in a moment, so the visitor
+ * is asked to try again. The gateway names its budget, a policy of its own, in
+ * what it says ("Spending limit exceeded"; no code is documented for it). The provider names
+ * the monthly cap of the account by a code. Any other 429 is a rate, the
+ * gateway's own (code 2003, "Rate limited") or the provider's. None of them
+ * carries a retry time, and none is promised.
  *
- * 401 and 403 are the credential: a wrong or revoked CF_AIG_TOKEN, or a stored
- * provider key the gateway will not use. They are operator errors and belong
+ * Money ends the conversation in two more ways, both the provider's: a 402, and
+ * a 400 whose sentence says that a limit set in its console was reached. They
+ * are read from its documentation and have not been seen.
+ *
+ * 401 and 403 are the credential: a wrong or revoked CF_AIG_TOKEN, a stored
+ * provider key the gateway will not use, or a policy of the gateway that does
+ * not allow the request. They are operator errors and belong
  * with the missing-configuration refusal rather than with transient faults — a
  * visitor retrying a misconfigured deployment only meets the same wall, and the
  * composer should close instead of inviting that.
  */
-function upstreamRefusal(error: unknown): ErrorType | null {
+function upstreamRefusal(error: unknown): { type: ErrorType; reason: RefusalReason } | null {
 	if (typeof error !== 'object' || error === null) {
 		return null;
 	}
 	const { status, error: body } = error as { status?: unknown; error?: unknown };
 	if (status === 401 || status === 403) {
-		return 'AGENT_UNAVAILABLE';
+		return { type: 'AGENT_UNAVAILABLE', reason: 'credential' };
 	}
-	if (status === 429) {
-		return spendingCapReached(body) ? 'AGENT_UNAVAILABLE' : 'RATE_LIMITED';
+	if (status === 402) {
+		return { type: 'AGENT_UNAVAILABLE', reason: 'billing' };
 	}
-	return null;
+	if (status === 429 && spendingCapReached(body)) {
+		return { type: 'AGENT_UNAVAILABLE', reason: 'gateway_budget' };
+	}
+	if ((status === 429 || status === 400) && providerCapReached(body)) {
+		return { type: 'AGENT_UNAVAILABLE', reason: 'provider_budget' };
+	}
+	return status === 429 ? { type: 'RATE_LIMITED', reason: 'rate' } : null;
 }
+
+/** The refusals nobody but the operator can end. The log tells them as errors, the others as warnings. */
+const OPERATORS: readonly RefusalReason[] = ['credential', 'provider_budget', 'billing'];
+
+/** The provider's code for the monthly cap of the account's usage tier. */
+const PROVIDER_CAP_CODE = 'enforced_spend_limit_reached';
+
+/** How the provider begins its sentence for a limit an organization or a workspace set itself. */
+const PROVIDER_CAP = 'you have reached your specified';
 
 /** The gateway's sentence for a used-up budget, compared without regard to case. */
 const SPENDING_CAP = 'spending limit exceeded';
 
+/** Whether an error body is the gateway saying that its budget is used up. */
+const spendingCapReached = (body: unknown): boolean =>
+	gatewaySentences(body).some((said) => said.toLowerCase().includes(SPENDING_CAP));
+
 /**
- * Whether the body of a 429 is the gateway saying that its budget is used up.
- * The gateway sends its errors in one envelope (`AiGatewayError`), with the
- * sentence at its top (`message`, `description`) and in its list
- * (`error[].message`). Every one of them is read, so the sentence is found
- * wherever the gateway puts it.
+ * Whether an error body is the provider saying that its budget is used up: by
+ * its code, or by the beginning of its sentence. Only the beginning counts, for
+ * a refusal can go on with what a visitor wrote.
  */
-function spendingCapReached(body: unknown): boolean {
-	if (typeof body !== 'object' || body === null) {
-		return false;
-	}
-	const { message, description, error } = body as { message?: unknown; description?: unknown; error?: unknown };
-	const listed = Array.isArray(error) ? error.map((entry) => (entry as { message?: unknown } | null)?.message) : [];
-	return [message, description, ...listed].some(
-		(said) => typeof said === 'string' && said.toLowerCase().includes(SPENDING_CAP),
+function providerCapReached(body: unknown): boolean {
+	const { message, details } = ((body as { error?: unknown } | null | undefined)?.error ?? {}) as {
+		message?: unknown;
+		details?: { error_code?: unknown } | null;
+	};
+	return (
+		details?.error_code === PROVIDER_CAP_CODE ||
+		(typeof message === 'string' && message.toLowerCase().startsWith(PROVIDER_CAP))
 	);
 }
 
@@ -571,27 +595,28 @@ async function handleChat(request: Request, env: Env): Promise<Response> {
 			if (clientGone) {
 				logInfo('chat_aborted', { streamed: streamedText.length });
 			} else if (refusal !== null) {
-				// The gateway's ceiling, reported mid-stream because that is when
-				// it arrives: the response has already been opened as SSE by the
-				// time the upstream call is made, so there is no status left to
-				// send. The client tells these apart by `error.type`. A used-up
+				// A ceiling or a credential, reported mid-stream because that is
+				// when it arrives: the response has already been opened as SSE by
+				// the time the upstream call is made, so there is no status left
+				// to send. The client tells these apart by `error.type`. A used-up
 				// budget or a refused credential closes the composer instead of
 				// inviting a retry that would be refused the same way; a rate
 				// limit leaves it open, with a sentence that asks for another
 				// try in a moment.
-				// The error travels with it, and so does the gateway's own code:
-				// this mapping keys on a status and a body the SDK is trusted to
-				// surface, and if a future version wraps them differently the log
-				// is what shows the refusal arriving as something else.
-				logWarn('upstream_refused', {
-					status: (error as { status?: unknown }).status,
-					code: (error as { error?: { internalCode?: unknown } }).error?.internalCode,
-					message: error instanceof Error ? error.message : String(error),
-				});
-				const rateLimited = refusal === 'RATE_LIMITED';
+				// The log is told the reason read here beside the status, the type
+				// and the code it was read from: if a future version of the SDK
+				// wraps them differently, the line is what shows it.
+				const told = describeRefusal(error);
+				const data = { reason: refusal.reason, ...told.data };
+				if (OPERATORS.includes(refusal.reason)) {
+					logError('upstream_refused', told.message, data);
+				} else {
+					logWarn('upstream_refused', { message: told.message, ...data });
+				}
+				const rateLimited = refusal.type === 'RATE_LIMITED';
 				await write(
 					sseEvent('error', {
-						error: { type: refusal, message: rateLimited ? tl.errors.agentBusy : tl.errors.agentUnavailable },
+						error: { type: refusal.type, message: rateLimited ? tl.errors.agentBusy : tl.errors.agentUnavailable },
 						status: rateLimited ? 429 : 503,
 					}),
 				);

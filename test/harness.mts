@@ -220,10 +220,14 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // the first piece of the answer. It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
-// the worker does not expect). Some of its failures repeat the question back:
-// `[quoted]` refuses the request with it, `[denied]` does so as the gateway,
-// `[midway]` ends an answer that has begun with an error that holds it, and
-// `[garbled]` sends a piece that is not JSON and holds it.
+// the worker does not expect). `[cap]`, `[listed]` and `[blocked]` are a policy of
+// the gateway, its budget used up and a request it does not allow. `[billing]`,
+// `[tier]`, `[limit]` and `[workspace]` are the provider refusing for money.
+// The provider's failures repeat the
+// question back wherever they carry a sentence of their own: `[quoted]` refuses
+// the request with it, `[denied]` does so as the gateway, `[midway]` ends an
+// answer that has begun with an error that holds it, and `[garbled]` sends a
+// piece that is not JSON and holds it.
 //
 // The same function answers Turnstile's siteverify, at its own address, but
 // only while a suite has said what it answers (`upstream.turnstile`). The rest
@@ -258,6 +262,30 @@ const UPSTREAM_ERRORS: Record<string, string> = {
 const GATEWAY_REFUSALS: Record<string, { code?: number; message: string }> = {
   rate: { code: 2003, message: 'Rate limited' },
   spend: { message: 'Spending limit exceeded' },
+};
+/**
+ * The provider refusing for money, as its documentation says it does it
+ * (platform.claude.com/docs, "Errors" and "Rate limits", read on 2026-12-28).
+ * None of them has been seen from it. The cap of the usage tier is told by a
+ * code, the limits an organization sets itself by the beginning of a sentence.
+ */
+const PROVIDER_REFUSALS: Record<string, { status: number; type: string; message: string; code?: string }> = {
+  billing: { status: 402, type: 'billing_error', message: 'There is an issue with billing.' },
+  tier: { status: 429, type: 'rate_limit_error', message: 'A cap was reached.', code: 'enforced_spend_limit_reached' },
+  limit: { status: 400, type: 'invalid_request_error', message: 'You have reached your specified API usage limits.' },
+  workspace: { status: 400, type: 'invalid_request_error', message: 'You have reached your specified workspace API usage limits.' },
+};
+/**
+ * What a policy of the gateway answers with, as its documentation shows it
+ * (developers.cloudflare.com/ai-gateway/features/policies, read on 2026-12-28):
+ * the spending caps are policies. `error` is one object here and no list.
+ * `listed` is the same cap with the sentence in the list of the older envelope
+ * and nowhere else. The suite made that one up.
+ */
+const POLICY_REFUSALS: Record<string, { status: number; error: unknown }> = {
+  listed: { status: 429, error: [{ message: 'Spending limit exceeded' }] },
+  cap: { status: 429, error: { message: 'Spending limit exceeded', bucket: 'company:all', spent: 20.04, limit: 20 } },
+  blocked: { status: 403, error: { message: 'Access denied by policy' } },
 };
 /** The code of `[denied]`, the gateway's refusal of a request. The suite made it up. */
 export const DENIED = 2999;
@@ -351,7 +379,7 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
   const directive = question.match(/^\[(\w+)]/)?.[1] ?? '';
 
   if (UPSTREAM_ERRORS[directive]) {
-    const error = { type: UPSTREAM_ERRORS[directive], message: 'refused by the suite' };
+    const error = { type: UPSTREAM_ERRORS[directive], message: `refused by the suite: ${question}` };
     const headers = { 'content-type': 'application/json', 'request-id': record.messageId };
     const body = JSON.stringify({ type: 'error', error, request_id: record.messageId });
     return new Response(body, { status: Number(directive), headers });
@@ -366,6 +394,17 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
     const headers = { 'content-type': 'application/json', 'request-id': record.messageId };
     return new Response(JSON.stringify({ type: 'error', error }), { status: 400, headers });
   }
+
+  const unpaid = PROVIDER_REFUSALS[directive];
+  if (unpaid) {
+    const { status, type, message, code } = unpaid;
+    const error = { type, message: `${message} ${question}`, ...(code === undefined ? {} : { details: { error_code: code } }) };
+    const headers = { 'content-type': 'application/json', 'request-id': record.messageId };
+    return new Response(JSON.stringify({ type: 'error', error, request_id: record.messageId }), { status, headers });
+  }
+
+  const policy = POLICY_REFUSALS[directive];
+  if (policy) return Response.json({ success: false, error: policy.error }, { status: policy.status });
 
   const refusal = GATEWAY_REFUSALS[directive];
   if (refusal) {

@@ -11,7 +11,7 @@
  */
 
 import { CONFIG } from '../config';
-import { logWarn } from '../utils/logging';
+import { logError, logWarn } from '../utils/logging';
 import type { Env, TurnstileVerifyResponse } from '../types';
 
 /**
@@ -32,6 +32,9 @@ const SITEVERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverif
  * that into the 403 the caller already handles, and the visitor can retry.
  */
 const SITEVERIFY_TIMEOUT_MS = 5_000;
+
+/** What siteverify says of the secret itself, not of the visitor: nobody can open a session until it is mended. */
+const SECRET_REFUSED = ['missing-input-secret', 'invalid-input-secret'];
 
 export interface TurnstileVerdict {
 	ok: boolean;
@@ -58,7 +61,11 @@ export async function verifyTurnstileToken(env: Env, token: string, remoteIp: st
 		const errorCodes = data['error-codes'] ?? [];
 
 		if (!data.success) {
-			logWarn('turnstile_rejected', { errorCodes });
+			if (errorCodes.some((code) => SECRET_REFUSED.includes(code))) {
+				logError('turnstile_secret_refused', "Turnstile does not take this worker's secret", { errorCodes });
+			} else {
+				logWarn('turnstile_rejected', { errorCodes });
+			}
 			return { ok: false, errorCodes };
 		}
 

@@ -40,10 +40,11 @@
 --
 -- Indexes: the worker itself makes exactly one SELECT against this table, the
 -- context_hash lookup, and that index is UNIQUE because the lookup is what
--- decides whether a client-sent history is one this worker produced. The other
--- three carry no query today; they are here for the dashboard that will read
--- this table — pulling a whole conversation by chain_id before walking it by
--- prev_hash (chain_id, block_index), filtering by day (created_at), and finding
+-- decides whether a client-sent history is one this worker produced. The daily
+-- deletion finds the turns past their ninety days by created_at, and so does a
+-- request to delete a record. The other two carry no query of the worker's;
+-- they are here for whoever reads this table — pulling a whole conversation by
+-- chain_id before walking it by prev_hash (chain_id, block_index), and finding
 -- the turns that came from one address (ip).
 
 CREATE TABLE IF NOT EXISTS conversation_logs (
