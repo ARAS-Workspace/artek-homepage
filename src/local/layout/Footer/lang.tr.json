@@ -3,10 +3,11 @@
     "home": "Ana Sayfa",
     "company": "Kurumsal",
     "kvkk": "KVKK Aydınlatma Metni",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "linkedin": "LinkedIn"
   },
   "copyright": {
     "text": "© Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, Tüm hakları saklıdır.",
-    "additionalText": "Rıza Emre ARAS - <a href='https://github.com/remrearas' target='_blank' rel='noopener noreferrer'>@remrearas</a>"
+    "source": "İmza projemiz bu sitenin kendisi. Kaynak kodu GitHub'da açık:"
   }
 }

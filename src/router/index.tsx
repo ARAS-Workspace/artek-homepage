@@ -100,13 +100,6 @@ const CentersStatisticsDesignCenters = lazy(
 );
 
 // ─────────────────────────────────────────────────────────────
-// Pages - Standalone (No Layout)
-// ─────────────────────────────────────────────────────────────
-const UnderConstructionPage = lazy(
-  () => import('@pages/under-construction')
-);
-
-// ─────────────────────────────────────────────────────────────
 // Routes — the table alone, read by tools/scripts/lib/route-sources.js.
 // The browser's router is made from it in base/entry/browser.tsx, the
 // server render's in base/entry/entry-server.tsx.
@@ -228,10 +221,5 @@ export const routes: RouteObject[] = [
         element: <CentersStatisticsDesignCenters />,
       },
     ],
-  },
-  {
-    path: '/under-construction',
-    element: <UnderConstructionPage />,
-    errorElement: <ErrorPage />,
   },
 ];

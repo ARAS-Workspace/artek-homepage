@@ -6,7 +6,7 @@
     "token": "3056ff094d2b43ef9756e44684b1e87d",
     "notice": "/kvkk"
   },
-  "unlistedRoutes": ["/under-construction"],
+  "unlistedRoutes": [],
   "redirects": {
     "permanent": {
       "/services/consultancy/centers/setup": "/services/consultancy/center-setup",
@@ -14,7 +14,8 @@
       "/services/consultancy/centers/statistics/design-centers": "/services/consultancy/statistics/design-centers"
     },
     "temporary": {
-      "/services": "/services/consultancy"
+      "/services": "/services/consultancy",
+      "/under-construction": "/contact"
     }
   },
   "themes": {

@@ -31,6 +31,8 @@ import type { NavigationItem } from '@local/layout/HeaderGlobals';
 export interface MenuEntry<Key extends string> {
   label: Key;
   href?: string;
+  /** The page it leads to has an entry of its own: that one is marked there, and this one is not. */
+  standsIn?: boolean;
   defaultExpanded?: boolean;
   children?: MenuEntry<Key>[];
 }

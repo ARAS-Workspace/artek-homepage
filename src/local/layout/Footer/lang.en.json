@@ -3,10 +3,11 @@
     "home": "Home",
     "company": "Company Information",
     "kvkk": "Privacy Notice",
-    "contact": "Contact"
+    "contact": "Contact",
+    "linkedin": "LinkedIn"
   },
   "copyright": {
     "text": "© Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, All rights reserved.",
-    "additionalText": "Rıza Emre ARAS - <a href='https://github.com/remrearas' target='_blank' rel='noopener noreferrer'>@remrearas</a>"
+    "source": "Our signature project is this site itself. Its source is open on GitHub:"
   }
 }

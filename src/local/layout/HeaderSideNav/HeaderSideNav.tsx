@@ -179,9 +179,9 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
                       </HeaderMenu>
                     ) : (
                       <HeaderMenuItem
-                        key={item.href}
+                        key={item.label}
                         href={drawn(item.href)}
-                        isActive={item.href ? isMenuItemActivePrefix(item.href) : false}
+                        isActive={item.href && !item.standsIn ? isMenuItemActivePrefix(item.href) : false}
                         onClick={(event) =>
                           follow(event, item.href, isSideNavExpanded && onClickSideNavExpand)
                         }

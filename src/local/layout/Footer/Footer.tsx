@@ -37,6 +37,7 @@ import { useLocale } from '@shared/i18n';
 import type { Locale } from '@shared/i18n';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 import { MeasurementChoice } from '@shared/measurement';
+import { business } from '../../seo/schemas';
 
 // Local components/data
 import footerContentTr from './lang.tr.json';
@@ -49,12 +50,15 @@ import './Footer.scss';
 // each naming the key of its label there.
 const lang = { en: footerContentEn, tr: footerContentTr } satisfies Record<Locale, unknown>;
 
-const LINKS: { label: keyof typeof footerContentTr.nav; href: string }[] = [
+const LINKS: { label: Exclude<keyof typeof footerContentTr.nav, 'linkedin'>; href: string }[] = [
   { label: 'home', href: '/' },
   { label: 'company', href: '/company' },
   { label: 'kvkk', href: '/kvkk' },
   { label: 'contact', href: '/contact' },
 ];
+
+/** Where the source of the site stands, by the name of its repository. */
+const REPOSITORY = 'ARAS-Workspace/artek-homepage';
 
 const Footer: React.FC = () => {
   const { locale } = useLocale();
@@ -87,6 +91,11 @@ const Footer: React.FC = () => {
                 </li>
               ))}
               <li className="footer-nav-item">
+                <a href={business(locale).social.linkedin} className="footer-nav-link" target="_blank" rel="noopener noreferrer">
+                  {content.nav.linkedin}
+                </a>
+              </li>
+              <li className="footer-nav-item">
                 <MeasurementChoice className="footer-nav-link" />
               </li>
             </ul>
@@ -96,10 +105,12 @@ const Footer: React.FC = () => {
 
           <div className="footer-copyright">
             <p className="footer-copyright-text">{content.copyright.text}</p>
-            <p
-              className="footer-copyright-additional"
-              dangerouslySetInnerHTML={{ __html: content.copyright.additionalText }}
-            />
+            <p className="footer-copyright-additional">
+              {content.copyright.source}{' '}
+              <a href={`https://github.com/${REPOSITORY}`} target="_blank" rel="noopener noreferrer">
+                {REPOSITORY}
+              </a>
+            </p>
           </div>
         </Column>
       </Grid>

@@ -54,6 +54,8 @@ const lang = { en, tr };
 export interface NavigationItem {
   href?: string;
   label: string;
+  /** The page it leads to has an entry of its own: that one is marked there, and this one is not. */
+  standsIn?: boolean;
   children?: NavigationItem[];
   defaultExpanded?: boolean;
 }
@@ -188,10 +190,10 @@ export const HeaderNavigation: React.FC<HeaderNavigationProps> = ({
           </HeaderMenu>
         ) : (
           <HeaderMenuItem
-            key={item.href}
+            key={item.label}
             href={drawn(item.href)}
             onClick={(event) => go(event, item.href)}
-            isActive={disableActiveStates ? false : item.href ? isMenuItemActive(item.href) : false}
+            isActive={disableActiveStates || item.standsIn ? false : item.href ? isMenuItemActive(item.href) : false}
           >
             {item.label}
           </HeaderMenuItem>

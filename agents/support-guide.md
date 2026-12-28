@@ -70,6 +70,7 @@ Sayfadaki alıntı kartlarının metnidir. Kart, sonucu sözcüklere bağlı ola
 KOSGEB'in il sayfalarından alınır. `read` listenin okunduğu gündür, her ilin `updated` alanı KOSGEB'in o sayfaya yazdığı güncelleme günüdür. Harita, il tablosu ve sayfadaki toplam bu listeden sayılır.
 
 - Bir ilin günü değişince `sources.json` içindeki başlığı da değişir.
+- İlin adı haritadakiyle (`public/data/geoData.topojson`) harfi harfine aynı yazılır. `Sirnak` diye yazılan il cümlede, tabloda ve listede sayılır, haritada 0 görünür ve bunu hiçbir denetim yakalamaz.
 - Yeni bir il yalnız KOSGEB'in TEKMERLER sayfasındaki haritada görünür. `centers.json` içinde ad sırasındaki yerine yazılır. Ardından `sources.json` içindeki kaydı, `tekmer` listesi, `kosgeb-tekmer-list` başlığındaki il sayısı ve sayfanın iki dilindeki atıf değişir.
 
 ### `data/faq`: sorular
@@ -105,6 +106,7 @@ Ticaret Bakanlığı yeni yılın e-ihracat üst limitlerini yayımladığında 
 - **Dört değer:** konunun ilk aranan dört bilgisi. Tek bir çağrının tutarı buraya yazılmaz, çünkü çağrı kapanınca sayfanın en görünür yeri eskir.
 - **Uyarı notu:** iki resmî metin ayrışıyor ya da metindeki bir tutar veya atıf eskimiş. Not iki tarafı da yazar. Her güncellemede iki taraf da yeniden okunur, fark kapandıysa not kalkar.
 - **Örnek hesap:** kuralın sayıyla gösterimi. Sınır değişince örnek de yeniden hesaplanır, hesap aracı aynı örnekle açılır.
+- **Son günü olan cümle:** o günden önce de sonra da doğru kalacak biçimde yazılır. "31 Aralık 2026'ya kadar başvurabilir" ertesi gün yanlış olur. "Son başvuru tarihi 31 Aralık 2026'dır" ve "başvuru dönemi 9 Temmuz–31 Aralık 2026'dır" doğru kalır. Dönem, destekten ilk söz edilen paragrafta ve bütçe tablosundaki satırında yazar.
 
 ## Bilgi neden eskir
 
@@ -138,14 +140,16 @@ Ticaret Bakanlığı yeni yılın e-ihracat üst limitlerini yayımladığında 
 > Bir tutarı yalnız sayfa metninde aratıp değiştirmek yetmez. Hesap araçlarının sabitleri, soruların cevapları ve örnek hesaplar aynı tutarı ayrı ayrı taşır ve hiçbiri ötekini uyarmaz. Derleme eksik kaynağı yakalar, eski tutarı yakalamaz.
 >
 > Tersi de olur: aynı rakam başka bir desteğin ya da kapanmış bir çağrının tutarı olabilir. Yanındaki kaynağa bakılmadan toplu değiştirme yapılmaz.
+>
+> İki dil birlikte değişir. Tutarı, tarihi ya da kaynak başlığı yalnız bir dilde değişen sayfa bütün denetimlerden geçer.
 
 ## Kontrol takvimi
 
-Genel denetim yılda iki kez, ocak ve temmuz başında yapılır ve "her denetimde" yazan bütün satırları kapsar. Takvimdeki günlerde yalnız o satıra bakılır. Gün gelmeden önce sürenin uzatılıp uzatılmadığına bakılır. Uzatıldıysa yeni tarih, uzatılmadıysa geçmiş zaman yazılır.
+Genel denetim yılda iki kez, ocak ve temmuz başında yapılır ve "her denetimde" yazan bütün satırları kapsar. Takvimdeki günlerde yalnız o satıra bakılır. Gün gelmeden önce sürenin uzatılıp uzatılmadığına bakılır. Uzatıldıysa yeni tarih yazılır. Uzatılmadıysa son günü olan cümle olduğu gibi kalır, artık sunulmayan desteğin bölümü yeniden yazılır.
 
 | Tarih                        | Sayfa                                                  | Neden                                                                                                                                                                               | Ne yapılır                                                                                                                                                                                             |
 |------------------------------|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 31 Aralık 2026               | TEKMER                                                 | Önceki programdan geçenler Kuruluş Desteğine bu güne kadar başvurabilir                                                                                                             | Yönergenin geçici maddesi ve program sayfasındaki sorular okunur                                                                                                                                       |
+| 31 Aralık 2026               | TEKMER                                                 | Önceki programdan geçenler için Kuruluş Desteğinin son başvuru günüdür                                                                                                              | Yönergenin geçici maddesi ve program sayfasındaki sorular okunur                                                                                                                                       |
 | 31 Aralık 2026               | KOSGEB                                                 | İş kurmada bir yıl şartını kaldıran geçiş hükmü ve Yapay Zekâ Kredisi'nin başvuru dönemi biter                                                                                      | Girişimci yönergesi ve KOSGEB duyuruları okunur. Kredi kapandıysa bölümü, bütçe satırı, sorusu ve `meta.json` değişir                                                                                  |
 | 1 Ocak 2027                  | İhracat                                                | Desteği ihracatın yarısıyla sınırlayan iki kural başlar: Marka ve TURQUALITY® başvurularında toplam ihracat, e-ihracat faaliyetlerinde e-ihracat değeri esas alınır                 | İki genelgeye ayrı ayrı bakılır                                                                                                                                                                        |
 | Ocak 2027                    | Uluslararası Programlar                                | Eurostars'ın 12. çağrısı açıldı, buna bağlı 1709 ulusal çağrısı beklenir                                                                                                            | TÜBİTAK duyurusu aranır, "Türkiye başvurusu" bölümü yeni çağrıdan yazılır                                                                                                                              |
