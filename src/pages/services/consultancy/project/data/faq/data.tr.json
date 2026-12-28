@@ -1,11 +1,11 @@
 [
   {
     "question": "Hangi destek programlarına başvurabiliriz?",
-    "answer": "TÜBİTAK TEYDEB programları (1501, 1507, 1509, 1505, 1511), KOSGEB destekleri (Ar-Ge ve İnovasyon, Stratejik Ürün, Yeşil Sanayi, KOBİ Teknolojik Ürün Yatırım), Kalkınma Ajansları mali destek programları ve Horizon Europe, EUREKA, Eurostars gibi uluslararası fonlara başvuru süreçlerinde danışmanlık veriyoruz."
+    "answer": "TÜBİTAK'ın 1501, 1505, 1507, 1509 ve 1511 programları, KOSGEB'in Stratejik Ürün ve Yeşil Sanayi programları, Kalkınma Ajansları'nın mali destek programları ile Ufuk Avrupa (Horizon Europe), Eureka Network ve Eurostars gibi uluslararası programlar için başvuru süreçlerinde danışmanlık veriyoruz. Programların koşulları ve başvuru dönemleri değişir. Güncel durum, resmî kaynaklarıyla birlikte sitemizdeki Destek Rehberi'nde yer alır."
   },
   {
     "question": "Ar-Ge veya Tasarım Merkezi olmadan da proje desteği alabilir miyiz?",
-    "answer": "Evet, Ar-Ge veya Tasarım Merkezi belgesi olmayan işletmeler de TÜBİTAK, KOSGEB ve diğer destek programlarına başvurabilir. Proje bazlı destekler, merkez kurulum şartlarını henüz karşılayamayan firmalar için güçlü bir alternatiftir. Hatta bu projeler, ileride merkez kurulumu için gerekli altyapı ve deneyimi oluşturmanıza yardımcı olur."
+    "answer": "Evet, Ar-Ge veya Tasarım Merkezi belgesi olmayan işletmeler de TÜBİTAK, KOSGEB ve diğer destek programlarına başvurabilir. Başvurabilecek işletmenin türü ve ölçeği programa göre değişir. Örneğin TÜBİTAK 1501 ve 1507'ye yalnız KOBİ ölçeğindeki sermaye şirketleri başvurabilir, şahıs işletmeleri başvuramaz. Proje bazlı destekler, merkez kurulum şartlarını henüz karşılayamayan firmalar için güçlü bir alternatiftir. Hatta bu projeler, ileride merkez kurulumu için gerekli altyapı ve deneyimi oluşturmanıza yardımcı olur."
   },
   {
     "question": "Proje yazım süreci ne kadar sürer?",
@@ -13,7 +13,7 @@
   },
   {
     "question": "Başvuru reddedilirse ne olur?",
-    "answer": "Başvuru reddedilse bile süreç bitmez. Hakem değerlendirme raporlarını detaylı analiz eder, eksik veya zayıf görülen noktaları tespit ederiz. Projenizi güçlendirerek bir sonraki çağrı döneminde yeniden başvuru yapmanızı sağlarız. Başarılı projelerin önemli bir kısmı ikinci veya üçüncü denemede kabul almaktadır."
+    "answer": "Başvuru reddedilse bile süreç bitmez. Hakem değerlendirme raporlarını detaylı analiz eder, eksik veya zayıf görülen noktaları tespit ederiz. Projenizi güçlendirerek bir sonraki çağrı döneminde yeniden başvurmanıza yardımcı oluruz."
   },
   {
     "question": "Proje kabul edildikten sonra da destek veriyor musunuz?",
@@ -21,19 +21,19 @@
   },
   {
     "question": "Hangi maliyetler desteklenir?",
-    "answer": "Destek programlarına göre değişmekle birlikte genel olarak personel giderleri, malzeme ve sarf malzemesi, hizmet alımları (test, analiz, danışmanlık), makine-teçhizat, yazılım, seyahat ve konaklama giderleri desteklenmektedir. Her programın kendine özgü bütçe kalemleri ve limitleri bulunur, başvuru öncesinde bunları detaylı şekilde planlıyoruz."
+    "answer": "Desteklenen giderler programa göre değişir. TÜBİTAK'ın 1501, 1507, 1509 ve 1511 programlarında personel, alet, teçhizat ve yazılım, malzeme ve sarf, danışmanlık ve hizmet alımı ile proje kapsamındaki şehirlerarası ve uluslararası ulaşım giderleri desteklenir. Konaklama giderleri bu programlarda desteklenmez. Başvuru belgelerini hazırlatma gideri 1507'de bir üst sınıra kadar desteklenir, 1501, 1509 ve 1511'de desteklenmez. Her programın kendine özgü bütçe kalemleri ve limitleri bulunur, başvuru öncesinde bunları detaylı şekilde planlıyoruz."
   },
   {
     "question": "Üniversite işbirliği zorunlu mu?",
-    "answer": "Çoğu program için zorunlu değildir ancak bazı programlarda avantaj sağlar. TÜBİTAK 1505 programı özellikle üniversite-sanayi işbirliğine yöneliktir ve üniversite ortaklığı gerektirir. Diğer programlarda üniversite işbirliği, projenin bilimsel derinliğini artırarak değerlendirmede olumlu etki yaratabilir. Akademik bağlantılarımız sayesinde uygun işbirliği ortakları bulmanıza yardımcı oluyoruz."
+    "answer": "Çoğu program için zorunlu değildir. TÜBİTAK 1505 programı ise şirketin bir üniversite, eğitim ve araştırma hastanesi, araştırma altyapısı ya da kamu araştırma merkezi veya enstitüsüyle ortak başvurmasını gerektirir. Diğer programlarda üniversite işbirliği, projenin bilimsel derinliğini artırarak değerlendirmede olumlu etki yaratabilir. Akademik bağlantılarımız sayesinde uygun işbirliği ortakları bulmanıza yardımcı oluyoruz."
   },
   {
     "question": "Birden fazla programa aynı anda başvurabilir miyiz?",
-    "answer": "Evet, farklı projeler için birden fazla programa eş zamanlı başvuru yapılabilir. Ancak aynı proje için mükerrer destek alınamaz. İşletmenizin proje portföyüne göre hangi projenin hangi programa uygun olduğunu belirleyerek, eş zamanlı başvuru stratejisi oluşturuyoruz."
+    "answer": "Evet, farklı projeler için birden fazla programa eş zamanlı başvuru yapılabilir. Bazı çağrılar bir kuruluşun sunabileceği proje sayısını sınırlar. Aynı proje için birden çok kamu desteği almanın kuralı ise programa göre değişir. TÜBİTAK 1501, 1507, 1509 ve 1511'de proje diğer kamu desteklerinden de yararlanabilir, ulusal kamu kaynaklarından alınan geri ödemesiz destek ilgili harcamadan düşülür. 1505'te aynı proje için hibe şeklinde başka bir kamu desteği alınamaz. Kalkınma ajansları da başka bir kamu kurumundan finansal destek alan projeye aynı anda mali destek vermez. İşletmenizin proje portföyüne göre hangi projenin hangi programa uygun olduğunu belirleyerek, eş zamanlı başvuru stratejisi oluşturuyoruz."
   },
   {
     "question": "Uluslararası fonlara da başvurabilir miyiz?",
-    "answer": "Evet, Horizon Europe, EUREKA ve Eurostars gibi uluslararası programlara başvuru süreçlerinde de danışmanlık veriyoruz. Bu programlar genellikle yurtdışı ortaklık gerektirdiğinden, konsorsiyum oluşturma ve uluslararası partner bulma konularında da destek sağlıyoruz."
+    "answer": "Evet, Ufuk Avrupa (Horizon Europe), Eureka Network ve Eurostars gibi uluslararası programlara başvuru süreçlerinde de danışmanlık veriyoruz. Bu programlar genellikle yurt dışından ortak gerektirdiğinden, konsorsiyum oluşturma ve uluslararası partner bulma konularında da destek sağlıyoruz."
   },
   {
     "question": "Proje danışmanlığı ücretiniz nasıl belirleniyor?",

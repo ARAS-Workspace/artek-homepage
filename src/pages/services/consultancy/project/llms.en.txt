@@ -16,21 +16,22 @@
 
 We provide technical consultancy for application processes to national and international support programs for your R\&D, innovation, and design projects. We determine the most suitable program together based on your enterprise's size, sector, and project scope.
 
-| Program                                      | Institution                                        | Target Audience           |
-| -------------------------------------------- | -------------------------------------------------- | ------------------------- |
-| TEYDEB 1501 - Industrial R\&D Projects       | [TÜBİTAK](https://www.tubitak.gov.tr)              | Industrial Enterprises    |
-| TEYDEB 1507 - SME R\&D Startup               | [TÜBİTAK](https://www.tubitak.gov.tr)              | SMEs                      |
-| TEYDEB 1509 - International Industrial R\&D  | [TÜBİTAK](https://www.tubitak.gov.tr)              | International Cooperation |
-| TEYDEB 1511 - Priority Areas R\&D            | [TÜBİTAK](https://www.tubitak.gov.tr)              | Priority Sectors          |
-| R\&D and Innovation Support Program          | [KOSGEB](https://www.kosgeb.gov.tr)                | SMEs                      |
-| SME Technological Product Investment Program | [KOSGEB](https://www.kosgeb.gov.tr)                | SMEs                      |
-| Strategic Product Support Program            | [KOSGEB](https://www.kosgeb.gov.tr)                | SMEs                      |
-| Green Industry Support Program               | [KOSGEB](https://www.kosgeb.gov.tr)                | SMEs                      |
-| SME Development Support Program              | [KOSGEB](https://www.kosgeb.gov.tr)                | SMEs                      |
-| Horizon Europe                               | [EU](https://research-and-innovation.ec.europa.eu) | All Enterprises           |
-| EUREKA Network                               | [EUREKA](https://www.eurekanetwork.org)            | Technology Companies      |
-| Eurostars                                    | [EUREKA](https://www.eurekanetwork.org)            | SMEs                      |
-| Financial Support Programs                   | Development Agencies                               | Regional Enterprises      |
+| Program                                                                                                                 | Institution                                                    | Who Can Apply                                                                                                                         |
+| ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| [1501 Industrial R\&D Projects Grant Program](/en/services/consultancy/support-guide/tubitak)                              | [TÜBİTAK](https://www.tubitak.gov.tr)                          | Capital companies of SME scale                                                                                                        |
+| [1505 University-Industry Collaboration Support Program](/en/services/consultancy/support-guide/tubitak)                   | [TÜBİTAK](https://www.tubitak.gov.tr)                          | Capital companies that apply jointly with a university or a research organization                                                     |
+| [1507 SME R\&D Start-up Support Program](/en/services/consultancy/support-guide/tubitak)                                   | [TÜBİTAK](https://www.tubitak.gov.tr)                          | Capital companies of SME scale                                                                                                        |
+| [1509 International Industrial R\&D Projects Grant Program](/en/services/consultancy/support-guide/international-programs) | [TÜBİTAK](https://www.tubitak.gov.tr)                          | Capital companies that apply to an international call, such as those of Eureka, with a partner from abroad                            |
+| [1511 Priority Areas R\&D Projects Grant Program](/en/services/consultancy/support-guide/tubitak)                          | [TÜBİTAK](https://www.tubitak.gov.tr)                          | Capital companies that apply to a call in a priority area or to the Technology Initiative Program                                     |
+| [Strategic Product Support Program](/en/services/consultancy/support-guide/kosgeb)                                         | [KOSGEB](https://www.kosgeb.gov.tr)                            | Capital companies of SME scale that were invited to the final application in the Technology Initiative Program and directed to KOSGEB |
+| [Green Industry Support Program](/en/services/consultancy/support-guide/kosgeb)                                            | [KOSGEB](https://www.kosgeb.gov.tr)                            | Small and medium-sized enterprises (micro enterprises cannot apply)                                                                   |
+| [Horizon Europe](/en/services/consultancy/support-guide/international-programs)                                            | [European Union](https://research-and-innovation.ec.europa.eu) | Companies, universities and research organizations, in most calls with an international consortium                                    |
+| [Eureka Network (TÜBİTAK 1719)](/en/services/consultancy/support-guide/international-programs)                             | [Eureka](https://www.eurekanetwork.org), TÜBİTAK               | Capital companies with a partner from abroad, and universities and research organizations together with them                          |
+| [Eurostars (TÜBİTAK 1709)](/en/services/consultancy/support-guide/international-programs)                                  | [Eureka](https://www.eurekanetwork.org), TÜBİTAK               | International partnerships led by an innovative SME                                                                                   |
+| [Financial support programs](/en/services/consultancy/support-guide/development-agencies)                                  | Development Agencies                                           | Enterprises and institutions that carry out a project in the agency's region                                                          |
+
+The conditions, support rates and application periods of the programs change. The [Support Guide](/en/services/consultancy/support-guide) gives the current state with its official sources.
+The guide also covers KOSGEB's programs with interest support, investment incentives and export support.
 
 > **Tip:** Enterprises without R\&D or Design Center certification can also apply to these programs. Project-based supports are a strong alternative for companies that do not yet meet center establishment requirements.
 
@@ -110,7 +111,7 @@ Each support program has its own evaluation criteria, budget limits, and reporti
 Therefore, selecting the right program and structuring the project content appropriately before application is critically important.
 
 > [!WARNING]
-> The process doesn't end if your application is rejected. We analyze the reviewer evaluations, strengthen your project, and help you reapply in the next call period. A significant portion of successful projects are approved on their second or third attempt.
+> The process doesn't end if your application is rejected. We analyze the reviewer evaluations, strengthen your project, and help you reapply in the next call period.
 
 ---
 
@@ -124,11 +125,11 @@ To discuss your technical consultancy needs and evaluate how we can assist you, 
 
 ### Which support programs can we apply to?
 
-We provide consultancy for TÜBİTAK TEYDEB programs (1501, 1507, 1509, 1505, 1511), KOSGEB supports (R&D and Innovation, Strategic Product, Green Industry, SME Technological Product Investment), Development Agencies financial support programs, and international funds such as Horizon Europe, EUREKA, and Eurostars.
+We provide consultancy in the application processes of TÜBİTAK's 1501, 1505, 1507, 1509 and 1511 programs, KOSGEB's Strategic Product and Green Industry programs, the financial support programs of the Development Agencies, and international programs such as Horizon Europe, Eureka Network and Eurostars. The conditions and application periods of the programs change. The Support Guide on our website gives the current state with its official sources.
 
 ### Can we receive project support without an R&D or Design Center?
 
-Yes, enterprises without R&D or Design Center certification can also apply to TÜBİTAK, KOSGEB, and other support programs. Project-based supports are a strong alternative for companies that do not yet meet center establishment requirements. In fact, these projects help you build the necessary infrastructure and experience for future center establishment.
+Yes, enterprises without R&D or Design Center certification can also apply to TÜBİTAK, KOSGEB, and other support programs. The type and size of the enterprise that can apply depend on the program. For example, only capital companies of SME scale can apply to TÜBİTAK 1501 and 1507, sole proprietorships cannot. Project-based supports are a strong alternative for companies that do not yet meet center establishment requirements. In fact, these projects help you build the necessary infrastructure and experience for future center establishment.
 
 ### How long does the project writing process take?
 
@@ -136,7 +137,7 @@ The project writing duration varies depending on the project scope and the progr
 
 ### What happens if our application is rejected?
 
-The process doesn't end if your application is rejected. We analyze the reviewer evaluation reports in detail and identify the missing or weak points. We strengthen your project and help you reapply in the next call period. A significant portion of successful projects are approved on their second or third attempt.
+The process doesn't end if your application is rejected. We analyze the reviewer evaluation reports in detail and identify the missing or weak points. We strengthen your project and help you reapply in the next call period.
 
 ### Do you provide support after the project is approved?
 
@@ -144,19 +145,19 @@ Yes, we provide technical support during the execution of approved projects. We 
 
 ### Which costs are supported?
 
-Although it varies by support program, generally personnel expenses, materials and consumables, service procurements (testing, analysis, consultancy), machinery-equipment, software, travel and accommodation expenses are supported. Each program has its own budget items and limits, which we plan in detail before application.
+The supported costs depend on the program. TÜBİTAK's 1501, 1507, 1509 and 1511 programs support personnel, instruments, equipment and software, materials and consumables, consultancy and service procurement, and intercity and international transport within the project. These programs do not support accommodation costs. The cost of having the application documents prepared is supported up to a limit in 1507, and is not supported in 1501, 1509 and 1511. Each program has its own budget items and limits, which we plan in detail before application.
 
 ### Is university collaboration mandatory?
 
-It is not mandatory for most programs but provides advantages in some. The TÜBİTAK 1505 program is specifically oriented towards university-industry collaboration and requires university partnership. In other programs, university collaboration can create a positive impact in evaluation by increasing the scientific depth of the project. We help you find suitable collaboration partners through our academic connections.
+It is not mandatory for most programs. The TÜBİTAK 1505 program, however, requires the company to apply jointly with a university, a training and research hospital, a research infrastructure, or a public research center or institute. In other programs, university collaboration can create a positive impact in evaluation by increasing the scientific depth of the project. We help you find suitable collaboration partners through our academic connections.
 
 ### Can we apply to multiple programs simultaneously?
 
-Yes, simultaneous applications can be made to multiple programs for different projects. However, duplicate support cannot be received for the same project. Based on your enterprise's project portfolio, we determine which project is suitable for which program and create a simultaneous application strategy.
+Yes, simultaneous applications can be made to multiple programs for different projects. Some calls limit the number of projects an organization can submit. The rule on receiving more than one public support for the same project depends on the program. In TÜBİTAK 1501, 1507, 1509 and 1511 the project can also benefit from other public support, and non-repayable support from national public sources is deducted from the expenditure concerned. In 1505, no other public support in the form of a grant can be received for the same project. The Development Agencies do not give financial support to a project that is receiving financial support from another public institution at the same time. Based on your enterprise's project portfolio, we determine which project is suitable for which program and create a simultaneous application strategy.
 
 ### Can we also apply to international funds?
 
-Yes, we also provide consultancy for application processes to international programs such as Horizon Europe, EUREKA, and Eurostars. Since these programs generally require international partnership, we also provide support in consortium building and finding international partners.
+Yes, we also provide consultancy for application processes to international programs such as Horizon Europe, Eureka Network, and Eurostars. Since these programs generally require a partner from abroad, we also provide support in consortium building and finding international partners.
 
 ### How is your project consultancy fee determined?
 
