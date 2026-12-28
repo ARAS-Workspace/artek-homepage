@@ -31,9 +31,16 @@ import React, { useState, useMemo } from 'react';
 // External libraries
 import { Grid, Column, Accordion, AccordionItem, PaginationNav } from '@carbon/react';
 
+// Internal modules
+import { useLang } from '@shared/i18n';
+import en from './lang.en.json';
+import tr from './lang.tr.json';
 
 // Styles
 import './SimpleFaq.scss';
+
+// The names of the paging, one file for each language. Carbon has them in English alone.
+const lang = { en, tr };
 
 export interface SimpleFaqItem {
   question: string;
@@ -45,6 +52,7 @@ export interface SimpleFaqProps {
 }
 
 const SimpleFaq: React.FC<SimpleFaqProps> = ({ content }) => {
+  const t = useLang(lang);
   const PAGE_SIZE = 10;
 
   const [currentPage, setCurrentPage] = useState(0); // PaginationNav 0-indexed kullanır
@@ -83,6 +91,7 @@ const SimpleFaq: React.FC<SimpleFaqProps> = ({ content }) => {
                 page={currentPage}
                 onChange={handlePageChange}
                 className="simple-faq-pagination"
+                translateWithId={(id) => t.pagination[id]}
               />
             </div>
           )}

@@ -1,0 +1,9 @@
+{
+  "pagination": {
+    "carbon.pagination-nav.next": "Sonraki",
+    "carbon.pagination-nav.previous": "Önceki",
+    "carbon.pagination-nav.item": "Sayfa",
+    "carbon.pagination-nav.active": "Geçerli",
+    "carbon.pagination-nav.of": "/"
+  }
+}

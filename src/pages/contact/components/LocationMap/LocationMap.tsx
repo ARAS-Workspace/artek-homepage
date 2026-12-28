@@ -47,6 +47,9 @@ interface LocationMapProps {
   companyName: string;
   address: string;
   getDirectionsButtonText: string;
+  closeButtonText: string;
+  /** The map's own texts, by the names MapLibre gives them. */
+  mapTexts: Record<string, string>;
 }
 
 /**
@@ -96,6 +99,8 @@ export const LocationMap: React.FC<LocationMapProps> = ({
   companyName,
   address,
   getDirectionsButtonText,
+  closeButtonText,
+  mapTexts,
 }) => {
   const [showInfo, setShowInfo] = useState(false);
   // The map follows the theme of the page.
@@ -163,6 +168,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
           style: firstStyle.current,
           center: [lng, lat],
           zoom,
+          locale: mapTexts,
           cooperativeGestures: true,
           dragRotate: false,
           pitchWithRotate: false,
@@ -193,7 +199,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
       created?.remove();
       map.current = null;
     };
-  }, [lat, lng, zoom, markerElement]);
+  }, [lat, lng, zoom, markerElement, mapTexts]);
 
   useEffect(() => {
     if (map.current && style !== firstStyle.current) {
@@ -235,7 +241,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
           border: `1px solid ${isDarkMode ? POPUP_COLORS.dark.border : POPUP_COLORS.light.border}`,
         }}
       >
-        <h4
+        <h2
           style={{
             margin: 0,
             fontSize: '18px',
@@ -244,7 +250,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
           }}
         >
           {companyName}
-        </h4>
+        </h2>
         <p
           style={{
             margin: 0,
@@ -351,12 +357,13 @@ export const LocationMap: React.FC<LocationMapProps> = ({
                 onMouseLeave={(e) => {
                   e.currentTarget.style.color = isDarkMode ? POPUP_COLORS.dark.subtext : POPUP_COLORS.light.subtext;
                 }}
-                title="Kapat"
+                title={closeButtonText}
+                aria-label={closeButtonText}
               >
                 ×
               </button>
 
-              <h4
+              <h2
                 style={{
                   margin: '0 24px 12px 0',
                   fontSize: '18px',
@@ -365,7 +372,7 @@ export const LocationMap: React.FC<LocationMapProps> = ({
                 }}
               >
                 {companyName}
-              </h4>
+              </h2>
 
               <p
                 style={{

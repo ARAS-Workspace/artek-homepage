@@ -87,6 +87,7 @@ export interface NavbarContent {
     ariaLabels: {
       mainNavigation: string;
       mobileNavigation: string;
+      sideNavigation: string;
       themeToggle: string;
     };
   };

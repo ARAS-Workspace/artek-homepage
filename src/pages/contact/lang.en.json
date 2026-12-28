@@ -4,6 +4,18 @@
     "lead": "Contact us to get information about our services.",
     "mapLoading": "Loading Map...",
     "getDirections": "Get Directions",
+    "closeCard": "Close",
+    "map": {
+      "Map.Title": "Map",
+      "NavigationControl.ZoomIn": "Zoom in",
+      "NavigationControl.ZoomOut": "Zoom out",
+      "AttributionControl.ToggleAttribution": "Toggle attribution",
+      "Marker.Title": "Map marker",
+      "LogoControl.Title": "MapLibre logo",
+      "CooperativeGesturesHandler.MacHelpText": "Use ⌘ + scroll to zoom the map",
+      "CooperativeGesturesHandler.WindowsHelpText": "Use Ctrl + scroll to zoom the map",
+      "CooperativeGesturesHandler.MobileHelpText": "Use two fingers to move the map"
+    },
     "form": {
       "title": "Contact Us",
       "name": {
@@ -41,6 +53,9 @@
       "error": "Failed to send message. Please try again later.",
       "successTitle": "Success",
       "errorTitle": "Error",
+      "checkNotLoaded": "The security check could not be loaded. Try again, or reach us by phone or email.",
+      "checkFailed": "The security check could not be completed. Try again, or reach us by phone or email.",
+      "checkAgain": "Try again",
       "validation": {
         "nameMinLength": "Name must be at least 2 characters",
         "invalidEmail": "Invalid email address",

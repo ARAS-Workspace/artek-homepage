@@ -34,10 +34,10 @@ interface StatisticGroupProps {
 
 const StatisticGroup: React.FC<StatisticGroupProps> = ({ title, items, icon: Icon }) => (
   <div className="statistic-group">
-    <h4 className="statistic-group__title">
+    <h3 className="statistic-group__title">
       {Icon && <Icon size={20} className="statistic-group__title-icon" />}
       <span>{title}</span>
-    </h4>
+    </h3>
     <div className="statistic-group__items">
       {items.map((item, index) => (
         <StatisticItem
@@ -51,11 +51,11 @@ const StatisticGroup: React.FC<StatisticGroupProps> = ({ title, items, icon: Ico
   </div>
 );
 
-interface CenterStatisticsProps {
+interface CentersStatisticsProps {
   centerType: CenterType;
 }
 
-const CenterStatistics: React.FC<CenterStatisticsProps> = ({ centerType }) => {
+const CentersStatistics: React.FC<CentersStatisticsProps> = ({ centerType }) => {
   const { locale } = useLocale();
   const t = lang[locale];
   const centerStatisticsData = summaryOf(centerType);
@@ -161,4 +161,4 @@ const CenterStatistics: React.FC<CenterStatisticsProps> = ({ centerType }) => {
   );
 };
 
-export default CenterStatistics;
+export default CentersStatistics;

@@ -4,6 +4,18 @@
     "lead": "Hizmetlerimiz hakkında bilgi almak için bizimle iletişime geçin",
     "mapLoading": "Harita Yükleniyor...",
     "getDirections": "Yol Tarifi Al",
+    "closeCard": "Kapat",
+    "map": {
+      "Map.Title": "Harita",
+      "NavigationControl.ZoomIn": "Yakınlaştır",
+      "NavigationControl.ZoomOut": "Uzaklaştır",
+      "AttributionControl.ToggleAttribution": "Kaynak bilgisini aç ya da kapat",
+      "Marker.Title": "Haritadaki işaret",
+      "LogoControl.Title": "MapLibre logosu",
+      "CooperativeGesturesHandler.MacHelpText": "Haritayı yakınlaştırmak için ⌘ tuşuna basarak kaydırın",
+      "CooperativeGesturesHandler.WindowsHelpText": "Haritayı yakınlaştırmak için Ctrl tuşuna basarak kaydırın",
+      "CooperativeGesturesHandler.MobileHelpText": "Haritayı hareket ettirmek için iki parmağınızı kullanın"
+    },
     "form": {
       "title": "Bize Ulaşın",
       "name": {
@@ -41,6 +53,9 @@
       "error": "Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin.",
       "successTitle": "Başarılı",
       "errorTitle": "Hata",
+      "checkNotLoaded": "Güvenlik doğrulaması yüklenemedi. Yeniden deneyin ya da bize telefon veya e-posta ile ulaşın.",
+      "checkFailed": "Güvenlik doğrulaması tamamlanamadı. Yeniden deneyin ya da bize telefon veya e-posta ile ulaşın.",
+      "checkAgain": "Yeniden dene",
       "validation": {
         "nameMinLength": "Ad Soyad en az 2 karakter olmalıdır",
         "invalidEmail": "Geçersiz e-posta adresi",

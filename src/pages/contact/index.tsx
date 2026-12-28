@@ -80,6 +80,8 @@ const ContactPage: React.FC = () => {
                     companyName="ARTEK"
                     address="Çalca Osb Mah. 1 Cad. <br /> No:1/3 İç Kapı:218 <br /> Merkez - Kütahya / Türkiye"
                     getDirectionsButtonText={t.contactPage.getDirections}
+                    closeButtonText={t.contactPage.closeCard}
+                    mapTexts={t.contactPage.map}
                   />
                 </Suspense>
               ) : (

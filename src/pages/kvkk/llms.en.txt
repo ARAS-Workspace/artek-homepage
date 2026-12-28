@@ -16,7 +16,7 @@
 
 As _**Artek İnovasyon Arge San. ve Tic. Ltd. Şti. ("our Company" or "Artek")**_, acting as Data Controller, we take the necessary measures to keep, process and lawfully transfer your personal data in line with the privacy of private life and the protection of fundamental rights and freedoms.
 
-This **Privacy Notice** ("Notice") is prepared under the Turkish Personal Data Protection Law No. 6698 (KVKK) and related legislation. It covers the [www.artek.tc](http://www.artek.tc) website, the contact form on it and the AI Assistant (the AI-powered chat). It describes which data is processed, for what purpose, where and for how long, as our systems work today.
+This **Privacy Notice** ("Notice") is prepared under the Turkish Personal Data Protection Law No. 6698 (KVKK) and related legislation. It covers the [www.artek.tc](https://www.artek.tc) website, the contact form on it and the AI Assistant (the AI-powered chat). It describes which data is processed, for what purpose, where and for how long, as our systems work today.
 
 This text is a full translation of the Turkish text.
 
@@ -74,11 +74,11 @@ This section informs you about the personal data we process when you contact us 
 
 This section informs you about the personal data we process for the AI Assistant offered on our website.
 
-| Personal Data Category                                                                                                                                                                                                                                                                                          | Purposes of Processing                                                                                                                                  | Legal Ground                                                                                                                           | Storage Method and Period                                                                                               |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Transaction Security (IP address and browser signals, Turnstile verification)                                                                                                                                                                                                                                   | Bot verification before a session opens, blocking automated requests                                                                                    | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | Not stored by our Company. Processed by Cloudflare's Turnstile service.                                                 |
-| Customer Transaction (your questions and the assistant's answers), Transaction Security (IP address, network and location information reported by Cloudflare, Cloudflare request ID), System Data (language, model, token counts, duration, time), Integrity Data (the digest values of the conversation chain) | Providing the AI Assistant, analysing and improving service quality, detecting abuse, being able to show that a conversation was not changed afterwards | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) | **Cloudflare D1:** 90 days. A scheduled task that runs every day at 03:00 (UTC) deletes the records older than 90 days. |
-| Customer Transaction (the text of the conversation)                                                                                                                                                                                                                                                             | Passing it to the AI service provider (Anthropic) so that an answer can be produced                                                                     | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | At most 30 days at Anthropic (details under "Retention Periods").                                                       |
+| Personal Data Category                                                                                                                                                                                                                                                                                          | Purposes of Processing                                                                                                                                   | Legal Ground                                                                                                                           | Storage Method and Period                                                                                               |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Transaction Security (IP address and browser signals, Turnstile verification)                                                                                                                                                                                                                                   | Bot verification before a session opens, blocking automated requests                                                                                     | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | Not stored by our Company. Processed by Cloudflare's Turnstile service.                                                 |
+| Customer Transaction (your questions and the assistant's answers), Transaction Security (IP address, network and location information reported by Cloudflare, Cloudflare request ID), System Data (language, model, token counts, duration, time), Integrity Data (the digest values of the conversation chain) | Providing the AI Assistant, analysing and improving service quality, detecting abuse, verifying that a conversation being continued is the one on record | Processing is necessary for our legitimate interests, provided it does not harm your fundamental rights and freedoms (KVKK Art. 5/2-f) | **Cloudflare D1:** 90 days. A scheduled task that runs every day at 03:00 (UTC) deletes the records older than 90 days. |
+| Customer Transaction (the text of the conversation)                                                                                                                                                                                                                                                             | Passing it to the AI service provider (Anthropic) so that an answer can be produced                                                                      | Legitimate interest (KVKK Art. 5/2-f)                                                                                                  | At most 30 days at Anthropic (details under "Retention Periods").                                                       |
 
 #### Details of Data Processing for the AI Assistant
 
@@ -96,7 +96,7 @@ This section informs you about the personal data we process for the AI Assistant
 
 **Conversation record:**
 
-> Every completed question and answer is recorded as one link of the conversation chain. The links are tied to one another by digest values (hashes). This lets us show that a conversation was not changed afterwards. The same design also means that conversations are readable on our Company's side. We want you to know this before you ask a question.
+> Every completed question and answer is recorded as one link of the conversation chain. The links are tied to one another by digest values (hashes). This confirms that a conversation being continued is the one the server recorded, and makes it noticeable if a question or an answer in the record is changed on its own. The digests do not cover the time, the IP address or the model. The same design also means that conversations are readable on our Company's side. We want you to know this before you ask a question.
 >
 > A turn you abandon, and an answer the assistant could not finish (cut off at its length limit, declined by the AI model, or not completed for another reason), are not recorded. AI Gateway sees such a request too and records its metadata. An unfinished answer stays on screen with a note and is gone when the page is reloaded. If the connection breaks, an error message takes the place of the half-written text.
 
@@ -264,7 +264,7 @@ The records are not kept under your name, so you do not need to tell us who you 
 
 Subject: Deletion of My Conversation Record - AI Assistant
 
-Approximate date and time: [Date and time of the conversation]
+Approximate date and time: [Date and time of the conversation. If it is not Türkiye time, say which place's time it is]
 A question from the conversation: [The text of the question. Not needed if you stated the IP address]
 IP address: [The IP address you used for the conversation. Not needed if you wrote the question]
 
@@ -296,7 +296,7 @@ Tebligat Adresi: [Yerleşim yeri veya iş yeri adresiniz]
 İletişim E-posta: [Varsa e-posta adresiniz]
 Telefon: [Varsa telefon numaranız]
 
-Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati]
+Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati. Türkiye saati değilse hangi yerin saati olduğunu da yazın]
 IP Adresi: [Konuşma yaptığınız IP adresi. Birden fazlaysa hepsi]
 Konuşmadan bir soru: [Sorunun metni. IP adresini yazdıysanız gerekmez]
 
@@ -317,7 +317,7 @@ Address for notification: [Your home or business address]
 Contact email: [Your email address, if any]
 Phone: [Your phone number, if any]
 
-Approximate date and time: [Date and time of the conversation]
+Approximate date and time: [Date and time of the conversation. If it is not Türkiye time, say which place's time it is]
 IP address: [The IP address you used for the conversation. All of them if there is more than one]
 A question from the conversation: [The text of the question. Not needed if you stated the IP address]
 
@@ -536,6 +536,8 @@ Merkez - Kütahya / Türkiye
 ## Changes
 
 This Notice may be updated from time to time to comply with legislation or to reflect changes in our services. Updates take effect when published on this page.
+
+29 December 2026: The text now says plainly what the conversation chain confirms and what the digests leave out. Requests for deletion also ask which place's time is given.
 
 28 December 2026: The AI agent is called by its name on the site, "AI Assistant", throughout the text. It now says that the Turnstile check is loaded when the contact page and the AI Assistant page open. The language of the conversation and the Cloudflare request ID were added to the lists that lacked them. How to apply for the deletion of contact form data was added. The text now describes the Cloudflare Web Analytics measurement that runs on the pages and the traffic statistics followed in the Cloudflare dashboard. Visitors from the European Economic Area, the United Kingdom or Switzerland are asked before anything is measured, and every visitor can turn the measurement off at the foot of the page. A short way to have the records deleted without giving an identity was added. The sample text of the formal application now holds what the Communiqué on the Principles and Procedures for Application to the Data Controller asks for, and is given in Turkish with our translation. Proton, which provides our mailboxes, was added to the recipients. Where Anthropic stores the data and where it processes it are now stated separately.
 

@@ -3,7 +3,7 @@
  */
 
 // The type of window.turnstile, Cloudflare Turnstile's browser API, is declared
-// once for the whole program, by the shared chat module (src/shared/ai-chat/turnstile.ts).
+// once for the whole program, by the shared loader of its script (src/shared/lib/turnstile.ts).
 
 export interface ContactFormData {
   name: string;

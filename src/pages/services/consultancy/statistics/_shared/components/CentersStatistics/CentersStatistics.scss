@@ -61,7 +61,7 @@
   gap: spacing.$spacing-05;
   margin-top: calc(-1 * #{spacing.$spacing-07});  // Tile padding'ini telafi et
 
-  // Two classes, so the page's heading rule (.mdx-content h4) does not
+  // Two classes, so the page's heading rule (.mdx-content h3) does not
   // outweigh the title. The margins are the ones the title is drawn with on
   // the site: the group's negative top margin above takes back the first.
   & &__title {

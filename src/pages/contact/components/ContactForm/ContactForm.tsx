@@ -6,6 +6,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Form, TextInput, TextArea, Button, InlineNotification } from '@carbon/react';
 import type { ContactFormData, ContactFormResponse, FormErrors } from './types';
 import type { Locale } from '@shared/i18n';
+import { loadTurnstile } from '@shared/lib/turnstile';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
 
 // Mail Worker Configuration
@@ -53,6 +54,9 @@ interface ContactFormProps {
       error: string;
       successTitle: string;
       errorTitle: string;
+      checkNotLoaded: string;
+      checkFailed: string;
+      checkAgain: string;
       validation: {
         nameMinLength: string;
         invalidEmail: string;
@@ -81,6 +85,10 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
   });
 
   const [turnstileToken, setTurnstileToken] = useState<string>('');
+  // Why there is no security check to pass, by the name of its sentence.
+  const [checkFailure, setCheckFailure] = useState<'checkNotLoaded' | 'checkFailed' | null>(null);
+  // Counted up by the button: each count draws the widget anew.
+  const [attempt, setAttempt] = useState(0);
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<{
@@ -129,67 +137,55 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
     return () => observer.disconnect();
   }, []);
 
-  // Load Turnstile script
+  // The widget is drawn when Turnstile's script is there, and anew when the
+  // theme changes or the visitor asks for another try. What goes wrong is said
+  // where the widget stands, with the button for that try: without a token the
+  // form cannot be sent.
   useEffect(() => {
-    const initTurnstile = () => {
-      if (window.turnstile && turnstileRef.current && !turnstileWidgetId.current) {
-        try {
-          turnstileWidgetId.current = window.turnstile.render(turnstileRef.current, {
-            sitekey: TURNSTILE_SITE_KEY,
-            theme: isDarkMode ? 'dark' : 'light',
-            callback: (token: string) => {
-              console.log('Turnstile token received:', token ? 'Yes' : 'No');
-              setTurnstileToken(token);
-              setErrors((prev) => ({ ...prev, turnstile: undefined }));
-            },
-            'error-callback': () => {
-              console.error('Turnstile error');
-              setTurnstileToken('');
-            },
-          });
-        } catch (error) {
-          console.error('Turnstile render error:', error);
-        }
+    const draw = () => {
+      if (!window.turnstile || !turnstileRef.current) return;
+      try {
+        turnstileWidgetId.current = window.turnstile.render(turnstileRef.current, {
+          sitekey: TURNSTILE_SITE_KEY,
+          theme: isDarkMode ? 'dark' : 'light',
+          callback: (token: string) => {
+            setTurnstileToken(token);
+            setCheckFailure(null);
+            setErrors((prev) => ({ ...prev, turnstile: undefined }));
+          },
+          'error-callback': () => {
+            setTurnstileToken('');
+            setCheckFailure('checkFailed');
+          },
+        });
+        setCheckFailure(null);
+      } catch {
+        setCheckFailure('checkFailed');
       }
     };
 
-    // Check if Turnstile is already loaded
-    if (window.turnstile) {
-      initTurnstile();
-    } else {
-      // Check if script already exists
-      const existingScript = document.querySelector(
-        'script[src*="challenges.cloudflare.com/turnstile"]'
-      );
-
-      if (!existingScript) {
-        // Load script for the first time
-        const script = document.createElement('script');
-        script.src =
-          'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoadCallback';
-        script.async = true;
-        script.defer = true;
-
-        (window as any).onTurnstileLoadCallback = initTurnstile;
-
-        document.body.appendChild(script);
-      } else {
-        // Script exists but not loaded yet
-        (window as any).onTurnstileLoadCallback = initTurnstile;
-      }
-    }
+    const stopWaiting = loadTurnstile(draw, () => setCheckFailure('checkNotLoaded'));
 
     return () => {
+      stopWaiting();
       if (window.turnstile && turnstileWidgetId.current) {
         try {
           window.turnstile.remove(turnstileWidgetId.current);
-        } catch (e) {
-          console.error('Error removing turnstile:', e);
+        } catch {
+          // Widget already gone.
         }
-        turnstileWidgetId.current = null;
       }
+      turnstileWidgetId.current = null;
+      setTurnstileToken('');
     };
-  }, [isDarkMode]); // Re-render when theme changes
+  }, [isDarkMode, attempt]);
+
+  const tryCheckAgain = () => {
+    // The button goes with what it stands beside, and would take the keyboard along.
+    turnstileContainerRef.current?.focus({ preventScroll: true });
+    setCheckFailure(null);
+    setAttempt((count) => count + 1);
+  };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { id, value } = e.target;
@@ -328,6 +324,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           labelText={t.form.name.label}
           placeholder={t.form.name.placeholder}
           maxLength={MAX_LENGTH.name}
+          autoComplete="name"
           value={formData.name}
           onChange={handleChange}
           invalid={!!errors.name}
@@ -341,6 +338,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           placeholder={t.form.email.placeholder}
           type="email"
           maxLength={MAX_LENGTH.email}
+          autoComplete="email"
           value={formData.email}
           onChange={handleChange}
           invalid={!!errors.email}
@@ -354,6 +352,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           placeholder={t.form.phone.placeholder}
           type="tel"
           maxLength={MAX_LENGTH.phone}
+          autoComplete="tel"
           value={formData.phone}
           onChange={handleChange}
           invalid={!!errors.phone}
@@ -366,6 +365,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           labelText={t.form.company.label}
           placeholder={t.form.company.placeholder}
           maxLength={MAX_LENGTH.company}
+          autoComplete="organization"
           value={formData.company}
           onChange={handleChange}
           invalid={!!errors.company}
@@ -400,6 +400,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
         {/* Turnstile Widget */}
         <div
           ref={turnstileContainerRef}
+          className="form-check"
+          tabIndex={-1}
           style={{
             marginTop: '1rem',
             marginBottom: '1rem',
@@ -415,6 +417,21 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
               transformOrigin: 'left top',
             }}
           />
+          {checkFailure && (
+            <>
+              <InlineNotification
+                kind="error"
+                lowContrast
+                hideCloseButton
+                role="alert"
+                title={t.form.errorTitle}
+                subtitle={t.form[checkFailure]}
+              />
+              <Button kind="tertiary" size="md" onClick={tryCheckAgain}>
+                {t.form.checkAgain}
+              </Button>
+            </>
+          )}
           {errors.turnstile && (
             <div style={{ color: '#da1e28', fontSize: '0.75rem', marginTop: '0.5rem' }}>
               {errors.turnstile}

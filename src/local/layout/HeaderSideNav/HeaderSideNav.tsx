@@ -150,7 +150,7 @@ const AppHeaderSideNav: React.FC<AppHeaderSideNavProps> = ({
             />
 
             <SideNav
-              aria-label="Side navigation"
+              aria-label={navContent.accessibility.ariaLabels.sideNavigation}
               expanded={isSideNavExpanded}
               onSideNavBlur={onClickSideNavExpand}
               href="#main-content"

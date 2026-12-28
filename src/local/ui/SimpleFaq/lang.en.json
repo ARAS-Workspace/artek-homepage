@@ -1,0 +1,9 @@
+{
+  "pagination": {
+    "carbon.pagination-nav.next": "Next",
+    "carbon.pagination-nav.previous": "Previous",
+    "carbon.pagination-nav.item": "Page",
+    "carbon.pagination-nav.active": "Active",
+    "carbon.pagination-nav.of": "of"
+  }
+}

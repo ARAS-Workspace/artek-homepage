@@ -77,7 +77,7 @@ const Footer: React.FC = () => {
         </Column>
 
         <Column xlg={12} lg={12} md={8} sm={4} className="footer-content-column">
-          <nav className="footer-nav" aria-label="Footer navigation">
+          <nav className="footer-nav" aria-label={content.navigation}>
             <ul className="footer-nav-list">
               {LINKS.map((link, index) => (
                 <li key={index} className="footer-nav-item">

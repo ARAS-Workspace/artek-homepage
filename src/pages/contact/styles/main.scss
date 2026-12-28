@@ -70,6 +70,24 @@
       font-size: 0.875rem;
     }
 
+    .form-check {
+      &:focus {
+        outline: none;
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--cds-focus);
+        outline-offset: 2px;
+      }
+
+      // Carbon floors a notification at 18rem, more than a narrow phone has.
+      .cds--inline-notification {
+        max-inline-size: 100%;
+        min-inline-size: 0;
+        margin-block: 0 spacing.$spacing-05;
+      }
+    }
+
     form {
       > div {
         margin-bottom: spacing.$spacing-06;

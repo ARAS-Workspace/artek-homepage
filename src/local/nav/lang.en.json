@@ -27,6 +27,7 @@
       "ariaLabels": {
         "mainNavigation": "Main navigation",
         "mobileNavigation": "Mobile navigation",
+        "sideNavigation": "Side navigation",
         "themeToggle": "Toggle theme"
       }
     }

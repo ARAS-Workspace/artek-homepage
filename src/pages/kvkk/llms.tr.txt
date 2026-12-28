@@ -16,7 +16,7 @@
 
 Kişisel verilerinizi özel hayatın gizliliği ve kişilerin temel hak ve özgürlüklerinin korunması ilkesine uygun olarak muhafazası, işlenmesi ve mevzuata uygun olarak aktarımı aşamalarında _**Artek İnovasyon Arge San. ve Tic. Ltd. Şti. ("Şirketimiz" veya "Artek")**_ olarak Veri Sorumlusu sıfatı ile gerekli önlemleri alıyoruz.
 
-**Kişisel Verilerin İşlenmesi Aydınlatma Metnimiz** ("Aydınlatma Metni") 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve ilgili mevzuat çerçevesinde hazırlanmıştır. Bu metin [www.artek.tc](http://www.artek.tc) web sitesini, sitedeki iletişim formunu ve AI Asistan'ı (yapay zeka destekli sohbeti) kapsar. Hangi verinin, hangi amaçla, nerede ve ne kadar süre işlendiğini sistemlerimizin bugünkü işleyişine göre anlatır.
+**Kişisel Verilerin İşlenmesi Aydınlatma Metnimiz** ("Aydınlatma Metni") 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve ilgili mevzuat çerçevesinde hazırlanmıştır. Bu metin [www.artek.tc](https://www.artek.tc) web sitesini, sitedeki iletişim formunu ve AI Asistan'ı (yapay zeka destekli sohbeti) kapsar. Hangi verinin, hangi amaçla, nerede ve ne kadar süre işlendiğini sistemlerimizin bugünkü işleyişine göre anlatır.
 
 Aydınlatma Metni içerisinde gerekli olduğu takdirde değişiklik yapabiliriz. Yapılacak değişiklikler yayımlanmasıyla birlikte geçerlilik kazanır ve "Değişiklikler" bölümünde tarihleriyle listelenir.
 
@@ -72,11 +72,11 @@ Bu bölüm web sitemiz üzerinden bizimle iletişime geçmeniz halinde işlediğ
 
 Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğimiz kişisel veriler hakkında sizleri bilgilendirmek amacıyla hazırlanmıştır.
 
-| Kişisel Veri Kategorisi                                                                                                                                                                                                                                                     | İşlenme Amaçları                                                                                                                                            | Hukuka Uygunluk Sebebi                                                                                                                             | Saklama Yöntemi ve Süresi                                                                                       |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)                                                                                                                                                                                                   | Oturum açılmadan önce bot doğrulaması, Otomatik isteklerin engellenmesi                                                                                     | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Şirketimiz saklamaz. Cloudflare'in Turnstile hizmetince işlenir.                                                |
-| Müşteri İşlem (sorularınız ve asistanın cevapları), İşlem Güvenliği (IP adresi, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği), Sistem Verileri (dil, model, token sayıları, süre, zaman), Bütünlük Verileri (konuşma zincirinin özet değerleri) | AI Asistan'ın sunulması, Hizmet kalitesinin analizi ve iyileştirilmesi, Kötüye kullanımın tespiti, Konuşmanın sonradan değiştirilmediğinin gösterilebilmesi | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) | **Cloudflare D1:** 90 gün. Her gün 03:00'te (UTC) çalışan zamanlanmış bir görev 90 günden eski kayıtları siler. |
-| Müşteri İşlem (konuşmanın metni)                                                                                                                                                                                                                                            | Cevabın üretilmesi için yapay zeka hizmet sağlayıcısına (Anthropic) iletilmesi                                                                              | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Anthropic tarafında en geç 30 gün (ayrıntısı "Saklanma Süreleri" bölümünde).                                    |
+| Kişisel Veri Kategorisi                                                                                                                                                                                                                                                     | İşlenme Amaçları                                                                                                                                                  | Hukuka Uygunluk Sebebi                                                                                                                             | Saklama Yöntemi ve Süresi                                                                                       |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| İşlem Güvenliği (IP adresi ve tarayıcı sinyalleri, Turnstile doğrulaması)                                                                                                                                                                                                   | Oturum açılmadan önce bot doğrulaması, Otomatik isteklerin engellenmesi                                                                                           | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Şirketimiz saklamaz. Cloudflare'in Turnstile hizmetince işlenir.                                                |
+| Müşteri İşlem (sorularınız ve asistanın cevapları), İşlem Güvenliği (IP adresi, Cloudflare'in bildirdiği ağ ve konum bilgileri, Cloudflare istek kimliği), Sistem Verileri (dil, model, token sayıları, süre, zaman), Bütünlük Verileri (konuşma zincirinin özet değerleri) | AI Asistan'ın sunulması, Hizmet kalitesinin analizi ve iyileştirilmesi, Kötüye kullanımın tespiti, Sürdürülen konuşmanın kayıttakiyle aynı olduğunun doğrulanması | İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz için verilerinizin işlenmesinin zorunlu olması (KVKK m.5/2-f) | **Cloudflare D1:** 90 gün. Her gün 03:00'te (UTC) çalışan zamanlanmış bir görev 90 günden eski kayıtları siler. |
+| Müşteri İşlem (konuşmanın metni)                                                                                                                                                                                                                                            | Cevabın üretilmesi için yapay zeka hizmet sağlayıcısına (Anthropic) iletilmesi                                                                                    | Meşru menfaat (KVKK m.5/2-f)                                                                                                                       | Anthropic tarafında en geç 30 gün (ayrıntısı "Saklanma Süreleri" bölümünde).                                    |
 
 #### AI Asistan Veri İşleme Detayları
 
@@ -94,7 +94,7 @@ Bu bölüm web sitemiz üzerinden sunduğumuz AI Asistan kapsamında işlediğim
 
 **Konuşma kaydı:**
 
-> Tamamlanan her soru ve cevap, konuşma zincirinin bir halkası olarak kaydedilir. Halkalar birbirine özet değerleriyle (hash) bağlanır. Bu yapı bir konuşmanın sonradan değiştirilmediğini gösterebilmemizi sağlar. Aynı yapı konuşmaların Şirketimiz tarafında okunabilir halde durduğu anlamına da gelir. Bir soru sormadan önce bunu bilmenizi isteriz.
+> Tamamlanan her soru ve cevap, konuşma zincirinin bir halkası olarak kaydedilir. Halkalar birbirine özet değerleriyle (hash) bağlanır. Bu yapı, sürdürülen konuşmanın sunucunun kaydettiği konuşma olduğunu doğrular ve kayıttaki bir sorunun ya da cevabın tek başına değiştirilmesini fark edilir kılar. Özetler zamanı, IP adresini ve modeli kapsamaz. Aynı yapı konuşmaların Şirketimiz tarafında okunabilir halde durduğu anlamına da gelir. Bir soru sormadan önce bunu bilmenizi isteriz.
 >
 > Yarıda bıraktığınız bir tur ile asistanın bitiremediği bir cevap (uzunluk sınırında kesilen, yapay zeka modelince reddedilen ya da başka bir nedenle tamamlanmayan) kaydedilmez. AI Gateway bu isteği de görür ve üst verisini kaydeder. Bitirilemeyen cevap ekranda bir notla kalır ve sayfa yenilenince kalkar. Bağlantı kesilirse yarım kalan metnin yerini bir hata iletisi alır.
 
@@ -262,7 +262,7 @@ Kayıtlar adınızla saklanmaz, bu yüzden silinmeleri için bize kim olduğunuz
 
 Konu: Konuşma Kaydımın Silinmesi - AI Asistan
 
-Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati]
+Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati. Türkiye saati değilse hangi yerin saati olduğunu da yazın]
 Konuşmadan bir soru: [Sorunun metni. IP adresini yazdıysanız gerekmez]
 IP Adresi: [Konuşma yaptığınız IP adresi. Soruyu yazdıysanız gerekmez]
 
@@ -292,7 +292,7 @@ Tebligat Adresi: [Yerleşim yeri veya iş yeri adresiniz]
 İletişim E-posta: [Varsa e-posta adresiniz]
 Telefon: [Varsa telefon numaranız]
 
-Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati]
+Yaklaşık tarih ve saat: [Konuşmanın tarihi ve saati. Türkiye saati değilse hangi yerin saati olduğunu da yazın]
 IP Adresi: [Konuşma yaptığınız IP adresi. Birden fazlaysa hepsi]
 Konuşmadan bir soru: [Sorunun metni. IP adresini yazdıysanız gerekmez]
 
@@ -511,6 +511,8 @@ Merkez - Kütahya / Türkiye
 ## Değişiklikler
 
 Bu Aydınlatma Metni, yasal düzenlemelere uyum sağlamak veya hizmetlerimizde yapılan değişiklikleri yansıtmak amacıyla zaman zaman güncellenebilir. Güncellemeler bu sayfada yayımlandığı anda yürürlüğe girer.
+
+29 Aralık 2026: Konuşma zincirinin neyi doğruladığı ve özetlerin neyi kapsamadığı açıkça yazıldı. Silme isteklerinde saatin hangi yere ait olduğu da soruluyor.
 
 28 Aralık 2026: Yapay zeka ajanı metnin her yerinde sitedeki adıyla, "AI Asistan" olarak anılıyor. Turnstile doğrulamasının iletişim ve AI Asistan sayfaları açıldığında yüklendiği yazıldı. Konuşmanın dili ve Cloudflare istek kimliği eksik oldukları listelere eklendi. İletişim formu verilerinin silinmesi için nasıl başvurulacağı eklendi. Sayfalarda çalışan Cloudflare Web Analytics ölçümü ve Cloudflare panelinden izlenen trafik istatistikleri anlatıldı. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'den gelen ziyaretçilere ölçümden önce soruluyor, her ziyaretçi ölçümü sayfanın altından kapatabiliyor. Kayıtların kimlik bilgisi vermeden silinmesi için kısa bir yol eklendi. Resmî başvurunun örnek metni Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'in aradığı bilgilerle tamamlandı. E-posta kutularımızı sunan Proton alıcılara eklendi, Anthropic'in verileri nerede sakladığı ve işlediği ayrı ayrı yazıldı.
 
