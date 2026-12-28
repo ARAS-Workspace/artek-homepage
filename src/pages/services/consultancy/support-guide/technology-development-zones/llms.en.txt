@@ -123,7 +123,7 @@ No. 5746 for the same software, R\&D or design project. [6]
 
 > **Related statistics**
 >
-> In the November 2026 bulletin of the Ministry, the zones established and the zones in operation are on page 1, and the
+> In the November 2026 bulletin of the Ministry of Industry and Technology, the zones established and the zones in operation are on page 1, and the
 > numbers of companies and personnel are on page 2. [5]
 
 [Project Consultancy](/en/services/consultancy/project)
@@ -142,7 +142,7 @@ No. 5746 for the same software, R\&D or design project. [6]
 
 - [1] Legislation Information System · [Law No. 4691, text incorporating the amendment by Law No. 7555 of July 20, 2025, Art. 3, Additional Art. 2–3 and Provisional Art. 2. Activity, import, earnings, venture capital investment and wages](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=4691&MevzuatTertip=5&MevzuatTur=1)
 - [2] Legislation Information System · [Law No. 5746, text incorporating the amendment by Law No. 7582 of May 21, 2026, Art. 2–4 and 6. Deduction, withholding, social security premium, stamp duty, employment, import and entry into force](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=5746&MevzuatTertip=5&MevzuatTur=1)
-- [3] Legislation Information System · [Value Added Tax Law No. 3065, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
+- [3] Legislation Information System · [Value Added Tax Law No. 3065, text incorporating the amendment by Law No. 7587 of June 24, 2026, Art. 13/m and Provisional Art. 20/1. Machinery and software](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm)
 - [4] SGK · [Social Security Premium Incentives 2026, file dated August 3, 2026, pp. 18–19. Table of supports coded 5746 and 15746, duration and employer's share](https://www.sgk.gov.tr/Download/DownloadFile?f=bffda8a4-202a-4af5-b1c4-d645f4f69aab.pdf&d=de85036d-ef64-49f1-834c-916a79f1a923)
 - [5] Ministry of Industry and Technology · [Technology development zones, November 2026. Number of zones, provinces, companies and employment](https://www.sanayi.gov.tr/assets/pdf/istatistik/TGBIstatistikiBilgiler2026.pdf?1784628899286=)
 - [6] Legislation Information System · [Implementing Regulation on Technology Development Zones, Official Gazette August 10, 2016, text incorporating the amendment of March 27, 2025, Art. 3/1-m and 35/1-b, c, d, ğ and i. General Directorate, application for the exemption, staff list, support staff limit, fractions and exceeding the limit, relation to the incentives of other laws, VAT on software and import](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=22742&MevzuatTertip=5&MevzuatTur=7)
