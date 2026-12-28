@@ -172,6 +172,6 @@ Please review the [LICENSE](LICENSE) file.
 
 <div align="center">
 
- **© 2025 Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, All rights reserved.**
+ **© Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, All rights reserved.**
 
 </div>

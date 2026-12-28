@@ -173,6 +173,6 @@ Bu proje **AGPL-3.0** lisansı altında yayınlanmıştır. Bu, projeyi fork ede
 
 <div align="center">
 
- **© 2025 Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, Tüm hakları saklıdır.**
+ **© Artek İnovasyon Arge Sanayi ve Ticaret Limited Şirketi, Tüm hakları saklıdır.**
 
 </div>
