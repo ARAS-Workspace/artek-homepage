@@ -1,0 +1,150 @@
+{
+  "read": "2026-12-28",
+  "provinces": [
+    {
+      "name": "Ankara",
+      "source": "kosgeb-tekmer-ankara",
+      "updated": "2026-10-08",
+      "centers": [
+        { "name": "ANKARA ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.autekmer.com.tr" },
+        { "name": "ANKARA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://ankaratekmer.com.tr/" },
+        { "name": "ARDVENTURE TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.ardventure.com.tr/" },
+        { "name": "BAŞKENT ÜNİVERSİTESİ BİYOTEK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "http://biyotek.baskent.edu.tr/" },
+        { "name": "BİLKENT TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.tekmerbilkent.com/" },
+        { "name": "GARAJX ANKARA GENÇ GİRİŞİMCİLER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://garajx.com.tr/" },
+        { "name": "LOKMAN HEKİM TEKNOLOJİ ANONİM ŞİRKETİ", "web": "https://lhustek.com/" },
+        { "name": "MEDİPOL MEDİTEK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmermeditek.ankaramedipol.edu.tr/" },
+        { "name": "NETZERO TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.netzerotekmer.com.tr/tr" },
+        { "name": "ORİON ANKARA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://oriontekmer.com.tr" },
+        { "name": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.sbutekmer.com/" }
+      ]
+    },
+    {
+      "name": "Antalya",
+      "source": "kosgeb-tekmer-antalya",
+      "updated": "2026-02-09",
+      "centers": [
+        { "name": "ALANYA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.alanyatekmer.com/" }
+      ]
+    },
+    {
+      "name": "Bitlis",
+      "source": "kosgeb-tekmer-bitlis",
+      "updated": "2026-02-09",
+      "centers": [
+        { "name": "BİTLİS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://bitlistekmer.com/" }
+      ]
+    },
+    {
+      "name": "Bursa",
+      "source": "kosgeb-tekmer-bursa",
+      "updated": "2026-09-24",
+      "centers": [
+        { "name": "APY BURSA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://bursa.apytekmer.com/" },
+        { "name": "BURSA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmerbursa.com.tr/" }
+      ]
+    },
+    {
+      "name": "Eskişehir",
+      "source": "kosgeb-tekmer-eskisehir",
+      "updated": "2026-12-22",
+      "centers": [
+        { "name": "ESKİŞEHİR TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmer.eskisehir.edu.tr" },
+        { "name": "TENEX TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tenex.tr" }
+      ]
+    },
+    {
+      "name": "Gaziantep",
+      "source": "kosgeb-tekmer-gaziantep",
+      "updated": "2026-12-03",
+      "centers": [
+        { "name": "GBB BİLİŞİM HİZMETLERİ ANONİM ŞİRKETİ", "web": "https://gamezantep.com/" }
+      ]
+    },
+    {
+      "name": "İstanbul",
+      "source": "kosgeb-tekmer-istanbul",
+      "updated": "2026-12-22",
+      "centers": [
+        { "name": "ACIBADEM ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmer.acibadem.edu.tr/" },
+        { "name": "APY ATAŞEHİR TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://apytekmer.com/" },
+        { "name": "ARDVENTURE TEKMER İSTANBUL TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.ardventure.com.tr/" },
+        { "name": "ATLAS ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.atlas.edu.tr/atlas-teknoloji-merkezi/" },
+        { "name": "BTM TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://btmtekmer.com/" },
+        { "name": "BUG LAB TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.buglab.ist/" },
+        { "name": "CEOTEKMER GİRİŞİM EVİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.ceotekmer.com/" },
+        { "name": "ÇAMLICA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.camlicatekmer.com/" },
+        { "name": "FARK LABS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmer.farklabs.com/" },
+        { "name": "FMV IŞIK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://isiktekmer.com/" },
+        { "name": "GELİŞİM ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://tto.gelisim.edu.tr/Duyuru/gelisim-biotech-tekmer" },
+        { "name": "HALİÇ ÜNİVERSİTESİ AI TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://halicaitekmer.com/" },
+        { "name": "İKÜANTS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://ikuantstekmer.com/tr/" },
+        { "name": "İSTANBUL AREL ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.areltekmer.com/" },
+        { "name": "İSTHUB TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": null },
+        { "name": "İSTANBUL AYDIN ÜNİVERSİTESİ TEKMER GİRİŞİMEVİ VE OFİS HİZMETLERİ ANONİM ŞİRKETİ", "web": "https://tekmer.aydin.edu.tr/" },
+        { "name": "İSTANBUL BİLGİ ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ VE GİRİŞİMCİLİK HİZMETLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ", "web": "http://tekmer.bilgi.org.tr/tr/" },
+        { "name": "MEDİPOL META TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmermeta.medipol.edu.tr/" },
+        { "name": "MEF ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://meftek.mef.edu.tr/" },
+        { "name": "METROPOLCARD TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://metropoltekmer.com" },
+        { "name": "PROPLACES KARTAL GİRİŞİMCİLİK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://proplacestekmer.com/" },
+        { "name": "STARTGATE TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.startgate.com/" },
+        { "name": "T GATE TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://t-gate.co/" },
+        { "name": "THE HOOD TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://thehoodtekmer.com/" },
+        { "name": "TUZLA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.tuzlatekmer.com/" },
+        { "name": "VEMA TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://vematekmer.com" }
+      ]
+    },
+    {
+      "name": "İzmir",
+      "source": "kosgeb-tekmer-izmir",
+      "updated": "2026-12-22",
+      "centers": [
+        { "name": "İZMİR TARIM TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.ittm.com.tr" },
+        { "name": "KUZEY İZMİR SAĞLIK VE YAŞAM BİLİMLERİ TEKNOLOJİ GELİŞTİRME MERKEZİ SANAYİ VE TİCARET ANONİM ŞİRKETİ", "web": "http://bakircaytekmer.com/" },
+        { "name": "KUZEY İZMİR TEKNOLOJİ GELİŞTİRME MERKEZİ VE GİRİŞİMCİLİK HİZMETLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ", "web": "https://www.kuzeyizmirtekmer.com.tr/" },
+        { "name": "NEON TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://neontekmer.com" }
+      ]
+    },
+    {
+      "name": "Kayseri",
+      "source": "kosgeb-tekmer-kayseri",
+      "updated": "2026-12-22",
+      "centers": [
+        { "name": "KAYSERİ TEKNOLOJİ MERKEZİ İŞLETİCİSİ ANONİM ŞİRKETİ", "web": "https://kayseritekmer.com" }
+      ]
+    },
+    {
+      "name": "Kilis",
+      "source": "kosgeb-tekmer-kilis",
+      "updated": "2026-08-05",
+      "centers": [
+        { "name": "İPEKYOLU TEKMER GİRİŞİM EVİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://www.ipekyolutekmer.com/" }
+      ]
+    },
+    {
+      "name": "Şırnak",
+      "source": "kosgeb-tekmer-sirnak",
+      "updated": "2026-02-09",
+      "centers": [
+        { "name": "ŞIRNAK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekmer.sirnak.edu.tr/tr" }
+      ]
+    },
+    {
+      "name": "Tekirdağ",
+      "source": "kosgeb-tekmer-tekirdag",
+      "updated": "2026-12-21",
+      "centers": [
+        { "name": "TEKİRDAĞ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ", "web": "https://tekirdagtekmer.com.tr" },
+        { "name": "TRAKYA BİLİM TEKNOLOJİ GELİŞTİRME MERKEZİ A.Ş.", "web": "https://www.trakyatekmer.com/" }
+      ]
+    },
+    {
+      "name": "Yalova",
+      "source": "kosgeb-tekmer-yalova",
+      "updated": "2026-02-09",
+      "centers": [
+        { "name": "YALOVA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ", "web": "https://yalovatekmer.com.tr/" }
+      ]
+    }
+  ]
+}

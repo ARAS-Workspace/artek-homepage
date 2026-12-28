@@ -60,6 +60,10 @@ import { FteCalculator } from './lib/FteCalculator.ts';
 import { SupportStaffCalculator } from './lib/SupportStaffCalculator.ts';
 import { TubitakShareCalculator } from './lib/TubitakShareCalculator.ts';
 import { MarketplaceAdCalculator } from './lib/MarketplaceAdCalculator.ts';
+import { TekmerCount } from './lib/TekmerCount.ts';
+import { TekmerMap } from './lib/TekmerMap.ts';
+import { TekmerProvinces } from './lib/TekmerProvinces.ts';
+import { TekmerList } from './lib/TekmerList.ts';
 
 export const rules: Record<string, RuleFn> = {
   ArtekBilingualLogo,
@@ -91,4 +95,8 @@ export const rules: Record<string, RuleFn> = {
   SupportStaffCalculator,
   TubitakShareCalculator,
   MarketplaceAdCalculator,
+  TekmerCount,
+  TekmerMap,
+  TekmerProvinces,
+  TekmerList,
 };

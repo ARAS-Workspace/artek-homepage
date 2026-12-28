@@ -1,0 +1,8 @@
+{
+  "headers": {
+    "name": "TEKMER",
+    "province": "İl",
+    "web": "Web adresi"
+  },
+  "searchPlaceholder": "TEKMER, il veya web adresi ara..."
+}

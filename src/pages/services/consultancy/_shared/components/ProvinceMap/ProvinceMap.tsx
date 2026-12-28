@@ -39,7 +39,6 @@ import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
-import { byProvince, type CenterType } from '../../data';
 import en from './lang.en.json';
 import tr from './lang.tr.json';
 
@@ -48,7 +47,7 @@ import { ChartLoader } from '@local/ui/ChartLoader';
 
 // Styles
 import '@carbon/charts-react/styles.css';
-import './ChoroplethChart.scss';
+import './ProvinceMap.scss';
 
 // The texts, one file for each language.
 const lang = { en, tr };
@@ -66,13 +65,14 @@ type Provinces = Topology<{ countries: GeometryCollection<{ NAME: string }> }>;
  */
 const onScale = (count: number): number => Math.sqrt(count === 0 ? 0.1 : count);
 
-interface ChoroplethChartProps {
-  centerType: CenterType;
+interface ProvinceMapProps {
+  /** The provinces that have centres, by their names on the map, with how many each has. */
+  counts: Array<{ name: string; value: number }>;
   height?: string;
 }
 
 /** The centres of each province on the map of the provinces. Drawn in the browser only. */
-const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = '600px' }) => {
+const ProvinceMap: React.FC<ProvinceMapProps> = ({ counts, height = '600px' }) => {
   const isClient = useIsClient();
   const { theme: currentTheme } = useTheme();
   const { locale } = useLocale();
@@ -92,18 +92,15 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = 
   }, []);
 
   // Every province of the map, the ones without centres at 0.
-  const counts = useMemo(
-    () => new Map(byProvince(centerType).map(({ name, value }) => [name, value])),
-    [centerType]
-  );
+  const countOf = useMemo(() => new Map(counts.map(({ name, value }) => [name, value])), [counts]);
   const chartData = useMemo(
     () =>
       (geoData?.objects.countries.geometries ?? []).map(({ id, properties }) => {
         const { NAME: name } = properties as { NAME: string };
-        const count = counts.get(name) ?? 0;
+        const count = countOf.get(name) ?? 0;
         return { id, name, value: onScale(count), count };
       }),
-    [geoData, counts]
+    [geoData, countOf]
   );
 
   if (!isClient || !geoData || geoError) {
@@ -143,7 +140,7 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = 
       enabled: true,
       // The province's own count, not its place on the scale. Carbon gives the formatter the value and the
       // label, the province's name, and nothing more: the count is looked up by the name.
-      valueFormatter: (_value: number, label?: string) => String(counts.get(label ?? '') ?? 0),
+      valueFormatter: (_value: number, label?: string) => String(countOf.get(label ?? '') ?? 0),
     },
     tabularRepModal: {
       tableHeadingFormatter: (headings: string[]) =>
@@ -157,7 +154,7 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = 
       // A row is [id, name, value on the scale]: it shows the name and the count, the most first.
       tableCellFormatter: (cells: string[][]) =>
         cells
-          .map(([, name]) => [name, String(counts.get(name) ?? 0)])
+          .map(([, name]) => [name, String(countOf.get(name) ?? 0)])
           .sort((a, b) => Number(b[1]) - Number(a[1])),
     },
   };
@@ -165,4 +162,4 @@ const ChoroplethChart: React.FC<ChoroplethChartProps> = ({ centerType, height = 
   return <CarbonChoroplethChart data={chartData} options={chartOptions} />;
 };
 
-export default ChoroplethChart;
+export default ProvinceMap;

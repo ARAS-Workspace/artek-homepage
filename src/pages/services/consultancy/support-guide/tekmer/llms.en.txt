@@ -226,24 +226,93 @@ can be made to this program for applications rejected in the earlier program. [1
 ## Center records by province
 
 KOSGEB publishes the names, addresses, telephone numbers and websites of TEKMERs on its province pages. The map on
-KOSGEB's TEKMERs page links to the lists of 13 provinces. On December 22, 2026, the 13 lists below include 52 TEKMERs in
-total. [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [20]
+KOSGEB's TEKMERs page links to these pages. The lists of 13 provinces, read on December 28, 2026, include 54 TEKMERs in total. [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [20]
 
-| Province  | Number of TEKMERs | Date the list was updated | Source |
-| --------- | ----------------- | ------------------------- | ------ |
-| Ankara    | 11                | October 8, 2026           | [6]    |
-| Antalya   | 1                 | February 9, 2026          | [7]    |
-| Bitlis    | 1                 | February 9, 2026          | [8]    |
-| Bursa     | 2                 | September 24, 2026        | [9]    |
-| Eskişehir | 2                 | October 30, 2026          | [10]   |
-| Gaziantep | 1                 | December 3, 2026          | [11]   |
-| Istanbul  | 25                | December 4, 2026          | [16]   |
-| Izmir     | 3                 | February 9, 2026          | [17]   |
-| Kayseri   | 1                 | November 24, 2026         | [12]   |
-| Kilis     | 1                 | August 5, 2026            | [13]   |
-| Şırnak    | 1                 | February 9, 2026          | [18]   |
-| Tekirdağ  | 2                 | December 21, 2026         | [14]   |
-| Yalova    | 1                 | February 9, 2026          | [15]   |
+**Tab: Graphical View**
+
+> [TekmerMap] Map of the TEKMERs by province. The counts of the provinces are in the table of the next tab.
+
+---
+
+**Tab: Table View**
+
+| Province | Number of TEKMERs | Date the list was updated | Source |
+|---|---|---|---|
+| Ankara | 11 | October 8, 2026 | [6] |
+| Antalya | 1 | February 9, 2026 | [7] |
+| Bitlis | 1 | February 9, 2026 | [8] |
+| Bursa | 2 | September 24, 2026 | [9] |
+| Eskişehir | 2 | December 22, 2026 | [10] |
+| Gaziantep | 1 | December 3, 2026 | [11] |
+| İstanbul | 26 | December 22, 2026 | [16] |
+| İzmir | 4 | December 22, 2026 | [17] |
+| Kayseri | 1 | December 22, 2026 | [12] |
+| Kilis | 1 | August 5, 2026 | [13] |
+| Şırnak | 1 | February 9, 2026 | [18] |
+| Tekirdağ | 2 | December 21, 2026 | [14] |
+| Yalova | 1 | February 9, 2026 | [15] |
+
+### List of TEKMERs
+
+Addresses and telephone numbers are on KOSGEB's province pages. The source number in the table of provinces opens the
+page of that province.
+
+| TEKMER | Province | Web address |
+|---|---|---|
+| ACIBADEM ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://tekmer.acibadem.edu.tr/ |
+| ALANYA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Antalya | https://www.alanyatekmer.com/ |
+| ANKARA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://ankaratekmer.com.tr/ |
+| ANKARA ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.autekmer.com.tr |
+| APY ATAŞEHİR TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://apytekmer.com/ |
+| APY BURSA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Bursa | https://bursa.apytekmer.com/ |
+| ARDVENTURE TEKMER İSTANBUL TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.ardventure.com.tr/ |
+| ARDVENTURE TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.ardventure.com.tr/ |
+| ATLAS ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.atlas.edu.tr/atlas-teknoloji-merkezi/ |
+| BAŞKENT ÜNİVERSİTESİ BİYOTEK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | http://biyotek.baskent.edu.tr/ |
+| BİLKENT TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.tekmerbilkent.com/ |
+| BİTLİS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Bitlis | https://bitlistekmer.com/ |
+| BTM TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://btmtekmer.com/ |
+| BUG LAB TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.buglab.ist/ |
+| BURSA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Bursa | https://tekmerbursa.com.tr/ |
+| CEOTEKMER GİRİŞİM EVİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.ceotekmer.com/ |
+| ÇAMLICA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.camlicatekmer.com/ |
+| ESKİŞEHİR TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Eskişehir | https://tekmer.eskisehir.edu.tr |
+| FARK LABS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://tekmer.farklabs.com/ |
+| FMV IŞIK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://isiktekmer.com/ |
+| GARAJX ANKARA GENÇ GİRİŞİMCİLER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://garajx.com.tr/ |
+| GBB BİLİŞİM HİZMETLERİ ANONİM ŞİRKETİ | Gaziantep | https://gamezantep.com/ |
+| GELİŞİM ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://tto.gelisim.edu.tr/Duyuru/gelisim-biotech-tekmer |
+| HALİÇ ÜNİVERSİTESİ AI TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://halicaitekmer.com/ |
+| İKÜANTS TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://ikuantstekmer.com/tr/ |
+| İPEKYOLU TEKMER GİRİŞİM EVİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Kilis | https://www.ipekyolutekmer.com/ |
+| İSTANBUL AREL ÜNİVERSİTESİ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.areltekmer.com/ |
+| İSTANBUL AYDIN ÜNİVERSİTESİ TEKMER GİRİŞİMEVİ VE OFİS HİZMETLERİ ANONİM ŞİRKETİ | İstanbul | https://tekmer.aydin.edu.tr/ |
+| İSTANBUL BİLGİ ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ VE GİRİŞİMCİLİK HİZMETLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | İstanbul | http://tekmer.bilgi.org.tr/tr/ |
+| İSTHUB TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | – |
+| İZMİR TARIM TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İzmir | https://www.ittm.com.tr |
+| KAYSERİ TEKNOLOJİ MERKEZİ İŞLETİCİSİ ANONİM ŞİRKETİ | Kayseri | https://kayseritekmer.com |
+| KUZEY İZMİR SAĞLIK VE YAŞAM BİLİMLERİ TEKNOLOJİ GELİŞTİRME MERKEZİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | İzmir | http://bakircaytekmer.com/ |
+| KUZEY İZMİR TEKNOLOJİ GELİŞTİRME MERKEZİ VE GİRİŞİMCİLİK HİZMETLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ | İzmir | https://www.kuzeyizmirtekmer.com.tr/ |
+| LOKMAN HEKİM TEKNOLOJİ ANONİM ŞİRKETİ | Ankara | https://lhustek.com/ |
+| MEDİPOL MEDİTEK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://tekmermeditek.ankaramedipol.edu.tr/ |
+| MEDİPOL META TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://tekmermeta.medipol.edu.tr/ |
+| MEF ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://meftek.mef.edu.tr/ |
+| METROPOLCARD TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://metropoltekmer.com |
+| NEON TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İzmir | https://neontekmer.com |
+| NETZERO TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.netzerotekmer.com.tr/tr |
+| ORİON ANKARA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://oriontekmer.com.tr |
+| PROPLACES KARTAL GİRİŞİMCİLİK TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://proplacestekmer.com/ |
+| SAĞLIK BİLİMLERİ ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Ankara | https://www.sbutekmer.com/ |
+| STARTGATE TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.startgate.com/ |
+| ŞIRNAK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Şırnak | https://tekmer.sirnak.edu.tr/tr |
+| T GATE TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://t-gate.co/ |
+| TEKİRDAĞ TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | Tekirdağ | https://tekirdagtekmer.com.tr |
+| TENEX TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Eskişehir | https://tenex.tr |
+| THE HOOD TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://thehoodtekmer.com/ |
+| TRAKYA BİLİM TEKNOLOJİ GELİŞTİRME MERKEZİ A.Ş. | Tekirdağ | https://www.trakyatekmer.com/ |
+| TUZLA TEKMER TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://www.tuzlatekmer.com/ |
+| VEMA TEKNOLOJİ MERKEZİ ANONİM ŞİRKETİ | İstanbul | https://vematekmer.com |
+| YALOVA TEKNOLOJİ GELİŞTİRME MERKEZİ ANONİM ŞİRKETİ | Yalova | https://yalovatekmer.com.tr/ |
 
 [Project Consultancy](/en/services/consultancy/project)
 
@@ -322,14 +391,14 @@ Yes, but the full-time equivalent of the support staff “cannot exceed ten perc
 - [7] KOSGEB · [Antalya TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9350/antalyadaki-tekmerler)
 - [8] KOSGEB · [Bitlis TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9348/bitlisteki-tekmerler)
 - [9] KOSGEB · [Bursa TEKMER list, update of September 24, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9392/bursa)
-- [10] KOSGEB · [Eskişehir TEKMER list, update of October 30, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir)
+- [10] KOSGEB · [Eskişehir TEKMER list, update of December 22, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir)
 - [11] KOSGEB · [Gaziantep TEKMER list, update of December 3, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9511/gaziantep)
-- [12] KOSGEB · [Kayseri TEKMER list, update of November 24, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri)
+- [12] KOSGEB · [Kayseri TEKMER list, update of December 22, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri)
 - [13] KOSGEB · [Kilis TEKMER list, update of August 5, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9447/kilis)
 - [14] KOSGEB · [Tekirdağ TEKMER list, update of December 21, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9349/tekirdagdaki-tekmerler)
 - [15] KOSGEB · [Yalova TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9351/yalovadaki-tekmerler)
-- [16] KOSGEB · [Istanbul TEKMER list, update of December 4, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler)
-- [17] KOSGEB · [Izmir TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler)
+- [16] KOSGEB · [Istanbul TEKMER list, update of December 22, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler)
+- [17] KOSGEB · [Izmir TEKMER list, update of December 22, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler)
 - [18] KOSGEB · [Şırnak TEKMER list, update of February 9, 2026. Names of the centers](https://www.kosgeb.gov.tr/site/tr/genel/detay/9352/sirnak)
 - [19] KOSGEB · [2026-01 COP31 Acceleration Call, August 9, 2026. Support upper limit, call calendar and conditions specific to the call](https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Haber/2026/2026-01_COP31_H%C4%B1zland%C4%B1rma_%C3%87a%C4%9Fr%C4%B1s%C4%B1_09_08_2026.pdf)
 - [20] KOSGEB · [TEKMERs page, map of Türkiye. Links to the lists of 13 provinces](https://www.kosgeb.gov.tr/site/tr/genel/tekmerlerimiz)

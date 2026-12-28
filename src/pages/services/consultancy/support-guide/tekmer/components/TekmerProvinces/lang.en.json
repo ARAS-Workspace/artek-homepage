@@ -1,0 +1,8 @@
+{
+  "headers": {
+    "province": "Province",
+    "centers": "Number of TEKMERs",
+    "updated": "Date the list was updated",
+    "source": "Source"
+  }
+}

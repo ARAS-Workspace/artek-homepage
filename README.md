@@ -21,7 +21,7 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
 
 - **React Frontend** son kullanıcı ile etkileşim katmanıdır ve kullanıcı arayüzünü yönetir.
 - **Workers** katmanı sistemin backend servisi olan *Mail Worker* yapısından oluşur. Kodu bu deponun [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) dalında durur.
-- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. İstatistik verisini ve marka görsellerini hazırlayan betikler sitenin kendisine aittir ve `scripts/` altında durur.
+- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. İstatistik verisini, TEKMER listesini ve marka görsellerini hazırlayan betikler sitenin kendisine aittir ve `scripts/` altında durur.
 
 ```mermaid
   graph LR
@@ -65,7 +65,7 @@ artek-homepage/
 │   ├── pages/     sayfalar, kendi bileşenleri ve içerikleri
 │   └── router/    rota tablosu
 ├── tools/         derleme betikleri, prerender ve testler (www-framework)
-├── scripts/       istatistik verisi ve marka görselleri betikleri
+├── scripts/       istatistik verisi, TEKMER listesi ve marka görselleri betikleri
 ├── public/        görseller, fontlar ve il haritası
 ├── framework.sh   ortak dalları getirir
 └── dist/          derleme çıktısı

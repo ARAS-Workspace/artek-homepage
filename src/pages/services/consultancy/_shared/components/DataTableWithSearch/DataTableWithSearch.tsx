@@ -68,6 +68,15 @@ interface TableRow {
   [key: string]: any;
 }
 
+/**
+ * A text as the search compares it, small and without the marks of its
+ * letters: a visitor finds İSTANBUL with "istanbul", and YILDIZ with "yıldız"
+ * and with "yildiz". Turkish writes i and ı as two letters, and the small
+ * form of İ outside Turkish is an i with a second dot.
+ */
+const folded = (text: string): string =>
+  text.toLocaleLowerCase('tr').replaceAll('ı', 'i').normalize('NFD').replace(/\p{M}/gu, '');
+
 interface DataTableWithSearchProps {
   data: TableRow[];
   headers: TableHeader[];
@@ -131,13 +140,13 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
 
   // Default search filter: search all string and number fields
   const defaultSearchFilter = (row: TableRow, search: string): boolean => {
-    const lowerSearch = search.toLowerCase();
+    const sought = folded(search);
     return Object.values(row).some((value) => {
       if (typeof value === 'string') {
-        return value.toLowerCase().includes(lowerSearch);
+        return folded(value).includes(sought);
       }
       if (typeof value === 'number') {
-        return value.toString().includes(lowerSearch);
+        return value.toString().includes(sought);
       }
       return false;
     });
@@ -171,12 +180,8 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
       }
 
       // String comparison
-      const aStr = String(aValue).toLowerCase();
-      const bStr = String(bValue).toLowerCase();
-
-      if (aStr < bStr) return sortConfig.direction === 'ASC' ? -1 : 1;
-      if (aStr > bStr) return sortConfig.direction === 'ASC' ? 1 : -1;
-      return 0;
+      const order = String(aValue).localeCompare(String(bValue), 'tr');
+      return sortConfig.direction === 'ASC' ? order : -order;
     });
   }, [filteredRows, sortConfig]);
 
@@ -187,8 +192,8 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
   const endIndex = startIndex + pageSize;
   const paginatedRows = sortedRows.slice(startIndex, endIndex);
 
-  // Minimum row guarantee - add empty rows if needed
-  const emptyRowsCount = Math.max(0, minRows - paginatedRows.length);
+  // Minimum row guarantee - add empty rows if needed. What a search finds stands alone.
+  const emptyRowsCount = searchValue ? 0 : Math.max(0, minRows - paginatedRows.length);
   const emptyRows = Array.from({ length: emptyRowsCount }, (_, i) => {
     const emptyRow: TableRow = { id: `empty-${i}` };
     headers.forEach((header) => {
@@ -254,7 +259,6 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
           getHeaderProps,
           getRowProps,
           getToolbarProps,
-          onInputChange,
         }: any) => (
           <TableContainer
             style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}
@@ -264,10 +268,9 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
                 <TableToolbarSearch
                   persistent
                   placeholder={searchPlaceholder || t.dataTable.searchPlaceholder}
-                  onChange={(e: any) => {
-                    onInputChange(e);
-                    handleSearch(e);
-                  }}
+                  // The rows are searched above, page by page and in Turkish: Carbon's own
+                  // search would look through the open page again and in English.
+                  onChange={handleSearch}
                 />
                 <Button
                   kind="ghost"

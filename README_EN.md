@@ -21,7 +21,7 @@ The `ARTEK Homepage` project architecture can be explained comprehensively with 
 
 - **React Frontend** is the user interaction layer and manages the user interface.
 - **Workers** layer consists of the system's backend service: *Mail Worker*. Its code lives on the [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) branch of this repository.
-- **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The scripts that prepare the statistics data and the brand assets are the site's own and stand under `scripts/`.
+- **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The scripts that prepare the statistics data, the TEKMER list and the brand assets are the site's own and stand under `scripts/`.
 
 ```mermaid
   graph LR
@@ -65,7 +65,7 @@ artek-homepage/
 │   ├── pages/     the pages, their own components and their content
 │   └── router/    the route table
 ├── tools/         build scripts, the prerender and the tests (www-framework)
-├── scripts/       scripts for the statistics data and the brand assets
+├── scripts/       scripts for the statistics data, the TEKMER list and the brand assets
 ├── public/        images, fonts and the province map
 ├── framework.sh   brings the shared branches
 └── dist/          build output

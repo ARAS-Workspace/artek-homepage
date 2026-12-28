@@ -681,7 +681,7 @@
     "kosgeb-tekmer-eskisehir": {
       "group": "figures",
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
-      "title": { "tr": "Eskişehir TEKMER listesi, 30 Ekim 2026 güncellemesi. Merkez unvanları", "en": "Eskişehir TEKMER list, update of October 30, 2026. Names of the centers" },
+      "title": { "tr": "Eskişehir TEKMER listesi, 22 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Eskişehir TEKMER list, update of December 22, 2026. Names of the centers" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9495/eskisehir"
     },
     "kosgeb-tekmer-gaziantep": {
@@ -693,7 +693,7 @@
     "kosgeb-tekmer-kayseri": {
       "group": "figures",
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
-      "title": { "tr": "Kayseri TEKMER listesi, 24 Kasım 2026 güncellemesi. Merkez unvanları", "en": "Kayseri TEKMER list, update of November 24, 2026. Names of the centers" },
+      "title": { "tr": "Kayseri TEKMER listesi, 22 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Kayseri TEKMER list, update of December 22, 2026. Names of the centers" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9510/kayseri"
     },
     "kosgeb-tekmer-kilis": {
@@ -717,13 +717,13 @@
     "kosgeb-tekmer-istanbul": {
       "group": "figures",
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
-      "title": { "tr": "İstanbul TEKMER listesi, 4 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Istanbul TEKMER list, update of December 4, 2026. Names of the centers" },
+      "title": { "tr": "İstanbul TEKMER listesi, 22 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Istanbul TEKMER list, update of December 22, 2026. Names of the centers" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9345/istanbuldaki-tekmerler"
     },
     "kosgeb-tekmer-izmir": {
       "group": "figures",
       "publisher": { "tr": "KOSGEB", "en": "KOSGEB" },
-      "title": { "tr": "İzmir TEKMER listesi, 9 Şubat 2026 güncellemesi. Merkez unvanları", "en": "Izmir TEKMER list, update of February 9, 2026. Names of the centers" },
+      "title": { "tr": "İzmir TEKMER listesi, 22 Aralık 2026 güncellemesi. Merkez unvanları", "en": "Izmir TEKMER list, update of December 22, 2026. Names of the centers" },
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9347/izmirdeki-tekmerler"
     },
     "kosgeb-tekmer-sirnak": {

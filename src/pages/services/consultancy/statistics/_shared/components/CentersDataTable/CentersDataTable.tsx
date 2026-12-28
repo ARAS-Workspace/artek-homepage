@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { DataTableWithSearch } from '../DataTableWithSearch';
+import { DataTableWithSearch } from '../../../../_shared/components/DataTableWithSearch';
 import { useLocale } from '@shared/i18n';
 import { centersOf, type CenterType } from '../../data';
 import en from './lang.en.json';

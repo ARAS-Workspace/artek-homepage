@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { Button } from "@carbon/react";
 
+import { ContentTabs } from "@shared/mdx/ContentTabs";
+
 import { Cite, Sources } from "../_shared/components/Citations";
 import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
 import { Note } from "../_shared/components/Note";
@@ -8,6 +10,11 @@ import { Provision } from "../_shared/components/Provision";
 import { Questions } from "../_shared/components/Questions";
 import { RelatedTopics } from "../_shared/components/RelatedTopics";
 import { TopicTrail } from "../_shared/components/TopicTrail";
+
+import { TekmerCount } from "./components/TekmerCount";
+import { TekmerList } from "./components/TekmerList";
+import { TekmerMap } from "./components/TekmerMap";
+import { TekmerProvinces } from "./components/TekmerProvinces";
 
 <TopicTrail />
 
@@ -217,24 +224,25 @@ can be made to this program for applications rejected in the earlier program. <C
 ## Center records by province
 
 KOSGEB publishes the names, addresses, telephone numbers and websites of TEKMERs on its province pages. The map on
-KOSGEB's TEKMERs page links to the lists of 13 provinces. On December 22, 2026, the 13 lists below include 52 TEKMERs in
-total. <Cite of="kosgeb-tekmer-ankara kosgeb-tekmer-antalya kosgeb-tekmer-bitlis kosgeb-tekmer-bursa kosgeb-tekmer-eskisehir kosgeb-tekmer-gaziantep kosgeb-tekmer-kayseri kosgeb-tekmer-kilis kosgeb-tekmer-tekirdag kosgeb-tekmer-yalova kosgeb-tekmer-istanbul kosgeb-tekmer-izmir kosgeb-tekmer-sirnak kosgeb-tekmer-list" />
+KOSGEB's TEKMERs page links to these pages. <TekmerCount /> <Cite of="kosgeb-tekmer-ankara kosgeb-tekmer-antalya kosgeb-tekmer-bitlis kosgeb-tekmer-bursa kosgeb-tekmer-eskisehir kosgeb-tekmer-gaziantep kosgeb-tekmer-kayseri kosgeb-tekmer-kilis kosgeb-tekmer-tekirdag kosgeb-tekmer-yalova kosgeb-tekmer-istanbul kosgeb-tekmer-izmir kosgeb-tekmer-sirnak kosgeb-tekmer-list" />
 
-| Province | Number of TEKMERs | Date the list was updated | Source |
-| --- | --- | --- | --- |
-| Ankara | 11 | October 8, 2026 | <Cite of="kosgeb-tekmer-ankara" /> |
-| Antalya | 1 | February 9, 2026 | <Cite of="kosgeb-tekmer-antalya" /> |
-| Bitlis | 1 | February 9, 2026 | <Cite of="kosgeb-tekmer-bitlis" /> |
-| Bursa | 2 | September 24, 2026 | <Cite of="kosgeb-tekmer-bursa" /> |
-| Eskişehir | 2 | October 30, 2026 | <Cite of="kosgeb-tekmer-eskisehir" /> |
-| Gaziantep | 1 | December 3, 2026 | <Cite of="kosgeb-tekmer-gaziantep" /> |
-| Istanbul | 25 | December 4, 2026 | <Cite of="kosgeb-tekmer-istanbul" /> |
-| Izmir | 3 | February 9, 2026 | <Cite of="kosgeb-tekmer-izmir" /> |
-| Kayseri | 1 | November 24, 2026 | <Cite of="kosgeb-tekmer-kayseri" /> |
-| Kilis | 1 | August 5, 2026 | <Cite of="kosgeb-tekmer-kilis" /> |
-| Şırnak | 1 | February 9, 2026 | <Cite of="kosgeb-tekmer-sirnak" /> |
-| Tekirdağ | 2 | December 21, 2026 | <Cite of="kosgeb-tekmer-tekirdag" /> |
-| Yalova | 1 | February 9, 2026 | <Cite of="kosgeb-tekmer-yalova" /> |
+<ContentTabs contained={false} tabs={[
+    {
+        label: "Graphical View",
+        content: TekmerMap
+    },
+    {
+        label: "Table View",
+        content: TekmerProvinces
+    }
+]} />
+
+### List of TEKMERs
+
+Addresses and telephone numbers are on KOSGEB's province pages. The source number in the table of provinces opens the
+page of that province.
+
+<TekmerList />
 
 <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
     <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }}>

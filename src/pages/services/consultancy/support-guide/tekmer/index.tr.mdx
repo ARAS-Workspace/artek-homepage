@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { Button } from "@carbon/react";
 
+import { ContentTabs } from "@shared/mdx/ContentTabs";
+
 import { Cite, Sources } from "../_shared/components/Citations";
 import { KeyFact, KeyFacts } from "../_shared/components/KeyFacts";
 import { Note } from "../_shared/components/Note";
@@ -8,6 +10,11 @@ import { Provision } from "../_shared/components/Provision";
 import { Questions } from "../_shared/components/Questions";
 import { RelatedTopics } from "../_shared/components/RelatedTopics";
 import { TopicTrail } from "../_shared/components/TopicTrail";
+
+import { TekmerCount } from "./components/TekmerCount";
+import { TekmerList } from "./components/TekmerList";
+import { TekmerMap } from "./components/TekmerMap";
+import { TekmerProvinces } from "./components/TekmerProvinces";
 
 <TopicTrail />
 
@@ -201,23 +208,24 @@ Performans Desteğine başvurabilir. Üç yılını doldurmuş TEKMER’ler Perf
 ## İllere göre merkez kayıtları
 
 KOSGEB, TEKMER’lerin unvanını, adresini, telefonunu ve internet adresini il sayfalarında yayımlar. KOSGEB’in TEKMER’ler
-sayfasındaki harita 13 ilin listesine bağlantı verir. Aşağıdaki 13 listede 22 Aralık 2026’da toplam 52 TEKMER yer alır. <Cite of="kosgeb-tekmer-ankara kosgeb-tekmer-antalya kosgeb-tekmer-bitlis kosgeb-tekmer-bursa kosgeb-tekmer-eskisehir kosgeb-tekmer-gaziantep kosgeb-tekmer-kayseri kosgeb-tekmer-kilis kosgeb-tekmer-tekirdag kosgeb-tekmer-yalova kosgeb-tekmer-istanbul kosgeb-tekmer-izmir kosgeb-tekmer-sirnak kosgeb-tekmer-list" />
+sayfasındaki harita bu sayfalara bağlantı verir. <TekmerCount /> <Cite of="kosgeb-tekmer-ankara kosgeb-tekmer-antalya kosgeb-tekmer-bitlis kosgeb-tekmer-bursa kosgeb-tekmer-eskisehir kosgeb-tekmer-gaziantep kosgeb-tekmer-kayseri kosgeb-tekmer-kilis kosgeb-tekmer-tekirdag kosgeb-tekmer-yalova kosgeb-tekmer-istanbul kosgeb-tekmer-izmir kosgeb-tekmer-sirnak kosgeb-tekmer-list" />
 
-| İl | TEKMER sayısı | Listenin güncellendiği tarih | Kaynak |
-| --- | --- | --- | --- |
-| Ankara | 11 | 8 Ekim 2026 | <Cite of="kosgeb-tekmer-ankara" /> |
-| Antalya | 1 | 9 Şubat 2026 | <Cite of="kosgeb-tekmer-antalya" /> |
-| Bitlis | 1 | 9 Şubat 2026 | <Cite of="kosgeb-tekmer-bitlis" /> |
-| Bursa | 2 | 24 Eylül 2026 | <Cite of="kosgeb-tekmer-bursa" /> |
-| Eskişehir | 2 | 30 Ekim 2026 | <Cite of="kosgeb-tekmer-eskisehir" /> |
-| Gaziantep | 1 | 3 Aralık 2026 | <Cite of="kosgeb-tekmer-gaziantep" /> |
-| İstanbul | 25 | 4 Aralık 2026 | <Cite of="kosgeb-tekmer-istanbul" /> |
-| İzmir | 3 | 9 Şubat 2026 | <Cite of="kosgeb-tekmer-izmir" /> |
-| Kayseri | 1 | 24 Kasım 2026 | <Cite of="kosgeb-tekmer-kayseri" /> |
-| Kilis | 1 | 5 Ağustos 2026 | <Cite of="kosgeb-tekmer-kilis" /> |
-| Şırnak | 1 | 9 Şubat 2026 | <Cite of="kosgeb-tekmer-sirnak" /> |
-| Tekirdağ | 2 | 21 Aralık 2026 | <Cite of="kosgeb-tekmer-tekirdag" /> |
-| Yalova | 1 | 9 Şubat 2026 | <Cite of="kosgeb-tekmer-yalova" /> |
+<ContentTabs contained={false} tabs={[
+    {
+        label: "Grafik Gösterimi",
+        content: TekmerMap
+    },
+    {
+        label: "Tablo Gösterimi",
+        content: TekmerProvinces
+    }
+]} />
+
+### TEKMER listesi
+
+Adres ve telefon bilgisi KOSGEB’in il sayfalarındadır. İl tablosundaki kaynak numarası ilgili ilin sayfasını açar.
+
+<TekmerList />
 
 <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
     <Link to="/services/consultancy/project" style={{ textDecoration: 'none' }}>
