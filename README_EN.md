@@ -20,7 +20,9 @@ The entire system runs on `Cloudflare Pages` and `Workers` in production environ
 The `ARTEK Homepage` project architecture can be explained comprehensively with three main concepts:
 
 - **React Frontend** is the user interaction layer and manages the user interface.
-- **Workers** layer consists of the system's backend service: *Mail Worker*. Its code lives on the [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) branch of this repository.
+- **Workers** layer consists of the system's two backend services. Their code lives on branches of their own in this repository:
+  - *Mail Worker* delivers the messages of the contact form by email ([`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker)).
+  - *AI Worker* answers the questions asked to the AI Assistant with Claude, based on the site's own text ([`workers/ai-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/ai-worker)).
 - **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The scripts that prepare the brand assets are the site's own and stand under `scripts/`.
 
 ```mermaid
@@ -32,6 +34,7 @@ The `ARTEK Homepage` project architecture can be explained comprehensively with 
     Homepage --> Scripts[Scripts & Tools]
 
     Workers --> MailWorker[Mail Worker]
+    Workers --> AIWorker[AI Worker]
 ```
 
 ### Data Flow & Integrations
@@ -42,12 +45,17 @@ flowchart TB
     CFPages -- Serve Static Build --> Frontend["React Frontend"]
     Frontend -- Contact Form --> MailWorker["Mail Worker"]
     MailWorker -- Send Email --> Resend["Resend API"]
+    Frontend -- AI Chat --> AIWorker["AI Worker"]
+    AIWorker -- Read Site Text --> CFPages
+    AIWorker -- Ask Claude --> Gateway["Cloudflare AI Gateway"]
+    AIWorker -- Save Turn --> D1[("Cloudflare D1")]
     Frontend -- Update UI --> CFPages
     CFPages -- Response --> User
 
     style CFPages fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
     style Frontend fill:#BBDEFB,stroke:#333,stroke-width:2px,color:#000000
     style MailWorker fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
+    style AIWorker fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
 ```
 
 ---
@@ -140,7 +148,7 @@ Please review the [LICENSE](LICENSE) file.
 
 ## 📧 Contact
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 Website: [www.artek.tc](https://www.artek.tc)
 - 📧 For General Inquiries: info@artek.tc

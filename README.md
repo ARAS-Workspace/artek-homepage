@@ -20,7 +20,9 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
 `ARTEK Homepage` proje mimarisini bütünsel olarak üç ana konsept ile açıklamak mümkündür:
 
 - **React Frontend** son kullanıcı ile etkileşim katmanıdır ve kullanıcı arayüzünü yönetir.
-- **Workers** katmanı sistemin backend servisi olan *Mail Worker* yapısından oluşur. Kodu bu deponun [`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker) dalında durur.
+- **Workers** katmanı sistemin iki backend servisinden oluşur. Kodları bu deponun kendi dallarında durur:
+  - *Mail Worker* iletişim formundan gelen mesajları e-postayla iletir ([`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker)).
+  - *AI Worker* AI Asistan'a sorulan soruları sitenin kendi metnine dayanarak Claude ile cevaplar ([`workers/ai-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/ai-worker)).
 - **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. Marka görsellerini hazırlayan betikler sitenin kendisine aittir ve `scripts/` altında durur.
 
 ```mermaid
@@ -32,6 +34,7 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
     Homepage --> Scripts[Scripts & Tools]
 
     Workers --> MailWorker[Mail Worker]
+    Workers --> AIWorker[AI Worker]
 ```
 
 ### Veri Akışı & Entegrasyonlar
@@ -42,12 +45,17 @@ flowchart TB
     CFPages -- Serve Static Build --> Frontend["React Frontend"]
     Frontend -- Contact Form --> MailWorker["Mail Worker"]
     MailWorker -- Send Email --> Resend["Resend API"]
+    Frontend -- AI Chat --> AIWorker["AI Worker"]
+    AIWorker -- Read Site Text --> CFPages
+    AIWorker -- Ask Claude --> Gateway["Cloudflare AI Gateway"]
+    AIWorker -- Save Turn --> D1[("Cloudflare D1")]
     Frontend -- Update UI --> CFPages
     CFPages -- Response --> User
 
     style CFPages fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
     style Frontend fill:#BBDEFB,stroke:#333,stroke-width:2px,color:#000000
     style MailWorker fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
+    style AIWorker fill:#F38020,stroke:#333,stroke-width:2px,color:#000000
 ```
 
 ---
@@ -141,7 +149,7 @@ Bu proje **AGPL-3.0** lisansı altında yayınlanmıştır. Bu, projeyi fork ede
 
 ## 📧 İletişim
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 Web Sitesi: [www.artek.tc](https://www.artek.tc)
 - 📧 Genel Sorularınız için: info@artek.tc
