@@ -292,7 +292,7 @@ Günlükler yapılandırılmış JSON'dur ve Workers Logs'a gider. Worker'ın ke
 | `TURNSTILE_SECRET_KEY` | secret | Turnstile widget'ının gizli anahtarı |
 | `SESSION_SIGNING_KEY` | secret | Oturum belirteçlerinin imza anahtarı |
 | `CONVERSATION_SIGNING_KEY` | secret | Konuşma anahtarlarının imza anahtarı |
-| `LLMS_FULL_BASE_URL` | var, isteğe bağlı | Site metnini başka bir adresten okur (`<değer>/tr/llms-full.txt`, `<değer>/en/llms-full.txt`), örneğin bir preview deploy'undan. Bugün `wrangler.jsonc` sitenin preview deploy'unu gösterir (`https://preview.artek.pages.dev`), site production'a çıktığında bu satır kalkar |
+| `LLMS_FULL_BASE_URL` | var, isteğe bağlı | Site metnini başka bir adresten okur (`<değer>/tr/llms-full.txt`, `<değer>/en/llms-full.txt`), örneğin bir preview deploy'undan. `wrangler.jsonc`'ta yoktur: canlıdaki worker metni sitenin kendisinden okur. Preview'daki sohbet de canlı sitenin metnini okur: yalnız preview'da olan bir sayfayı bilmez |
 | `ENVIRONMENT` | var, isteğe bağlı | `development` yerel kökenleri açar ve Turnstile'ın alan adı denetimini atlar |
 
 `ANTHROPIC_BASE_URL` ya da `CF_AIG_TOKEN` boşsa worker turu `AGENT_UNAVAILABLE` ile reddeder, Anthropic'e doğrudan gitmez.
@@ -455,7 +455,7 @@ workers/ai-worker (dal kökü)
 
 ## İletişim
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 [www.artek.tc](https://www.artek.tc)
 - 📧 info@artek.tc

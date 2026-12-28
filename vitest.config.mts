@@ -63,8 +63,8 @@ export default defineConfig({
 					// record-and-log.mts to hold against CONFIG.records.retentionCron.
 					TEST_WRANGLER_CRONS: JSON.stringify(declared.triggers?.crons ?? []),
 					// The variables wrangler.jsonc gives the deployed worker, for
-					// context-address.mts to hold the site they name. The suites run
-					// with the ones pinned below.
+					// context-address.mts and environment-variants.mts to hold. The
+					// suites run with the ones pinned below.
 					TEST_WRANGLER_VARS: JSON.stringify(declared.vars ?? {}),
 					// What else wrangler.jsonc says of the deployed worker, for
 					// environment-variants.mts: whether it has an address of its own

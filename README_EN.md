@@ -292,7 +292,7 @@ The logs are structured JSON and go to Workers Logs. The worker's own log lines 
 | `TURNSTILE_SECRET_KEY` | secret | The secret key of the Turnstile widget |
 | `SESSION_SIGNING_KEY` | secret | The key that signs session tokens |
 | `CONVERSATION_SIGNING_KEY` | secret | The key that signs conversation keys |
-| `LLMS_FULL_BASE_URL` | var, optional | Reads the site's text from another address (`<value>/tr/llms-full.txt`, `<value>/en/llms-full.txt`), a preview deployment for example. Today `wrangler.jsonc` names the site's preview deployment (`https://preview.artek.pages.dev`), and the line is taken out when the site goes to production |
+| `LLMS_FULL_BASE_URL` | var, optional | Reads the site's text from another address (`<value>/tr/llms-full.txt`, `<value>/en/llms-full.txt`), a preview deployment for example. It is not in `wrangler.jsonc`: the live worker reads the text from the site itself. The chat of the preview reads the live site's text too: it does not know a page that is on the preview alone |
 | `ENVIRONMENT` | var, optional | `development` lets the local origins in and skips Turnstile's hostname check |
 
 If `ANTHROPIC_BASE_URL` or `CF_AIG_TOKEN` is blank, the worker refuses the turn with `AGENT_UNAVAILABLE` and does not go to Anthropic directly.
@@ -455,7 +455,7 @@ workers/ai-worker (branch root)
 
 ## Contact
 
-**ARTEK İnovasyon Ar-Ge Sanayi ve Tic. Ltd. Şti.**
+**ARTEK İnovasyon Arge Sanayi ve Tic. Ltd. Şti.**
 
 - 🌐 [www.artek.tc](https://www.artek.tc)
 - 📧 info@artek.tc
