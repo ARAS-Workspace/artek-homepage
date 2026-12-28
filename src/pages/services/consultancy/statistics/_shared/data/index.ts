@@ -7,8 +7,7 @@
  * What the pages draw besides the headline figures is counted here from the
  * list: the centres of each province, of each sector and of each group of
  * sectors. sectors.json gives each sector its group, its English name and the
- * group's colour. The files are written by scripts/statistics.js, which also
- * checks them.
+ * group's colour. The headline figures and the list are the Ministry's.
  */
 import type { Locale } from '@shared/i18n';
 

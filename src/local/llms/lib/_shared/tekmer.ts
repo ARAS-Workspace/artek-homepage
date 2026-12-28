@@ -18,8 +18,8 @@ import { read } from './read.ts';
 
 /**
  * The page of the technology centres draws its numbers and its lists from the
- * file beside it (tekmer/data/centers.json, written by scripts/tekmer.js),
- * under the texts of its own components. The rules read the same files.
+ * file beside it (tekmer/data/centers.json), under the texts of its own
+ * components. The rules read the same files.
  */
 interface Centers {
   read: string;

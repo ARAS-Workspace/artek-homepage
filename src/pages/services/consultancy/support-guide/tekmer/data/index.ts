@@ -9,7 +9,6 @@ import file from './centers.json';
  * a page for. A province has its name on the map, the id of KOSGEB's page in
  * sources.json, the day that page says it was updated, and its centres by name
  * and web address. Every number the page draws is counted here from the list.
- * The file is written by scripts/tekmer.js, which also checks it.
  */
 
 /** A centre: its name as KOSGEB writes it, and its web address where KOSGEB gives one. */
