@@ -15,13 +15,14 @@ import { CONFIG } from './config';
 import { generateAutoReplyEmail, generateContactEmail } from './templates';
 import { getTranslations } from './translations';
 import { logError, logInfo } from './utils/logging';
-import type { ContactRequest, Env } from './types';
+import type { AutoReply, ContactRequest, Env } from './types';
 
 /**
  * The two emails a form sends through Resend: the notification to the
  * recipients, then the auto-reply to the visitor. Only the first decides the
- * answer. The auto-reply is sent after the visitor has been answered; one that
- * fails is logged and the form still counts as sent.
+ * answer. The auto-reply is put into a queue and sent from there, and tried
+ * again when Resend cannot take it; one that fails is logged and the form still
+ * counts as sent.
  *
  * Each has a time limit, and the log is told of a failure by its name and its
  * status. What Resend says of it in words stays out: it can quote an address.
@@ -75,34 +76,55 @@ export async function sendNotification(env: Env, recipients: string[], data: Con
 }
 
 /**
- * Sends the auto-reply. It never throws: nobody waits for it, and a failure is
- * the log's to tell.
- * @example ctx.waitUntil(sendAutoReply(env, data));
+ * Puts the auto-reply into the queue it is sent from. It never throws: the team
+ * has the form by then, and the visitor is told so either way.
+ * @example await queueAutoReply(env, data);
  */
-export async function sendAutoReply(env: Env, data: ContactRequest): Promise<void> {
+export async function queueAutoReply(env: Env, data: ContactRequest): Promise<void> {
 	// In development the auto-reply goes to a Resend test address, never to
 	// the address the form named.
 	const isDevelopment = env.ENVIRONMENT === 'development';
-	const autoReplyRecipient = isDevelopment ? CONFIG.email.devAutoReplyEmail : data.email;
+	const to = isDevelopment ? CONFIG.email.devAutoReplyEmail : data.email;
 	if (isDevelopment) {
-		logInfo('auto_reply_redirected', { to: autoReplyRecipient });
+		logInfo('auto_reply_redirected', { to });
 	}
 
+	const limit = AbortSignal.timeout(CONFIG.email.queueTimeoutMs);
+	const late = new Promise<never>((_, reject) => {
+		limit.addEventListener('abort', () => reject(limit.reason));
+	});
+	try {
+		await Promise.race([env.AUTO_REPLIES.send({ id: crypto.randomUUID(), to, locale: data.locale }), late]);
+	} catch (error) {
+		logError('auto_reply_not_queued', error);
+	}
+}
+
+/**
+ * Sends an auto-reply. Returns whether it is worth another try: Resend that is
+ * busy, down or too slow may take it later, and one that refuses it will not. It
+ * never throws.
+ * @example const isLater = await sendAutoReply(env, message.body);
+ */
+export async function sendAutoReply(env: Env, reply: AutoReply): Promise<boolean> {
 	const limit = AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs);
 	try {
 		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
 			{
 				from: `${CONFIG.email.fromNameAutoReply} <${CONFIG.email.fromAddress}>`,
-				to: autoReplyRecipient,
-				subject: getTranslations(data.locale).email.autoReplySubject,
-				html: generateAutoReplyEmail(data.locale),
+				to: reply.to,
+				subject: getTranslations(reply.locale).email.autoReplySubject,
+				html: generateAutoReplyEmail(reply.locale),
 			},
-			{ signal: limit },
+			{ signal: limit, idempotencyKey: `auto-reply/${reply.id}` },
 		);
-		if (error) {
-			logFailure('auto_reply_failed', error, limit);
+		if (!error) {
+			return false;
 		}
+		logFailure('auto_reply_failed', error, limit);
+		return error.statusCode === null || error.statusCode === 429 || error.statusCode >= 500;
 	} catch (error) {
 		logError('auto_reply_failed', error);
+		return true;
 	}
 }

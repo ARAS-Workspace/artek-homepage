@@ -24,6 +24,15 @@
 	 * needs its own hostname.
 	 */
 	/**
+	 * The auto-replies that are not out yet. The queue has to be there before the
+	 * worker is deployed (README, "Otomatik Yanıt Kuyruğu"). It keeps a message
+	 * for an hour at most, which is its own setting and not this file's.
+	 */
+	"queues": {
+		"producers": [{ "queue": "artek-auto-replies", "binding": "AUTO_REPLIES" }],
+		"consumers": [{ "queue": "artek-auto-replies", "max_batch_size": 1, "max_batch_timeout": 0, "max_retries": 5 }]
+	},
+	/**
 	 * Rules for importing HTML files as text
 	 */
 	"rules": [

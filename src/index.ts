@@ -19,8 +19,8 @@
  *   CORS/preflight → method (405) → Content-Type (400) → declared-length fast
  *   path + size-bounded body read (413) → JSON (400) → validation (400) →
  *   Turnstile (403) → Resend key and recipients (500) → notification (500) →
- *   200. The auto-reply is sent after the answer, and its failure is only
- *   logged.
+ *   auto-reply into the queue → 200. The auto-reply is sent from the queue,
+ *   and its failure is only logged.
  *
  * Every answer is JSON in the shape the site's ContactForm reads and carries
  * the CORS headers. Messages after the body is read follow the form's locale.
@@ -30,17 +30,17 @@
 
 import { CONFIG } from './config';
 import { preflightResponse } from './cors';
-import { parseRecipientEmails, sendAutoReply, sendNotification } from './mail';
+import { parseRecipientEmails, queueAutoReply, sendAutoReply, sendNotification } from './mail';
 import { getTranslations } from './translations';
 import { verifyTurnstileToken } from './turnstile';
 import { readJsonBody } from './utils/body';
 import { logError } from './utils/logging';
 import { jsonResponse } from './utils/response';
 import { validateContactRequest } from './validation/request';
-import type { Env } from './types';
+import type { AutoReply, Env } from './types';
 
 export default {
-	async fetch(request, env, ctx): Promise<Response> {
+	async fetch(request, env): Promise<Response> {
 		try {
 			if (request.method === 'OPTIONS') {
 				return preflightResponse(request, env);
@@ -67,13 +67,33 @@ export default {
 			// Awaited, not just returned: `return promise` leaves the try block
 			// before the promise settles, so a rejection would bypass the catch
 			// below and the CORS headers its answer carries.
-			return await handleContact(request, env, ctx, body.value);
+			return await handleContact(request, env, body.value);
 		} catch (error) {
 			logError('unhandled_error', error);
 			return jsonResponse(request, env, { error: 'Internal server error' }, 500);
 		}
 	},
-} satisfies ExportedHandler<Env>;
+
+	/**
+	 * The auto-replies that are not out yet, one at a time. One that Resend may
+	 * take later goes back and waits, longer each time, and is given up after
+	 * the last try.
+	 */
+	async queue(batch, env): Promise<void> {
+		for (const message of batch.messages) {
+			const isLater = await sendAutoReply(env, message.body);
+			const wait = CONFIG.email.autoReplyWaits[message.attempts - 1];
+			if (isLater && wait !== undefined) {
+				message.retry({ delaySeconds: wait });
+				continue;
+			}
+			if (isLater) {
+				logError('auto_reply_given_up', 'no try went through', { attempts: message.attempts });
+			}
+			message.ack();
+		}
+	},
+} satisfies ExportedHandler<Env, AutoReply>;
 
 /**
  * Whether the client declared a body larger than the cap.
@@ -88,7 +108,7 @@ function declaresOversizedBody(request: Request): boolean {
 	return Number.isFinite(declared) && declared > CONFIG.validation.maxRequestBodySize;
 }
 
-async function handleContact(request: Request, env: Env, ctx: ExecutionContext, rawBody: unknown): Promise<Response> {
+async function handleContact(request: Request, env: Env, rawBody: unknown): Promise<Response> {
 	const result = validateContactRequest(rawBody);
 	if (!result.valid) {
 		return jsonResponse(request, env, { error: result.error }, 400);
@@ -115,7 +135,7 @@ async function handleContact(request: Request, env: Env, ctx: ExecutionContext, 
 	if (!(await sendNotification(env, recipients, data))) {
 		return jsonResponse(request, env, { error: t.errors.emailSendFailed }, 500);
 	}
-	ctx.waitUntil(sendAutoReply(env, data));
+	await queueAutoReply(env, data);
 
 	return jsonResponse(request, env, { success: true, message: t.success.messageSent }, 200);
 }

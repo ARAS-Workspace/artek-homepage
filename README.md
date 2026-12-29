@@ -32,8 +32,9 @@ flowchart TD
     LoadTemplate --> SendTeam[Send to ARTEK Team]
     SendTeam --> TeamSuccess{Success?}
     TeamSuccess -->|Failed| Error500[ 500 Server Error]
-    TeamSuccess -->|Success| Success200[ 200 Success]
-    TeamSuccess -.->|After the Answer| SendUser[Send Auto-Reply to User]
+    TeamSuccess -->|Success| Queue[Auto-Reply into the Queue]
+    Queue --> Success200[ 200 Success]
+    Queue -.->|Tried until It Is Out| SendUser[Send Auto-Reply to User]
 
     SendTeam -.->|Email| TeamInbox[ ARTEK Team<br/>Multiple Recipients]
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
@@ -152,7 +153,7 @@ Sistem iki farklı e-posta şablonu kullanır ve her ikisi de Türkçe/İngilizc
 ### 2. Otomatik Yanıt (Kullanıcıya)
 - **Dosya:** `src/templates/{locale}/auto-reply.html`
 - **Alıcı:** Formdaki e-posta adresi
-- **Zamanı:** Forma cevap verildikten sonra. Gönderilemezse günlüğe yazılır, form gönderilmiş sayılır
+- **Zamanı:** Bildirim gittikten sonra bir kuyruğa konur ve oradan gönderilir. Resend o anda alamazsa beş kez daha denenir. Gönderilemezse günlüğe yazılır, form gönderilmiş sayılır
 - **İçerik:** Otomatik yanıt ziyaretçinin yazdığı hiçbir şeyi taşımaz: formdaki adresin formu dolduranın olduğu bilinmez
 - **Konu:** `Mesajınız Alındı - ARTEK` (TR) / `Your Message Received - ARTEK` (EN)
 
@@ -203,6 +204,20 @@ info@artek.tc,support@artek.tc,sales@artek.tc
 - **`RESEND_API_KEY`:** Resend panelinde yenisi açılır, `wrangler secret put` ile konur, denenir, eskisi silinir. Eskisi önce silinirse form 500 alır ve günlükte `notification_failed` görünür
 - **`TURNSTILE_SECRET_KEY`:** Turnstile panelinde formun widget'ının ayarlarından yenilenir (Rotate Secret Key). Eskisi iki saat daha geçerlidir, yenisi bu sürede konur. Kaçırılırsa hiçbir form gönderilemez ve günlükte `turnstile_secret_refused` görünür
 
+### Otomatik Yanıt Kuyruğu
+
+Otomatik yanıt Cloudflare Queues'daki `artek-auto-replies` kuyruğundan gönderilir. Kuyruk bir kez, worker deploy edilmeden önce oluşturulur:
+
+```bash
+npx wrangler queues create artek-auto-replies --message-retention-period-secs 3600
+```
+
+- **İçeriği:** ziyaretçinin e-posta adresi, formun dili ve yanıtın kimliği. Formun geri kalanı kuyruğa girmez
+- **Süresi:** bir mesaj en fazla bir saat durur. Sitenin KVKK metni bu süreyi söyler, biri değişirse öteki de değişir
+- **Denemeler:** Resend meşgul, kapalı ya da yavaşsa yanıt beş kez daha denenir. Aralar sırasıyla 30 saniye, 2, 5, 10 ve 20 dakikadır. Resend'in reddettiği bir adres yeniden denenmez
+- **Tek e-posta:** her deneme aynı kimliği taşır (`Idempotency-Key`), Resend aynı kimlikle ikinci bir e-posta göndermez
+- **Token:** deploy token'ının Cloudflare'de Queues'u düzenleme izni olmalıdır
+
 ### Statik Yapılandırma
 
 **Dosya:** `src/config.ts`
@@ -216,7 +231,9 @@ export const CONFIG = {
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
     notificationTimeoutMs,                              // bildirim için Resend'e tanınan süre, 10 saniye
-    autoReplyTimeoutMs,                                 // otomatik yanıt için, 20 saniye
+    queueTimeoutMs,                                     // otomatik yanıtı kuyruğa koymak için, 5 saniye
+    autoReplyTimeoutMs,                                 // otomatik yanıtın her denemesi için, 20 saniye
+    autoReplyWaits,                                     // denemelerin arası, 30 saniyeden 20 dakikaya
   },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // köken listesi
   turnstile: { expectedHostnames, timeoutMs },          // doğrulamanın alan adları
@@ -229,18 +246,18 @@ export const CONFIG = {
 
 Development ortamında güvenli test için:
 
-1. **Auto-Reply Yönlendirme:** Gerçek kullanıcılara e-posta gönderilmez, Resend test adresine yönlendirilir
+1. **Auto-Reply Yönlendirme:** Gerçek kullanıcılara e-posta gönderilmez, Resend test adresine yönlendirilir. Kuyruğu `wrangler dev` yerelde kurar
 2. **Yerel Kökenler:** `cors.devOrigins` köken listesine eklenir
 3. **Hostname Denetimi:** Turnstile'ın test anahtarları gerçek bir alan adı bildirmediği için atlanır
 4. **Test E-postaları:** `delivered@resend.dev` domain'i ile test
 
 ```typescript
-const autoReplyRecipient = isDevelopment
+const to = isDevelopment
   ? CONFIG.email.devAutoReplyEmail  // Test address
   : data.email;                      // Real user email
 ```
 
-Günlükler her iki ortamda da yapılandırılmış JSON'dur. Gönderilemeyen e-posta `notification_failed` ya da `auto_reply_failed` ile, Resend'in verdiği ad ve durumla yazılır. Süresi dolanın adı `timeout`'tur. Worker'ın kendi günlük satırlarında ziyaretçinin yazdığı metin, adresi ve IP'si bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar.
+Günlükler her iki ortamda da yapılandırılmış JSON'dur. Gönderilemeyen e-posta `notification_failed` ya da `auto_reply_failed` ile, Resend'in verdiği ad ve durumla yazılır. Süresi dolanın adı `timeout`'tur. Kuyruğa konamayan otomatik yanıt `auto_reply_not_queued`, bütün denemeleri sonuçsuz kalan `auto_reply_given_up` ile yazılır. Worker'ın kendi günlük satırlarında ziyaretçinin yazdığı metin, adresi ve IP'si bulunmaz. Cloudflare'in istek günlüğü istek başlıklarını, IP adresi dahil, 7 gün tutar.
 
 ---
 

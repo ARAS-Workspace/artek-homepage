@@ -23,6 +23,9 @@ export interface Env {
 	/** Comma-separated list of the addresses that receive the form. */
 	RECIPIENT_EMAILS: string;
 
+	/** The auto-replies that are not out yet. */
+	AUTO_REPLIES: Queue<AutoReply>;
+
 	/** Set to 'development' in .dev.vars only; production leaves it unset. */
 	ENVIRONMENT?: 'development' | 'production';
 }
@@ -39,6 +42,14 @@ export interface ContactRequest {
 	subject: string;
 	message: string;
 	turnstileToken: string;
+	locale: Locale;
+}
+
+/** What is kept of a form until its auto-reply is out: where it goes and in which language, and nothing else. */
+export interface AutoReply {
+	/** The same for every try, by which Resend sends one mail however often it is asked. */
+	id: string;
+	to: string;
 	locale: Locale;
 }
 

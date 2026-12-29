@@ -32,8 +32,9 @@ flowchart TD
     LoadTemplate --> SendTeam[Send to ARTEK Team]
     SendTeam --> TeamSuccess{Success?}
     TeamSuccess -->|Failed| Error500[ 500 Server Error]
-    TeamSuccess -->|Success| Success200[ 200 Success]
-    TeamSuccess -.->|After the Answer| SendUser[Send Auto-Reply to User]
+    TeamSuccess -->|Success| Queue[Auto-Reply into the Queue]
+    Queue --> Success200[ 200 Success]
+    Queue -.->|Tried until It Is Out| SendUser[Send Auto-Reply to User]
 
     SendTeam -.->|Email| TeamInbox[ ARTEK Team<br/>Multiple Recipients]
     SendUser -.->|Email| UserInbox[ User Email<br/>Auto-Reply]
@@ -152,7 +153,7 @@ The system uses two different email templates, both supporting Turkish/English l
 ### 2. Auto-Reply (To User)
 - **File:** `src/templates/{locale}/auto-reply.html`
 - **Recipient:** The email address in the form
-- **When:** After the form has been answered. One that cannot be sent is logged, and the form counts as sent
+- **When:** It is put into a queue once the notification is out, and sent from there. If Resend cannot take it at that moment, it is tried five more times. One that cannot be sent is logged, and the form counts as sent
 - **Content:** The automatic reply carries nothing the visitor wrote: that the address in the form belongs to the person who filled it in is not known
 - **Subject:** `Mesajınız Alındı - ARTEK` (TR) / `Your Message Received - ARTEK` (EN)
 
@@ -203,6 +204,20 @@ The new one is put in place and tried by sending the form once. The old one is e
 - **`RESEND_API_KEY`:** create a new one in the Resend dashboard, put it in with `wrangler secret put`, try it, delete the old one. If the old one is deleted first, the form is answered with a 500 and the log shows `notification_failed`
 - **`TURNSTILE_SECRET_KEY`:** changed in the settings of the form's widget in the Turnstile dashboard (Rotate Secret Key). The old one holds for two more hours, and the new one is put in in that time. If it is missed, no form can be sent, and the log shows `turnstile_secret_refused`
 
+### The Queue of the Automatic Reply
+
+The automatic reply is sent from the queue `artek-auto-replies` on Cloudflare Queues. The queue is made once, before the worker is deployed:
+
+```bash
+npx wrangler queues create artek-auto-replies --message-retention-period-secs 3600
+```
+
+- **What it holds:** the visitor's email address, the language of the form and the id of the reply. The rest of the form does not go into the queue
+- **How long:** a message stays for at most one hour. The privacy notice of the site states this time: if one changes, so does the other
+- **Tries:** when Resend is busy, down or slow, the reply is tried five more times. The waits between are 30 seconds, then 2, 5, 10 and 20 minutes. An address Resend refuses is not tried again
+- **One email:** every try carries the same id (`Idempotency-Key`), and Resend sends no second email for the same id
+- **Token:** the deploy token needs the permission to edit Queues at Cloudflare
+
 ### Static Configuration
 
 **File:** `src/config.ts`
@@ -216,7 +231,9 @@ export const CONFIG = {
     subjectPrefix: '[ARTEK Contact]',
     devAutoReplyEmail: 'delivered+auto-reply@resend.dev',
     notificationTimeoutMs,                              // how long Resend may take over the notification, 10 seconds
-    autoReplyTimeoutMs,                                 // over the automatic reply, 20 seconds
+    queueTimeoutMs,                                     // over putting the automatic reply into the queue, 5 seconds
+    autoReplyTimeoutMs,                                 // over each try of the automatic reply, 20 seconds
+    autoReplyWaits,                                     // between the tries, from 30 seconds to 20 minutes
   },
   cors: { allowedOrigins, devOrigins, maxAgeSeconds },  // origin allowlist
   turnstile: { expectedHostnames, timeoutMs },          // hostnames of the check
@@ -229,18 +246,18 @@ export const CONFIG = {
 
 For safe testing in development environment:
 
-1. **Auto-Reply Redirect:** No emails are sent to real users, redirected to Resend test address
+1. **Auto-Reply Redirect:** No emails are sent to real users, redirected to Resend test address. `wrangler dev` sets the queue up locally
 2. **Local Origins:** `cors.devOrigins` are added to the origin allowlist
 3. **Hostname Check:** Skipped, since Turnstile's test keys report no real hostname
 4. **Test Emails:** Testing with `delivered@resend.dev` domain
 
 ```typescript
-const autoReplyRecipient = isDevelopment
+const to = isDevelopment
   ? CONFIG.email.devAutoReplyEmail  // Test address
   : data.email;                      // Real user email
 ```
 
-Logs are structured JSON in both environments. A mail that could not be sent is logged as `notification_failed` or `auto_reply_failed`, with the name and the status Resend gives. One that ran out of time has the name `timeout`. The worker's own log lines carry neither what the visitor wrote, nor their address, nor their IP. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days.
+Logs are structured JSON in both environments. A mail that could not be sent is logged as `notification_failed` or `auto_reply_failed`, with the name and the status Resend gives. One that ran out of time has the name `timeout`. An automatic reply that could not be put into the queue is logged as `auto_reply_not_queued`, one whose tries all failed as `auto_reply_given_up`. The worker's own log lines carry neither what the visitor wrote, nor their address, nor their IP. Cloudflare's request log keeps the request headers, the IP address among them, for 7 days.
 
 ---
 

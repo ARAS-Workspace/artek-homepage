@@ -55,11 +55,26 @@ export const CONFIG = {
 		notificationTimeoutMs: 10_000,
 
 		/**
-		 * How long Resend may take over the auto-reply. It is sent after the
-		 * answer, and Cloudflare ends such work after thirty seconds.
+		 * How long the queue may take over an auto-reply. The visitor waits
+		 * for it, and the team has the form by then.
+		 * @example AbortSignal.timeout(CONFIG.email.queueTimeoutMs)
+		 */
+		queueTimeoutMs: 5_000,
+
+		/**
+		 * How long Resend may take over one try of the auto-reply.
 		 * @example signal: AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs)
 		 */
 		autoReplyTimeoutMs: 20_000,
+
+		/**
+		 * How long an auto-reply Resend could not take waits before each new
+		 * try, in seconds. With the tries themselves they stay under the hour
+		 * the queue keeps a message for, and there is one for each retry
+		 * wrangler.jsonc allows (max_retries).
+		 * @example message.retry({ delaySeconds: CONFIG.email.autoReplyWaits[0] })
+		 */
+		autoReplyWaits: [30, 120, 300, 600, 1_200],
 	},
 
 	/**
