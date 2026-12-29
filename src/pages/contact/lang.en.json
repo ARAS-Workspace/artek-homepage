@@ -62,6 +62,7 @@
         "phoneRequired": "Phone number is required",
         "companyRequired": "Company name is required",
         "subjectMinLength": "Subject must be at least 3 characters",
+        "subjectMaxLength": "Subject must be at most 200 characters",
         "messageMinLength": "Message must be at least 10 characters",
         "messageMaxLength": "Message must be at most 5000 characters",
         "securityCheck": "Please complete the security check"

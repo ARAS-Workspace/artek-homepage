@@ -24,8 +24,9 @@ const TURNSTILE_SITE_KEY =
 
 /**
  * The most characters a field may hold: the limits of the mail worker itself
- * (src/config.ts on the branch workers/mail-worker). The inputs take no more,
- * and a message that is longer is said to be so before it is sent.
+ * (src/config.ts on the branch workers/mail-worker). The inputs take no more. A
+ * subject and a message are often pasted: they are taken whole, and one that is
+ * longer is said to be so before it is sent.
  */
 const MAX_LENGTH = {
   name: 100,
@@ -63,6 +64,7 @@ interface ContactFormProps {
         phoneRequired: string;
         companyRequired: string;
         subjectMinLength: string;
+        subjectMaxLength: string;
         messageMinLength: string;
         messageMaxLength: string;
         securityCheck: string;
@@ -215,6 +217,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
 
     if (!formData.subject || formData.subject.trim().length < 3) {
       newErrors.subject = t.form.validation.subjectMinLength;
+    } else if (formData.subject.trim().length > MAX_LENGTH.subject) {
+      newErrors.subject = t.form.validation.subjectMaxLength;
     }
 
     if (!formData.message || formData.message.trim().length < 10) {
@@ -377,7 +381,6 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
           id="subject"
           labelText={t.form.subject.label}
           placeholder={t.form.subject.placeholder}
-          maxLength={MAX_LENGTH.subject}
           value={formData.subject}
           onChange={handleChange}
           invalid={!!errors.subject}
