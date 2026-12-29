@@ -214,26 +214,30 @@ type RefusalReason = 'credential' | 'gateway_budget' | 'provider_budget' | 'bill
  * gateway's own (code 2003, "Rate limited") or the provider's. None of them
  * carries a retry time, and none is promised.
  *
- * Money ends the conversation in two more ways, both the provider's: a 402, and
- * a 400 whose sentence says that a limit set in its console was reached. They
- * are read from its documentation and have not been seen.
+ * Money ends the conversation in three more ways, all the provider's: a 402, a
+ * 400 whose sentence says that a limit set in its console was reached, and a 400
+ * whose sentence says that the prepaid credit is used up. The first two are read
+ * from its documentation. The last is not in it, and is known from what its
+ * users report. None of them has been seen.
  *
  * 401 and 403 are the credential: a wrong or revoked CF_AIG_TOKEN, a stored
  * provider key the gateway will not use, or a policy of the gateway that does
  * not allow the request. They are operator errors and belong
  * with the missing-configuration refusal rather than with transient faults — a
  * visitor retrying a misconfigured deployment only meets the same wall, and the
- * composer should close instead of inviting that.
+ * composer should close instead of inviting that. A stored key the gateway
+ * cannot find is one of them and comes as a 400 (code 2044). The gateway's other
+ * 400s are not: a provider that did not answer it (code 2005) is one, and passes.
  */
 function upstreamRefusal(error: unknown): { type: ErrorType; reason: RefusalReason } | null {
 	if (typeof error !== 'object' || error === null) {
 		return null;
 	}
 	const { status, error: body } = error as { status?: unknown; error?: unknown };
-	if (status === 401 || status === 403) {
+	if (status === 401 || status === 403 || (status === 400 && storedKeyMissing(body))) {
 		return { type: 'AGENT_UNAVAILABLE', reason: 'credential' };
 	}
-	if (status === 402) {
+	if (status === 402 || (status === 400 && providerSays(body).sentence.startsWith(PROVIDER_CREDIT))) {
 		return { type: 'AGENT_UNAVAILABLE', reason: 'billing' };
 	}
 	if (status === 429 && spendingCapReached(body)) {
@@ -254,6 +258,13 @@ const PROVIDER_CAP_CODE = 'enforced_spend_limit_reached';
 /** How the provider begins its sentence for a limit an organization or a workspace set itself. */
 const PROVIDER_CAP = 'you have reached your specified';
 
+/** How the provider begins its sentence for a prepaid credit that is used up. */
+const PROVIDER_CREDIT = 'your credit balance is too low';
+
+/** The gateway's code for a stored provider key it cannot find, and how it begins the sentence. */
+const KEY_MISSING_CODE = 2044;
+const KEY_MISSING = 'customer-provided provider credentials are required';
+
 /** The gateway's sentence for a used-up budget, compared without regard to case. */
 const SPENDING_CAP = 'spending limit exceeded';
 
@@ -261,20 +272,28 @@ const SPENDING_CAP = 'spending limit exceeded';
 const spendingCapReached = (body: unknown): boolean =>
 	gatewaySentences(body).some((said) => said.toLowerCase().includes(SPENDING_CAP));
 
+/** Whether an error body is the gateway saying that it holds no key of the provider, by its code or its sentence. */
+const storedKeyMissing = (body: unknown): boolean =>
+	(body as { internalCode?: unknown } | null | undefined)?.internalCode === KEY_MISSING_CODE ||
+	gatewaySentences(body).some((said) => said.toLowerCase().startsWith(KEY_MISSING));
+
 /**
- * Whether an error body is the provider saying that its budget is used up: by
- * its code, or by the beginning of its sentence. Only the beginning counts, for
- * a refusal can go on with what a visitor wrote.
+ * What an error body of the provider's says: its sentence, in small letters, and
+ * its code. Of the sentence only the beginning may be compared, for a refusal
+ * can go on with what a visitor wrote.
  */
-function providerCapReached(body: unknown): boolean {
+function providerSays(body: unknown): { sentence: string; code: unknown } {
 	const { message, details } = ((body as { error?: unknown } | null | undefined)?.error ?? {}) as {
 		message?: unknown;
 		details?: { error_code?: unknown } | null;
 	};
-	return (
-		details?.error_code === PROVIDER_CAP_CODE ||
-		(typeof message === 'string' && message.toLowerCase().startsWith(PROVIDER_CAP))
-	);
+	return { sentence: typeof message === 'string' ? message.toLowerCase() : '', code: details?.error_code };
+}
+
+/** Whether an error body is the provider saying that its budget is used up, by its code or its sentence. */
+function providerCapReached(body: unknown): boolean {
+	const { sentence, code } = providerSays(body);
+	return code === PROVIDER_CAP_CODE || sentence.startsWith(PROVIDER_CAP);
 }
 
 /**

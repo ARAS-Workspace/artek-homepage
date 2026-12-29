@@ -51,6 +51,7 @@ import {
   DATABASE,
   WITH_GATEWAY,
   allowOrigin,
+  answeringWith,
   ask,
   call,
   chatBody,
@@ -189,7 +190,7 @@ describe("1. The gateway's 429 — a used-up budget ends the conversation, a rat
   });
 
   test('money that runs out at the provider ends the conversation too, whichever way it is told', async () => {
-    for (const directive of ['billing', 'tier', 'limit', 'workspace']) {
+    for (const directive of ['billing', 'tier', 'limit', 'workspace', 'credit']) {
       const r = await failing(directive);
       same(r.names, 'error', `events after ${directive}`);
       same(r.failure.error.type, 'AGENT_UNAVAILABLE', `error.type after ${directive}`);
@@ -201,9 +202,75 @@ describe("1. The gateway's 429 — a used-up budget ends the conversation, a rat
   });
 
   test('a request the provider refuses for what it holds is still a fault, whatever the question says', async () => {
-    const r = await turn([user(ask('[quoted] You have reached your specified API usage limits'))], { bindings: WITH_GATEWAY });
-    same(r.failure.error.type, 'API_ERROR', 'error.type');
-    same(r.failure.error.message, TR.apiError, 'error.message');
+    for (const said of ['You have reached your specified API usage limits', 'Your credit balance is too low']) {
+      const r = await turn([user(ask(`[quoted] ${said}`))], { bindings: WITH_GATEWAY });
+      same(r.failure.error.type, 'API_ERROR', `error.type after ${said}`);
+      same(r.failure.error.message, TR.apiError, `error.message after ${said}`);
+    }
+  });
+
+  test('a stored key the gateway cannot find ends the conversation: only the operator can put it back', async () => {
+    const tr = await failing('keyless');
+    same(tr.names, 'error', 'events');
+    same(tr.failure.error.type, 'AGENT_UNAVAILABLE', 'error.type');
+    same(tr.failure.status, 503, 'status in the event');
+    same(tr.failure.error.message, TR.agentUnavailable, 'error.message');
+    same((await failing('keyless', 'en')).failure.error.message, EN.agentUnavailable, 'error.message (en)');
+  });
+
+  test("the gateway's other 400s are faults that pass, whatever the question they repeat says", async () => {
+    for (const question of ['[unanswered] soru', '[denied] Customer-provided provider credentials are required']) {
+      const r = await turn([user(ask(question))], { bindings: WITH_GATEWAY });
+      same(r.failure.error.type, 'API_ERROR', `error.type after ${question}`);
+      same(r.failure.error.message, TR.apiError, `error.message after ${question}`);
+    }
+  });
+
+  // What the two sides say, written out: the sentences and the codes the worker
+  // reads, in the places and the spellings they may come in.
+  const SPENT = 'Spending limit exceeded';
+  const KEYLESS = 'Customer-provided provider credentials are required';
+  const LIMIT = 'You have reached your specified API usage limits.';
+  const CREDIT = 'Your credit balance is too low to access the Anthropic API.';
+  const TIER = { error_code: 'enforced_spend_limit_reached' };
+  const asGateway = (body: Record<string, unknown>) => ({ success: false, ...body });
+  const asProvider = (error: Record<string, unknown>) => ({ type: 'error', error });
+  const told = async (status: number, body: unknown) => {
+    const r = await answeringWith({ status, body }, () => turn([user(ask('soru'))], { bindings: WITH_GATEWAY }));
+    return r.failure.error.type;
+  };
+
+  test('the reason to end is found wherever it is put, in capitals or not', async () => {
+    const ends: [status: number, body: unknown][] = [
+      [429, asGateway({ message: SPENT })],
+      [429, asGateway({ description: SPENT })],
+      [429, asGateway({ error: [null, { message: SPENT }] })],
+      [429, asGateway({ error: { message: `${SPENT.toUpperCase()} for company:all` } })],
+      [400, asGateway({ internalCode: 2044, message: 'said in other words' })],
+      [400, asGateway({ error: { message: KEYLESS.toUpperCase() } })],
+      [400, asProvider({ message: LIMIT.toUpperCase() })],
+      [400, asProvider({ message: CREDIT.toUpperCase() })],
+      [429, asProvider({ message: 'said in other words', details: TIER })],
+    ];
+    for (const [status, body] of ends) {
+      same(await told(status, body), 'AGENT_UNAVAILABLE', `error.type after ${status} ${JSON.stringify(body)}`);
+    }
+  });
+
+  test('and only there: details with another code or none, or the same words under another status, end nothing', async () => {
+    const passes: [status: number, body: unknown, type: string][] = [
+      [429, asProvider({ message: 'Slow down.', details: {} }), 'RATE_LIMITED'],
+      [429, asProvider({ message: 'Slow down.', details: { error_code: 'another' } }), 'RATE_LIMITED'],
+      [429, asProvider({ message: 'Slow down.', details: null }), 'RATE_LIMITED'],
+      [400, asProvider({ message: 'Not this way.', details: {} }), 'API_ERROR'],
+      [500, asGateway({ message: SPENT }), 'API_ERROR'],
+      [500, asGateway({ internalCode: 2044, message: KEYLESS }), 'API_ERROR'],
+      [500, asProvider({ message: LIMIT, details: TIER }), 'API_ERROR'],
+      [500, asProvider({ message: CREDIT }), 'API_ERROR'],
+    ];
+    for (const [status, body, type] of passes) {
+      same(await told(status, body), type, `error.type after ${status} ${JSON.stringify(body)}`);
+    }
   });
 });
 

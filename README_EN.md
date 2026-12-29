@@ -188,8 +188,8 @@ A refusal after the stream has opened comes in an `error` event with the same `e
 | `CONVERSATION_FULL` | 409 | The conversation reached 256 KiB |
 | `INTEGRITY_VIOLATION` | 409 | This worker did not issue the key, or the history does not anchor in a turn in D1 |
 | `PAYLOAD_TOO_LARGE` | 413 | The body of a session request is larger than 256 KiB |
-| `RATE_LIMITED` | 429 | The session went over 8 requests in 60 seconds (response), or the gateway's rate limit was reached (`error` event) |
-| `AGENT_UNAVAILABLE` | 503 | No gateway is configured (response), the gateway's budget is used up, or the gateway refused the credential (`error` event) |
+| `RATE_LIMITED` | 429 | The session went over 8 requests in 60 seconds (response), or a rate limit of the gateway or of Anthropic was reached (`error` event) |
+| `AGENT_UNAVAILABLE` | 503 | No gateway is configured (response), a spending cap of the gateway or of Anthropic is used up, the Anthropic account has a billing problem, or the credential was refused (`error` event) |
 | `API_ERROR` | 500, 502, 503 | The site's text could not be read (503), the model gave an empty answer (502), or another fault (500) |
 
 The site's chat component closes the composer on `INTEGRITY_VIOLATION`, `CONVERSATION_FULL` and `AGENT_UNAVAILABLE`. On `SESSION_INVALID` it takes the visitor back to the Turnstile check. On the other types it shows the message and the composer stays open. `RATE_LIMITED` carries no retry time.
@@ -231,13 +231,13 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 
   | Refusal                                                                                                                                              | `reason`          | The visitor is told                          |
   |------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------------------------------------|
-  | 401, 403                                                                                                                                             | `credential`      | `AGENT_UNAVAILABLE`, the conversation closes |
+  | 401, 403, or a 400 with the code 2044: the gateway's token, the stored Anthropic key or a policy of the gateway                                      | `credential`      | `AGENT_UNAVAILABLE`, the conversation closes |
   | A 429 whose body says "Spending limit exceeded": the gateway's spending cap                                                                          | `gateway_budget`  | `AGENT_UNAVAILABLE`                          |
   | A 429 with the `error_code` `enforced_spend_limit_reached`, or a 400 that begins with "You have reached your specified": a spending cap at Anthropic | `provider_budget` | `AGENT_UNAVAILABLE`                          |
-  | 402: the billing of the Anthropic account                                                                                                            | `billing`         | `AGENT_UNAVAILABLE`                          |
+  | 402, or a 400 that begins with "Your credit balance is too low": the billing of the Anthropic account                                                | `billing`         | `AGENT_UNAVAILABLE`                          |
   | Any other 429                                                                                                                                        | `rate`            | `RATE_LIMITED`, to try again in a moment     |
 
-  The refusals Anthropic gives for money are read from its documentation and have not been seen live.
+  The refusals Anthropic gives for money are read from its documentation. The sentence for a credit that is used up is not in it, and is read as Anthropic's users report it. None of them has been seen live.
 - The gateway's own settings (authentication, the stored key, the rate limit, the spending caps, the logs) are in the Cloudflare dashboard.
 
 ### Limits

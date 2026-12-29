@@ -188,8 +188,8 @@ Akış açıldıktan sonraki ret aynı `error` ve `status` alanlarıyla bir `err
 | `CONVERSATION_FULL` | 409 | Konuşma 256 KiB'a ulaştı |
 | `INTEGRITY_VIOLATION` | 409 | Anahtarı bu worker vermedi ya da geçmiş D1'deki bir tura bağlanmıyor |
 | `PAYLOAD_TOO_LARGE` | 413 | Oturum isteğinin gövdesi 256 KiB'tan büyük |
-| `RATE_LIMITED` | 429 | Oturum 60 saniyede 8 isteği aştı (yanıt) ya da gateway'in istek sınırı doldu (`error` olayı) |
-| `AGENT_UNAVAILABLE` | 503 | Gateway yapılandırılmamış (yanıt), gateway'in bütçesi doldu ya da gateway kimliği reddetti (`error` olayı) |
+| `RATE_LIMITED` | 429 | Oturum 60 saniyede 8 isteği aştı (yanıt) ya da gateway'in veya Anthropic'in istek sınırı doldu (`error` olayı) |
+| `AGENT_UNAVAILABLE` | 503 | Gateway yapılandırılmamış (yanıt), gateway'in ya da Anthropic'in harcama tavanı doldu, Anthropic hesabının ödemesinde sorun var ya da kimlik reddedildi (`error` olayı) |
 | `API_ERROR` | 500, 502, 503 | Site metni okunamadı (503), model boş cevap verdi (502) ya da başka bir hata (500) |
 
 Sitenin sohbet bileşeni `INTEGRITY_VIOLATION`, `CONVERSATION_FULL` ve `AGENT_UNAVAILABLE`'da yazma alanını kapatır. `SESSION_INVALID`'de ziyaretçiyi Turnstile doğrulamasına geri götürür. Öteki türlerde mesajı gösterir ve yazma alanı açık kalır. `RATE_LIMITED` yeniden deneme süresi taşımaz.
@@ -231,13 +231,13 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 
   | Ret                                                                                                                                            | `reason`          | Ziyaretçiye                                 |
   |------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------------------------------|
-  | 401, 403                                                                                                                                       | `credential`      | `AGENT_UNAVAILABLE`, konuşma kapanır        |
+  | 401, 403 ya da kodu 2044 olan 400: gateway token'ı, saklı Anthropic anahtarı ya da gateway'in bir politikası                                   | `credential`      | `AGENT_UNAVAILABLE`, konuşma kapanır        |
   | Gövdesinde "Spending limit exceeded" geçen 429: gateway'in harcama tavanı                                                                      | `gateway_budget`  | `AGENT_UNAVAILABLE`                         |
   | `error_code`'u `enforced_spend_limit_reached` olan 429 ya da "You have reached your specified" ile başlayan 400: Anthropic'teki harcama tavanı | `provider_budget` | `AGENT_UNAVAILABLE`                         |
-  | 402: Anthropic hesabının ödemesi                                                                                                               | `billing`         | `AGENT_UNAVAILABLE`                         |
+  | 402 ya da "Your credit balance is too low" ile başlayan 400: Anthropic hesabının ödemesi                                                       | `billing`         | `AGENT_UNAVAILABLE`                         |
   | Öteki 429'lar                                                                                                                                  | `rate`            | `RATE_LIMITED`, biraz sonra yeniden denenir |
 
-  Anthropic'in para yüzünden verdiği retler belgesine göre tanınır, canlıda görülmedi.
+  Anthropic'in para yüzünden verdiği retler belgesine göre tanınır. Kredinin bittiğini söyleyen cümle belgede yoktur, Anthropic kullanıcılarının aktardığı haliyle tanınır. Hiçbiri canlıda görülmedi.
 - Gateway'in kendi ayarları (kimlik doğrulama, saklı anahtar, istek sınırı, harcama tavanları, günlükler) Cloudflare panelindedir.
 
 ### Sınırlar

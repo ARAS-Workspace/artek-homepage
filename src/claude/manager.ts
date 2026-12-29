@@ -96,10 +96,12 @@ const WITHHELD = 'the text of this error is kept out of the log: it can quote th
  *
  * The text of the error stays out when it was written on the other side, or
  * quotes what was read from it: a refusal can repeat the message it refuses,
- * and the parser quotes the piece of an answer it could not read. The lines
- * this worker writes hold nothing a visitor wrote and nothing the model
- * answered. The SDK has one line of its own: it writes a piece of the stream
- * it cannot read to the console, and takes no setting for it.
+ * and the parser quotes the piece of an answer it could not read. An error with
+ * a status is an answer of the other side, whatever its form: where that is no
+ * JSON, the SDK makes the whole of it the text of the error. The lines this
+ * worker writes hold nothing a visitor wrote and nothing the model answered.
+ * The SDK has one line of its own: it writes a piece of the stream it cannot
+ * read to the console, and takes no setting for it.
  * @example const failure = describeFailure(error); logError('chat_failed', failure.message, failure.data);
  */
 export function describeFailure(error: unknown): { message: string; data: Record<string, unknown> } {
@@ -110,7 +112,7 @@ export function describeFailure(error: unknown): { message: string; data: Record
 		error: answered,
 		cause,
 	} = (error ?? {}) as { status?: unknown; type?: unknown; requestID?: unknown; error?: unknown; cause?: unknown };
-	const isQuoting = answered !== undefined || cause instanceof SyntaxError;
+	const isQuoting = status !== undefined || answered !== undefined || cause instanceof SyntaxError;
 	const message = error instanceof Error ? error.message : String(error);
 	return {
 		message: isQuoting ? WITHHELD : message,

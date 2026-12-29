@@ -53,6 +53,7 @@ import {
   SITE_HOSTNAME,
   SLOW_MS,
   WITH_GATEWAY,
+  answeringWith,
   ask,
   assistant,
   call,
@@ -298,6 +299,7 @@ describe('3. What the log leaves out — the conversation, the address and the k
     const expected: Record<string, string> = {
       quoted: 'chat_failed',
       denied: 'chat_failed',
+      unanswered: 'chat_failed',
       midway: 'chat_failed',
       500: 'chat_failed',
       cut: 'chat_failed',
@@ -312,6 +314,8 @@ describe('3. What the log leaves out — the conversation, the address and the k
       tier: 'upstream_refused',
       limit: 'upstream_refused',
       workspace: 'upstream_refused',
+      credit: 'upstream_refused',
+      keyless: 'upstream_refused',
       length: 'chat_incomplete',
       refusal: 'chat_incomplete',
       empty: 'chat_empty_response',
@@ -320,6 +324,20 @@ describe('3. What the log leaves out — the conversation, the address and the k
       const question = ask(`[${directive}] ${SECRET}`);
       const events = await heldBack(directive, () => turn([user(question)], { bindings: WITH_GATEWAY, headers }));
       same(events.map((one) => one.event).join(), event, `events after ${directive}`);
+    }
+  });
+
+  test('an answer that is no JSON leaves none of itself: the SDK makes the whole of it the text of the error', async () => {
+    const answers: [status: number, body: string, event: string][] = [
+      [500, `upstream error while handling: ${SECRET}`, 'chat_failed'],
+      [500, `{"type":"error","error":{"message":"${SECRET}`, 'chat_failed'],
+      [502, `<html><body>Bad gateway: ${SECRET}</body></html>`, 'chat_failed'],
+      [429, `too many: ${SECRET}`, 'upstream_refused'],
+    ];
+    for (const [status, body, event] of answers) {
+      const events = await heldBack(body, () => answeringWith({ status, body }, () => answering([user(ask('soru'))])));
+      same(events.map((one) => one.event).join(), event, `events after ${body}`);
+      same(events[0].status, status, `status after ${body}`);
     }
   });
 
@@ -428,6 +446,8 @@ describe('3. What the log leaves out — the conversation, the address and the k
       limit: ['provider_budget', 'error'],
       workspace: ['provider_budget', 'error'],
       billing: ['billing', 'error'],
+      credit: ['billing', 'error'],
+      keyless: ['credential', 'error'],
     };
     for (const [directive, [reason, level]] of Object.entries(reasons)) {
       const line = await told(directive);
@@ -439,6 +459,9 @@ describe('3. What the log leaves out — the conversation, the address and the k
     same(limited.code, 2003, "the gateway's code");
     same((await told('cap')).message, 'Spending limit exceeded', "a policy's own sentence");
     same((await told('blocked')).message, 'Access denied by policy', "a policy's own sentence");
+    const keyless = await told('keyless');
+    same(keyless.message, 'Customer-provided provider credentials are required for this request', "the gateway's own sentence");
+    same(keyless.code, 2044, "the gateway's code");
     const unpaid = await told('billing');
     same(unpaid.status, 402, 'status');
     same(unpaid.type, 'billing_error', 'type');
@@ -446,11 +469,11 @@ describe('3. What the log leaves out — the conversation, the address and the k
   });
 
   test('a secret Turnstile does not take is an error of its own: no visitor can open a session', async () => {
-    for (const code of ['invalid-input-secret', 'missing-input-secret']) {
-      const events = await heldBack(code, () => openSession({ success: false, 'error-codes': [code] }, { headers }));
+    for (const codes of [['invalid-input-secret'], ['missing-input-secret'], ['timeout-or-duplicate', 'invalid-input-secret']]) {
+      const events = await heldBack(codes.join(), () => openSession({ success: false, 'error-codes': codes }, { headers }));
       same(events.map((one) => one.event).join(), 'turnstile_secret_refused,session_turnstile_rejected', 'events');
       same(events[0].level, 'error', 'level');
-      same(JSON.stringify(events[0].errorCodes), JSON.stringify([code]), 'errorCodes');
+      same(JSON.stringify(events[0].errorCodes), JSON.stringify(codes), 'errorCodes');
     }
   });
 

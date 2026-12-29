@@ -216,13 +216,16 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // keeps every request it receives, and the first word of the visitor's last
 // message can ask it to misbehave: `[429]`, `[401]`, `[403]`, `[500]`,
 // `[empty]`, `[cut]`, `[stall]`, and as the gateway itself `[rate]` (its rate
-// limit) and `[spend]` (its budget used up). `[slow]` pauses for SLOW_MS after
-// the first piece of the answer. It stops short of a whole answer on
+// limit), `[spend]` (its budget used up), `[keyless]` (no stored key of the
+// provider) and `[unanswered]` (a provider that did not answer it). `[slow]`
+// pauses for SLOW_MS after the first piece of the answer. It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
 // the worker does not expect). `[cap]`, `[listed]` and `[blocked]` are a policy of
 // the gateway, its budget used up and a request it does not allow. `[billing]`,
-// `[tier]`, `[limit]` and `[workspace]` are the provider refusing for money.
+// `[tier]`, `[limit]`, `[workspace]` and `[credit]` are the provider refusing for
+// money. A test that needs an answer of another form writes it itself
+// (`answeringWith`).
 // The provider's failures repeat the
 // question back wherever they carry a sentence of their own: `[quoted]` refuses
 // the request with it, `[denied]` does so as the gateway, `[midway]` ends an
@@ -254,26 +257,34 @@ const UPSTREAM_ERRORS: Record<string, string> = {
   500: 'api_error',
 };
 /**
- * The gateway's own 429s, in the envelope it sends its errors in. `rate` is
- * its rate limit as the site's gateway sent it on 2026-12-24. `spend` is a
- * budget used up, with the sentence Cloudflare's documentation gives for it:
- * it has not been seen from the gateway, and no code is documented for it.
+ * The gateway's own refusals, in the envelope it sends its errors in. `rate` is
+ * its rate limit as the site's gateway sent it on 2026-12-24. The others have
+ * not been seen from it. `spend` is a budget used up, with the sentence
+ * Cloudflare's documentation gives for it, which gives no code. `keyless` and
+ * `unanswered` have both, the code and the sentence, from its list of errors
+ * (developers.cloudflare.com/ai-gateway/reference/troubleshooting, read on
+ * 2026-12-29).
  */
-const GATEWAY_REFUSALS: Record<string, { code?: number; message: string }> = {
-  rate: { code: 2003, message: 'Rate limited' },
-  spend: { message: 'Spending limit exceeded' },
+const GATEWAY_REFUSALS: Record<string, { status: number; code?: number; message: string }> = {
+  rate: { status: 429, code: 2003, message: 'Rate limited' },
+  spend: { status: 429, message: 'Spending limit exceeded' },
+  keyless: { status: 400, code: 2044, message: 'Customer-provided provider credentials are required for this request' },
+  unanswered: { status: 400, code: 2005, message: 'Failed to get response from provider' },
 };
 /**
  * The provider refusing for money, as its documentation says it does it
  * (platform.claude.com/docs, "Errors" and "Rate limits", read on 2026-12-28).
  * None of them has been seen from it. The cap of the usage tier is told by a
  * code, the limits an organization sets itself by the beginning of a sentence.
+ * The sentence of `credit`, the prepaid credit used up, is not in those pages:
+ * it is the one the provider's users report.
  */
 const PROVIDER_REFUSALS: Record<string, { status: number; type: string; message: string; code?: string }> = {
   billing: { status: 402, type: 'billing_error', message: 'There is an issue with billing.' },
   tier: { status: 429, type: 'rate_limit_error', message: 'A cap was reached.', code: 'enforced_spend_limit_reached' },
   limit: { status: 400, type: 'invalid_request_error', message: 'You have reached your specified API usage limits.' },
   workspace: { status: 400, type: 'invalid_request_error', message: 'You have reached your specified workspace API usage limits.' },
+  credit: { status: 400, type: 'invalid_request_error', message: 'Your credit balance is too low to access the Anthropic API.' },
 };
 /**
  * What a policy of the gateway answers with, as its documentation shows it
@@ -329,6 +340,12 @@ export interface ContextCall {
   cache: string | undefined;
 }
 
+/** An answer a test writes itself, in place of the model's. A body that is a string goes out as it is, as text. */
+export interface OwnAnswer {
+  status: number;
+  body: unknown;
+}
+
 export interface Upstream {
   /**
    * What the site does when it is asked. `missing` is a site that does not serve
@@ -342,6 +359,8 @@ export interface Upstream {
   /** Whether the site's own address is answered here as well. */
   siteItself: boolean;
   modelRequests: ModelRequest[];
+  /** What the model's side answers while a test says it itself. */
+  ownAnswer: OwnAnswer | null;
   /** Null, and siteverify is not answered here. */
   turnstile: Turnstile | null;
   siteverifyRequests: SiteverifyRequest[];
@@ -361,6 +380,7 @@ export const upstream: Upstream = {
   contextCalls: [],
   siteItself: false,
   modelRequests: [],
+  ownAnswer: null,
   turnstile: null,
   siteverifyRequests: [],
   unlimited: [],
@@ -369,11 +389,26 @@ export const upstream: Upstream = {
   strays: [],
 };
 
+/** What `run` makes while the model's side answers with `answer`. */
+export async function answeringWith<T>(answer: OwnAnswer, run: () => Promise<T>): Promise<T> {
+  upstream.ownAnswer = answer;
+  try {
+    return await run();
+  } finally {
+    upstream.ownAnswer = null;
+  }
+}
+
 const encoder = new TextEncoder();
 const eventOf = (data: Record<string, unknown> & { type: string }) =>
   encoder.encode(`event: ${data.type}\ndata: ${JSON.stringify(data)}\n\n`);
 
 function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Response {
+  if (upstream.ownAnswer) {
+    const { status, body } = upstream.ownAnswer;
+    return typeof body === 'string' ? new Response(body, { status }) : Response.json(body, { status });
+  }
+
   // The visitor's last message: the worker sends today's date after it.
   const question = [...record.body.messages].reverse().find((message) => message.role === 'user')?.content ?? '';
   const directive = question.match(/^\[(\w+)]/)?.[1] ?? '';
@@ -408,7 +443,7 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
 
   const refusal = GATEWAY_REFUSALS[directive];
   if (refusal) {
-    const { code, message } = refusal;
+    const { status, code, message } = refusal;
     const coded = code === undefined ? {} : { code };
     const body = JSON.stringify({
       success: false,
@@ -416,12 +451,12 @@ function answerAsModel(record: ModelRequest, signal?: AbortSignal | null): Respo
       messages: [],
       error: [{ ...coded, message }],
       name: 'AiGatewayError',
-      httpCode: 429,
+      httpCode: status,
       ...(code === undefined ? {} : { internalCode: code }),
       message,
       description: message,
     });
-    return new Response(body, { status: 429, headers: { 'content-type': 'application/json' } });
+    return new Response(body, { status, headers: { 'content-type': 'application/json' } });
   }
 
   const usage = { ...FAKE_USAGE, output_tokens: 1 };
