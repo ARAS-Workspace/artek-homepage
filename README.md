@@ -231,7 +231,7 @@ Yanıtlar yalnız listedeki kökenlere açılır: `https://www.artek.tc`, `https
 
   | Ret                                                                                                                                            | `reason`          | Ziyaretçiye                                 |
   |------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------------------------------|
-  | 401, 403 ya da kodu 2044 olan 400: gateway token'ı, saklı Anthropic anahtarı ya da gateway'in bir politikası                                   | `credential`      | `AGENT_UNAVAILABLE`, konuşma kapanır        |
+  | 401, 403 ya da kodu 2040 veya 2044 olan 400: gateway token'ı, saklı Anthropic anahtarı ya da gateway'in bir politikası                         | `credential`      | `AGENT_UNAVAILABLE`, konuşma kapanır        |
   | Gövdesinde "Spending limit exceeded" geçen 429: gateway'in harcama tavanı                                                                      | `gateway_budget`  | `AGENT_UNAVAILABLE`                         |
   | `error_code`'u `enforced_spend_limit_reached` olan 429 ya da "You have reached your specified" ile başlayan 400: Anthropic'teki harcama tavanı | `provider_budget` | `AGENT_UNAVAILABLE`                         |
   | 402 ya da "Your credit balance is too low" ile başlayan 400: Anthropic hesabının ödemesi                                                       | `billing`         | `AGENT_UNAVAILABLE`                         |

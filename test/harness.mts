@@ -216,9 +216,10 @@ export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 // keeps every request it receives, and the first word of the visitor's last
 // message can ask it to misbehave: `[429]`, `[401]`, `[403]`, `[500]`,
 // `[empty]`, `[cut]`, `[stall]`, and as the gateway itself `[rate]` (its rate
-// limit), `[spend]` (its budget used up), `[keyless]` (no stored key of the
-// provider) and `[unanswered]` (a provider that did not answer it). `[slow]`
-// pauses for SLOW_MS after the first piece of the answer. It stops short of a whole answer on
+// limit), `[spend]` (its budget used up), `[misnamed]` and `[keyless]` (no stored
+// key of the provider, under the name asked for or at all) and `[unanswered]` (a
+// provider that did not answer it). `[slow]` pauses for SLOW_MS after the first
+// piece of the answer. It stops short of a whole answer on
 // `[length]` and `[spent]` (its length, after some text or before any),
 // `[refusal]` (declined, in the category `cyber`) and `[paused]` (a stop
 // the worker does not expect). `[cap]`, `[listed]` and `[blocked]` are a policy of
@@ -257,9 +258,9 @@ const UPSTREAM_ERRORS: Record<string, string> = {
   500: 'api_error',
 };
 /**
- * The gateway's own refusals, in the envelope it sends its errors in. `rate` is
- * its rate limit as the site's gateway sent it on 2026-12-24. The others have
- * not been seen from it. `spend` is a budget used up, with the sentence
+ * The gateway's own refusals, in the envelope it sends its errors in. `rate`, its
+ * rate limit, and `misnamed`, a name no key is stored under, are as the site's
+ * gateway sent them on 2026-12-24. The others have not been seen from it. `spend` is a budget used up, with the sentence
  * Cloudflare's documentation gives for it, which gives no code. `keyless` and
  * `unanswered` have both, the code and the sentence, from its list of errors
  * (developers.cloudflare.com/ai-gateway/reference/troubleshooting, read on
@@ -268,6 +269,7 @@ const UPSTREAM_ERRORS: Record<string, string> = {
 const GATEWAY_REFUSALS: Record<string, { status: number; code?: number; message: string }> = {
   rate: { status: 429, code: 2003, message: 'Rate limited' },
   spend: { status: 429, message: 'Spending limit exceeded' },
+  misnamed: { status: 400, code: 2040, message: "Provider 'anthropic' has no BYOK credential named 'no-such-alias'. Configured aliases: 'default'" },
   keyless: { status: 400, code: 2044, message: 'Customer-provided provider credentials are required for this request' },
   unanswered: { status: 400, code: 2005, message: 'Failed to get response from provider' },
 };

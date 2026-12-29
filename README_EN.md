@@ -231,7 +231,7 @@ Responses are open to the listed origins only: `https://www.artek.tc`, `https://
 
   | Refusal                                                                                                                                              | `reason`          | The visitor is told                          |
   |------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------------------------------------|
-  | 401, 403, or a 400 with the code 2044: the gateway's token, the stored Anthropic key or a policy of the gateway                                      | `credential`      | `AGENT_UNAVAILABLE`, the conversation closes |
+  | 401, 403, or a 400 with the code 2040 or 2044: the gateway's token, the stored Anthropic key or a policy of the gateway                              | `credential`      | `AGENT_UNAVAILABLE`, the conversation closes |
   | A 429 whose body says "Spending limit exceeded": the gateway's spending cap                                                                          | `gateway_budget`  | `AGENT_UNAVAILABLE`                          |
   | A 429 with the `error_code` `enforced_spend_limit_reached`, or a 400 that begins with "You have reached your specified": a spending cap at Anthropic | `provider_budget` | `AGENT_UNAVAILABLE`                          |
   | 402, or a 400 that begins with "Your credit balance is too low": the billing of the Anthropic account                                                | `billing`         | `AGENT_UNAVAILABLE`                          |

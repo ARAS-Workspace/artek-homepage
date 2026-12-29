@@ -226,8 +226,10 @@ type RefusalReason = 'credential' | 'gateway_budget' | 'provider_budget' | 'bill
  * with the missing-configuration refusal rather than with transient faults — a
  * visitor retrying a misconfigured deployment only meets the same wall, and the
  * composer should close instead of inviting that. A stored key the gateway
- * cannot find is one of them and comes as a 400 (code 2044). The gateway's other
- * 400s are not: a provider that did not answer it (code 2005) is one, and passes.
+ * cannot find is one of them and comes as a 400: code 2040 for a name no key is
+ * stored under, which it was seen to send, and 2044, from its documentation, for
+ * no key at all. The gateway's other 400s are not: a provider that did not answer
+ * it (code 2005) is one, and passes.
  */
 function upstreamRefusal(error: unknown): { type: ErrorType; reason: RefusalReason } | null {
 	if (typeof error !== 'object' || error === null) {
@@ -261,8 +263,8 @@ const PROVIDER_CAP = 'you have reached your specified';
 /** How the provider begins its sentence for a prepaid credit that is used up. */
 const PROVIDER_CREDIT = 'your credit balance is too low';
 
-/** The gateway's code for a stored provider key it cannot find, and how it begins the sentence. */
-const KEY_MISSING_CODE = 2044;
+/** The gateway's codes for a stored provider key it cannot find, and how it begins the sentence of the second. */
+const KEY_MISSING_CODES: readonly unknown[] = [2040, 2044];
 const KEY_MISSING = 'customer-provided provider credentials are required';
 
 /** The gateway's sentence for a used-up budget, compared without regard to case. */
@@ -274,7 +276,7 @@ const spendingCapReached = (body: unknown): boolean =>
 
 /** Whether an error body is the gateway saying that it holds no key of the provider, by its code or its sentence. */
 const storedKeyMissing = (body: unknown): boolean =>
-	(body as { internalCode?: unknown } | null | undefined)?.internalCode === KEY_MISSING_CODE ||
+	KEY_MISSING_CODES.includes((body as { internalCode?: unknown } | null | undefined)?.internalCode) ||
 	gatewaySentences(body).some((said) => said.toLowerCase().startsWith(KEY_MISSING));
 
 /**

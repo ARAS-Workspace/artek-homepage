@@ -315,6 +315,7 @@ describe('3. What the log leaves out — the conversation, the address and the k
       limit: 'upstream_refused',
       workspace: 'upstream_refused',
       credit: 'upstream_refused',
+      misnamed: 'upstream_refused',
       keyless: 'upstream_refused',
       length: 'chat_incomplete',
       refusal: 'chat_incomplete',
@@ -447,6 +448,7 @@ describe('3. What the log leaves out — the conversation, the address and the k
       workspace: ['provider_budget', 'error'],
       billing: ['billing', 'error'],
       credit: ['billing', 'error'],
+      misnamed: ['credential', 'error'],
       keyless: ['credential', 'error'],
     };
     for (const [directive, [reason, level]] of Object.entries(reasons)) {
@@ -462,6 +464,7 @@ describe('3. What the log leaves out — the conversation, the address and the k
     const keyless = await told('keyless');
     same(keyless.message, 'Customer-provided provider credentials are required for this request', "the gateway's own sentence");
     same(keyless.code, 2044, "the gateway's code");
+    same((await told('misnamed')).code, 2040, "the gateway's code");
     const unpaid = await told('billing');
     same(unpaid.status, 402, 'status');
     same(unpaid.type, 'billing_error', 'type');

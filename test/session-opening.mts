@@ -201,6 +201,10 @@ describe("3. Turnstile's answer decides — 403 when the challenge does not hold
     refused(en, 403, 'TURNSTILE_FAILED');
     turkish(message(tr));
     english(message(en));
+    // The button beneath the sentence asks for another check. A page loaded anew
+    // would take an answer that is not finished off the screen.
+    expect(/yeniden deneyin/.test(message(tr)) && !/yenile/.test(message(tr)), `the visitor is told: ${message(tr)}`);
+    expect(/try again/.test(message(en)) && !/refresh|reload/.test(message(en)), `the visitor is told: ${message(en)}`);
   });
 
   test('a challenge solved on another hostname is 403', async () => {

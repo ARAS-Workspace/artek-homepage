@@ -18,8 +18,9 @@
  * whole site. They are told apart because a visitor is asked to do different
  * things. A used-up budget ends the conversation (AGENT_UNAVAILABLE); a rate
  * passes in a moment, and the visitor is asked to try again (RATE_LIMITED).
- * Only the budget is named by what the gateway says. Every other 429 is a
- * rate: the gateway's own (code 2003) and the model's.
+ * The gateway names its budget in what it says, and the provider names its own
+ * caps and its billing, under a 429 and other codes. Every other 429 is a rate:
+ * the gateway's own (code 2003) and the model's.
  *
  * The third is the worker's own. Each session token may send eight chat
  * requests in sixty seconds, counted by the Rate Limiting binding
@@ -210,12 +211,14 @@ describe("1. The gateway's 429 — a used-up budget ends the conversation, a rat
   });
 
   test('a stored key the gateway cannot find ends the conversation: only the operator can put it back', async () => {
-    const tr = await failing('keyless');
-    same(tr.names, 'error', 'events');
-    same(tr.failure.error.type, 'AGENT_UNAVAILABLE', 'error.type');
-    same(tr.failure.status, 503, 'status in the event');
-    same(tr.failure.error.message, TR.agentUnavailable, 'error.message');
-    same((await failing('keyless', 'en')).failure.error.message, EN.agentUnavailable, 'error.message (en)');
+    for (const directive of ['misnamed', 'keyless']) {
+      const tr = await failing(directive);
+      same(tr.names, 'error', `events after ${directive}`);
+      same(tr.failure.error.type, 'AGENT_UNAVAILABLE', `error.type after ${directive}`);
+      same(tr.failure.status, 503, `status in the event after ${directive}`);
+      same(tr.failure.error.message, TR.agentUnavailable, `error.message after ${directive}`);
+      same((await failing(directive, 'en')).failure.error.message, EN.agentUnavailable, `error.message after ${directive} (en)`);
+    }
   });
 
   test("the gateway's other 400s are faults that pass, whatever the question they repeat says", async () => {
@@ -265,6 +268,7 @@ describe("1. The gateway's 429 — a used-up budget ends the conversation, a rat
       [400, asProvider({ message: 'Not this way.', details: {} }), 'API_ERROR'],
       [500, asGateway({ message: SPENT }), 'API_ERROR'],
       [500, asGateway({ internalCode: 2044, message: KEYLESS }), 'API_ERROR'],
+      [500, asGateway({ internalCode: 2040 }), 'API_ERROR'],
       [500, asProvider({ message: LIMIT, details: TIER }), 'API_ERROR'],
       [500, asProvider({ message: CREDIT }), 'API_ERROR'],
     ];
