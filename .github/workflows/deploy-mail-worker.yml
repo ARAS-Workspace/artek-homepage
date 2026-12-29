@@ -100,6 +100,14 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           EOF
 
+      - name: Hold the queue to one hour
+        # The site's privacy notice says that an auto-reply waits for one hour
+        # at most. That time is a setting of the queue, and `wrangler deploy`
+        # does not carry it: where there is no queue it makes one by itself,
+        # which keeps a message for four days. This writes the time before
+        # every deploy, and ends the run where there is no queue.
+        run: npx dotenv -- wrangler queues update artek-auto-replies --message-retention-period-secs 3600
+
       - name: Deploy to Cloudflare Workers
         run: npm run deploy
 

@@ -213,7 +213,7 @@ npx wrangler queues create artek-auto-replies --message-retention-period-secs 36
 ```
 
 - **İçeriği:** ziyaretçinin e-posta adresi, formun dili ve yanıtın kimliği. Formun geri kalanı kuyruğa girmez
-- **Süresi:** bir mesaj en fazla bir saat durur. Sitenin KVKK metni bu süreyi söyler, biri değişirse öteki de değişir
+- **Süresi:** bir mesaj en fazla bir saat durur. Sitenin KVKK metni bu süreyi söyler, biri değişirse öteki de değişir. Süre kuyruğun kendi ayarıdır, iş akışı onu her deploy'dan önce yeniden yazar ve kuyruk yoksa durur. `wrangler deploy` tek başına koşarsa olmayan kuyruğu kendisi kurar, o kuyruk mesajı dört gün tutar
 - **Denemeler:** Resend meşgul, kapalı ya da yavaşsa yanıt beş kez daha denenir. Aralar sırasıyla 30 saniye, 2, 5, 10 ve 20 dakikadır. Resend'in reddettiği bir adres yeniden denenmez
 - **Tek e-posta:** her deneme aynı kimliği taşır (`Idempotency-Key`), Resend aynı kimlikle ikinci bir e-posta göndermez
 - **Token:** deploy token'ının Cloudflare'de Queues'u düzenleme izni olmalıdır
@@ -280,7 +280,7 @@ Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
 .github/scripts/deploy.sh
 ```
 
-Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar ve `wrangler deploy` ile yayınlar.
+Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar, kuyruğun süresini yazar ve `wrangler deploy` ile yayınlar.
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
 - **Sıra:** İngilizce otomatik yanıt sitenin İngilizce sayfasına bağlanır (`https://www.artek.tc/en`). Site bu sayfayla production'a çıkmadan worker deploy edilmez. İş akışı deploy'dan önce sayfayı ister. 404 ya da İngilizce olmayan bir sayfa deploy'u durdurur. Başka bir cevap uyarı olarak yazılır ve deploy sürer, bu yüzden uyarılar okunur

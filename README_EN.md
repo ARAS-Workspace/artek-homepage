@@ -213,7 +213,7 @@ npx wrangler queues create artek-auto-replies --message-retention-period-secs 36
 ```
 
 - **What it holds:** the visitor's email address, the language of the form and the id of the reply. The rest of the form does not go into the queue
-- **How long:** a message stays for at most one hour. The privacy notice of the site states this time: if one changes, so does the other
+- **How long:** a message stays for at most one hour. The privacy notice of the site states this time: if one changes, so does the other. The time is a setting of the queue. The workflow writes it anew before every deploy, and ends where there is no queue. `wrangler deploy` on its own makes a queue that is not there, and that one keeps a message for four days
 - **Tries:** when Resend is busy, down or slow, the reply is tried five more times. The waits between are 30 seconds, then 2, 5, 10 and 20 minutes. An address Resend refuses is not tried again
 - **One email:** every try carries the same id (`Idempotency-Key`), and Resend sends no second email for the same id
 - **Token:** the deploy token needs the permission to edit Queues at Cloudflare
@@ -280,7 +280,7 @@ A deploy is only asked for by hand, and only from this branch:
 .github/scripts/deploy.sh
 ```
 
-The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck and publishes with `wrangler deploy`.
+The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck, writes the time of the queue and publishes with `wrangler deploy`.
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, removed when the job ends)
 - **Order:** the English automatic reply links to the English page of the site (`https://www.artek.tc/en`). The worker is not deployed before the site is in production with that page. The workflow asks for the page before the deploy. A 404, or a page that is not in English, ends it with an error. Any other answer is written as a warning and the deploy goes on, so the warnings are to be read

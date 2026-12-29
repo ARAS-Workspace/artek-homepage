@@ -30,10 +30,25 @@ import type { AutoReply, ContactRequest, Env } from './types';
  * it gives a request that could not be made.
  */
 
+/** What Resend's client hands on as the error: the JSON of the answer as it came, which can be `null` or lack either field. */
+type Failure = { name?: string; statusCode?: number | null } | null;
+
 /** Tell the log why a mail did not go out: `limit` is the signal that ended it if it took too long. */
-function logFailure(event: string, error: { name: string; statusCode: number | null }, limit: AbortSignal): void {
+function logFailure(event: string, error: Failure, limit: AbortSignal): void {
 	const reason = limit.aborted ? 'timed out' : 'refused';
-	logError(event, reason, { name: limit.aborted ? 'timeout' : error.name, status: error.statusCode });
+	logError(event, reason, { name: limit.aborted ? 'timeout' : error?.name, status: error?.statusCode });
+}
+
+/**
+ * Whether Resend refused a mail, so that another try would be refused as well:
+ * it answered with a 4xx. A 429 is no refusal but about the moment, and neither
+ * is the 409 it gives while an earlier try with the same id is under way. An
+ * answer without a status is not taken for one: a gateway before Resend can
+ * write its own.
+ */
+function isRefusal(error: Failure): boolean {
+	const status = error?.statusCode ?? 0;
+	return status >= 400 && status < 500 && status !== 429 && error?.name !== 'concurrent_idempotent_requests';
 }
 
 /**
@@ -54,7 +69,7 @@ export function parseRecipientEmails(emails: string | undefined): string[] {
 export async function sendNotification(env: Env, recipients: string[], data: ContactRequest): Promise<boolean> {
 	const limit = AbortSignal.timeout(CONFIG.email.notificationTimeoutMs);
 	try {
-		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
+		const { data: sent, error } = await new Resend(env.RESEND_API_KEY).emails.send(
 			{
 				from: `${CONFIG.email.fromNameContactForm} <${CONFIG.email.fromAddress}>`,
 				to: recipients,
@@ -64,7 +79,8 @@ export async function sendNotification(env: Env, recipients: string[], data: Con
 			},
 			{ signal: limit },
 		);
-		if (error) {
+		// By what was sent, not by the error: that can be `null` for a mail that is not out.
+		if (!sent) {
 			logFailure('notification_failed', error, limit);
 			return false;
 		}
@@ -109,7 +125,7 @@ export async function queueAutoReply(env: Env, data: ContactRequest): Promise<vo
 export async function sendAutoReply(env: Env, reply: AutoReply): Promise<boolean> {
 	const limit = AbortSignal.timeout(CONFIG.email.autoReplyTimeoutMs);
 	try {
-		const { error } = await new Resend(env.RESEND_API_KEY).emails.send(
+		const { data: sent, error } = await new Resend(env.RESEND_API_KEY).emails.send(
 			{
 				from: `${CONFIG.email.fromNameAutoReply} <${CONFIG.email.fromAddress}>`,
 				to: reply.to,
@@ -118,11 +134,11 @@ export async function sendAutoReply(env: Env, reply: AutoReply): Promise<boolean
 			},
 			{ signal: limit, idempotencyKey: `auto-reply/${reply.id}` },
 		);
-		if (!error) {
+		if (sent) {
 			return false;
 		}
 		logFailure('auto_reply_failed', error, limit);
-		return error.statusCode === null || error.statusCode === 429 || error.statusCode >= 500;
+		return !isRefusal(error);
 	} catch (error) {
 		logError('auto_reply_failed', error);
 		return true;
