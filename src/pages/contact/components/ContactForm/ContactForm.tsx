@@ -3,6 +3,7 @@
  */
 
 import React, { useState, useRef, useEffect } from 'react';
+import { flushSync } from 'react-dom';
 import { Form, TextInput, TextArea, Button, InlineNotification } from '@carbon/react';
 import type { ContactFormData, ContactFormResponse, FormErrors } from './types';
 import type { Locale } from '@shared/i18n';
@@ -196,7 +197,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
     setErrors((prev) => ({ ...prev, [id]: undefined }));
   };
 
-  const validateForm = (): boolean => {
+  /** Marks what is wrong, and returns the first field of it in the order of the form. */
+  const validateForm = (): string | undefined => {
     const newErrors: FormErrors = {};
 
     if (!formData.name || formData.name.trim().length < 2) {
@@ -231,19 +233,23 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
       newErrors.turnstile = t.form.validation.securityCheck;
     }
 
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
+    // Drawn at once: a field that gets the focus is read out with the sentence beside it.
+    flushSync(() => setErrors(newErrors));
+    return Object.keys(newErrors)[0];
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!validateForm()) {
+    // What was said of an earlier form is not about this one.
+    setSubmitStatus({ type: null, message: '' });
+    const wrong = validateForm();
+    if (wrong) {
+      document.getElementById(wrong)?.focus();
       return;
     }
 
     setIsSubmitting(true);
-    setSubmitStatus({ type: null, message: '' });
 
     try {
       const payload: ContactFormData = {
