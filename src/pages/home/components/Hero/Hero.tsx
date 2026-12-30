@@ -60,6 +60,7 @@ export interface HeroContent {
   video: {
     src: string;
     poster: string;
+    fallback: string;
   };
   stats: Array<{
     number: string;
@@ -114,11 +115,12 @@ const Hero: React.FC<HeroProps> = ({ content }) => {
         <HeroVideo
           video={content.video.src}
           poster={content.video.poster}
+          fallback={content.video.fallback}
           className="hero-visual-image"
         />
       </Suspense>
     );
-  }, [isClient, content.video.src, content.video.poster]);
+  }, [isClient, content.video.src, content.video.poster, content.video.fallback]);
 
   return (
     <section className="hero-section">

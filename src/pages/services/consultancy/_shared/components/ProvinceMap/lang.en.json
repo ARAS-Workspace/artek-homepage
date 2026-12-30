@@ -1,6 +1,10 @@
 {
   "chart": {
     "loadingChart": "Loading chart...",
+    "parts": {
+      "toolbar": "Chart toolbar",
+      "map": "Map"
+    },
     "locale": {
       "code": "en-US",
       "tabularRep": {

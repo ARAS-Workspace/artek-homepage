@@ -26,19 +26,20 @@
  */
 
 // React
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 
 // Types
 import type { ChoroplethChartOptions } from '@carbon/charts';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 
 // External libraries
-import { ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
+import { ChartEvent, ChoroplethChart as CarbonChoroplethChart } from '@carbon/charts-react';
 
 // Internal modules
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
+import { nameParts } from '../../lib/chart-parts';
 import en from './lang.en.json';
 import tr from './lang.tr.json';
 
@@ -103,6 +104,19 @@ const ProvinceMap: React.FC<ProvinceMapProps> = ({ counts, height = '600px' }) =
     [geoData, countOf]
   );
 
+  // Named each time Carbon has drawn the map: at first, and after a change of
+  // size, language or theme.
+  const drawn = useRef<CarbonChoroplethChart>(null);
+  useEffect(() => {
+    const holder = drawn.current?.chartRef.current;
+    const events = drawn.current?.chart?.services.events;
+    if (!holder || !events) return;
+    const name = () => nameParts(holder, t.chart.parts);
+    name();
+    events.addEventListener(ChartEvent.RENDER_FINISHED, name);
+    return () => events.removeEventListener(ChartEvent.RENDER_FINISHED, name);
+  }, [isClient, geoData, t]);
+
   if (!isClient || !geoData || geoError) {
     return <ChartLoader height={height} />;
   }
@@ -159,7 +173,7 @@ const ProvinceMap: React.FC<ProvinceMapProps> = ({ counts, height = '600px' }) =
     },
   };
 
-  return <CarbonChoroplethChart data={chartData} options={chartOptions} />;
+  return <CarbonChoroplethChart ref={drawn} data={chartData} options={chartOptions} />;
 };
 
 export default ProvinceMap;

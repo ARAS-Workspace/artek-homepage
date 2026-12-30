@@ -73,7 +73,7 @@ const Footer: React.FC = () => {
 
       <Grid className="footer-grid">
         <Column xlg={4} lg={4} md={8} sm={4} className="footer-logo-column">
-          <FooterLogo />
+          <FooterLogo name={content.logo} />
         </Column>
 
         <Column xlg={12} lg={12} md={8} sm={4} className="footer-content-column">

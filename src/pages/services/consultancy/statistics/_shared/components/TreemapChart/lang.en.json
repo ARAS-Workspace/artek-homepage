@@ -1,6 +1,11 @@
 {
   "chart": {
     "loadingChart": "Loading chart...",
+    "parts": {
+      "toolbar": "Chart toolbar",
+      "treemap": "Treemap",
+      "Data groups": "Groups of the data"
+    },
     "locale": {
       "code": "en-US",
       "tabularRep": {

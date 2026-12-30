@@ -263,10 +263,12 @@ const DataTableWithSearch: React.FC<DataTableWithSearchProps> = ({
           <TableContainer
             style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}
           >
-            <TableToolbar {...getToolbarProps()}>
+            <TableToolbar {...getToolbarProps()} aria-label={t.dataTable.toolbar}>
               <TableToolbarContent>
                 <TableToolbarSearch
                   persistent
+                  labelText={t.dataTable.search}
+                  closeButtonLabelText={t.dataTable.clearSearch}
                   placeholder={searchPlaceholder || t.dataTable.searchPlaceholder}
                   // The rows are searched above, page by page and in Turkish: Carbon's own
                   // search would look through the open page again and in English.

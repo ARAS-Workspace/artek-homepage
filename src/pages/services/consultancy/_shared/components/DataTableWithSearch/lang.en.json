@@ -1,5 +1,8 @@
 {
   "dataTable": {
+    "toolbar": "Table toolbar",
+    "search": "Search the table",
+    "clearSearch": "Clear the search",
     "searchPlaceholder": "Search...",
     "exportCSV": "Export as CSV"
   },

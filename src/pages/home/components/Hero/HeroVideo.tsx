@@ -31,6 +31,8 @@ import React from 'react';
 interface HeroVideoProps {
   video: string;
   poster: string;
+  /** What stands in its place in a browser that plays no video. */
+  fallback: string;
   className?: string;
 }
 
@@ -42,11 +44,11 @@ interface HeroVideoProps {
  *
  * @note Video attributes: autoPlay, muted, loop, playsInline, preload="metadata"
  */
-const HeroVideo: React.FC<HeroVideoProps> = ({ video, poster, className = '' }) => {
+const HeroVideo: React.FC<HeroVideoProps> = ({ video, poster, fallback, className = '' }) => {
   return (
     <video autoPlay muted loop playsInline preload="metadata" poster={poster} className={className}>
       <source src={video} type="video/mp4" />
-      Your browser does not support the video tag.
+      {fallback}
     </video>
   );
 };

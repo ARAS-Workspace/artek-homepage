@@ -1,5 +1,8 @@
 {
   "dataTable": {
+    "toolbar": "Tablo araç çubuğu",
+    "search": "Tabloda ara",
+    "clearSearch": "Aramayı temizle",
     "searchPlaceholder": "Ara...",
     "exportCSV": "CSV olarak indir"
   },

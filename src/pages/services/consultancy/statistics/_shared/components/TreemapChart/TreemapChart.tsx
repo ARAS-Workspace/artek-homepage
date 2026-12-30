@@ -38,6 +38,7 @@ import { ChartEvent, TreemapChart as CarbonTreemapChart } from '@carbon/charts-r
 import { useLocale } from '@shared/i18n';
 import { useIsClient } from '@shared/lib/useIsClient';
 import { useTheme } from '@shared/theme';
+import { nameParts } from '../../../../_shared/lib/chart-parts';
 import { sectorTree, type CenterType } from '../../data';
 import en from './lang.en.json';
 import tr from './lang.tr.json';
@@ -67,17 +68,20 @@ const TreemapChart: React.FC<TreemapChartProps> = ({ centerType, height = '600px
   const chartData = useMemo(() => sectorTree(centerType, locale), [centerType, locale]);
   const drawn = useRef<CarbonTreemapChart>(null);
 
-  // The names are fitted each time Carbon has drawn the leaves: at first, and
-  // after a change of size, language or theme.
+  // The names are fitted, and the parts are named, each time Carbon has drawn
+  // the chart: at first, and after a change of size, language or theme.
   useEffect(() => {
     const holder = drawn.current?.chartRef.current;
     const events = drawn.current?.chart?.services.events;
     if (!holder || !events) return;
-    const fit = () => fitLabels(holder);
+    const fit = () => {
+      fitLabels(holder);
+      nameParts(holder, t.chart.parts);
+    };
     fit();
     events.addEventListener(ChartEvent.RENDER_FINISHED, fit);
     return () => events.removeEventListener(ChartEvent.RENDER_FINISHED, fit);
-  }, [isClient]);
+  }, [isClient, t]);
 
   if (!isClient) {
     return <ChartLoader height={height} />;

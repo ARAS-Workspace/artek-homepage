@@ -31,7 +31,7 @@ import React from 'react';
 // Styles
 import './FooterLogo.scss';
 
-const FooterLogo: React.FC = () => {
+const FooterLogo: React.FC<{ name: string }> = ({ name }) => {
   return (
     <div className="footer-logo">
       <svg
@@ -39,7 +39,7 @@ const FooterLogo: React.FC = () => {
         viewBox="0 0 220 223"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label="ARTEK Logo"
+        aria-label={name}
       >
         <path
           d="M82.324 191.887C69.812 187.754 58.074 180.687 48.14 170.754C13.98 136.594 13.98 81.219 48.14 47.058C82.297 12.898 137.672 12.898 171.832 47.058C205.992 81.219 205.992 136.594 171.832 170.754C161.976 180.609 150.347 187.617 137.969 191.781"

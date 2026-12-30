@@ -1,6 +1,10 @@
 {
   "chart": {
     "loadingChart": "Grafik yükleniyor...",
+    "parts": {
+      "toolbar": "Grafik araç çubuğu",
+      "map": "Harita"
+    },
     "locale": {
       "code": "tr-TR",
       "tabularRep": {
