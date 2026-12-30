@@ -1,5 +1,9 @@
 name: Deploy
 
+# The title of a run says where it published: the Daily workflow finds the
+# commit that is served by it.
+run-name: Deploy to ${{ inputs.target }}
+
 # Manual only. A push runs the Test workflow and goes no further; a deploy
 # is asked for here. The run tests the chosen ref with that same workflow and
 # publishes the dist/ it uploaded.

@@ -1,0 +1,177 @@
+name: Daily
+
+# Every morning, and whenever it is started by hand. The Test workflow says
+# whether a build is fit to be published. This one asks what changes with no
+# push at all: whether the site that is served is still the one that was
+# deployed, whether the workers behind it answer, and whether a package became
+# known for a flaw overnight. It publishes nothing, reads no secret, sends no
+# mail and asks the model nothing.
+#
+# A run that fails is mailed by GitHub to the one who last changed the
+# schedule below, if they are notified of Actions by mail. GitHub turns the
+# schedule off by itself once a public repository has seen no activity for 60
+# days, and it is turned on again on the Actions tab.
+#
+# Each check is run up to three times (tools/scripts/again.js): an answer that
+# did not come once is no reason to write to anybody.
+on:
+  schedule:
+    # Off the full hour, when GitHub has the most to start and may drop a run.
+    - cron: '23 7 * * *'
+      timezone: 'Europe/Istanbul'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  site:
+    name: Hold the site to what was deployed
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      # The list of the Deploy runs is read.
+      actions: read
+    env:
+      # The packages of Carbon report their use to IBM from an install that
+      # runs in CI. This is the switch they name for it.
+      IBM_TELEMETRY_DISABLED: 'true'
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Find the commit that is deployed
+        # The title of a Deploy run says where it published (run-name in
+        # deploy.yml). main may be ahead of the site, so its last commit is not
+        # taken for the one that is served.
+        id: deployed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commit="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow deploy.yml --status success --limit 100 \
+            --json headSha,displayTitle --jq 'map(select(.displayTitle == "Deploy to production"))[0].headSha // empty')"
+          if [ -z "$commit" ]; then
+            echo "::error::None of the last hundred Deploy runs is titled \"Deploy to production\": what is served is not known."
+            exit 1
+          fi
+          echo "The site was deployed from $commit"
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ steps.deployed.outputs.commit }}
+          persist-credentials: false
+          # The shared branches of www-framework: base/, src/shared/ and tools/.
+          submodules: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: |
+            package-lock.json
+            tools/scripts/package-lock.json
+
+      - name: Create .env.production
+        # The values the build was deployed with, the same as in test.yml. One
+        # that was changed since then makes another build, and the comparison
+        # says so.
+        env:
+          MAIL_WORKER_ENDPOINT: ${{ vars.MAIL_WORKER_ENDPOINT }}
+          TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+          VITE_AI_WORKER_PRODUCTION_ENDPOINT: ${{ vars.VITE_AI_WORKER_PRODUCTION_ENDPOINT }}
+          VITE_AI_WORKER_TURNSTILE_SITE_KEY: ${{ vars.VITE_AI_WORKER_TURNSTILE_SITE_KEY }}
+        run: |
+          cat > .env.production << EOF
+          VITE_MAIL_WORKER_MODE=prod
+          VITE_MAIL_WORKER_ENDPOINT=$MAIL_WORKER_ENDPOINT
+          VITE_TURNSTILE_SITE_KEY=$TURNSTILE_SITE_KEY
+          VITE_AI_WORKER_PRODUCTION_ENDPOINT=$VITE_AI_WORKER_PRODUCTION_ENDPOINT
+          VITE_AI_WORKER_TURNSTILE_SITE_KEY=$VITE_AI_WORKER_TURNSTILE_SITE_KEY
+          EOF
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install script dependencies
+        run: npm --prefix tools/scripts ci
+
+      - name: Build and prerender
+        id: build
+        run: npm run prod
+
+      - name: Hold every file to the build
+        run: node tools/scripts/again.js npm run test:deployed
+
+      - name: Hold the edge worker to its contract
+        # Asked whatever the comparison said: the two explain each other.
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: node tools/scripts/again.js npm run test:worker -- --url "$(node -p "require('./src/local/site.json').url")"
+
+  workers:
+    name: Ask the workers from outside
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          submodules: true
+
+      - name: Setup Node.js
+        # The questions need Node alone: nothing is installed.
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+
+      - name: Ask the worker of the chat
+        env:
+          WORKER: ${{ vars.VITE_AI_WORKER_PRODUCTION_ENDPOINT }}
+        run: node tools/scripts/again.js npm run test:chat-worker -- "$WORKER"
+
+      - name: Ask the worker of the contact form
+        if: ${{ !cancelled() }}
+        env:
+          WORKER: ${{ vars.MAIL_WORKER_ENDPOINT }}
+        run: node tools/scripts/again.js npm run test:mail-worker -- "$WORKER"
+
+  packages:
+    name: Look the packages up
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          submodules: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24'
+
+      - name: Look up every lock file
+        # The branches of the workers and the tools of the build are read too.
+        # GitHub's own alerts see this branch alone.
+        run: node tools/scripts/again.js npm run test:packages
