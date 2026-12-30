@@ -8,7 +8,7 @@ name: Test
 # one that carries React's development build, which the browser suite alone
 # is run on; one with another default language, which the contract suite
 # alone is run on; and the production build once more, on which the links
-# of the pages are followed.
+# of the pages are followed and the chat is used.
 # The Deploy workflow calls this same one (workflow_call) and publishes the
 # dist/ uploaded here, so the steps exist once and what is deployed is what
 # was tested.
@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   test:
-    name: ${{ matrix.build == 'links' && 'Follow the links of the production build' || format('Test the {0} build', matrix.build) }}
+    name: ${{ matrix.build == 'links' && 'Follow the links and use the chat of the production build' || format('Test the {0} build', matrix.build) }}
     strategy:
       # All are run to their end: what one of them says often explains
       # another. A deploy starts only when all have passed.
@@ -221,9 +221,9 @@ jobs:
         # document over (hydration): an error on the console, or a part of
         # the document that React had to draw again. Red here means a visitor
         # would see the page replaced under their eyes, so no deploy follows.
-        # The suite's other half has a runner of its own, below.
+        # What else the suite asks has a runner of its own, below.
         if: matrix.build == 'production' || matrix.build == 'development'
-        run: npm run test:browser -- --grep-invert "the links, in"
+        run: npm run test:browser -- --grep "(pages|measurement)\.spec" --grep-invert "the links, in"
 
       - name: Follow the links of the pages in a browser
         # The same suite clicks every link a page draws to a page of the site
@@ -232,6 +232,15 @@ jobs:
         # matches no test ends the run with an error.
         if: matrix.build == 'links'
         run: npm run test:browser -- --grep "the links, in"
+
+      - name: Use the chat and the forms in a browser
+        # The rest of the suite: the chat with the assistant, and what a site
+        # asks of its own (scripts/test-browser). The workers are stood in
+        # for. The runner of the links is done well before the pages are, so
+        # the run takes no longer for it. A file that is added to the suite
+        # is run here, without a change to the steps.
+        if: matrix.build == 'links'
+        run: npm run test:browser -- --grep-invert "(pages|measurement)\.spec"
 
       - name: Upload dist artifact
         # The tested production build under a fixed name: the deploy job of
