@@ -23,7 +23,7 @@ The `ARTEK Homepage` project architecture can be explained comprehensively with 
 - **Workers** layer consists of the system's two backend services. Their code lives on branches of their own in this repository:
   - *Mail Worker* delivers the messages of the contact form by email ([`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker)).
   - *AI Worker* answers the questions asked to the AI Assistant with Claude, based on the site's own text ([`workers/ai-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/ai-worker)).
-- **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The scripts that prepare the brand assets are the site's own and stand under `scripts/`.
+- **Scripts & Tools** consists of tools supporting development and production processes. The build scripts, the prerender and the tests come from the `tools` branch of the [www-framework](https://github.com/ARAS-Workspace/www-framework) repository. The site's own scripts stand under `scripts/`: the ones that prepare the brand assets, and the browser tests of the contact form.
 
 ```mermaid
   graph LR
@@ -73,7 +73,7 @@ artek-homepage/
 │   ├── pages/     the pages, their own components and their content
 │   └── router/    the route table
 ├── tools/         build scripts, the prerender and the tests (www-framework)
-├── scripts/       scripts for the brand assets
+├── scripts/       the site's own scripts and tools
 ├── agents/        documents on how the content is built and updated (in Turkish)
 ├── public/        images, fonts and the province map
 ├── framework.sh   brings the shared branches

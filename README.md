@@ -23,7 +23,7 @@ Tüm sistem üretim (production) ortamında tamamen `Cloudflare Pages` ve `Worke
 - **Workers** katmanı sistemin iki backend servisinden oluşur. Kodları bu deponun kendi dallarında durur:
   - *Mail Worker* iletişim formundan gelen mesajları e-postayla iletir ([`workers/mail-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/mail-worker)).
   - *AI Worker* AI Asistan'a sorulan soruları sitenin kendi metnine dayanarak Claude ile cevaplar ([`workers/ai-worker`](https://github.com/ARAS-Workspace/artek-homepage/tree/workers/ai-worker)).
-- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. Marka görsellerini hazırlayan betikler sitenin kendisine aittir ve `scripts/` altında durur.
+- **Scripts & Tools** ise geliştirme ve üretim süreçlerini destekleyen araçlardan oluşur. Derleme betikleri, prerender ve testler [www-framework](https://github.com/ARAS-Workspace/www-framework) deposunun `tools` dalından gelir. Siteye özel betikler `scripts/` altında durur: marka görsellerini hazırlayan betikler ve iletişim formunun tarayıcı testleri.
 
 ```mermaid
   graph LR
@@ -73,7 +73,7 @@ artek-homepage/
 │   ├── pages/     sayfalar, kendi bileşenleri ve içerikleri
 │   └── router/    rota tablosu
 ├── tools/         derleme betikleri, prerender ve testler (www-framework)
-├── scripts/       marka görsellerinin betikleri
+├── scripts/       siteye özel betikler ve araçlar
 ├── agents/        içeriğin nasıl kurulduğunu ve güncellendiğini anlatan belgeler
 ├── public/        görseller, fontlar ve il haritası
 ├── framework.sh   ortak dalları getirir
