@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Trigger the deploy-mail-worker workflow.
-# The workflow typechecks workers/mail-worker and deploys the worker from it.
+# The workflow tests workers/mail-worker and deploys the worker from it.
 # Usage: .github/scripts/deploy.sh
 set -euo pipefail
 

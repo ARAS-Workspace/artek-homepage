@@ -267,8 +267,17 @@ Logs are structured JSON in both environments. A mail that could not be sent is 
 npm install
 cp .dev.vars.example .dev.vars
 npm run dev        # wrangler dev, http://localhost:8788
-npm run typecheck  # tsc --noEmit
+npm run typecheck  # tsc, the source and the tests
+npm test           # vitest
 ```
+
+---
+
+## Tests
+
+The tests run inside the worker's own runtime, with Cloudflare's Vitest plugin (`@cloudflare/vitest-plugin`). No server is started, nothing goes to the network and no email is sent: Turnstile, Resend and the queue are answered by fakes in `test/harness.mts`, and a call to any other address fails the test. Each area has a file of its own (`test/*.mts`). `contract.mts` holds the contract of the form.
+
+The `Test mail-worker` workflow (`.github/workflows/test-mail-worker.yml`) runs the typecheck, the bundle (`wrangler deploy --dry-run`) and the tests on every push.
 
 ---
 
@@ -280,7 +289,7 @@ A deploy is only asked for by hand, and only from this branch:
 .github/scripts/deploy.sh
 ```
 
-The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch. It then installs the dependencies on the `deploy-ec2` runner, runs the typecheck, writes the time of the queue and publishes with `wrangler deploy`.
+The script triggers the `Deploy mail-worker` workflow (`.github/workflows/deploy-mail-worker.yml`) on the `workers/mail-worker` branch. The workflow refuses a request from any other branch and runs `Test mail-worker`. When it passes, it writes the time of the queue on the `deploy-ec2` runner and publishes with `wrangler deploy`.
 
 - **Repository secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (Wrangler's credentials only, removed when the job ends)
 - **Order:** the English automatic reply links to the English page of the site (`https://www.artek.tc/en`). The worker is not deployed before the site is in production with that page. The workflow asks for the page before the deploy. A 404, or a page that is not in English, ends it with an error. Any other answer is written as a warning and the deploy goes on, so the warnings are to be read
@@ -298,7 +307,8 @@ workers/mail-worker (branch root)
 │   ├── scripts/
 │   │   └── deploy.sh
 │   └── workflows/
-│       └── deploy-mail-worker.yml
+│       ├── deploy-mail-worker.yml
+│       └── test-mail-worker.yml
 ├── src/
 │   ├── index.ts
 │   ├── config.ts
@@ -322,9 +332,16 @@ workers/mail-worker (branch root)
 │   │   └── response.ts
 │   └── validation/
 │       └── request.ts
+├── test/
+│   ├── harness.mts
+│   ├── contract.mts
+│   ├── ...           (a file for each area)
+│   ├── env.d.ts
+│   └── tsconfig.json
 ├── .dev.vars.example
 ├── .env.example
 ├── wrangler.jsonc
+├── vitest.config.mts
 ├── tsconfig.json
 ├── package.json
 ├── LICENSE

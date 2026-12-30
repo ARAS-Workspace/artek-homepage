@@ -1,10 +1,10 @@
 name: Deploy mail-worker
 
-# Manual only, asked for with .github/scripts/deploy.sh. The worker has one
-# target and it is production. The run typechecks the chosen ref and deploys
-# it; the worker has no test suite. The worker and the site share a repository
-# and are deployed apart. The site goes first: the English reply leads to its
-# English pages.
+# Manual only, asked for with .github/scripts/deploy.sh. A push runs Test
+# mail-worker and goes no further. The worker has one target and it is
+# production. The run tests the chosen ref with that same workflow and deploys
+# when it is green. The worker and the site share a repository and are deployed
+# apart. The site goes first: the English reply leads to its English pages.
 on:
   workflow_dispatch:
 
@@ -32,9 +32,14 @@ jobs:
           echo "::error::The worker is deployed from workers/mail-worker only; this run is on ${GITHUB_REF_NAME}."
           exit 1
 
+  test:
+    name: Test
+    needs: preflight
+    uses: ./.github/workflows/test-mail-worker.yml
+
   deploy:
     name: Deploy to Cloudflare Workers
-    needs: preflight
+    needs: test
     # The Cloudflare token is read on this runner only.
     runs-on: [self-hosted, Linux, X64, deploy-ec2]
 
@@ -85,10 +90,6 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-
-      - name: Typecheck
-        # The deploy itself does not typecheck, so a type error would ship.
-        run: npm run typecheck
 
       - name: Create .env
         # `npm run deploy` is `dotenv -- wrangler deploy`, which reads .env.

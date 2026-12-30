@@ -267,8 +267,17 @@ Günlükler her iki ortamda da yapılandırılmış JSON'dur. Gönderilemeyen e-
 npm install
 cp .dev.vars.example .dev.vars
 npm run dev        # wrangler dev, http://localhost:8788
-npm run typecheck  # tsc --noEmit
+npm run typecheck  # tsc, kaynak ve testler
+npm test           # vitest
 ```
+
+---
+
+## Testler
+
+Testler Cloudflare'in Vitest eklentisiyle (`@cloudflare/vitest-plugin`) worker'ın kendi çalışma zamanında koşar. Sunucu açılmaz, ağa çıkılmaz, e-posta gönderilmez: Turnstile, Resend ve kuyruk `test/harness.mts` içinde sahte olarak yanıtlanır, başka bir adrese giden çağrı testi düşürür. Her alanın kendi dosyası vardır (`test/*.mts`). `contract.mts` formun sözleşmesini tutar.
+
+`Test mail-worker` iş akışı (`.github/workflows/test-mail-worker.yml`) her push'ta tip denetimini, paketlemeyi (`wrangler deploy --dry-run`) ve testleri koşar.
 
 ---
 
@@ -280,7 +289,7 @@ Deploy yalnız elle istenir ve yalnız bu daldan yapılır:
 .github/scripts/deploy.sh
 ```
 
-Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder. Ardından `deploy-ec2` runner'ında bağımlılıkları kurar, tip denetimini koşar, kuyruğun süresini yazar ve `wrangler deploy` ile yayınlar.
+Betik `Deploy mail-worker` iş akışını (`.github/workflows/deploy-mail-worker.yml`) `workers/mail-worker` dalında tetikler. İş akışı başka bir daldan gelen isteği reddeder, `Test mail-worker`'ı koşar ve geçerse `deploy-ec2` runner'ında kuyruğun süresini yazıp `wrangler deploy` ile yayınlar.
 
 - **Depo sırları:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (yalnız Wrangler'ın kimliği, iş sonunda silinir)
 - **Sıra:** İngilizce otomatik yanıt sitenin İngilizce sayfasına bağlanır (`https://www.artek.tc/en`). Site bu sayfayla production'a çıkmadan worker deploy edilmez. İş akışı deploy'dan önce sayfayı ister. 404 ya da İngilizce olmayan bir sayfa deploy'u durdurur. Başka bir cevap uyarı olarak yazılır ve deploy sürer, bu yüzden uyarılar okunur
@@ -298,7 +307,8 @@ workers/mail-worker (dal kökü)
 │   ├── scripts/
 │   │   └── deploy.sh
 │   └── workflows/
-│       └── deploy-mail-worker.yml
+│       ├── deploy-mail-worker.yml
+│       └── test-mail-worker.yml
 ├── src/
 │   ├── index.ts
 │   ├── config.ts
@@ -322,9 +332,16 @@ workers/mail-worker (dal kökü)
 │   │   └── response.ts
 │   └── validation/
 │       └── request.ts
+├── test/
+│   ├── harness.mts
+│   ├── contract.mts
+│   ├── ...           (alan başına bir dosya)
+│   ├── env.d.ts
+│   └── tsconfig.json
 ├── .dev.vars.example
 ├── .env.example
 ├── wrangler.jsonc
+├── vitest.config.mts
 ├── tsconfig.json
 ├── package.json
 ├── LICENSE
