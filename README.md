@@ -112,7 +112,7 @@ npm --prefix tools/scripts ci
 npm --prefix tools/agentic-data-builder ci
 ```
 
-`./framework.sh update` her dalın en yeni commit'ini getirir. Betiğin öteki işlevleri ve ortak bir parçanın nasıl değiştirileceği www-framework'ün [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README-TR.md) dosyasında yazılıdır.
+`./framework.sh update` her dalın en yeni commit'ini getirir, sitenin ve araçların paketlerini kurar. Betiğin öteki işlevleri ve ortak bir parçanın nasıl değiştirileceği www-framework'ün [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README-TR.md) dosyasında yazılıdır.
 
 ### Sayfa Eklemek
 

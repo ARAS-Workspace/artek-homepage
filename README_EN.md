@@ -112,7 +112,7 @@ npm --prefix tools/scripts ci
 npm --prefix tools/agentic-data-builder ci
 ```
 
-`./framework.sh update` brings the newest commit of each branch. The script's other functions, and how to change a shared part, are written in the [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README.md) of www-framework.
+`./framework.sh update` brings the newest commit of each branch and installs the packages of the site and of the tools. The script's other functions, and how to change a shared part, are written in the [README](https://github.com/ARAS-Workspace/www-framework/blob/main/README.md) of www-framework.
 
 ### Adding a Page
 

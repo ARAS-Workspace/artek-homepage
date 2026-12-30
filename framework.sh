@@ -53,6 +53,12 @@ if [ "${1:-}" = update ]; then
       [ "$(grep -cE '^    "(.+/)?node_modules/react": \{' package-lock.json)" -gt 1 ] || break
       npm dedupe --no-audit --no-fund
     done
+    # The tools have packages of their own, each with a lock file that came
+    # with the branch. They are installed as it says, and nothing is written
+    # to it: a change of it is made on the branch.
+    for lock in $(git -C tools ls-files '*package-lock.json'); do
+      npm --prefix "tools/$(dirname "$lock")" ci --no-audit --no-fund
+    done
   fi
 fi
 
