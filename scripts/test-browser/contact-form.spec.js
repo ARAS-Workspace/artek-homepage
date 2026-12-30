@@ -33,7 +33,8 @@
  *
  * What is held to is what goes out, once and as it was written, and what the
  * visitor is told when it cannot: that the security check did not come, or
- * which field is wrong. The sentences and the names of the fields are read
+ * which field is wrong. The check has its place from the start, and is whole
+ * on a phone. The sentences and the names of the fields are read
  * from the file the page reads them from.
  *
  * The mail worker is stood in for, so a run sends no mail, and the security
@@ -41,7 +42,7 @@
  */
 
 import { expect, at, LOCALES } from '../../tools/scripts/test-browser/hydration.js';
-import { test as base, textsOf } from '../../tools/scripts/test-browser/stand-ins.js';
+import { PHONES, spinnerOf, test as base, textsOf } from '../../tools/scripts/test-browser/stand-ins.js';
 
 /** What the mail worker says of a mail it took. */
 const TAKEN = 'The mail was taken.';
@@ -108,11 +109,49 @@ for (const language of LOCALES) {
       await expect(form.send).toBeEnabled();
     });
 
+    test('the check has its place before it is there, with a spinner: what stands under it does not move', async ({ page, check, form }) => {
+      const letCome = check.hold();
+      await check.wait();
+      check.empty();
+      await form.open(language);
+      await expect(spinnerOf(page, language)).toBeVisible();
+      const before = await form.send.boundingBox();
+      await letCome();
+      await expect(check.widget, 'the widget, with nothing in it').toBeAttached();
+      await expect(spinnerOf(page, language), 'the spinner, for a screen reader').toHaveCount(0);
+      await expect(spinnerOf(page, language, false), 'the spinner, on the screen').toBeVisible();
+      expect(await form.send.boundingBox(), 'the button to send, under a widget with nothing in it').toEqual(before);
+      await check.fill();
+      expect(await form.send.boundingBox(), 'the button to send, under the widget').toEqual(before);
+    });
+
+    test('the check is whole on a phone of any width, and as wide as the fields where they are narrower', async ({ page, check, form }) => {
+      await check.wait();
+      const t = await form.open(language);
+      await expect(check.widget).toBeVisible();
+      /** The room between the widget and the text under it. */
+      const under = async () => {
+        const [widget, text] = [await check.widget.boundingBox(), await page.getByText(t.privacy.before.trim()).boundingBox()];
+        return Math.round(text.y - widget.y - widget.height);
+      };
+      await check.seenAt(1280);
+      const room = await under();
+      const wrong = {};
+      for (const width of PHONES) {
+        const { cut, squeezed, drawn } = await check.seenAt(width);
+        const field = (await form.field('message').boundingBox()).width;
+        const more = (await under()) - room;
+        if (cut > 0 || squeezed > 0 || Math.abs(drawn - Math.min(300, field)) > 1 || Math.abs(more) > 1) wrong[width] = { cut, squeezed, drawn, field, more };
+      }
+      expect(wrong, 'the widget that is cut off, squeezed, narrower than it could be or over an empty strip, by the width of the screen').toEqual({});
+    });
+
     test('a check whose script does not come is said, and the button asks for it again: what was written stands', async ({ page, check, form }) => {
       check.lose();
       const t = await form.open(language);
       await form.write(WRITTEN);
       await expect(page.getByText(t.checkNotLoaded)).toBeVisible();
+      await expect(spinnerOf(page, language, false), 'the spinner, once nothing is on its way').toHaveCount(0);
       await expect(form.send).toBeDisabled();
       const asked = check.asked;
       await form.again.click();

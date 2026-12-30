@@ -9,6 +9,7 @@ import type { ContactFormData, ContactFormResponse, FormErrors } from './types';
 import type { Locale } from '@shared/i18n';
 import { loadTurnstile } from '@shared/lib/turnstile';
 import { useLinkNavigation, useSiteHref } from '@shared/lib/useLinkNavigation';
+import { TurnstilePlace } from '@shared/ui/TurnstilePlace';
 
 // Mail Worker Configuration
 const MAIL_WORKER_MODE = import.meta.env.VITE_MAIL_WORKER_MODE || 'prod';
@@ -90,6 +91,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
   const [turnstileToken, setTurnstileToken] = useState<string>('');
   // Why there is no security check to pass, by the name of its sentence.
   const [checkFailure, setCheckFailure] = useState<'checkNotLoaded' | 'checkFailed' | null>(null);
+  // Whether the widget is in its place. It may have nothing to show yet.
+  const [isCheckDrawn, setIsCheckDrawn] = useState(false);
   // Counted up by the button: each count draws the widget anew.
   const [attempt, setAttempt] = useState(0);
   const [errors, setErrors] = useState<FormErrors>({});
@@ -103,23 +106,6 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
   const turnstileContainerRef = useRef<HTMLDivElement>(null);
   const turnstileWidgetId = useRef<string | null>(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
-
-  // Turnstile widget responsive scaling
-  useEffect(() => {
-    const TURNSTILE_WIDTH = 300; // Turnstile widget default width
-
-    const updateScale = () => {
-      if (turnstileContainerRef.current) {
-        const containerWidth = turnstileContainerRef.current.offsetWidth;
-        const scale = containerWidth < TURNSTILE_WIDTH ? containerWidth / TURNSTILE_WIDTH : 1;
-        turnstileContainerRef.current.style.setProperty('--turnstile-scale', scale.toString());
-      }
-    };
-
-    updateScale();
-    window.addEventListener('resize', updateScale);
-    return () => window.removeEventListener('resize', updateScale);
-  }, []);
 
   // Listen for Carbon Design System theme changes
   // noinspection DuplicatedCode
@@ -161,6 +147,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
             setCheckFailure('checkFailed');
           },
         });
+        setIsCheckDrawn(true);
         setCheckFailure(null);
       } catch {
         setCheckFailure('checkFailed');
@@ -179,6 +166,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
         }
       }
       turnstileWidgetId.current = null;
+      setIsCheckDrawn(false);
       setTurnstileToken('');
     };
   }, [isDarkMode, attempt]);
@@ -407,25 +395,8 @@ export const ContactForm: React.FC<ContactFormProps> = ({ locale, translations: 
         />
 
         {/* Turnstile Widget */}
-        <div
-          ref={turnstileContainerRef}
-          className="form-check"
-          tabIndex={-1}
-          style={{
-            marginTop: '1rem',
-            marginBottom: '1rem',
-            maxWidth: '100%',
-            overflow: 'hidden',
-          }}
-        >
-          <div
-            ref={turnstileRef}
-            style={{
-              maxWidth: '100%',
-              transform: 'scale(var(--turnstile-scale, 1))',
-              transformOrigin: 'left top',
-            }}
-          />
+        <div ref={turnstileContainerRef} className="form-check" tabIndex={-1}>
+          <TurnstilePlace widget={turnstileRef} drawn={isCheckDrawn} failed={checkFailure !== null} />
           {checkFailure && (
             <>
               <InlineNotification
